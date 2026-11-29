@@ -1,4 +1,4 @@
-Date: 2026-11-28
+Date: 2026-11-29
 Title: Ferdinand Reichenberger
 Category: players
 Slug: player-fe1f20c33f2180be
@@ -11,15 +11,15 @@ season_count: 1
 current_season: 26-27
 current_season_is_tournament: no
 previous_season: n.a.
-current_games: 10
-current_goals: 4
+current_games: 11
+current_goals: 5
 current_assists: 3
-current_points: 7
+current_points: 8
 current_pim: 0
-regular_games: 9
-regular_goals: 4
+regular_games: 10
+regular_goals: 5
 regular_assists: 3
-regular_points: 7
+regular_points: 8
 regular_pim: 0
 playoff_games: 0
 playoff_goals: 0
@@ -36,18 +36,18 @@ previous_goals: 0
 previous_assists: 0
 previous_points: 0
 previous_pim: 0
-career_games: 9
-career_goals: 4
+career_games: 10
+career_goals: 5
 career_assists: 3
-career_points: 7
+career_points: 8
 career_pim: 0
-history_rows_csv: 26-27|regular-season|Germany|VfL Red Hocks Kaufering|9|4|3|7|0||26-27|cup|Germany|VfL Red Hocks Kaufering|1|0|0|0|0
+history_rows_csv: 26-27|regular-season|Germany|VfL Red Hocks Kaufering|10|5|3|8|0||26-27|cup|Germany|VfL Red Hocks Kaufering|1|0|0|0|0
 assists: 3
-games: 9
-goals: 4
+games: 10
+goals: 5
 penalties: 0
 phase: regular-season
 pim: 0
-points: 7
-rank: 68
+points: 8
+rank: 64
 season: 26-27

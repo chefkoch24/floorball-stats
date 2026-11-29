@@ -1,4 +1,4 @@
-Date: 2026-11-28
+Date: 2026-11-29
 Title: Pollák Lukáš
 Category: players
 Slug: player-7f8dfc46522f1b13
@@ -49,5 +49,5 @@ penalties: 2
 phase: regular-season
 pim: 4
 points: 6
-rank: 89
+rank: 96
 season: sk-26-27

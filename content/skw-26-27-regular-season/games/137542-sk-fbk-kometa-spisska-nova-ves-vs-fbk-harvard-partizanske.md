@@ -326,7 +326,7 @@ home_pregame_points_against_mkss_fbk_kysucke_nove_mesto: 3
 home_pregame_points_against_nts_fk_zs_nemsova: 3
 home_pregame_points_against_oxdog_snipers_bratislava: 3
 home_pregame_points_against_sk_98_pruske: 3
-home_pregame_points_against_sk_florbal_modra: 3
+home_pregame_points_against_sk_florbal_modra: 6
 home_pregame_points_max_difference_2: 0
 home_pregame_points_more_2_difference: 3
 home_pregame_points_per_game: 3.0
@@ -435,7 +435,7 @@ away_pregame_points_after_second_period: 3
 away_pregame_points_after_third_period: 1
 away_pregame_points_against_ftc_bojkun_trucks_filakovo: 3
 away_pregame_points_against_mkss_fbk_kysucke_nove_mesto: 4
-away_pregame_points_against_nts_fk_zs_nemsova: 0
+away_pregame_points_against_nts_fk_zs_nemsova: 3
 away_pregame_points_against_oxdog_snipers_bratislava: 3
 away_pregame_points_against_sk_98_pruske: 0
 away_pregame_points_against_sk_fbk_kometa_spisska_nova_ves: 0

@@ -1,4 +1,4 @@
-Date: 2026-11-28
+Date: 2026-11-29
 Title: Čekan Jakub
 Category: players
 Slug: player-23473a7c7b543fac
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 3
-rank: 130
+rank: 134
 season: sk-26-27

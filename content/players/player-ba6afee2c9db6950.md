@@ -1,4 +1,4 @@
-Date: 2026-11-28
+Date: 2026-11-29
 Title: Kim Lundelin
 Category: players
 Slug: player-ba6afee2c9db6950
@@ -11,15 +11,15 @@ season_count: 1
 current_season: 26-27
 current_season_is_tournament: no
 previous_season: n.a.
-current_games: 12
+current_games: 13
 current_goals: 6
-current_assists: 7
-current_points: 13
+current_assists: 8
+current_points: 14
 current_pim: 0
-regular_games: 11
+regular_games: 12
 regular_goals: 6
-regular_assists: 7
-regular_points: 13
+regular_assists: 8
+regular_points: 14
 regular_pim: 0
 playoff_games: 0
 playoff_goals: 0
@@ -36,18 +36,18 @@ previous_goals: 0
 previous_assists: 0
 previous_points: 0
 previous_pim: 0
-career_games: 11
+career_games: 12
 career_goals: 6
-career_assists: 7
-career_points: 13
+career_assists: 8
+career_points: 14
 career_pim: 0
-history_rows_csv: 26-27|regular-season|Germany|MFBC Leipzig|11|6|7|13|0||26-27|cup|Germany|MFBC Leipzig|1|0|0|0|0
-assists: 7
-games: 11
+history_rows_csv: 26-27|regular-season|Germany|MFBC Leipzig|12|6|8|14|0||26-27|cup|Germany|MFBC Leipzig|1|0|0|0|0
+assists: 8
+games: 12
 goals: 6
 penalties: 0
 phase: regular-season
 pim: 0
-points: 13
-rank: 32
+points: 14
+rank: 33
 season: 26-27

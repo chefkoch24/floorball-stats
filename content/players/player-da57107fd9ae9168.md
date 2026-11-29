@@ -1,4 +1,4 @@
-Date: 2026-11-28
+Date: 2026-11-29
 Title: Samuel Suutari
 Category: players
 Slug: player-da57107fd9ae9168
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 7
-rank: 89
+rank: 90
 season: fi-26-27

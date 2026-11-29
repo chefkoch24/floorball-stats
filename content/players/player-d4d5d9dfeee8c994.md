@@ -1,4 +1,4 @@
-Date: 2026-11-28
+Date: 2026-11-29
 Title: Richard Cvacho
 Category: players
 Slug: player-d4d5d9dfeee8c994
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 21
-rank: 9
+rank: 13
 season: sk-26-27

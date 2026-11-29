@@ -1,4 +1,4 @@
-Date: 2026-11-28
+Date: 2026-11-29
 Title: Daniel Vaigur
 Category: players
 Slug: player-48cef1a97eaf73e9

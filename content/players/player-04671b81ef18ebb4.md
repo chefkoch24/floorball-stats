@@ -1,4 +1,4 @@
-Date: 2026-11-28
+Date: 2026-11-29
 Title: Sara Laaksonen
 Category: players
 Slug: player-04671b81ef18ebb4
@@ -11,15 +11,15 @@ season_count: 1
 current_season: fiw-26-27
 current_season_is_tournament: no
 previous_season: n.a.
-current_games: 5
-current_goals: 5
-current_assists: 2
-current_points: 7
+current_games: 6
+current_goals: 7
+current_assists: 4
+current_points: 11
 current_pim: 0
-regular_games: 5
-regular_goals: 5
-regular_assists: 2
-regular_points: 7
+regular_games: 6
+regular_goals: 7
+regular_assists: 4
+regular_points: 11
 regular_pim: 0
 playoff_games: 0
 playoff_goals: 0
@@ -36,18 +36,18 @@ previous_goals: 0
 previous_assists: 0
 previous_points: 0
 previous_pim: 0
-career_games: 5
-career_goals: 5
-career_assists: 2
-career_points: 7
+career_games: 6
+career_goals: 7
+career_assists: 4
+career_points: 11
 career_pim: 0
-history_rows_csv: fiw-26-27|regular-season|Finland Women|SBS Wirmo|5|5|2|7|0
-assists: 2
-games: 5
-goals: 5
+history_rows_csv: fiw-26-27|regular-season|Finland Women|SBS Wirmo|6|7|4|11|0
+assists: 4
+games: 6
+goals: 7
 penalties: 0
 phase: regular-season
 pim: 0
-points: 7
-rank: 50
+points: 11
+rank: 28
 season: fiw-26-27

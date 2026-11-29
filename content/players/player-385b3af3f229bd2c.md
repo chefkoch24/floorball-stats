@@ -1,4 +1,4 @@
-Date: 2026-11-28
+Date: 2026-11-29
 Title: Guntars Krukovskis
 Category: players
 Slug: player-385b3af3f229bd2c

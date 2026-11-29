@@ -1,4 +1,4 @@
-Date: 2026-11-28
+Date: 2026-11-29
 Title: Klára Jiříková
 Category: players
 Slug: player-8dbe9ac6f7c10b4a
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 12
-rank: 19
+rank: 20
 season: czw-26-27

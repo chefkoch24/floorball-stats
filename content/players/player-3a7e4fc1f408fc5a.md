@@ -1,4 +1,4 @@
-Date: 2026-11-28
+Date: 2026-11-29
 Title: Eva Ragačová
 Category: players
 Slug: player-3a7e4fc1f408fc5a
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 3
-rank: 106
+rank: 109
 season: czw-26-27

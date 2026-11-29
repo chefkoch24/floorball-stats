@@ -1,4 +1,4 @@
-Date: 2026-11-28
+Date: 2026-11-29
 Title: Filip Lukaszewski
 Category: players
 Slug: player-fe61279409abaccd

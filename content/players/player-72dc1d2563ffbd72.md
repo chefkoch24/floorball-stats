@@ -1,4 +1,4 @@
-Date: 2026-11-28
+Date: 2026-11-29
 Title: Ina Leminen
 Category: players
 Slug: player-72dc1d2563ffbd72
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 4
-rank: 110
+rank: 111
 season: fiw-26-27

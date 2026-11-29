@@ -1,4 +1,4 @@
-Date: 2026-11-28
+Date: 2026-11-29
 Title: Moritz Krebs
 Category: players
 Slug: player-8351427beecccb45

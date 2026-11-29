@@ -1,4 +1,4 @@
-Date: 2026-11-28
+Date: 2026-11-29
 Title: Oliver Olekšák
 Category: players
 Slug: player-f862ba50b9219bb7
@@ -49,5 +49,5 @@ penalties: 1
 phase: regular-season
 pim: 2
 points: 17
-rank: 18
+rank: 22
 season: sk-26-27

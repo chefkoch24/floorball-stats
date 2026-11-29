@@ -1,4 +1,4 @@
-Date: 2026-11-28
+Date: 2026-11-29
 Title: Linus Hedlund
 Category: players
 Slug: player-5cdd16fc5952fb43

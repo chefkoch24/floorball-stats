@@ -1,4 +1,4 @@
-Date: 2026-11-28
+Date: 2026-11-29
 Title: Gregor Denk
 Category: players
 Slug: player-1cb12614c8d185fe
@@ -11,12 +11,12 @@ season_count: 1
 current_season: 26-27
 current_season_is_tournament: no
 previous_season: n.a.
-current_games: 13
+current_games: 14
 current_goals: 8
 current_assists: 2
 current_points: 10
 current_pim: 2
-regular_games: 12
+regular_games: 13
 regular_goals: 8
 regular_assists: 1
 regular_points: 9
@@ -36,18 +36,18 @@ previous_goals: 0
 previous_assists: 0
 previous_points: 0
 previous_pim: 0
-career_games: 12
+career_games: 13
 career_goals: 8
 career_assists: 1
 career_points: 9
 career_pim: 2
-history_rows_csv: 26-27|regular-season|Germany|VfL Red Hocks Kaufering|12|8|1|9|2||26-27|cup|Germany|VfL Red Hocks Kaufering|1|0|1|1|0
+history_rows_csv: 26-27|regular-season|Germany|VfL Red Hocks Kaufering|13|8|1|9|2||26-27|cup|Germany|VfL Red Hocks Kaufering|1|0|1|1|0
 assists: 1
-games: 12
+games: 13
 goals: 8
 penalties: 1
 phase: regular-season
 pim: 2
 points: 9
-rank: 47
+rank: 55
 season: 26-27

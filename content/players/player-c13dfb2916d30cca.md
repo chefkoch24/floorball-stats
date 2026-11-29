@@ -1,4 +1,4 @@
-Date: 2026-11-28
+Date: 2026-11-29
 Title: Jakub Baksay
 Category: players
 Slug: player-c13dfb2916d30cca
@@ -11,15 +11,15 @@ season_count: 2
 current_season: sk-26-27
 current_season_is_tournament: no
 previous_season: sk-25-26
-current_games: 10
-current_goals: 13
-current_assists: 10
-current_points: 23
+current_games: 11
+current_goals: 14
+current_assists: 12
+current_points: 26
 current_pim: 0
-regular_games: 10
-regular_goals: 13
-regular_assists: 10
-regular_points: 23
+regular_games: 11
+regular_goals: 14
+regular_assists: 12
+regular_points: 26
 regular_pim: 0
 playoff_games: 0
 playoff_goals: 0
@@ -36,18 +36,18 @@ previous_goals: 20
 previous_assists: 14
 previous_points: 34
 previous_pim: 2
-career_games: 25
-career_goals: 33
-career_assists: 24
-career_points: 57
+career_games: 26
+career_goals: 34
+career_assists: 26
+career_points: 60
 career_pim: 2
-history_rows_csv: sk-26-27|regular-season|Slovakia|VŠK FTVŠ UK Hurikán Bratislava|10|13|10|23|0||sk-25-26|regular-season|Slovakia|VŠK FTVŠ UK Hurikán Bratislava|15|20|14|34|2
-assists: 10
-games: 10
-goals: 13
+history_rows_csv: sk-26-27|regular-season|Slovakia|VŠK FTVŠ UK Hurikán Bratislava|11|14|12|26|0||sk-25-26|regular-season|Slovakia|VŠK FTVŠ UK Hurikán Bratislava|15|20|14|34|2
+assists: 12
+games: 11
+goals: 14
 penalties: 0
 phase: regular-season
 pim: 0
-points: 23
-rank: 5
+points: 26
+rank: 4
 season: sk-26-27

@@ -1,4 +1,4 @@
-Date: 2026-11-28
+Date: 2026-11-29
 Title: Gabriel Erol
 Category: players
 Slug: player-8019e4cdedcd1d6c

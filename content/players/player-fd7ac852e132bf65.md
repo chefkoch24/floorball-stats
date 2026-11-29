@@ -1,4 +1,4 @@
-Date: 2026-11-28
+Date: 2026-11-29
 Title: Aleksis Šērs
 Category: players
 Slug: player-fd7ac852e132bf65
@@ -11,16 +11,16 @@ season_count: 2
 current_season: lv-26-27
 current_season_is_tournament: no
 previous_season: lv-25-26
-current_games: 6
-current_goals: 0
-current_assists: 1
-current_points: 1
-current_pim: 0
-regular_games: 6
-regular_goals: 0
-regular_assists: 1
-regular_points: 1
-regular_pim: 0
+current_games: 7
+current_goals: 1
+current_assists: 2
+current_points: 3
+current_pim: 2
+regular_games: 7
+regular_goals: 1
+regular_assists: 2
+regular_points: 3
+regular_pim: 2
 playoff_games: 0
 playoff_goals: 0
 playoff_assists: 0
@@ -36,18 +36,18 @@ previous_goals: 7
 previous_assists: 1
 previous_points: 8
 previous_pim: 0
-career_games: 20
-career_goals: 7
-career_assists: 2
-career_points: 9
-career_pim: 0
-history_rows_csv: lv-26-27|regular-season|Latvia|FK Talsi/TNSS/Krauzers|6|0|1|1|0||lv-25-26|playoffs|Latvia|Talsu NSS/Krauzers|9|5|0|5|0||lv-25-26|regular-season|Latvia|Talsu NSS/Krauzers|5|2|1|3|0
-assists: 1
-games: 6
-goals: 0
-penalties: 0
+career_games: 21
+career_goals: 8
+career_assists: 3
+career_points: 11
+career_pim: 2
+history_rows_csv: lv-26-27|regular-season|Latvia|FK Talsi/TNSS/Krauzers|7|1|2|3|2||lv-25-26|playoffs|Latvia|Talsu NSS/Krauzers|9|5|0|5|0||lv-25-26|regular-season|Latvia|Talsu NSS/Krauzers|5|2|1|3|0
+assists: 2
+games: 7
+goals: 1
+penalties: 1
 phase: regular-season
-pim: 0
-points: 1
-rank: 148
+pim: 2
+points: 3
+rank: 111
 season: lv-26-27

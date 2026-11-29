@@ -1,4 +1,4 @@
-Date: 2026-11-28
+Date: 2026-11-29
 Title: Matej Hrabovský
 Category: players
 Slug: player-238e094b6a12b7ea
@@ -11,12 +11,12 @@ season_count: 1
 current_season: sk-26-27
 current_season_is_tournament: no
 previous_season: n.a.
-current_games: 6
+current_games: 7
 current_goals: 5
 current_assists: 0
 current_points: 5
 current_pim: 2
-regular_games: 6
+regular_games: 7
 regular_goals: 5
 regular_assists: 0
 regular_points: 5
@@ -36,18 +36,18 @@ previous_goals: 0
 previous_assists: 0
 previous_points: 0
 previous_pim: 0
-career_games: 6
+career_games: 7
 career_goals: 5
 career_assists: 0
 career_points: 5
 career_pim: 2
-history_rows_csv: sk-26-27|regular-season|Slovakia|FK Florko Košice|6|5|0|5|2
+history_rows_csv: sk-26-27|regular-season|Slovakia|FK Florko Košice|7|5|0|5|2
 assists: 0
-games: 6
+games: 7
 goals: 5
 penalties: 1
 phase: regular-season
 pim: 2
 points: 5
-rank: 92
+rank: 100
 season: sk-26-27

@@ -1,4 +1,4 @@
-Date: 2026-11-28
+Date: 2026-11-29
 Title: Roni Tammi
 Category: players
 Slug: player-cda319c6fbbc62f4
@@ -49,5 +49,5 @@ penalties: 1
 phase: regular-season
 pim: 2
 points: 10
-rank: 65
+rank: 67
 season: fi-26-27

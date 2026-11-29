@@ -1,4 +1,4 @@
-Date: 2026-11-28
+Date: 2026-11-29
 Title: Veronika Kyšková
 Category: players
 Slug: player-0702fef3a686b9bd
@@ -11,15 +11,15 @@ season_count: 1
 current_season: czw-26-27
 current_season_is_tournament: no
 previous_season: n.a.
-current_games: 1
+current_games: 2
 current_goals: 3
-current_assists: 0
-current_points: 3
+current_assists: 1
+current_points: 4
 current_pim: 0
-regular_games: 1
+regular_games: 2
 regular_goals: 3
-regular_assists: 0
-regular_points: 3
+regular_assists: 1
+regular_points: 4
 regular_pim: 0
 playoff_games: 0
 playoff_goals: 0
@@ -36,18 +36,18 @@ previous_goals: 0
 previous_assists: 0
 previous_points: 0
 previous_pim: 0
-career_games: 1
+career_games: 2
 career_goals: 3
-career_assists: 0
-career_points: 3
+career_assists: 1
+career_points: 4
 career_pim: 0
-history_rows_csv: czw-26-27|regular-season|Czech Republic Women|Crazy girls FBC Liberec|1|3|0|3|0
-assists: 0
-games: 1
+history_rows_csv: czw-26-27|regular-season|Czech Republic Women|Crazy girls FBC Liberec|2|3|1|4|0
+assists: 1
+games: 2
 goals: 3
 penalties: 0
 phase: regular-season
 pim: 0
-points: 3
-rank: 109
+points: 4
+rank: 94
 season: czw-26-27

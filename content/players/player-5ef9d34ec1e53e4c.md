@@ -1,4 +1,4 @@
-Date: 2026-11-28
+Date: 2026-11-29
 Title: Veronika Králová
 Category: players
 Slug: player-5ef9d34ec1e53e4c
@@ -49,5 +49,5 @@ penalties: 2
 phase: regular-season
 pim: 4
 points: 4
-rank: 97
+rank: 100
 season: czw-26-27

@@ -1,4 +1,4 @@
-Date: 2026-11-28
+Date: 2026-11-29
 Title: Barbora Zamazal Husková
 Category: players
 Slug: player-ad0fc7825476e5e9
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 18
-rank: 4
+rank: 7
 season: czw-26-27

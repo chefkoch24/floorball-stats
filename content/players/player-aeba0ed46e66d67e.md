@@ -1,4 +1,4 @@
-Date: 2026-11-28
+Date: 2026-11-29
 Title: Anna-Lena Best
 Category: players
 Slug: player-aeba0ed46e66d67e
@@ -11,15 +11,15 @@ season_count: 1
 current_season: dew-26-27
 current_season_is_tournament: no
 previous_season: n.a.
-current_games: 5
-current_goals: 17
-current_assists: 6
-current_points: 23
+current_games: 6
+current_goals: 18
+current_assists: 8
+current_points: 26
 current_pim: 0
-regular_games: 5
-regular_goals: 17
-regular_assists: 6
-regular_points: 23
+regular_games: 6
+regular_goals: 18
+regular_assists: 8
+regular_points: 26
 regular_pim: 0
 playoff_games: 0
 playoff_goals: 0
@@ -36,18 +36,18 @@ previous_goals: 0
 previous_assists: 0
 previous_points: 0
 previous_pim: 0
-career_games: 5
-career_goals: 17
-career_assists: 6
-career_points: 23
+career_games: 6
+career_goals: 18
+career_assists: 8
+career_points: 26
 career_pim: 0
-history_rows_csv: dew-26-27|regular-season|Germany Women|Dümptener Füchse|5|17|6|23|0
-assists: 6
-games: 5
-goals: 17
+history_rows_csv: dew-26-27|regular-season|Germany Women|Dümptener Füchse|6|18|8|26|0
+assists: 8
+games: 6
+goals: 18
 penalties: 0
 phase: regular-season
 pim: 0
-points: 23
+points: 26
 rank: 1
 season: dew-26-27

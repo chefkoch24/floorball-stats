@@ -1,4 +1,4 @@
-Date: 2026-11-28
+Date: 2026-11-29
 Title: Dominika Schiffelova
 Category: players
 Slug: player-0f50c1afd08beb87
@@ -49,5 +49,5 @@ penalties: 1
 phase: regular-season
 pim: 2
 points: 0
-rank: 122
+rank: 127
 season: skw-26-27

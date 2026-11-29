@@ -1,4 +1,4 @@
-Date: 2026-11-28
+Date: 2026-11-29
 Title: Jeppsson Escabel
 Category: players
 Slug: player-8b0ddbe3e0f865d3

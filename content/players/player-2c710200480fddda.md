@@ -1,4 +1,4 @@
-Date: 2026-11-28
+Date: 2026-11-29
 Title: Filip Vrana
 Category: players
 Slug: player-2c710200480fddda
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 0
-rank: 233
+rank: 239
 season: sk-26-27

@@ -1,4 +1,4 @@
-Date: 2026-11-28
+Date: 2026-11-29
 Title: Kilian Meyberg
 Category: players
 Slug: player-054e3fc16b9f5e43

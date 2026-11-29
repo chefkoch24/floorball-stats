@@ -1,4 +1,4 @@
-Date: 2026-11-28
+Date: 2026-11-29
 Title: Eric Gren
 Category: players
 Slug: player-aecfd62810f4dde5

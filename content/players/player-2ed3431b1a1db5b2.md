@@ -1,4 +1,4 @@
-Date: 2026-11-28
+Date: 2026-11-29
 Title: Petra Škodová
 Category: players
 Slug: player-2ed3431b1a1db5b2
@@ -11,12 +11,12 @@ season_count: 1
 current_season: czw-26-27
 current_season_is_tournament: no
 previous_season: n.a.
-current_games: 10
+current_games: 11
 current_goals: 4
 current_assists: 4
 current_points: 8
 current_pim: 0
-regular_games: 10
+regular_games: 11
 regular_goals: 4
 regular_assists: 4
 regular_points: 8
@@ -36,14 +36,14 @@ previous_goals: 0
 previous_assists: 0
 previous_points: 0
 previous_pim: 0
-career_games: 10
+career_games: 11
 career_goals: 4
 career_assists: 4
 career_points: 8
 career_pim: 0
-history_rows_csv: czw-26-27|regular-season|Czech Republic Women|Crazy girls FBC Liberec|10|4|4|8|0
+history_rows_csv: czw-26-27|regular-season|Czech Republic Women|Crazy girls FBC Liberec|11|4|4|8|0
 assists: 4
-games: 10
+games: 11
 goals: 4
 penalties: 0
 phase: regular-season

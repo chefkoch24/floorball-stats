@@ -1,4 +1,4 @@
-Date: 2026-11-28
+Date: 2026-11-29
 Title: Ričards Eglītis
 Category: players
 Slug: player-3983df8d1acc6724
@@ -11,12 +11,12 @@ season_count: 2
 current_season: lv-26-27
 current_season_is_tournament: no
 previous_season: lv-25-26
-current_games: 13
+current_games: 14
 current_goals: 9
 current_assists: 9
 current_points: 18
 current_pim: 4
-regular_games: 13
+regular_games: 14
 regular_goals: 9
 regular_assists: 9
 regular_points: 18
@@ -36,14 +36,14 @@ previous_goals: 34
 previous_assists: 21
 previous_points: 55
 previous_pim: 6
-career_games: 46
+career_games: 47
 career_goals: 43
 career_assists: 30
 career_points: 73
 career_pim: 10
-history_rows_csv: lv-26-27|regular-season|Latvia|FBK Valmiera|13|9|9|18|4||lv-25-26|playoffs|Latvia|FBK Valmiera|6|3|1|4|0||lv-25-26|regular-season|Latvia|FBK Valmiera|27|31|20|51|6
+history_rows_csv: lv-26-27|regular-season|Latvia|FBK Valmiera|14|9|9|18|4||lv-25-26|playoffs|Latvia|FBK Valmiera|6|3|1|4|0||lv-25-26|regular-season|Latvia|FBK Valmiera|27|31|20|51|6
 assists: 9
-games: 13
+games: 14
 goals: 9
 penalties: 2
 phase: regular-season

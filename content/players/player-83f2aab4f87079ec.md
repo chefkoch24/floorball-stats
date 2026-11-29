@@ -1,4 +1,4 @@
-Date: 2026-11-28
+Date: 2026-11-29
 Title: Tomáš Jurica
 Category: players
 Slug: player-83f2aab4f87079ec
@@ -11,15 +11,15 @@ season_count: 2
 current_season: sk-26-27
 current_season_is_tournament: no
 previous_season: sk-25-26
-current_games: 10
-current_goals: 12
+current_games: 11
+current_goals: 13
 current_assists: 4
-current_points: 16
+current_points: 17
 current_pim: 0
-regular_games: 10
-regular_goals: 12
+regular_games: 11
+regular_goals: 13
 regular_assists: 4
-regular_points: 16
+regular_points: 17
 regular_pim: 0
 playoff_games: 0
 playoff_goals: 0
@@ -36,18 +36,18 @@ previous_goals: 12
 previous_assists: 6
 previous_points: 18
 previous_pim: 4
-career_games: 30
-career_goals: 24
+career_games: 31
+career_goals: 25
 career_assists: 10
-career_points: 34
+career_points: 35
 career_pim: 4
-history_rows_csv: sk-26-27|regular-season|Slovakia|Tsunami Záhorská Bystrica|10|12|4|16|0||sk-25-26|playoffs|Slovakia|Tsunami Záhorská Bystrica|10|7|3|10|2||sk-25-26|regular-season|Slovakia|Tsunami Záhorská Bystrica|10|5|3|8|2
+history_rows_csv: sk-26-27|regular-season|Slovakia|Tsunami Záhorská Bystrica|11|13|4|17|0||sk-25-26|playoffs|Slovakia|Tsunami Záhorská Bystrica|10|7|3|10|2||sk-25-26|regular-season|Slovakia|Tsunami Záhorská Bystrica|10|5|3|8|2
 assists: 4
-games: 10
-goals: 12
+games: 11
+goals: 13
 penalties: 0
 phase: regular-season
 pim: 0
-points: 16
-rank: 20
+points: 17
+rank: 21
 season: sk-26-27

@@ -1,4 +1,4 @@
-Date: 2026-11-28
+Date: 2026-11-29
 Title: Nea Pirttilä
 Category: players
 Slug: player-d7ef5badca504544
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 5
-rank: 73
+rank: 78
 season: fiw-26-27

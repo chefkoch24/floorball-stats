@@ -1,4 +1,4 @@
-Date: 2026-11-28
+Date: 2026-11-29
 Title: Jáchym Frontz
 Category: players
 Slug: player-ad06fad3fa7c8955

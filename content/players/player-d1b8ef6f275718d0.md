@@ -1,4 +1,4 @@
-Date: 2026-11-28
+Date: 2026-11-29
 Title: Timo Rother
 Category: players
 Slug: player-d1b8ef6f275718d0
@@ -11,16 +11,16 @@ season_count: 2
 current_season: 26-27
 current_season_is_tournament: no
 previous_season: 25-26
-current_games: 6
-current_goals: 7
-current_assists: 3
-current_points: 10
-current_pim: 6
-regular_games: 5
-regular_goals: 6
-regular_assists: 3
-regular_points: 9
-regular_pim: 6
+current_games: 7
+current_goals: 9
+current_assists: 4
+current_points: 13
+current_pim: 8
+regular_games: 6
+regular_goals: 8
+regular_assists: 4
+regular_points: 12
+regular_pim: 8
 playoff_games: 0
 playoff_goals: 0
 playoff_assists: 0
@@ -36,18 +36,18 @@ previous_goals: 9
 previous_assists: 10
 previous_points: 19
 previous_pim: 14
-career_games: 18
-career_goals: 15
-career_assists: 13
-career_points: 28
-career_pim: 20
-history_rows_csv: 26-27|regular-season|Germany|Blau-Weiß 96 Schenefeld|5|6|3|9|6||26-27|cup|Germany|Blau-Weiß 96 Schenefeld|1|1|0|1|0||25-26|regular-season|Germany|Blau-Weiß 96 Schenefeld|13|9|10|19|14
-assists: 3
-games: 5
-goals: 6
-penalties: 3
+career_games: 19
+career_goals: 17
+career_assists: 14
+career_points: 31
+career_pim: 22
+history_rows_csv: 26-27|regular-season|Germany|Blau-Weiß 96 Schenefeld|6|8|4|12|8||26-27|cup|Germany|Blau-Weiß 96 Schenefeld|1|1|0|1|0||25-26|regular-season|Germany|Blau-Weiß 96 Schenefeld|13|9|10|19|14
+assists: 4
+games: 6
+goals: 8
+penalties: 4
 phase: regular-season
-pim: 6
-points: 9
-rank: 52
+pim: 8
+points: 12
+rank: 39
 season: 26-27

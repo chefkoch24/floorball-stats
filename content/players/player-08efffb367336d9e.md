@@ -1,4 +1,4 @@
-Date: 2026-11-28
+Date: 2026-11-29
 Title: Elias Rensing
 Category: players
 Slug: player-08efffb367336d9e
@@ -11,15 +11,15 @@ season_count: 2
 current_season: 26-27
 current_season_is_tournament: no
 previous_season: 25-26
-current_games: 12
-current_goals: 3
-current_assists: 0
-current_points: 3
+current_games: 13
+current_goals: 4
+current_assists: 1
+current_points: 5
 current_pim: 0
-regular_games: 11
-regular_goals: 2
-regular_assists: 0
-regular_points: 2
+regular_games: 12
+regular_goals: 3
+regular_assists: 1
+regular_points: 4
 regular_pim: 0
 playoff_games: 0
 playoff_goals: 0
@@ -36,18 +36,18 @@ previous_goals: 5
 previous_assists: 3
 previous_points: 8
 previous_pim: 0
-career_games: 33
-career_goals: 7
-career_assists: 3
-career_points: 10
+career_games: 34
+career_goals: 8
+career_assists: 4
+career_points: 12
 career_pim: 0
-history_rows_csv: 26-27|regular-season|Germany|SSF Dragons Bonn|11|2|0|2|0||26-27|cup|Germany|SSF Dragons Bonn|1|1|0|1|0||25-26|playoffs|Germany|SSF Dragons Bonn|3|1|0|1|0||25-26|regular-season|Germany|SSF Dragons Bonn|19|4|3|7|0
-assists: 0
-games: 11
-goals: 2
+history_rows_csv: 26-27|regular-season|Germany|SSF Dragons Bonn|12|3|1|4|0||26-27|cup|Germany|SSF Dragons Bonn|1|1|0|1|0||25-26|playoffs|Germany|SSF Dragons Bonn|3|1|0|1|0||25-26|regular-season|Germany|SSF Dragons Bonn|19|4|3|7|0
+assists: 1
+games: 12
+goals: 3
 penalties: 0
 phase: regular-season
 pim: 0
-points: 2
-rank: 139
+points: 4
+rank: 114
 season: 26-27

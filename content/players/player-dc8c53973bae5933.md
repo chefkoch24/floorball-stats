@@ -1,4 +1,4 @@
-Date: 2026-11-28
+Date: 2026-11-29
 Title: Benedikt Fiedrich
 Category: players
 Slug: player-dc8c53973bae5933
@@ -11,12 +11,12 @@ season_count: 2
 current_season: 26-27
 current_season_is_tournament: no
 previous_season: 25-26
-current_games: 9
+current_games: 10
 current_goals: 4
 current_assists: 3
 current_points: 7
 current_pim: 0
-regular_games: 8
+regular_games: 9
 regular_goals: 3
 regular_assists: 2
 regular_points: 5
@@ -36,18 +36,18 @@ previous_goals: 0
 previous_assists: 3
 previous_points: 3
 previous_pim: 0
-career_games: 14
+career_games: 15
 career_goals: 3
 career_assists: 5
 career_points: 8
 career_pim: 0
-history_rows_csv: 26-27|regular-season|Germany|Blau-Weiß 96 Schenefeld|8|3|2|5|0||26-27|cup|Germany|Blau-Weiß 96 Schenefeld|1|1|1|2|0||25-26|regular-season|Germany|Blau-Weiß 96 Schenefeld|6|0|3|3|0
+history_rows_csv: 26-27|regular-season|Germany|Blau-Weiß 96 Schenefeld|9|3|2|5|0||26-27|cup|Germany|Blau-Weiß 96 Schenefeld|1|1|1|2|0||25-26|regular-season|Germany|Blau-Weiß 96 Schenefeld|6|0|3|3|0
 assists: 2
-games: 8
+games: 9
 goals: 3
 penalties: 0
 phase: regular-season
 pim: 0
 points: 5
-rank: 92
+rank: 103
 season: 26-27

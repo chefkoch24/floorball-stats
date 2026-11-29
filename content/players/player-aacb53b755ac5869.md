@@ -1,4 +1,4 @@
-Date: 2026-11-28
+Date: 2026-11-29
 Title: Ilvis Pētersons
 Category: players
 Slug: player-aacb53b755ac5869
@@ -49,5 +49,5 @@ penalties: 1
 phase: regular-season
 pim: 2
 points: 0
-rank: 184
+rank: 185
 season: lv-26-27

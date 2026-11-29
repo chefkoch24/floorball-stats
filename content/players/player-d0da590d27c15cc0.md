@@ -1,4 +1,4 @@
-Date: 2026-11-28
+Date: 2026-11-29
 Title: Matěj Čelakovský
 Category: players
 Slug: player-d0da590d27c15cc0

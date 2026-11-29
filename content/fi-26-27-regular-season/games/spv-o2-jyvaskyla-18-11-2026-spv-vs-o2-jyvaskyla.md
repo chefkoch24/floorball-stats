@@ -434,7 +434,7 @@ away_pregame_points_after_first_period: 18
 away_pregame_points_after_first_period_per_game: 1.64
 away_pregame_points_after_second_period: 15
 away_pregame_points_after_third_period: 14
-away_pregame_points_against_eraviikingit: 3
+away_pregame_points_against_eraviikingit: 5
 away_pregame_points_against_indians: 0
 away_pregame_points_against_jymy: 6
 away_pregame_points_against_lasb: 3

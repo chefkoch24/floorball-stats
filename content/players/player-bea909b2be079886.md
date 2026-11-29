@@ -1,4 +1,4 @@
-Date: 2026-11-28
+Date: 2026-11-29
 Title: Pārstāvis Ints Vancāns
 Category: players
 Slug: player-bea909b2be079886

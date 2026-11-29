@@ -1,4 +1,4 @@
-Date: 2026-11-28
+Date: 2026-11-29
 Title: Eemeli Karjanlahti
 Category: players
 Slug: player-8d18a963eaee6974

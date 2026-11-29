@@ -1,4 +1,4 @@
-Date: 2026-11-28
+Date: 2026-11-29
 Title: Hugo Liljeros
 Category: players
 Slug: player-0cc52cfe9e58aacd

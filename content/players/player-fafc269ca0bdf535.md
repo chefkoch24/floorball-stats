@@ -1,4 +1,4 @@
-Date: 2026-11-28
+Date: 2026-11-29
 Title: Linards Putniņš
 Category: players
 Slug: player-fafc269ca0bdf535
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 12
-rank: 26
+rank: 27
 season: lv-26-27

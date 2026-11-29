@@ -1,4 +1,4 @@
-Date: 2026-11-28
+Date: 2026-11-29
 Title: Justus Lerchl
 Category: players
 Slug: player-f9a96358ed8df450
@@ -11,12 +11,12 @@ season_count: 1
 current_season: 26-27
 current_season_is_tournament: no
 previous_season: n.a.
-current_games: 11
+current_games: 12
 current_goals: 1
 current_assists: 3
 current_points: 4
 current_pim: 8
-regular_games: 11
+regular_games: 12
 regular_goals: 1
 regular_assists: 3
 regular_points: 4
@@ -36,18 +36,18 @@ previous_goals: 0
 previous_assists: 0
 previous_points: 0
 previous_pim: 0
-career_games: 11
+career_games: 12
 career_goals: 1
 career_assists: 3
 career_points: 4
 career_pim: 8
-history_rows_csv: 26-27|regular-season|Germany|FBC München|11|1|3|4|8
+history_rows_csv: 26-27|regular-season|Germany|FBC München|12|1|3|4|8
 assists: 3
-games: 11
+games: 12
 goals: 1
 penalties: 4
 phase: regular-season
 pim: 8
 points: 4
-rank: 119
+rank: 127
 season: 26-27

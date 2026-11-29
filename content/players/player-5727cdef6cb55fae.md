@@ -1,4 +1,4 @@
-Date: 2026-11-28
+Date: 2026-11-29
 Title: Jan Peška
 Category: players
 Slug: player-5727cdef6cb55fae

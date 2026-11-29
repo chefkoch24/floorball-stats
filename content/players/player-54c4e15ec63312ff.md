@@ -1,4 +1,4 @@
-Date: 2026-11-28
+Date: 2026-11-29
 Title: Leon Lormis
 Category: players
 Slug: player-54c4e15ec63312ff
@@ -7,16 +7,16 @@ player: Leon Lormis
 player_uid: player-54c4e15ec63312ff
 team: Floor Fighters Chemnitz
 league: Germany
-season_count: 1
-current_season: 25-26
+season_count: 2
+current_season: 26-27
 current_season_is_tournament: no
-previous_season: n.a.
-current_games: 11
+previous_season: 25-26
+current_games: 1
 current_goals: 0
 current_assists: 0
 current_points: 0
 current_pim: 0
-regular_games: 11
+regular_games: 1
 regular_goals: 0
 regular_assists: 0
 regular_points: 0
@@ -31,23 +31,23 @@ cup_goals: 0
 cup_assists: 0
 cup_points: 0
 cup_pim: 0
-previous_games: 0
+previous_games: 11
 previous_goals: 0
 previous_assists: 0
 previous_points: 0
 previous_pim: 0
-career_games: 11
+career_games: 12
 career_goals: 0
 career_assists: 0
 career_points: 0
 career_pim: 0
-history_rows_csv: 25-26|regular-season|Germany|Floor Fighters Chemnitz|11|0|0|0|0
+history_rows_csv: 26-27|regular-season|Germany|Floor Fighters Chemnitz|1|0|0|0|0||25-26|regular-season|Germany|Floor Fighters Chemnitz|11|0|0|0|0
 assists: 0
-games: 11
+games: 1
 goals: 0
 penalties: 0
 phase: regular-season
 pim: 0
 points: 0
-rank: 250
-season: 25-26
+rank: 263
+season: 26-27

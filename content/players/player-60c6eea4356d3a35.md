@@ -1,4 +1,4 @@
-Date: 2026-11-28
+Date: 2026-11-29
 Title: Juuli Aspbäck
 Category: players
 Slug: player-60c6eea4356d3a35
@@ -49,5 +49,5 @@ penalties: 1
 phase: regular-season
 pim: 2
 points: 4
-rank: 99
+rank: 100
 season: fiw-26-27

@@ -1,4 +1,4 @@
-Date: 2026-11-28
+Date: 2026-11-29
 Title: Elli Kylmäluoma
 Category: players
 Slug: player-eef5fae4a842ce45
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 10
-rank: 30
+rank: 32
 season: fiw-26-27

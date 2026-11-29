@@ -1,4 +1,4 @@
-Date: 2026-11-28
+Date: 2026-11-29
 Title: Jakub Hubálek
 Category: players
 Slug: player-50e2eafad3597795

@@ -1,4 +1,4 @@
-Date: 2026-11-28
+Date: 2026-11-29
 Title: Juraj Matejka
 Category: players
 Slug: player-61d02ce6ef3b973a
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 0
-rank: 246
+rank: 251
 season: sk-26-27

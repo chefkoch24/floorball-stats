@@ -1,4 +1,4 @@
-Date: 2026-11-28
+Date: 2026-11-29
 Title: Jonas Feichtinger
 Category: players
 Slug: player-4630ba075fafffc8

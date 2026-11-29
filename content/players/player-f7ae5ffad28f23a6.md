@@ -1,4 +1,4 @@
-Date: 2026-11-28
+Date: 2026-11-29
 Title: Matúš Turan
 Category: players
 Slug: player-f7ae5ffad28f23a6

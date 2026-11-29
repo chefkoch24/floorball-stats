@@ -1,4 +1,4 @@
-Date: 2026-11-28
+Date: 2026-11-29
 Title: Matthias Flatten
 Category: players
 Slug: player-de1f7e19fa404dac
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 1
-rank: 206
+rank: 213
 season: 26-27

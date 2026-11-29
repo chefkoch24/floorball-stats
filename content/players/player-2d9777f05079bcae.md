@@ -1,4 +1,4 @@
-Date: 2026-11-28
+Date: 2026-11-29
 Title: Samuel Volkart
 Category: players
 Slug: player-2d9777f05079bcae

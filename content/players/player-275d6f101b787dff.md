@@ -1,4 +1,4 @@
-Date: 2026-11-28
+Date: 2026-11-29
 Title: Jana Birová
 Category: players
 Slug: player-275d6f101b787dff
@@ -49,5 +49,5 @@ penalties: 2
 phase: regular-season
 pim: 4
 points: 2
-rank: 78
+rank: 83
 season: skw-26-27

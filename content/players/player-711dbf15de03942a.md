@@ -1,4 +1,4 @@
-Date: 2026-11-28
+Date: 2026-11-29
 Title: Samuel Poffet
 Category: players
 Slug: player-711dbf15de03942a

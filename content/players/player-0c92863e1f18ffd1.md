@@ -1,4 +1,4 @@
-Date: 2026-11-28
+Date: 2026-11-29
 Title: Šima Marko
 Category: players
 Slug: player-0c92863e1f18ffd1
@@ -49,5 +49,5 @@ penalties: 2
 phase: regular-season
 pim: 4
 points: 6
-rank: 83
+rank: 90
 season: sk-26-27

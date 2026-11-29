@@ -1,4 +1,4 @@
-Date: 2026-11-28
+Date: 2026-11-29
 Title: Vera Meer
 Category: players
 Slug: player-ea1cff19bcceea6c

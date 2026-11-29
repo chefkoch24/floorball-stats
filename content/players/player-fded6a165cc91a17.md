@@ -1,4 +1,4 @@
-Date: 2026-11-28
+Date: 2026-11-29
 Title: Niko Latvakoski
 Category: players
 Slug: player-fded6a165cc91a17
@@ -11,15 +11,15 @@ season_count: 2
 current_season: 26-27
 current_season_is_tournament: no
 previous_season: 25-26
-current_games: 9
-current_goals: 13
-current_assists: 1
-current_points: 14
+current_games: 10
+current_goals: 15
+current_assists: 2
+current_points: 17
 current_pim: 2
-regular_games: 8
-regular_goals: 12
-regular_assists: 1
-regular_points: 13
+regular_games: 9
+regular_goals: 14
+regular_assists: 2
+regular_points: 16
 regular_pim: 2
 playoff_games: 0
 playoff_goals: 0
@@ -36,18 +36,18 @@ previous_goals: 8
 previous_assists: 3
 previous_points: 11
 previous_pim: 6
-career_games: 19
-career_goals: 20
-career_assists: 4
-career_points: 24
+career_games: 20
+career_goals: 22
+career_assists: 5
+career_points: 27
 career_pim: 8
-history_rows_csv: 26-27|regular-season|Germany|DJK Holzbüttgen|8|12|1|13|2||26-27|cup|Germany|DJK Holzbüttgen|1|1|0|1|0||25-26|playoffs|Germany|DJK Holzbüttgen|3|0|1|1|0||25-26|regular-season|Germany|DJK Holzbüttgen|8|8|2|10|6
-assists: 1
-games: 8
-goals: 12
+history_rows_csv: 26-27|regular-season|Germany|DJK Holzbüttgen|9|14|2|16|2||26-27|cup|Germany|DJK Holzbüttgen|1|1|0|1|0||25-26|playoffs|Germany|DJK Holzbüttgen|3|0|1|1|0||25-26|regular-season|Germany|DJK Holzbüttgen|8|8|2|10|6
+assists: 2
+games: 9
+goals: 14
 penalties: 1
 phase: regular-season
 pim: 2
-points: 13
-rank: 27
+points: 16
+rank: 25
 season: 26-27

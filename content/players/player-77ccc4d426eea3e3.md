@@ -1,4 +1,4 @@
-Date: 2026-11-28
+Date: 2026-11-29
 Title: Kai Finkenwirth
 Category: players
 Slug: player-77ccc4d426eea3e3
@@ -49,5 +49,5 @@ penalties: 2
 phase: regular-season
 pim: 4
 points: 9
-rank: 53
+rank: 58
 season: 26-27

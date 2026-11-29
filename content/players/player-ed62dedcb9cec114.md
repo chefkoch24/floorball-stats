@@ -1,4 +1,4 @@
-Date: 2026-11-28
+Date: 2026-11-29
 Title: Aria Steinert
 Category: players
 Slug: player-ed62dedcb9cec114
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 4
-rank: 46
+rank: 50
 season: dew-26-27

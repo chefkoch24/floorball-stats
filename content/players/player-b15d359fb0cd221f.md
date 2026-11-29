@@ -1,4 +1,4 @@
-Date: 2026-11-28
+Date: 2026-11-29
 Title: Severin Moser
 Category: players
 Slug: player-b15d359fb0cd221f

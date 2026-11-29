@@ -1,4 +1,4 @@
-Date: 2026-11-28
+Date: 2026-11-29
 Title: Maciej Bogdanski
 Category: players
 Slug: player-22a5a749ffdd59ce

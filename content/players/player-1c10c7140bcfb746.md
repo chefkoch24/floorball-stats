@@ -1,4 +1,4 @@
-Date: 2026-11-28
+Date: 2026-11-29
 Title: Yanick Flury
 Category: players
 Slug: player-1c10c7140bcfb746

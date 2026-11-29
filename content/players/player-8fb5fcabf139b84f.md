@@ -1,4 +1,4 @@
-Date: 2026-11-28
+Date: 2026-11-29
 Title: Kevin Hoeglenius
 Category: players
 Slug: player-8fb5fcabf139b84f

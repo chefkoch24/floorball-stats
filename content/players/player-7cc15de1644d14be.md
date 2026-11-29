@@ -1,4 +1,4 @@
-Date: 2026-11-28
+Date: 2026-11-29
 Title: Niklas Kunath
 Category: players
 Slug: player-7cc15de1644d14be
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 4
-rank: 113
+rank: 122
 season: 26-27

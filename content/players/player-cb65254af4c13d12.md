@@ -1,4 +1,4 @@
-Date: 2026-11-28
+Date: 2026-11-29
 Title: Kamila Posoldová
 Category: players
 Slug: player-cb65254af4c13d12
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 3
-rank: 111
+rank: 113
 season: czw-26-27

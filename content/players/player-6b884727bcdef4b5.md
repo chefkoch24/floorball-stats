@@ -1,4 +1,4 @@
-Date: 2026-11-28
+Date: 2026-11-29
 Title: Linda Pudisova
 Category: players
 Slug: player-6b884727bcdef4b5

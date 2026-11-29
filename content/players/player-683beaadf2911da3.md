@@ -1,4 +1,4 @@
-Date: 2026-11-28
+Date: 2026-11-29
 Title: Filip Rathouský
 Category: players
 Slug: player-683beaadf2911da3

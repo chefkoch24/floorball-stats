@@ -1,4 +1,4 @@
-Date: 2026-11-28
+Date: 2026-11-29
 Title: Niks Blumfelds
 Category: players
 Slug: player-41bef3c7485d062a
@@ -49,5 +49,5 @@ penalties: 4
 phase: regular-season
 pim: 8
 points: 6
-rank: 61
+rank: 62
 season: lv-26-27

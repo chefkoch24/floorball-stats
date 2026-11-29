@@ -1,4 +1,4 @@
-Date: 2026-11-28
+Date: 2026-11-29
 Title: Inez Wallskog
 Category: players
 Slug: player-78dc49d9fa9957e6

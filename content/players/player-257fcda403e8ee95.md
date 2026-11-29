@@ -1,4 +1,4 @@
-Date: 2026-11-28
+Date: 2026-11-29
 Title: Sofia Mittentag
 Category: players
 Slug: player-257fcda403e8ee95
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 16
-rank: 14
+rank: 17
 season: fiw-26-27

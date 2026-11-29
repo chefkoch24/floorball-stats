@@ -1,4 +1,4 @@
-Date: 2026-11-28
+Date: 2026-11-29
 Title: Sophie Carbogno
 Category: players
 Slug: player-8e9b2c42c6afbd92

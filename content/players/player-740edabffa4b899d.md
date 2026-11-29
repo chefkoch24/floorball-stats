@@ -1,4 +1,4 @@
-Date: 2026-11-28
+Date: 2026-11-29
 Title: Andri Brägger
 Category: players
 Slug: player-740edabffa4b899d

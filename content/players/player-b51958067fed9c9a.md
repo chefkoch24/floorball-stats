@@ -1,4 +1,4 @@
-Date: 2026-11-28
+Date: 2026-11-29
 Title: Joona Heiskanen
 Category: players
 Slug: player-b51958067fed9c9a
@@ -11,16 +11,16 @@ season_count: 2
 current_season: 26-27
 current_season_is_tournament: no
 previous_season: 25-26
-current_games: 10
-current_goals: 11
-current_assists: 6
-current_points: 17
-current_pim: 24
-regular_games: 9
-regular_goals: 10
-regular_assists: 6
-regular_points: 16
-regular_pim: 20
+current_games: 11
+current_goals: 12
+current_assists: 7
+current_points: 19
+current_pim: 26
+regular_games: 10
+regular_goals: 11
+regular_assists: 7
+regular_points: 18
+regular_pim: 22
 playoff_games: 0
 playoff_goals: 0
 playoff_assists: 0
@@ -36,18 +36,18 @@ previous_goals: 17
 previous_assists: 7
 previous_points: 24
 previous_pim: 22
-career_games: 28
-career_goals: 27
-career_assists: 13
-career_points: 40
-career_pim: 42
-history_rows_csv: 26-27|regular-season|Germany|DJK Holzbüttgen|9|10|6|16|20||26-27|cup|Germany|DJK Holzbüttgen|1|1|0|1|4||25-26|playoffs|Germany|DJK Holzbüttgen|3|1|2|3|4||25-26|regular-season|Germany|DJK Holzbüttgen|16|16|5|21|18
-assists: 6
-games: 9
-goals: 10
-penalties: 10
+career_games: 29
+career_goals: 28
+career_assists: 14
+career_points: 42
+career_pim: 44
+history_rows_csv: 26-27|regular-season|Germany|DJK Holzbüttgen|10|11|7|18|22||26-27|cup|Germany|DJK Holzbüttgen|1|1|0|1|4||25-26|playoffs|Germany|DJK Holzbüttgen|3|1|2|3|4||25-26|regular-season|Germany|DJK Holzbüttgen|16|16|5|21|18
+assists: 7
+games: 10
+goals: 11
+penalties: 11
 phase: regular-season
-pim: 20
-points: 16
-rank: 22
+pim: 22
+points: 18
+rank: 18
 season: 26-27

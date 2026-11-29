@@ -1,4 +1,4 @@
-Date: 2026-11-28
+Date: 2026-11-29
 Title: Klāvs Vītols
 Category: players
 Slug: player-e04fa098d1fc81c2
@@ -11,15 +11,15 @@ season_count: 2
 current_season: lv-26-27
 current_season_is_tournament: no
 previous_season: lv-25-26
-current_games: 11
-current_goals: 2
-current_assists: 1
-current_points: 3
+current_games: 12
+current_goals: 3
+current_assists: 2
+current_points: 5
 current_pim: 2
-regular_games: 11
-regular_goals: 2
-regular_assists: 1
-regular_points: 3
+regular_games: 12
+regular_goals: 3
+regular_assists: 2
+regular_points: 5
 regular_pim: 2
 playoff_games: 0
 playoff_goals: 0
@@ -36,18 +36,18 @@ previous_goals: 6
 previous_assists: 11
 previous_points: 17
 previous_pim: 14
-career_games: 46
-career_goals: 8
-career_assists: 12
-career_points: 20
+career_games: 47
+career_goals: 9
+career_assists: 13
+career_points: 22
 career_pim: 16
-history_rows_csv: lv-26-27|regular-season|Latvia|FK Talsi/TNSS/Krauzers|11|2|1|3|2||lv-25-26|playoffs|Latvia|Talsu NSS/Krauzers|12|1|1|2|6||lv-25-26|regular-season|Latvia|Talsu NSS/Krauzers|23|5|10|15|8
-assists: 1
-games: 11
-goals: 2
+history_rows_csv: lv-26-27|regular-season|Latvia|FK Talsi/TNSS/Krauzers|12|3|2|5|2||lv-25-26|playoffs|Latvia|Talsu NSS/Krauzers|12|1|1|2|6||lv-25-26|regular-season|Latvia|Talsu NSS/Krauzers|23|5|10|15|8
+assists: 2
+games: 12
+goals: 3
 penalties: 1
 phase: regular-season
 pim: 2
-points: 3
-rank: 102
+points: 5
+rank: 76
 season: lv-26-27

@@ -1,4 +1,4 @@
-Date: 2026-11-28
+Date: 2026-11-29
 Title: Miroslav Fazekaš
 Category: players
 Slug: player-cbacbc59c702251d
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 0
-rank: 279
+rank: 286
 season: sk-26-27

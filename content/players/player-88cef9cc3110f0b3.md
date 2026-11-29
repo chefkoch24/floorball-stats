@@ -1,4 +1,4 @@
-Date: 2026-11-28
+Date: 2026-11-29
 Title: Linus Villaume
 Category: players
 Slug: player-88cef9cc3110f0b3

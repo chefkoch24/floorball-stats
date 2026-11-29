@@ -1,4 +1,4 @@
-Date: 2026-11-28
+Date: 2026-11-29
 Title: Jan Niklas Buckermann
 Category: players
 Slug: player-fe43dfbacbc63bdf
@@ -11,16 +11,16 @@ season_count: 2
 current_season: 26-27
 current_season_is_tournament: no
 previous_season: 25-26
-current_games: 9
+current_games: 10
 current_goals: 0
 current_assists: 3
 current_points: 3
-current_pim: 2
-regular_games: 8
+current_pim: 4
+regular_games: 9
 regular_goals: 0
 regular_assists: 2
 regular_points: 2
-regular_pim: 2
+regular_pim: 4
 playoff_games: 0
 playoff_goals: 0
 playoff_assists: 0
@@ -36,18 +36,18 @@ previous_goals: 7
 previous_assists: 8
 previous_points: 15
 previous_pim: 0
-career_games: 36
+career_games: 37
 career_goals: 7
 career_assists: 10
 career_points: 17
-career_pim: 2
-history_rows_csv: 26-27|regular-season|Germany|ETV Piranhhas Hamburg|8|0|2|2|2||26-27|cup|Germany|ETV Piranhhas Hamburg|1|0|1|1|0||25-26|playoffs|Germany|ETV Piranhhas Hamburg|8|0|2|2|0||25-26|regular-season|Germany|ETV Piranhhas Hamburg|20|7|6|13|0
+career_pim: 4
+history_rows_csv: 26-27|regular-season|Germany|ETV Piranhhas Hamburg|9|0|2|2|4||26-27|cup|Germany|ETV Piranhhas Hamburg|1|0|1|1|0||25-26|playoffs|Germany|ETV Piranhhas Hamburg|8|0|2|2|0||25-26|regular-season|Germany|ETV Piranhhas Hamburg|20|7|6|13|0
 assists: 2
-games: 8
+games: 9
 goals: 0
-penalties: 1
+penalties: 2
 phase: regular-season
-pim: 2
+pim: 4
 points: 2
-rank: 164
+rank: 167
 season: 26-27

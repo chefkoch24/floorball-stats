@@ -1,4 +1,4 @@
-Date: 2026-11-28
+Date: 2026-11-29
 Title: Timon Bührer
 Category: players
 Slug: player-5ec15130c64d2caa

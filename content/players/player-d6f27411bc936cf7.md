@@ -1,4 +1,4 @@
-Date: 2026-11-28
+Date: 2026-11-29
 Title: Samuel Balogh
 Category: players
 Slug: player-d6f27411bc936cf7

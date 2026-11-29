@@ -1,4 +1,4 @@
-Date: 2026-11-28
+Date: 2026-11-29
 Title: Ian Meyer
 Category: players
 Slug: player-fcd6e348eef6971c
@@ -11,12 +11,12 @@ season_count: 2
 current_season: 26-27
 current_season_is_tournament: no
 previous_season: 25-26
-current_games: 11
+current_games: 12
 current_goals: 1
 current_assists: 3
 current_points: 4
 current_pim: 2
-regular_games: 10
+regular_games: 11
 regular_goals: 1
 regular_assists: 3
 regular_points: 4
@@ -36,18 +36,18 @@ previous_goals: 0
 previous_assists: 0
 previous_points: 0
 previous_pim: 0
-career_games: 15
+career_games: 16
 career_goals: 1
 career_assists: 3
 career_points: 4
 career_pim: 2
-history_rows_csv: 26-27|regular-season|Germany|Blau-Weiß 96 Schenefeld|10|1|3|4|2||26-27|cup|Germany|Blau-Weiß 96 Schenefeld|1|0|0|0|0||25-26|regular-season|Germany|Blau-Weiß 96 Schenefeld|5|0|0|0|0
+history_rows_csv: 26-27|regular-season|Germany|Blau-Weiß 96 Schenefeld|11|1|3|4|2||26-27|cup|Germany|Blau-Weiß 96 Schenefeld|1|0|0|0|0||25-26|regular-season|Germany|Blau-Weiß 96 Schenefeld|5|0|0|0|0
 assists: 3
-games: 10
+games: 11
 goals: 1
 penalties: 1
 phase: regular-season
 pim: 2
 points: 4
-rank: 116
+rank: 124
 season: 26-27

@@ -1,4 +1,4 @@
-Date: 2026-11-28
+Date: 2026-11-29
 Title: Valentová Ela
 Category: players
 Slug: player-12c84bf351664bde
@@ -11,15 +11,15 @@ season_count: 1
 current_season: skw-26-27
 current_season_is_tournament: no
 previous_season: n.a.
-current_games: 9
-current_goals: 10
+current_games: 10
+current_goals: 12
 current_assists: 4
-current_points: 14
+current_points: 16
 current_pim: 0
-regular_games: 9
-regular_goals: 10
+regular_games: 10
+regular_goals: 12
 regular_assists: 4
-regular_points: 14
+regular_points: 16
 regular_pim: 0
 playoff_games: 0
 playoff_goals: 0
@@ -36,18 +36,18 @@ previous_goals: 0
 previous_assists: 0
 previous_points: 0
 previous_pim: 0
-career_games: 9
-career_goals: 10
+career_games: 10
+career_goals: 12
 career_assists: 4
-career_points: 14
+career_points: 16
 career_pim: 0
-history_rows_csv: skw-26-27|regular-season|Slovakia Women|FBK Harvard Partizánske|9|10|4|14|0
+history_rows_csv: skw-26-27|regular-season|Slovakia Women|FBK Harvard Partizánske|10|12|4|16|0
 assists: 4
-games: 9
-goals: 10
+games: 10
+goals: 12
 penalties: 0
 phase: regular-season
 pim: 0
-points: 14
-rank: 11
+points: 16
+rank: 9
 season: skw-26-27

@@ -1,4 +1,4 @@
-Date: 2026-11-28
+Date: 2026-11-29
 Title: Luka Peklaj
 Category: players
 Slug: player-e1bf679d56615df9

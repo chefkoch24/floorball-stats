@@ -1,4 +1,4 @@
-Date: 2026-11-28
+Date: 2026-11-29
 Title: Senni Mustakoski
 Category: players
 Slug: player-02d9c5b2c646b1c6
@@ -11,15 +11,15 @@ season_count: 1
 current_season: fiw-26-27
 current_season_is_tournament: no
 previous_season: n.a.
-current_games: 8
-current_goals: 13
+current_games: 9
+current_goals: 14
 current_assists: 6
-current_points: 19
+current_points: 20
 current_pim: 0
-regular_games: 7
-regular_goals: 10
+regular_games: 8
+regular_goals: 11
 regular_assists: 6
-regular_points: 16
+regular_points: 17
 regular_pim: 0
 playoff_games: 0
 playoff_goals: 0
@@ -36,18 +36,18 @@ previous_goals: 0
 previous_assists: 0
 previous_points: 0
 previous_pim: 0
-career_games: 7
-career_goals: 10
+career_games: 8
+career_goals: 11
 career_assists: 6
-career_points: 16
+career_points: 17
 career_pim: 0
-history_rows_csv: fiw-26-27|regular-season|Finland Women|Koovee|7|10|6|16|0||fiw-26-27|cup|Finland Women|Koovee|1|3|0|3|0
+history_rows_csv: fiw-26-27|regular-season|Finland Women|Koovee|8|11|6|17|0||fiw-26-27|cup|Finland Women|Koovee|1|3|0|3|0
 assists: 6
-games: 7
-goals: 10
+games: 8
+goals: 11
 penalties: 0
 phase: regular-season
 pim: 0
-points: 16
-rank: 13
+points: 17
+rank: 14
 season: fiw-26-27

@@ -1,4 +1,4 @@
-Date: 2026-11-28
+Date: 2026-11-29
 Title: Jiří Jogl
 Category: players
 Slug: player-2282f652b6b0cee4

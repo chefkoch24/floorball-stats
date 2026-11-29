@@ -1,4 +1,4 @@
-Date: 2026-11-28
+Date: 2026-11-29
 Title: Kay Bier
 Category: players
 Slug: player-8d0ccedf0453dcec

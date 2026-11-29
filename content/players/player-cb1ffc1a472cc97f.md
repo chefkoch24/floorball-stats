@@ -1,4 +1,4 @@
-Date: 2026-11-28
+Date: 2026-11-29
 Title: Jakub Grich
 Category: players
 Slug: player-cb1ffc1a472cc97f
@@ -11,15 +11,15 @@ season_count: 1
 current_season: sk-26-27
 current_season_is_tournament: no
 previous_season: n.a.
-current_games: 11
-current_goals: 7
-current_assists: 7
-current_points: 14
+current_games: 12
+current_goals: 12
+current_assists: 8
+current_points: 20
 current_pim: 6
-regular_games: 11
-regular_goals: 7
-regular_assists: 7
-regular_points: 14
+regular_games: 12
+regular_goals: 12
+regular_assists: 8
+regular_points: 20
 regular_pim: 6
 playoff_games: 0
 playoff_goals: 0
@@ -36,18 +36,18 @@ previous_goals: 0
 previous_assists: 0
 previous_points: 0
 previous_pim: 0
-career_games: 11
-career_goals: 7
-career_assists: 7
-career_points: 14
+career_games: 12
+career_goals: 12
+career_assists: 8
+career_points: 20
 career_pim: 6
-history_rows_csv: sk-26-27|regular-season|Slovakia|FBC Predator Sabinov|11|7|7|14|6
-assists: 7
-games: 11
-goals: 7
+history_rows_csv: sk-26-27|regular-season|Slovakia|FBC Predator Sabinov|12|12|8|20|6
+assists: 8
+games: 12
+goals: 12
 penalties: 3
 phase: regular-season
 pim: 6
-points: 14
-rank: 30
+points: 20
+rank: 15
 season: sk-26-27

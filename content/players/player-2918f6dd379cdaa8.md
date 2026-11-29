@@ -1,4 +1,4 @@
-Date: 2026-11-28
+Date: 2026-11-29
 Title: Hemmingberg Porral
 Category: players
 Slug: player-2918f6dd379cdaa8

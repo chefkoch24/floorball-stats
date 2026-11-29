@@ -1,4 +1,4 @@
-Date: 2026-11-28
+Date: 2026-11-29
 Title: Lauritz Brunborg
 Category: players
 Slug: player-382d0cfa7dbce0b0

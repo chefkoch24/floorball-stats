@@ -1,4 +1,4 @@
-Date: 2026-11-28
+Date: 2026-11-29
 Title: Theresa Beppler-Alt
 Category: players
 Slug: player-1e6a8f9de7dac21b
@@ -11,15 +11,15 @@ season_count: 1
 current_season: dew-26-27
 current_season_is_tournament: no
 previous_season: n.a.
-current_games: 7
+current_games: 8
 current_goals: 13
-current_assists: 5
-current_points: 18
+current_assists: 8
+current_points: 21
 current_pim: 0
-regular_games: 6
+regular_games: 7
 regular_goals: 12
-regular_assists: 3
-regular_points: 15
+regular_assists: 6
+regular_points: 18
 regular_pim: 0
 playoff_games: 0
 playoff_goals: 0
@@ -36,18 +36,18 @@ previous_goals: 0
 previous_assists: 0
 previous_points: 0
 previous_pim: 0
-career_games: 6
+career_games: 7
 career_goals: 12
-career_assists: 3
-career_points: 15
+career_assists: 6
+career_points: 18
 career_pim: 0
-history_rows_csv: dew-26-27|regular-season|Germany Women|SSF Dragons Bonn|6|12|3|15|0||dew-26-27|cup|Germany Women|SSF Dragons Bonn|1|1|2|3|0
-assists: 3
-games: 6
+history_rows_csv: dew-26-27|regular-season|Germany Women|SSF Dragons Bonn|7|12|6|18|0||dew-26-27|cup|Germany Women|SSF Dragons Bonn|1|1|2|3|0
+assists: 6
+games: 7
 goals: 12
 penalties: 0
 phase: regular-season
 pim: 0
-points: 15
+points: 18
 rank: 3
 season: dew-26-27

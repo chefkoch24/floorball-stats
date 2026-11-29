@@ -1,4 +1,4 @@
-Date: 2026-11-28
+Date: 2026-11-29
 Title: Chantal Grundbacher
 Category: players
 Slug: player-2d0786e41dca015a

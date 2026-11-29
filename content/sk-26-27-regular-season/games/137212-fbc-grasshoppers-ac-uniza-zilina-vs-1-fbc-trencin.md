@@ -446,6 +446,7 @@ away_pregame_points_against_florbalovy_klub_as_trencin: 3
 away_pregame_points_against_oxdog_snipers_bratislava: 0
 away_pregame_points_against_sk_lido_prirodovedec_ruzinov: 3
 away_pregame_points_against_tsunami_zahorska_bystrica: 0
+away_pregame_points_against_vsk_ftvs_uk_hurikan_bratislava: 3
 away_pregame_points_max_difference_2: 5
 away_pregame_points_more_2_difference: 6
 away_pregame_points_per_game: 2.2

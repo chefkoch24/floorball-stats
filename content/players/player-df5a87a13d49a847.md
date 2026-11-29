@@ -1,4 +1,4 @@
-Date: 2026-11-28
+Date: 2026-11-29
 Title: Max Kottke
 Category: players
 Slug: player-df5a87a13d49a847
@@ -11,12 +11,12 @@ season_count: 2
 current_season: 26-27
 current_season_is_tournament: no
 previous_season: 25-26
-current_games: 12
+current_games: 13
 current_goals: 0
 current_assists: 1
 current_points: 1
 current_pim: 2
-regular_games: 11
+regular_games: 12
 regular_goals: 0
 regular_assists: 1
 regular_points: 1
@@ -36,18 +36,18 @@ previous_goals: 1
 previous_assists: 0
 previous_points: 1
 previous_pim: 4
-career_games: 32
+career_games: 33
 career_goals: 1
 career_assists: 1
 career_points: 2
 career_pim: 6
-history_rows_csv: 26-27|regular-season|Germany|Unihockey Igels Dresden|11|0|1|1|2||26-27|cup|Germany|Unihockey Igels Dresden|1|0|0|0|0||25-26|playoffs|Germany|Unihockey Igels Dresden|2|0|0|0|0||25-26|regular-season|Germany|Unihockey Igels Dresden|19|1|0|1|4
+history_rows_csv: 26-27|regular-season|Germany|Unihockey Igels Dresden|12|0|1|1|2||26-27|cup|Germany|Unihockey Igels Dresden|1|0|0|0|0||25-26|playoffs|Germany|Unihockey Igels Dresden|2|0|0|0|0||25-26|regular-season|Germany|Unihockey Igels Dresden|19|1|0|1|4
 assists: 1
-games: 11
+games: 12
 goals: 0
 penalties: 1
 phase: regular-season
 pim: 2
 points: 1
-rank: 208
+rank: 215
 season: 26-27

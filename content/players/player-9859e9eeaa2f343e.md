@@ -1,4 +1,4 @@
-Date: 2026-11-28
+Date: 2026-11-29
 Title: Filípek Dominik
 Category: players
 Slug: player-9859e9eeaa2f343e
@@ -11,12 +11,12 @@ season_count: 2
 current_season: sk-26-27
 current_season_is_tournament: no
 previous_season: sk-25-26
-current_games: 9
+current_games: 10
 current_goals: 2
 current_assists: 2
 current_points: 4
 current_pim: 2
-regular_games: 9
+regular_games: 10
 regular_goals: 2
 regular_assists: 2
 regular_points: 4
@@ -36,18 +36,18 @@ previous_goals: 4
 previous_assists: 10
 previous_points: 14
 previous_pim: 16
-career_games: 33
+career_games: 34
 career_goals: 6
 career_assists: 12
 career_points: 18
 career_pim: 18
-history_rows_csv: sk-26-27|regular-season|Slovakia|Oxdog Snipers Bratislava|9|2|2|4|2||sk-25-26|playoffs|Slovakia|Snipers Bratislava|5|1|0|1|6||sk-25-26|regular-season|Slovakia|Snipers Bratislava|19|3|10|13|10
+history_rows_csv: sk-26-27|regular-season|Slovakia|Oxdog Snipers Bratislava|10|2|2|4|2||sk-25-26|playoffs|Slovakia|Snipers Bratislava|5|1|0|1|6||sk-25-26|regular-season|Slovakia|Snipers Bratislava|19|3|10|13|10
 assists: 2
-games: 9
+games: 10
 goals: 2
 penalties: 1
 phase: regular-season
 pim: 2
 points: 4
-rank: 113
+rank: 119
 season: sk-26-27

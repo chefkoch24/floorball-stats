@@ -1,4 +1,4 @@
-Date: 2026-11-28
+Date: 2026-11-29
 Title: Patrik Gustavsson
 Category: players
 Slug: player-1a95f42b6bceb353

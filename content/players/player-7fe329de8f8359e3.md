@@ -1,4 +1,4 @@
-Date: 2026-11-28
+Date: 2026-11-29
 Title: Ričards Riba
 Category: players
 Slug: player-7fe329de8f8359e3
@@ -11,15 +11,15 @@ season_count: 2
 current_season: lv-26-27
 current_season_is_tournament: no
 previous_season: lv-25-26
-current_games: 12
-current_goals: 6
+current_games: 13
+current_goals: 7
 current_assists: 4
-current_points: 10
+current_points: 11
 current_pim: 0
-regular_games: 12
-regular_goals: 6
+regular_games: 13
+regular_goals: 7
 regular_assists: 4
-regular_points: 10
+regular_points: 11
 regular_pim: 0
 playoff_games: 0
 playoff_goals: 0
@@ -36,18 +36,18 @@ previous_goals: 8
 previous_assists: 3
 previous_points: 11
 previous_pim: 2
-career_games: 28
-career_goals: 14
+career_games: 29
+career_goals: 15
 career_assists: 7
-career_points: 21
+career_points: 22
 career_pim: 2
-history_rows_csv: lv-26-27|regular-season|Latvia|FBK Valmiera|12|6|4|10|0||lv-25-26|playoffs|Latvia|FBK Valmiera|5|0|3|3|0||lv-25-26|regular-season|Latvia|FBK Valmiera|11|8|0|8|2
+history_rows_csv: lv-26-27|regular-season|Latvia|FBK Valmiera|13|7|4|11|0||lv-25-26|playoffs|Latvia|FBK Valmiera|5|0|3|3|0||lv-25-26|regular-season|Latvia|FBK Valmiera|11|8|0|8|2
 assists: 4
-games: 12
-goals: 6
+games: 13
+goals: 7
 penalties: 0
 phase: regular-season
 pim: 0
-points: 10
-rank: 38
+points: 11
+rank: 32
 season: lv-26-27

@@ -1,4 +1,4 @@
-Date: 2026-11-28
+Date: 2026-11-29
 Title: Pepe Wurlitzer
 Category: players
 Slug: player-e0408e771170ffad
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 0
-rank: 287
+rank: 293
 season: 26-27

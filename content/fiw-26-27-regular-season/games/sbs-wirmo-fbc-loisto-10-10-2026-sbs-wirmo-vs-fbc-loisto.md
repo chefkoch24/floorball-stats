@@ -323,7 +323,7 @@ home_pregame_points_after_third_period: 0
 home_pregame_points_against_classic: 0
 home_pregame_points_against_eraviikingit: 0
 home_pregame_points_against_fbc_loisto: 0
-home_pregame_points_against_koovee: 3
+home_pregame_points_against_koovee: 6
 home_pregame_points_against_northern_stars: 0
 home_pregame_points_against_pirkat: 3
 home_pregame_points_against_spv: 3
@@ -443,7 +443,7 @@ away_pregame_points_against_pirkat: 3
 away_pregame_points_against_pss: 3
 away_pregame_points_against_sb_pro: 0
 away_pregame_points_against_sbs_wirmo: 3
-away_pregame_points_against_spv: 3
+away_pregame_points_against_spv: 6
 away_pregame_points_against_ssra: 3
 away_pregame_points_against_tps: 0
 away_pregame_points_max_difference_2: 5

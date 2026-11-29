@@ -1,4 +1,4 @@
-Date: 2026-11-28
+Date: 2026-11-29
 Title: David Černý
 Category: players
 Slug: player-e93c81848dbbdf4a

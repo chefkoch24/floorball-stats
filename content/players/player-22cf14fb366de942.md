@@ -1,4 +1,4 @@
-Date: 2026-11-28
+Date: 2026-11-29
 Title: Rūdolfs Dāvis Maklers
 Category: players
 Slug: player-22cf14fb366de942
@@ -49,5 +49,5 @@ penalties: 5
 phase: regular-season
 pim: 10
 points: 5
-rank: 72
+rank: 74
 season: lv-26-27

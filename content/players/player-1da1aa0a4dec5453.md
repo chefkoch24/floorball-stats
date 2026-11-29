@@ -1,4 +1,4 @@
-Date: 2026-11-28
+Date: 2026-11-29
 Title: Jančok Jakub
 Category: players
 Slug: player-1da1aa0a4dec5453

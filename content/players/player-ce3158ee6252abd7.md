@@ -1,4 +1,4 @@
-Date: 2026-11-28
+Date: 2026-11-29
 Title: Michal Franek
 Category: players
 Slug: player-ce3158ee6252abd7
@@ -11,15 +11,15 @@ season_count: 2
 current_season: sk-26-27
 current_season_is_tournament: no
 previous_season: sk-25-26
-current_games: 10
+current_games: 11
 current_goals: 4
-current_assists: 2
-current_points: 6
+current_assists: 3
+current_points: 7
 current_pim: 8
-regular_games: 10
+regular_games: 11
 regular_goals: 4
-regular_assists: 2
-regular_points: 6
+regular_assists: 3
+regular_points: 7
 regular_pim: 8
 playoff_games: 0
 playoff_goals: 0
@@ -36,18 +36,18 @@ previous_goals: 2
 previous_assists: 3
 previous_points: 5
 previous_pim: 0
-career_games: 28
+career_games: 29
 career_goals: 6
-career_assists: 5
-career_points: 11
+career_assists: 6
+career_points: 12
 career_pim: 8
-history_rows_csv: sk-26-27|regular-season|Slovakia|VŠK FTVŠ UK Hurikán Bratislava|10|4|2|6|8||sk-25-26|playoffs|Slovakia|ŠK Lido Prírodovedec Bratislava|5|0|0|0|0||sk-25-26|regular-season|Slovakia|ŠK Lido Prírodovedec Bratislava|13|2|3|5|0
-assists: 2
-games: 10
+history_rows_csv: sk-26-27|regular-season|Slovakia|VŠK FTVŠ UK Hurikán Bratislava|11|4|3|7|8||sk-25-26|playoffs|Slovakia|ŠK Lido Prírodovedec Bratislava|5|0|0|0|0||sk-25-26|regular-season|Slovakia|ŠK Lido Prírodovedec Bratislava|13|2|3|5|0
+assists: 3
+games: 11
 goals: 4
 penalties: 4
 phase: regular-season
 pim: 8
-points: 6
-rank: 82
+points: 7
+rank: 78
 season: sk-26-27

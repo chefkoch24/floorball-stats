@@ -1,4 +1,4 @@
-Date: 2026-11-28
+Date: 2026-11-29
 Title: Robota Maroš
 Category: players
 Slug: player-9facb0ebe0c46be9
@@ -11,15 +11,15 @@ season_count: 2
 current_season: sk-26-27
 current_season_is_tournament: no
 previous_season: sk-25-26
-current_games: 7
-current_goals: 3
+current_games: 8
+current_goals: 5
 current_assists: 1
-current_points: 4
+current_points: 6
 current_pim: 0
-regular_games: 7
-regular_goals: 3
+regular_games: 8
+regular_goals: 5
 regular_assists: 1
-regular_points: 4
+regular_points: 6
 regular_pim: 0
 playoff_games: 0
 playoff_goals: 0
@@ -36,18 +36,18 @@ previous_goals: 6
 previous_assists: 5
 previous_points: 11
 previous_pim: 4
-career_games: 38
-career_goals: 9
+career_games: 39
+career_goals: 11
 career_assists: 6
-career_points: 15
+career_points: 17
 career_pim: 4
-history_rows_csv: sk-26-27|regular-season|Slovakia|1. FBC Trenčín|7|3|1|4|0||sk-25-26|playoffs|Slovakia|1. FBC Trenčín|11|5|3|8|0||sk-25-26|regular-season|Slovakia|1. FBC Trenčín|20|1|2|3|4
+history_rows_csv: sk-26-27|regular-season|Slovakia|1. FBC Trenčín|8|5|1|6|0||sk-25-26|playoffs|Slovakia|1. FBC Trenčín|11|5|3|8|0||sk-25-26|regular-season|Slovakia|1. FBC Trenčín|20|1|2|3|4
 assists: 1
-games: 7
-goals: 3
+games: 8
+goals: 5
 penalties: 0
 phase: regular-season
 pim: 0
-points: 4
-rank: 110
+points: 6
+rank: 88
 season: sk-26-27

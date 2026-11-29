@@ -1,4 +1,4 @@
-Date: 2026-11-28
+Date: 2026-11-29
 Title: Eduards Sokolovs
 Category: players
 Slug: player-af82c1a72a8a55b7
@@ -11,12 +11,12 @@ season_count: 2
 current_season: lv-26-27
 current_season_is_tournament: no
 previous_season: lv-25-26
-current_games: 5
+current_games: 6
 current_goals: 1
 current_assists: 2
 current_points: 3
 current_pim: 2
-regular_games: 5
+regular_games: 6
 regular_goals: 1
 regular_assists: 2
 regular_points: 3
@@ -36,18 +36,18 @@ previous_goals: 1
 previous_assists: 2
 previous_points: 3
 previous_pim: 2
-career_games: 13
+career_games: 14
 career_goals: 2
 career_assists: 4
 career_points: 6
 career_pim: 4
-history_rows_csv: lv-26-27|regular-season|Latvia|FK Talsi/TNSS/Krauzers|5|1|2|3|2||lv-25-26|playoffs|Latvia|Talsu NSS/Krauzers|1|0|0|0|0||lv-25-26|regular-season|Latvia|Talsu NSS/Krauzers|7|1|2|3|2
+history_rows_csv: lv-26-27|regular-season|Latvia|FK Talsi/TNSS/Krauzers|6|1|2|3|2||lv-25-26|playoffs|Latvia|Talsu NSS/Krauzers|1|0|0|0|0||lv-25-26|regular-season|Latvia|Talsu NSS/Krauzers|7|1|2|3|2
 assists: 2
-games: 5
+games: 6
 goals: 1
 penalties: 1
 phase: regular-season
 pim: 2
 points: 3
-rank: 112
+rank: 113
 season: lv-26-27

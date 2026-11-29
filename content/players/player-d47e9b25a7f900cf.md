@@ -1,4 +1,4 @@
-Date: 2026-11-28
+Date: 2026-11-29
 Title: Viktor Macinský
 Category: players
 Slug: player-d47e9b25a7f900cf
@@ -11,12 +11,12 @@ season_count: 2
 current_season: sk-26-27
 current_season_is_tournament: no
 previous_season: sk-25-26
-current_games: 10
+current_games: 11
 current_goals: 7
 current_assists: 2
 current_points: 9
 current_pim: 12
-regular_games: 10
+regular_games: 11
 regular_goals: 7
 regular_assists: 2
 regular_points: 9
@@ -36,18 +36,18 @@ previous_goals: 3
 previous_assists: 5
 previous_points: 8
 previous_pim: 6
-career_games: 35
+career_games: 36
 career_goals: 10
 career_assists: 7
 career_points: 17
 career_pim: 18
-history_rows_csv: sk-26-27|regular-season|Slovakia|FK Florko Košice|10|7|2|9|12||sk-25-26|playoffs|Slovakia|FK Florko Košice|4|0|0|0|0||sk-25-26|regular-season|Slovakia|FK Florko Košice|21|3|5|8|6
+history_rows_csv: sk-26-27|regular-season|Slovakia|FK Florko Košice|11|7|2|9|12||sk-25-26|playoffs|Slovakia|FK Florko Košice|4|0|0|0|0||sk-25-26|regular-season|Slovakia|FK Florko Košice|21|3|5|8|6
 assists: 2
-games: 10
+games: 11
 goals: 7
 penalties: 6
 phase: regular-season
 pim: 12
 points: 9
-rank: 57
+rank: 61
 season: sk-26-27

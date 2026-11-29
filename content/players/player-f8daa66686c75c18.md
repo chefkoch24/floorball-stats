@@ -1,4 +1,4 @@
-Date: 2026-11-28
+Date: 2026-11-29
 Title: Tomáš Kvasnica
 Category: players
 Slug: player-f8daa66686c75c18
@@ -11,15 +11,15 @@ season_count: 3
 current_season: sk-26-27
 current_season_is_tournament: no
 previous_season: sk-25-26
-current_games: 11
+current_games: 12
 current_goals: 20
-current_assists: 17
-current_points: 37
+current_assists: 18
+current_points: 38
 current_pim: 4
-regular_games: 11
+regular_games: 12
 regular_goals: 20
-regular_assists: 17
-regular_points: 37
+regular_assists: 18
+regular_points: 38
 regular_pim: 4
 playoff_games: 0
 playoff_goals: 0
@@ -36,18 +36,18 @@ previous_goals: 63
 previous_assists: 47
 previous_points: 110
 previous_pim: 14
-career_games: 54
+career_games: 55
 career_goals: 88
-career_assists: 66
-career_points: 154
+career_assists: 67
+career_points: 155
 career_pim: 18
-history_rows_csv: sk-26-27|regular-season|Slovakia|1. FBC Trenčín|11|20|17|37|4||sk-25-26|playoffs|Slovakia|1. FBC Trenčín|15|16|18|34|10||sk-25-26|regular-season|Slovakia|1. FBC Trenčín|21|47|29|76|4||wfc-2024|tournament|IFF WFC|Slovakia|7|5|2|7|0
-assists: 17
-games: 11
+history_rows_csv: sk-26-27|regular-season|Slovakia|1. FBC Trenčín|12|20|18|38|4||sk-25-26|playoffs|Slovakia|1. FBC Trenčín|15|16|18|34|10||sk-25-26|regular-season|Slovakia|1. FBC Trenčín|21|47|29|76|4||wfc-2024|tournament|IFF WFC|Slovakia|7|5|2|7|0
+assists: 18
+games: 12
 goals: 20
 penalties: 2
 phase: regular-season
 pim: 4
-points: 37
+points: 38
 rank: 1
 season: sk-26-27

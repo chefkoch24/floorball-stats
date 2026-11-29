@@ -1,4 +1,4 @@
-Date: 2026-11-28
+Date: 2026-11-29
 Title: Adam Švehlák
 Category: players
 Slug: player-e4e4fccd003faae1

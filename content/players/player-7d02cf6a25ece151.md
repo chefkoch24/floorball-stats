@@ -1,4 +1,4 @@
-Date: 2026-11-28
+Date: 2026-11-29
 Title: Nikola Štekerová
 Category: players
 Slug: player-7d02cf6a25ece151
@@ -49,5 +49,5 @@ penalties: 2
 phase: regular-season
 pim: 4
 points: 12
-rank: 18
+rank: 19
 season: czw-26-27

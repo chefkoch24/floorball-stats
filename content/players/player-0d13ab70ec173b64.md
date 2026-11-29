@@ -1,4 +1,4 @@
-Date: 2026-11-28
+Date: 2026-11-29
 Title: Patáková Nikol
 Category: players
 Slug: player-0d13ab70ec173b64
@@ -11,16 +11,16 @@ season_count: 1
 current_season: skw-26-27
 current_season_is_tournament: no
 previous_season: n.a.
-current_games: 8
-current_goals: 3
-current_assists: 4
-current_points: 7
-current_pim: 0
-regular_games: 8
-regular_goals: 3
-regular_assists: 4
-regular_points: 7
-regular_pim: 0
+current_games: 9
+current_goals: 4
+current_assists: 5
+current_points: 9
+current_pim: 2
+regular_games: 9
+regular_goals: 4
+regular_assists: 5
+regular_points: 9
+regular_pim: 2
 playoff_games: 0
 playoff_goals: 0
 playoff_assists: 0
@@ -36,18 +36,18 @@ previous_goals: 0
 previous_assists: 0
 previous_points: 0
 previous_pim: 0
-career_games: 8
-career_goals: 3
-career_assists: 4
-career_points: 7
-career_pim: 0
-history_rows_csv: skw-26-27|regular-season|Slovakia Women|ŠK Florbal Modra|8|3|4|7|0
-assists: 4
-games: 8
-goals: 3
-penalties: 0
+career_games: 9
+career_goals: 4
+career_assists: 5
+career_points: 9
+career_pim: 2
+history_rows_csv: skw-26-27|regular-season|Slovakia Women|ŠK Florbal Modra|9|4|5|9|2
+assists: 5
+games: 9
+goals: 4
+penalties: 1
 phase: regular-season
-pim: 0
-points: 7
-rank: 34
+pim: 2
+points: 9
+rank: 29
 season: skw-26-27

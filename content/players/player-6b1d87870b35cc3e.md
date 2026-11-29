@@ -1,4 +1,4 @@
-Date: 2026-11-28
+Date: 2026-11-29
 Title: Virga Samuel
 Category: players
 Slug: player-6b1d87870b35cc3e
@@ -11,12 +11,12 @@ season_count: 1
 current_season: sk-26-27
 current_season_is_tournament: no
 previous_season: n.a.
-current_games: 6
+current_games: 7
 current_goals: 4
 current_assists: 3
 current_points: 7
 current_pim: 2
-regular_games: 6
+regular_games: 7
 regular_goals: 4
 regular_assists: 3
 regular_points: 7
@@ -36,18 +36,18 @@ previous_goals: 0
 previous_assists: 0
 previous_points: 0
 previous_pim: 0
-career_games: 6
+career_games: 7
 career_goals: 4
 career_assists: 3
 career_points: 7
 career_pim: 2
-history_rows_csv: sk-26-27|regular-season|Slovakia|1. FBC Trenčín|6|4|3|7|2
+history_rows_csv: sk-26-27|regular-season|Slovakia|1. FBC Trenčín|7|4|3|7|2
 assists: 3
-games: 6
+games: 7
 goals: 4
 penalties: 1
 phase: regular-season
 pim: 2
 points: 7
-rank: 76
+rank: 81
 season: sk-26-27

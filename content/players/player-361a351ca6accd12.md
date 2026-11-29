@@ -1,4 +1,4 @@
-Date: 2026-11-28
+Date: 2026-11-29
 Title: Riku Ruonakangas
 Category: players
 Slug: player-361a351ca6accd12

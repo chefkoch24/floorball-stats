@@ -1,4 +1,4 @@
-Date: 2026-11-28
+Date: 2026-11-29
 Title: Anton Weyrauch
 Category: players
 Slug: player-2cba1ffc5e141fba
@@ -11,15 +11,15 @@ season_count: 2
 current_season: 26-27
 current_season_is_tournament: no
 previous_season: 25-26
-current_games: 11
-current_goals: 9
+current_games: 12
+current_goals: 11
 current_assists: 10
-current_points: 19
+current_points: 21
 current_pim: 4
-regular_games: 10
-regular_goals: 9
+regular_games: 11
+regular_goals: 11
 regular_assists: 9
-regular_points: 18
+regular_points: 20
 regular_pim: 4
 playoff_games: 0
 playoff_goals: 0
@@ -36,18 +36,18 @@ previous_goals: 14
 previous_assists: 9
 previous_points: 23
 previous_pim: 8
-career_games: 30
-career_goals: 23
+career_games: 31
+career_goals: 25
 career_assists: 18
-career_points: 41
+career_points: 43
 career_pim: 12
-history_rows_csv: 26-27|regular-season|Germany|Berlin Rockets|10|9|9|18|4||26-27|cup|Germany|Berlin Rockets|1|0|1|1|0||25-26|regular-season|Germany|Berlin Rockets|20|14|9|23|8
+history_rows_csv: 26-27|regular-season|Germany|Berlin Rockets|11|11|9|20|4||26-27|cup|Germany|Berlin Rockets|1|0|1|1|0||25-26|regular-season|Germany|Berlin Rockets|20|14|9|23|8
 assists: 9
-games: 10
-goals: 9
+games: 11
+goals: 11
 penalties: 2
 phase: regular-season
 pim: 4
-points: 18
-rank: 14
+points: 20
+rank: 12
 season: 26-27

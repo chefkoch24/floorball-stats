@@ -1,4 +1,4 @@
-Date: 2026-12-16
+Date: 2026-12-17
 Title: 1307499-tj-sokol-kralovske-vinohrady-vs-hdt-cz-florbal-vary-bohemians
 Category: cz-26-27-cup, game
 Slug: 1307499-tj-sokol-kralovske-vinohrady-vs-hdt-cz-florbal-vary-bohemians-cz-26-27-cup
@@ -81,6 +81,8 @@ timeline_max_minute: 60.0
 timeline_minutes_csv: 0.0
 tournament_stage_label: osmifinále
 tournament_stage_type: elimination
+venue: Kategorie II TJ Sokol Vinohrady
+venue_address: Polská 2400/1a Praha
 home_away_points: 0
 home_boxplay: 0
 home_boxplay_efficiency: n.a.

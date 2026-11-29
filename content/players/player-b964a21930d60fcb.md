@@ -1,4 +1,4 @@
-Date: 2026-11-28
+Date: 2026-11-29
 Title: Anna Včelná
 Category: players
 Slug: player-b964a21930d60fcb

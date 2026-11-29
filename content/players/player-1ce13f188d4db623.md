@@ -1,4 +1,4 @@
-Date: 2026-11-28
+Date: 2026-11-29
 Title: Matěj Hőpp
 Category: players
 Slug: player-1ce13f188d4db623

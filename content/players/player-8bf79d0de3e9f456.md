@@ -1,4 +1,4 @@
-Date: 2026-11-28
+Date: 2026-11-29
 Title: Josefiina Nissilä
 Category: players
 Slug: player-8bf79d0de3e9f456

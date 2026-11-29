@@ -1,4 +1,4 @@
-Date: 2026-11-28
+Date: 2026-11-29
 Title: Samuel Meyer
 Category: players
 Slug: player-94e8ddbc65bbdbaa
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 0
-rank: 296
+rank: 301
 season: 26-27

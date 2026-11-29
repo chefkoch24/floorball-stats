@@ -1,4 +1,4 @@
-Date: 2026-11-28
+Date: 2026-11-29
 Title: Jonas Knofe
 Category: players
 Slug: player-bfe9ba63b5ad385f
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 2
-rank: 142
+rank: 147
 season: 26-27

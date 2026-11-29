@@ -1,4 +1,4 @@
-Date: 2026-11-28
+Date: 2026-11-29
 Title: Meja Holgersson
 Category: players
 Slug: player-33d999ad636cbadb

@@ -1,4 +1,4 @@
-Date: 2026-11-28
+Date: 2026-11-29
 Title: Róbert Florián Hamrák
 Category: players
 Slug: player-d5f6b4712087e6ab
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 0
-rank: 292
+rank: 299
 season: sk-26-27

@@ -1,4 +1,4 @@
-Date: 2026-11-28
+Date: 2026-11-29
 Title: Vršková Michaela
 Category: players
 Slug: player-325f7da44eb44c81
@@ -11,15 +11,15 @@ season_count: 1
 current_season: skw-26-27
 current_season_is_tournament: no
 previous_season: n.a.
-current_games: 3
-current_goals: 5
+current_games: 4
+current_goals: 8
 current_assists: 0
-current_points: 5
+current_points: 8
 current_pim: 0
-regular_games: 3
-regular_goals: 5
+regular_games: 4
+regular_goals: 8
 regular_assists: 0
-regular_points: 5
+regular_points: 8
 regular_pim: 0
 playoff_games: 0
 playoff_goals: 0
@@ -36,18 +36,18 @@ previous_goals: 0
 previous_assists: 0
 previous_points: 0
 previous_pim: 0
-career_games: 3
-career_goals: 5
+career_games: 4
+career_goals: 8
 career_assists: 0
-career_points: 5
+career_points: 8
 career_pim: 0
-history_rows_csv: skw-26-27|regular-season|Slovakia Women|FBK Harvard Partizánske|3|5|0|5|0
+history_rows_csv: skw-26-27|regular-season|Slovakia Women|FBK Harvard Partizánske|4|8|0|8|0
 assists: 0
-games: 3
-goals: 5
+games: 4
+goals: 8
 penalties: 0
 phase: regular-season
 pim: 0
-points: 5
-rank: 45
+points: 8
+rank: 32
 season: skw-26-27

@@ -1,4 +1,4 @@
-Date: 2026-11-28
+Date: 2026-11-29
 Title: Beatrice Kangas
 Category: players
 Slug: player-fd83eaeb21d849e9
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 1
-rank: 166
+rank: 172
 season: fiw-26-27

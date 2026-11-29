@@ -1,4 +1,4 @@
-Date: 2026-11-28
+Date: 2026-11-29
 Title: Tova Pettersson
 Category: players
 Slug: player-f84e353e12bc38c3

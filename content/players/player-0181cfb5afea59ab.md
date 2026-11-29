@@ -1,4 +1,4 @@
-Date: 2026-11-28
+Date: 2026-11-29
 Title: Jonathan Nilsson
 Category: players
 Slug: player-0181cfb5afea59ab

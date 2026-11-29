@@ -1,4 +1,4 @@
-Date: 2026-11-28
+Date: 2026-11-29
 Title: Roberts Romanovs
 Category: players
 Slug: player-2ca7dfcf350dcb97

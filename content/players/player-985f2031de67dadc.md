@@ -1,4 +1,4 @@
-Date: 2026-11-28
+Date: 2026-11-29
 Title: Livia Werz
 Category: players
 Slug: player-985f2031de67dadc

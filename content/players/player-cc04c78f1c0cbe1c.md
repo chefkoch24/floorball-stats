@@ -1,4 +1,4 @@
-Date: 2026-11-28
+Date: 2026-11-29
 Title: Levin Hirsch
 Category: players
 Slug: player-cc04c78f1c0cbe1c

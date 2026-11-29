@@ -1,4 +1,4 @@
-Date: 2026-11-28
+Date: 2026-11-29
 Title: Jamie Doyle
 Category: players
 Slug: player-5545ad56bba0a5f8

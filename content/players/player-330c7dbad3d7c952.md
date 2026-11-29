@@ -1,4 +1,4 @@
-Date: 2026-11-28
+Date: 2026-11-29
 Title: Isabel Balzano
 Category: players
 Slug: player-330c7dbad3d7c952

@@ -1,4 +1,4 @@
-Date: 2026-11-28
+Date: 2026-11-29
 Title: Jakub Procházka
 Category: players
 Slug: player-14dc05cdf23152f6

@@ -1,4 +1,4 @@
-Date: 2026-11-28
+Date: 2026-11-29
 Title: Joona Larte
 Category: players
 Slug: player-ffd7ac9e97f6e006

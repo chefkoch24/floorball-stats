@@ -1,4 +1,4 @@
-Date: 2026-11-28
+Date: 2026-11-29
 Title: Krišs Treimanis
 Category: players
 Slug: player-fa0ca90522a679cd
@@ -49,5 +49,5 @@ penalties: 1
 phase: regular-season
 pim: 2
 points: 2
-rank: 137
+rank: 138
 season: lv-26-27

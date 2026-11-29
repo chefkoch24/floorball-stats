@@ -1,4 +1,4 @@
-Date: 2026-11-28
+Date: 2026-11-29
 Title: Stina Jonsson
 Category: players
 Slug: player-7f5f462c32fb02ba

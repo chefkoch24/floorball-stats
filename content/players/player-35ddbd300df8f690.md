@@ -1,4 +1,4 @@
-Date: 2026-11-28
+Date: 2026-11-29
 Title: David Noney
 Category: players
 Slug: player-35ddbd300df8f690

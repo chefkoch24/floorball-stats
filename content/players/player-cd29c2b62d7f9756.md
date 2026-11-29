@@ -1,4 +1,4 @@
-Date: 2026-11-28
+Date: 2026-11-29
 Title: Veronika Rybičková C
 Category: players
 Slug: player-cd29c2b62d7f9756

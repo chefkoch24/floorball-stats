@@ -1,4 +1,4 @@
-Date: 2026-11-28
+Date: 2026-11-29
 Title: Tadeáš Weber
 Category: players
 Slug: player-da040eb1f1025c2b

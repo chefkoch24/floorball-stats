@@ -1,4 +1,4 @@
-Date: 2026-11-28
+Date: 2026-11-29
 Title: Nils Hofferbert
 Category: players
 Slug: player-4ee2edf0e1043cfc
@@ -11,15 +11,15 @@ season_count: 3
 current_season: 26-27
 current_season_is_tournament: no
 previous_season: 25-26
-current_games: 11
+current_games: 12
 current_goals: 13
-current_assists: 12
-current_points: 25
+current_assists: 14
+current_points: 27
 current_pim: 6
-regular_games: 10
+regular_games: 11
 regular_goals: 13
-regular_assists: 11
-regular_points: 24
+regular_assists: 13
+regular_points: 26
 regular_pim: 4
 playoff_games: 0
 playoff_goals: 0
@@ -36,18 +36,18 @@ previous_goals: 28
 previous_assists: 28
 previous_points: 56
 previous_pim: 10
-career_games: 40
+career_games: 41
 career_goals: 43
-career_assists: 42
-career_points: 85
+career_assists: 44
+career_points: 87
 career_pim: 14
-history_rows_csv: 26-27|regular-season|Germany|DJK Holzbüttgen|10|13|11|24|4||26-27|cup|Germany|DJK Holzbüttgen|1|0|1|1|2||25-26|playoffs|Germany|DJK Holzbüttgen|3|2|5|7|2||25-26|regular-season|Germany|DJK Holzbüttgen|20|26|23|49|8||wfc-2024|tournament|IFF WFC|Germany|7|2|3|5|0
-assists: 11
-games: 10
+history_rows_csv: 26-27|regular-season|Germany|DJK Holzbüttgen|11|13|13|26|4||26-27|cup|Germany|DJK Holzbüttgen|1|0|1|1|2||25-26|playoffs|Germany|DJK Holzbüttgen|3|2|5|7|2||25-26|regular-season|Germany|DJK Holzbüttgen|20|26|23|49|8||wfc-2024|tournament|IFF WFC|Germany|7|2|3|5|0
+assists: 13
+games: 11
 goals: 13
 penalties: 2
 phase: regular-season
 pim: 4
-points: 24
-rank: 5
+points: 26
+rank: 3
 season: 26-27

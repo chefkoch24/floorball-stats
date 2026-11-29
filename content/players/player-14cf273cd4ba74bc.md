@@ -1,4 +1,4 @@
-Date: 2026-11-28
+Date: 2026-11-29
 Title: Kryštof Krbec
 Category: players
 Slug: player-14cf273cd4ba74bc

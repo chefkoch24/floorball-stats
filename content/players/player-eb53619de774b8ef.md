@@ -1,4 +1,4 @@
-Date: 2026-11-28
+Date: 2026-11-29
 Title: Nicolas Fedorčák
 Category: players
 Slug: player-eb53619de774b8ef
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 25
-rank: 3
+rank: 6
 season: sk-26-27

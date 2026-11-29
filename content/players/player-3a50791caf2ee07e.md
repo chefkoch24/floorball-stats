@@ -1,4 +1,4 @@
-Date: 2026-11-28
+Date: 2026-11-29
 Title: Jorens Štāls
 Category: players
 Slug: player-3a50791caf2ee07e
@@ -49,5 +49,5 @@ penalties: 1
 phase: regular-season
 pim: 2
 points: 4
-rank: 90
+rank: 92
 season: lv-26-27

@@ -1,4 +1,4 @@
-Date: 2026-11-28
+Date: 2026-11-29
 Title: Milja Alanko
 Category: players
 Slug: player-65a5c274f4ed6ab6
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 1
-rank: 187
+rank: 192
 season: fiw-26-27

@@ -1,4 +1,4 @@
-Date: 2026-11-28
+Date: 2026-11-29
 Title: Pascal Reichert
 Category: players
 Slug: player-0caddf2a9c21c61e

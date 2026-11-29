@@ -1,4 +1,4 @@
-Date: 2026-11-28
+Date: 2026-11-29
 Title: Martin Bohumský
 Category: players
 Slug: player-aa3a25d78e91b809

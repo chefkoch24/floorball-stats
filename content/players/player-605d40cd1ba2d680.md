@@ -1,4 +1,4 @@
-Date: 2026-11-28
+Date: 2026-11-29
 Title: Brčák Adam
 Category: players
 Slug: player-605d40cd1ba2d680
@@ -11,16 +11,16 @@ season_count: 2
 current_season: sk-26-27
 current_season_is_tournament: no
 previous_season: sk-25-26
-current_games: 8
+current_games: 9
 current_goals: 0
 current_assists: 1
 current_points: 1
-current_pim: 4
-regular_games: 8
+current_pim: 6
+regular_games: 9
 regular_goals: 0
 regular_assists: 1
 regular_points: 1
-regular_pim: 4
+regular_pim: 6
 playoff_games: 0
 playoff_goals: 0
 playoff_assists: 0
@@ -36,18 +36,18 @@ previous_goals: 1
 previous_assists: 2
 previous_points: 3
 previous_pim: 6
-career_games: 29
+career_games: 30
 career_goals: 1
 career_assists: 3
 career_points: 4
-career_pim: 10
-history_rows_csv: sk-26-27|regular-season|Slovakia|FBK Nižná|8|0|1|1|4||sk-25-26|regular-season|Slovakia|FBK Nižná|21|1|2|3|6
+career_pim: 12
+history_rows_csv: sk-26-27|regular-season|Slovakia|FBK Nižná|9|0|1|1|6||sk-25-26|regular-season|Slovakia|FBK Nižná|21|1|2|3|6
 assists: 1
-games: 8
+games: 9
 goals: 0
-penalties: 2
+penalties: 3
 phase: regular-season
-pim: 4
+pim: 6
 points: 1
-rank: 182
+rank: 186
 season: sk-26-27

@@ -1,4 +1,4 @@
-Date: 2026-11-28
+Date: 2026-11-29
 Title: Joni Koskinen
 Category: players
 Slug: player-ce375a60e46e2f95

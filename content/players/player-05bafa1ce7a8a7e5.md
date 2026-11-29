@@ -1,4 +1,4 @@
-Date: 2026-11-28
+Date: 2026-11-29
 Title: Jan Krejča
 Category: players
 Slug: player-05bafa1ce7a8a7e5

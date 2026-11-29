@@ -1,4 +1,4 @@
-Date: 2026-11-28
+Date: 2026-11-29
 Title: Noël Enzler
 Category: players
 Slug: player-9bf5115d12d7f8af

@@ -1,4 +1,4 @@
-Date: 2026-11-28
+Date: 2026-11-29
 Title: Anton Willsund
 Category: players
 Slug: player-ababc9999b4eafaa

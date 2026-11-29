@@ -1,4 +1,4 @@
-Date: 2026-11-28
+Date: 2026-11-29
 Title: Elias Miladinov
 Category: players
 Slug: player-16eb4fc80e61105c
@@ -11,12 +11,12 @@ season_count: 1
 current_season: 26-27
 current_season_is_tournament: no
 previous_season: n.a.
-current_games: 10
+current_games: 11
 current_goals: 0
 current_assists: 2
 current_points: 2
 current_pim: 0
-regular_games: 9
+regular_games: 10
 regular_goals: 0
 regular_assists: 2
 regular_points: 2
@@ -36,18 +36,18 @@ previous_goals: 0
 previous_assists: 0
 previous_points: 0
 previous_pim: 0
-career_games: 9
+career_games: 10
 career_goals: 0
 career_assists: 2
 career_points: 2
 career_pim: 0
-history_rows_csv: 26-27|regular-season|Germany|FBC München|9|0|2|2|0||26-27|cup|Germany|FBC München|1|0|0|0|0
+history_rows_csv: 26-27|regular-season|Germany|FBC München|10|0|2|2|0||26-27|cup|Germany|FBC München|1|0|0|0|0
 assists: 2
-games: 9
+games: 10
 goals: 0
 penalties: 0
 phase: regular-season
 pim: 0
 points: 2
-rank: 162
+rank: 165
 season: 26-27

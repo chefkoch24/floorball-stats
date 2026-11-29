@@ -1,4 +1,4 @@
-Date: 2026-11-28
+Date: 2026-11-29
 Title: Eva Stará
 Category: players
 Slug: player-c03aae22b7bca702
@@ -11,16 +11,16 @@ season_count: 1
 current_season: czw-26-27
 current_season_is_tournament: no
 previous_season: n.a.
-current_games: 1
+current_games: 2
 current_goals: 2
 current_assists: 0
 current_points: 2
-current_pim: 0
-regular_games: 1
+current_pim: 4
+regular_games: 2
 regular_goals: 2
 regular_assists: 0
 regular_points: 2
-regular_pim: 0
+regular_pim: 4
 playoff_games: 0
 playoff_goals: 0
 playoff_assists: 0
@@ -36,18 +36,18 @@ previous_goals: 0
 previous_assists: 0
 previous_points: 0
 previous_pim: 0
-career_games: 1
+career_games: 2
 career_goals: 2
 career_assists: 0
 career_points: 2
-career_pim: 0
-history_rows_csv: czw-26-27|regular-season|Czech Republic Women|GC System Bulldogs Brno|1|2|0|2|0
+career_pim: 4
+history_rows_csv: czw-26-27|regular-season|Czech Republic Women|GC System Bulldogs Brno|2|2|0|2|4
 assists: 0
-games: 1
+games: 2
 goals: 2
-penalties: 0
+penalties: 2
 phase: regular-season
-pim: 0
+pim: 4
 points: 2
 rank: 131
 season: czw-26-27

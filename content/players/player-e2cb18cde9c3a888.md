@@ -1,4 +1,4 @@
-Date: 2026-11-28
+Date: 2026-11-29
 Title: Jona Kuhle
 Category: players
 Slug: player-e2cb18cde9c3a888
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 0
-rank: 131
+rank: 135
 season: dew-26-27

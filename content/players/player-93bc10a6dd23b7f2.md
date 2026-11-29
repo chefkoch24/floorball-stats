@@ -1,4 +1,4 @@
-Date: 2026-11-28
+Date: 2026-11-29
 Title: Šuška Jakub
 Category: players
 Slug: player-93bc10a6dd23b7f2
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 2
-rank: 165
+rank: 168
 season: sk-26-27

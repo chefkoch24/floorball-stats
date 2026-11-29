@@ -1,4 +1,4 @@
-Date: 2026-11-28
+Date: 2026-11-29
 Title: Mariss Bergmanis
 Category: players
 Slug: player-9e0bcd21d1660b96
@@ -11,15 +11,15 @@ season_count: 2
 current_season: lv-26-27
 current_season_is_tournament: no
 previous_season: lv-25-26
-current_games: 11
+current_games: 12
 current_goals: 10
-current_assists: 5
-current_points: 15
+current_assists: 6
+current_points: 16
 current_pim: 6
-regular_games: 11
+regular_games: 12
 regular_goals: 10
-regular_assists: 5
-regular_points: 15
+regular_assists: 6
+regular_points: 16
 regular_pim: 6
 playoff_games: 0
 playoff_goals: 0
@@ -36,18 +36,18 @@ previous_goals: 11
 previous_assists: 11
 previous_points: 22
 previous_pim: 4
-career_games: 37
+career_games: 38
 career_goals: 21
-career_assists: 16
-career_points: 37
+career_assists: 17
+career_points: 38
 career_pim: 10
-history_rows_csv: lv-26-27|regular-season|Latvia|FK Talsi/TNSS/Krauzers|11|10|5|15|6||lv-25-26|playoffs|Latvia|Talsu NSS/Krauzers|12|3|6|9|0||lv-25-26|regular-season|Latvia|Talsu NSS/Krauzers|14|8|5|13|4
-assists: 5
-games: 11
+history_rows_csv: lv-26-27|regular-season|Latvia|FK Talsi/TNSS/Krauzers|12|10|6|16|6||lv-25-26|playoffs|Latvia|Talsu NSS/Krauzers|12|3|6|9|0||lv-25-26|regular-season|Latvia|Talsu NSS/Krauzers|14|8|5|13|4
+assists: 6
+games: 12
 goals: 10
 penalties: 3
 phase: regular-season
 pim: 6
-points: 15
-rank: 19
+points: 16
+rank: 16
 season: lv-26-27

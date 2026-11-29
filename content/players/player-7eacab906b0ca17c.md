@@ -1,4 +1,4 @@
-Date: 2026-11-28
+Date: 2026-11-29
 Title: Ralfs Celmiņš
 Category: players
 Slug: player-7eacab906b0ca17c
@@ -49,5 +49,5 @@ penalties: 6
 phase: regular-season
 pim: 12
 points: 2
-rank: 122
+rank: 124
 season: lv-26-27

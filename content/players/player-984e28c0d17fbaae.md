@@ -1,25 +1,25 @@
-Date: 2026-11-28
+Date: 2026-11-29
 Title: Own Goal
 Category: players
 Slug: player-984e28c0d17fbaae
 type: player
 player: Own Goal
 player_uid: player-984e28c0d17fbaae
-team: EräViikingit / FBC Loisto / Pirkat / TPS
-league: Finland Women
+team: Classic / Indians / Jymy / Nokian KrP / Oilers / SPV
+league: Finland
 season_count: 3
-current_season: fiw-26-27
+current_season: fi-26-27
 current_season_is_tournament: no
-previous_season: fi-26-27
-current_games: 5
-current_goals: 5
+previous_season: fiw-26-27
+current_games: 7
+current_goals: 7
 current_assists: 0
-current_points: 5
+current_points: 7
 current_pim: 0
-regular_games: 5
-regular_goals: 5
+regular_games: 7
+regular_goals: 7
 regular_assists: 0
-regular_points: 5
+regular_points: 7
 regular_pim: 0
 playoff_games: 0
 playoff_goals: 0
@@ -31,10 +31,10 @@ cup_goals: 0
 cup_assists: 0
 cup_points: 0
 cup_pim: 0
-previous_games: 7
-previous_goals: 7
+previous_games: 5
+previous_goals: 5
 previous_assists: 0
-previous_points: 7
+previous_points: 5
 previous_pim: 0
 career_games: 13
 career_goals: 13
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 7
-rank: 86
+rank: 87
 season: fi-26-27

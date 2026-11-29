@@ -1,4 +1,4 @@
-Date: 2026-11-28
+Date: 2026-11-29
 Title: Martin Kátlovský
 Category: players
 Slug: player-a0481e3ba99c895b
@@ -11,15 +11,15 @@ season_count: 2
 current_season: sk-26-27
 current_season_is_tournament: no
 previous_season: sk-25-26
-current_games: 10
+current_games: 11
 current_goals: 10
-current_assists: 9
-current_points: 19
+current_assists: 10
+current_points: 20
 current_pim: 0
-regular_games: 10
+regular_games: 11
 regular_goals: 10
-regular_assists: 9
-regular_points: 19
+regular_assists: 10
+regular_points: 20
 regular_pim: 0
 playoff_games: 0
 playoff_goals: 0
@@ -36,18 +36,18 @@ previous_goals: 29
 previous_assists: 22
 previous_points: 51
 previous_pim: 12
-career_games: 34
+career_games: 35
 career_goals: 39
-career_assists: 31
-career_points: 70
+career_assists: 32
+career_points: 71
 career_pim: 12
-history_rows_csv: sk-26-27|regular-season|Slovakia|FK Florko Košice|10|10|9|19|0||sk-25-26|playoffs|Slovakia|FK Florko Košice|4|4|3|7|2||sk-25-26|regular-season|Slovakia|FK Florko Košice|20|25|19|44|10
-assists: 9
-games: 10
+history_rows_csv: sk-26-27|regular-season|Slovakia|FK Florko Košice|11|10|10|20|0||sk-25-26|playoffs|Slovakia|FK Florko Košice|4|4|3|7|2||sk-25-26|regular-season|Slovakia|FK Florko Košice|20|25|19|44|10
+assists: 10
+games: 11
 goals: 10
 penalties: 0
 phase: regular-season
 pim: 0
-points: 19
-rank: 14
+points: 20
+rank: 17
 season: sk-26-27

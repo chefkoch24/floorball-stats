@@ -1,4 +1,4 @@
-Date: 2026-11-28
+Date: 2026-11-29
 Title: Jakub Faksa
 Category: players
 Slug: player-c784e8e878adbb27

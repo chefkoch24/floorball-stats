@@ -1,4 +1,4 @@
-Date: 2026-11-28
+Date: 2026-11-29
 Title: Lars Schneider
 Category: players
 Slug: player-d281f8162bd0e4fc

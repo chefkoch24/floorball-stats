@@ -1,4 +1,4 @@
-Date: 2026-11-28
+Date: 2026-11-29
 Title: Nela Gugová
 Category: players
 Slug: player-a358a847c4a8fd5d
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 0
-rank: 151
+rank: 154
 season: skw-26-27

@@ -1,4 +1,4 @@
-Date: 2026-11-28
+Date: 2026-11-29
 Title: Gvido Lauga
 Category: players
 Slug: player-97fb21327dae3fcb
@@ -11,15 +11,15 @@ season_count: 2
 current_season: lv-26-27
 current_season_is_tournament: no
 previous_season: lv-25-26
-current_games: 12
+current_games: 13
 current_goals: 11
-current_assists: 9
-current_points: 20
+current_assists: 10
+current_points: 21
 current_pim: 6
-regular_games: 12
+regular_games: 13
 regular_goals: 11
-regular_assists: 9
-regular_points: 20
+regular_assists: 10
+regular_points: 21
 regular_pim: 6
 playoff_games: 0
 playoff_goals: 0
@@ -36,18 +36,18 @@ previous_goals: 12
 previous_assists: 15
 previous_points: 27
 previous_pim: 0
-career_games: 33
+career_games: 34
 career_goals: 23
-career_assists: 24
-career_points: 47
+career_assists: 25
+career_points: 48
 career_pim: 6
-history_rows_csv: lv-26-27|regular-season|Latvia|FBK Valmiera|12|11|9|20|6||lv-25-26|playoffs|Latvia|FBK Valmiera|6|1|3|4|0||lv-25-26|regular-season|Latvia|FBK Valmiera|15|11|12|23|0
-assists: 9
-games: 12
+history_rows_csv: lv-26-27|regular-season|Latvia|FBK Valmiera|13|11|10|21|6||lv-25-26|playoffs|Latvia|FBK Valmiera|6|1|3|4|0||lv-25-26|regular-season|Latvia|FBK Valmiera|15|11|12|23|0
+assists: 10
+games: 13
 goals: 11
 penalties: 3
 phase: regular-season
 pim: 6
-points: 20
-rank: 7
+points: 21
+rank: 6
 season: lv-26-27

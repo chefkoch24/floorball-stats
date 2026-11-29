@@ -1,4 +1,4 @@
-Date: 2026-11-28
+Date: 2026-11-29
 Title: Max Rudolf Schultz
 Category: players
 Slug: player-a76b1453b78fbb5a

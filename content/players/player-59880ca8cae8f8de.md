@@ -1,4 +1,4 @@
-Date: 2026-11-28
+Date: 2026-11-29
 Title: Petrašovič Daniel
 Category: players
 Slug: player-59880ca8cae8f8de
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 5
-rank: 103
+rank: 110
 season: sk-26-27

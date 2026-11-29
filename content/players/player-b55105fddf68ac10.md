@@ -1,4 +1,4 @@
-Date: 2026-11-28
+Date: 2026-11-29
 Title: Santtu Rehu
 Category: players
 Slug: player-b55105fddf68ac10
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 2
-rank: 179
+rank: 180
 season: fi-26-27

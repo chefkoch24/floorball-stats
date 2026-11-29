@@ -320,6 +320,7 @@ home_pregame_points_after_first_period: 7
 home_pregame_points_after_first_period_per_game: 1.4
 home_pregame_points_after_second_period: 12
 home_pregame_points_after_third_period: 12
+home_pregame_points_against_dumptener_fuchse: 3
 home_pregame_points_against_etv_lady_piranhhas_hamburg: 3
 home_pregame_points_against_floor_fighters_chemnitz: 3
 home_pregame_points_against_floorball_bb_united: 3
@@ -438,6 +439,7 @@ away_pregame_points_against_floor_fighters_chemnitz: 3
 away_pregame_points_against_floorball_bb_united: 0
 away_pregame_points_against_mfbc_leipzig: 0
 away_pregame_points_against_ssf_dragons_bonn: 0
+away_pregame_points_against_uhc_sparkasse_weissenfels: 0
 away_pregame_points_max_difference_2: 1
 away_pregame_points_more_2_difference: 3
 away_pregame_points_per_game: 0.8

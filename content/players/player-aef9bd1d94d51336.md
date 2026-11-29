@@ -1,4 +1,4 @@
-Date: 2026-11-28
+Date: 2026-11-29
 Title: Klāvs Araks
 Category: players
 Slug: player-aef9bd1d94d51336
@@ -11,15 +11,15 @@ season_count: 2
 current_season: lv-26-27
 current_season_is_tournament: no
 previous_season: cz-25-26
-current_games: 12
-current_goals: 5
+current_games: 13
+current_goals: 6
 current_assists: 7
-current_points: 12
+current_points: 13
 current_pim: 2
-regular_games: 12
-regular_goals: 5
+regular_games: 13
+regular_goals: 6
 regular_assists: 7
-regular_points: 12
+regular_points: 13
 regular_pim: 2
 playoff_games: 0
 playoff_goals: 0
@@ -36,18 +36,18 @@ previous_goals: 10
 previous_assists: 8
 previous_points: 18
 previous_pim: 8
-career_games: 47
-career_goals: 15
+career_games: 48
+career_goals: 16
 career_assists: 15
-career_points: 30
+career_points: 31
 career_pim: 10
-history_rows_csv: lv-26-27|regular-season|Latvia|FK Talsi/TNSS/Krauzers|12|5|7|12|2||cz-25-26|regular-season|Czech Republic|TJ Sokol Královské Vinohrady|35|10|8|18|8
+history_rows_csv: lv-26-27|regular-season|Latvia|FK Talsi/TNSS/Krauzers|13|6|7|13|2||cz-25-26|regular-season|Czech Republic|TJ Sokol Královské Vinohrady|35|10|8|18|8
 assists: 7
-games: 12
-goals: 5
+games: 13
+goals: 6
 penalties: 1
 phase: regular-season
 pim: 2
-points: 12
-rank: 29
+points: 13
+rank: 23
 season: lv-26-27

@@ -1,4 +1,4 @@
-Date: 2026-11-28
+Date: 2026-11-29
 Title: Filip Prokop
 Category: players
 Slug: player-e0d014ab874ee543
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 0
-rank: 232
+rank: 238
 season: sk-26-27

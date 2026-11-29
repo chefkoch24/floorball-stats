@@ -1,4 +1,4 @@
-Date: 2026-11-28
+Date: 2026-11-29
 Title: Leevi Väänänen
 Category: players
 Slug: player-fe27919c6cd16c42
@@ -11,12 +11,12 @@ season_count: 2
 current_season: 26-27
 current_season_is_tournament: no
 previous_season: 25-26
-current_games: 12
+current_games: 13
 current_goals: 7
 current_assists: 4
 current_points: 11
 current_pim: 2
-regular_games: 11
+regular_games: 12
 regular_goals: 6
 regular_assists: 3
 regular_points: 9
@@ -36,18 +36,18 @@ previous_goals: 13
 previous_assists: 10
 previous_points: 23
 previous_pim: 2
-career_games: 34
+career_games: 35
 career_goals: 19
 career_assists: 13
 career_points: 32
 career_pim: 2
-history_rows_csv: 26-27|regular-season|Germany|Floor Fighters Chemnitz|11|6|3|9|0||26-27|cup|Germany|Floor Fighters Chemnitz|1|1|1|2|2||25-26|playoffs|Germany|Floor Fighters Chemnitz|3|1|0|1|0||25-26|regular-season|Germany|Floor Fighters Chemnitz|20|12|10|22|2
+history_rows_csv: 26-27|regular-season|Germany|Floor Fighters Chemnitz|12|6|3|9|0||26-27|cup|Germany|Floor Fighters Chemnitz|1|1|1|2|2||25-26|playoffs|Germany|Floor Fighters Chemnitz|3|1|0|1|0||25-26|regular-season|Germany|Floor Fighters Chemnitz|20|12|10|22|2
 assists: 3
-games: 11
+games: 12
 goals: 6
 penalties: 0
 phase: regular-season
 pim: 0
 points: 9
-rank: 51
+rank: 56
 season: 26-27

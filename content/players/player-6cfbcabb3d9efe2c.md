@@ -1,4 +1,4 @@
-Date: 2026-11-28
+Date: 2026-11-29
 Title: Samuel Dávidek
 Category: players
 Slug: player-6cfbcabb3d9efe2c
@@ -11,15 +11,15 @@ season_count: 2
 current_season: sk-26-27
 current_season_is_tournament: no
 previous_season: sk-25-26
-current_games: 10
+current_games: 11
 current_goals: 1
-current_assists: 3
-current_points: 4
+current_assists: 4
+current_points: 5
 current_pim: 4
-regular_games: 10
+regular_games: 11
 regular_goals: 1
-regular_assists: 3
-regular_points: 4
+regular_assists: 4
+regular_points: 5
 regular_pim: 4
 playoff_games: 0
 playoff_goals: 0
@@ -36,18 +36,18 @@ previous_goals: 6
 previous_assists: 8
 previous_points: 14
 previous_pim: 2
-career_games: 32
+career_games: 33
 career_goals: 7
-career_assists: 11
-career_points: 18
+career_assists: 12
+career_points: 19
 career_pim: 6
-history_rows_csv: sk-26-27|regular-season|Slovakia|Florbalový klub AS Trenčín|10|1|3|4|4||sk-25-26|regular-season|Slovakia|Florbalový klub AS Trenčín|22|6|8|14|2
-assists: 3
-games: 10
+history_rows_csv: sk-26-27|regular-season|Slovakia|Florbalový klub AS Trenčín|11|1|4|5|4||sk-25-26|regular-season|Slovakia|Florbalový klub AS Trenčín|22|6|8|14|2
+assists: 4
+games: 11
 goals: 1
 penalties: 2
 phase: regular-season
 pim: 4
-points: 4
-rank: 118
+points: 5
+rank: 114
 season: sk-26-27

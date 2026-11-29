@@ -1,4 +1,4 @@
-Date: 2026-11-28
+Date: 2026-11-29
 Title: Matej Marioth
 Category: players
 Slug: player-98cd7d3371c24a1a
@@ -11,15 +11,15 @@ season_count: 2
 current_season: sk-26-27
 current_season_is_tournament: no
 previous_season: sk-25-26
-current_games: 10
-current_goals: 5
+current_games: 11
+current_goals: 9
 current_assists: 5
-current_points: 10
+current_points: 14
 current_pim: 0
-regular_games: 10
-regular_goals: 5
+regular_games: 11
+regular_goals: 9
 regular_assists: 5
-regular_points: 10
+regular_points: 14
 regular_pim: 0
 playoff_games: 0
 playoff_goals: 0
@@ -36,18 +36,18 @@ previous_goals: 11
 previous_assists: 4
 previous_points: 15
 previous_pim: 2
-career_games: 33
-career_goals: 16
+career_games: 34
+career_goals: 20
 career_assists: 9
-career_points: 25
+career_points: 29
 career_pim: 2
-history_rows_csv: sk-26-27|regular-season|Slovakia|Oxdog Snipers Bratislava|10|5|5|10|0||sk-25-26|playoffs|Slovakia|Snipers Bratislava|5|0|1|1|0||sk-25-26|regular-season|Slovakia|Snipers Bratislava|18|11|3|14|2
+history_rows_csv: sk-26-27|regular-season|Slovakia|Oxdog Snipers Bratislava|11|9|5|14|0||sk-25-26|playoffs|Slovakia|Snipers Bratislava|5|0|1|1|0||sk-25-26|regular-season|Slovakia|Snipers Bratislava|18|11|3|14|2
 assists: 5
-games: 10
-goals: 5
+games: 11
+goals: 9
 penalties: 0
 phase: regular-season
 pim: 0
-points: 10
-rank: 51
+points: 14
+rank: 30
 season: sk-26-27

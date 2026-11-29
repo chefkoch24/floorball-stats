@@ -1,4 +1,4 @@
-Date: 2026-11-28
+Date: 2026-11-29
 Title: Camill Wagner
 Category: players
 Slug: player-2aa48cff7925ebac
@@ -11,16 +11,16 @@ season_count: 2
 current_season: 26-27
 current_season_is_tournament: no
 previous_season: 25-26
-current_games: 12
+current_games: 13
 current_goals: 1
 current_assists: 6
 current_points: 7
-current_pim: 4
-regular_games: 11
+current_pim: 6
+regular_games: 12
 regular_goals: 0
 regular_assists: 4
 regular_points: 4
-regular_pim: 4
+regular_pim: 6
 playoff_games: 0
 playoff_goals: 0
 playoff_assists: 0
@@ -36,18 +36,18 @@ previous_goals: 1
 previous_assists: 14
 previous_points: 15
 previous_pim: 8
-career_games: 34
+career_games: 35
 career_goals: 1
 career_assists: 18
 career_points: 19
-career_pim: 12
-history_rows_csv: 26-27|regular-season|Germany|Floor Fighters Chemnitz|11|0|4|4|4||26-27|cup|Germany|Floor Fighters Chemnitz|1|1|2|3|0||25-26|playoffs|Germany|Floor Fighters Chemnitz|3|0|1|1|0||25-26|regular-season|Germany|Floor Fighters Chemnitz|20|1|13|14|8
+career_pim: 14
+history_rows_csv: 26-27|regular-season|Germany|Floor Fighters Chemnitz|12|0|4|4|6||26-27|cup|Germany|Floor Fighters Chemnitz|1|1|2|3|0||25-26|playoffs|Germany|Floor Fighters Chemnitz|3|0|1|1|0||25-26|regular-season|Germany|Floor Fighters Chemnitz|20|1|13|14|8
 assists: 4
-games: 11
+games: 12
 goals: 0
-penalties: 2
+penalties: 3
 phase: regular-season
-pim: 4
+pim: 6
 points: 4
-rank: 121
+rank: 128
 season: 26-27

@@ -1,4 +1,4 @@
-Date: 2026-11-28
+Date: 2026-11-29
 Title: Eppu Suhanto
 Category: players
 Slug: player-000fec7aa4d259e1
@@ -49,5 +49,5 @@ penalties: 2
 phase: regular-season
 pim: 4
 points: 5
-rank: 117
+rank: 118
 season: fi-26-27

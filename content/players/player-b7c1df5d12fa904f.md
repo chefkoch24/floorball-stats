@@ -1,4 +1,4 @@
-Date: 2026-11-28
+Date: 2026-11-29
 Title: Terézia Kamenská
 Category: players
 Slug: player-b7c1df5d12fa904f
@@ -11,16 +11,16 @@ season_count: 1
 current_season: skw-26-27
 current_season_is_tournament: no
 previous_season: n.a.
-current_games: 1
-current_goals: 0
-current_assists: 0
-current_points: 0
-current_pim: 2
-regular_games: 1
-regular_goals: 0
-regular_assists: 0
-regular_points: 0
-regular_pim: 2
+current_games: 3
+current_goals: 1
+current_assists: 1
+current_points: 2
+current_pim: 4
+regular_games: 3
+regular_goals: 1
+regular_assists: 1
+regular_points: 2
+regular_pim: 4
 playoff_games: 0
 playoff_goals: 0
 playoff_assists: 0
@@ -36,18 +36,18 @@ previous_goals: 0
 previous_assists: 0
 previous_points: 0
 previous_pim: 0
-career_games: 1
-career_goals: 0
-career_assists: 0
-career_points: 0
-career_pim: 2
-history_rows_csv: skw-26-27|regular-season|Slovakia Women|FTC Bojkun Trucks Fiľakovo|1|0|0|0|2
-assists: 0
-games: 1
-goals: 0
-penalties: 1
+career_games: 3
+career_goals: 1
+career_assists: 1
+career_points: 2
+career_pim: 4
+history_rows_csv: skw-26-27|regular-season|Slovakia Women|FTC Bojkun Trucks Fiľakovo|3|1|1|2|4
+assists: 1
+games: 3
+goals: 1
+penalties: 2
 phase: regular-season
-pim: 2
-points: 0
-rank: 161
+pim: 4
+points: 2
+rank: 86
 season: skw-26-27
