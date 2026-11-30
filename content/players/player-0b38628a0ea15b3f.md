@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Ellen Rasmussen
 Category: players
 Slug: player-0b38628a0ea15b3f

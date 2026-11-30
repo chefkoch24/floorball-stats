@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Mats Michel Dose
 Category: players
 Slug: player-d7e65be46cfe0639
@@ -11,15 +11,15 @@ season_count: 2
 current_season: 26-27
 current_season_is_tournament: no
 previous_season: 25-26
-current_games: 12
-current_goals: 2
+current_games: 13
+current_goals: 3
 current_assists: 1
-current_points: 3
+current_points: 4
 current_pim: 8
-regular_games: 11
-regular_goals: 1
+regular_games: 12
+regular_goals: 2
 regular_assists: 1
-regular_points: 2
+regular_points: 3
 regular_pim: 6
 playoff_games: 0
 playoff_goals: 0
@@ -36,18 +36,18 @@ previous_goals: 3
 previous_assists: 2
 previous_points: 5
 previous_pim: 4
-career_games: 36
-career_goals: 4
+career_games: 37
+career_goals: 5
 career_assists: 3
-career_points: 7
+career_points: 8
 career_pim: 10
-history_rows_csv: 26-27|regular-season|Germany|ETV Piranhhas Hamburg|11|1|1|2|6||26-27|cup|Germany|ETV Piranhhas Hamburg|1|1|0|1|2||25-26|playoffs|Germany|ETV Piranhhas Hamburg|8|1|1|2|0||25-26|regular-season|Germany|ETV Piranhhas Hamburg|17|2|1|3|4
+history_rows_csv: 26-27|regular-season|Germany|ETV Piranhhas Hamburg|12|2|1|3|6||26-27|cup|Germany|ETV Piranhhas Hamburg|1|1|0|1|2||25-26|playoffs|Germany|ETV Piranhhas Hamburg|8|1|1|2|0||25-26|regular-season|Germany|ETV Piranhhas Hamburg|17|2|1|3|4
 assists: 1
-games: 11
-goals: 1
+games: 12
+goals: 2
 penalties: 3
 phase: regular-season
 pim: 6
-points: 2
-rank: 157
+points: 3
+rank: 138
 season: 26-27

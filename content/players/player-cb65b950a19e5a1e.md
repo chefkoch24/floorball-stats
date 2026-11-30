@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Julia Bärthel
 Category: players
 Slug: player-cb65b950a19e5a1e

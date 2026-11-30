@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Latvia Women Player Stats 26/27 Regular Season
 Category: lvw-26-27-regular-season-players
 Slug: lvw-26-27-regular-season-players

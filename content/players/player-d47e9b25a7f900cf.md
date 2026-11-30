@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Viktor Macinský
 Category: players
 Slug: player-d47e9b25a7f900cf
@@ -49,5 +49,5 @@ penalties: 6
 phase: regular-season
 pim: 12
 points: 9
-rank: 61
+rank: 62
 season: sk-26-27

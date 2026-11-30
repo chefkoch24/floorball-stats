@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Vladyslav Bachurin
 Category: players
 Slug: player-3f3d2dc492e01ed1
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 6
-rank: 89
+rank: 91
 season: sk-26-27

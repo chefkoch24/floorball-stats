@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Roberts Trofimenko
 Category: players
 Slug: player-b6026c7acb31d283
@@ -49,5 +49,5 @@ penalties: 1
 phase: regular-season
 pim: 2
 points: 3
-rank: 109
+rank: 111
 season: lv-26-27

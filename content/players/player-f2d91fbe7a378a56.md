@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Daniel Feher
 Category: players
 Slug: player-f2d91fbe7a378a56
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 0
-rank: 173
+rank: 175
 season: lv-26-27

@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Senni Luukkonen
 Category: players
 Slug: player-f92672703c9eadc7
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 9
-rank: 38
+rank: 39
 season: fiw-26-27

@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Marek Šmíd C
 Category: players
 Slug: player-ce1a3a220c5e3e87
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 0
-rank: 318
+rank: 319
 season: cz-26-27

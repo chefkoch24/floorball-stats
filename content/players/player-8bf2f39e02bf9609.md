@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Marek Mandler
 Category: players
 Slug: player-8bf2f39e02bf9609
@@ -11,15 +11,15 @@ season_count: 2
 current_season: 26-27
 current_season_is_tournament: no
 previous_season: 25-26
-current_games: 11
-current_goals: 3
+current_games: 12
+current_goals: 4
 current_assists: 4
-current_points: 7
+current_points: 8
 current_pim: 0
-regular_games: 11
-regular_goals: 3
+regular_games: 12
+regular_goals: 4
 regular_assists: 4
-regular_points: 7
+regular_points: 8
 regular_pim: 0
 playoff_games: 0
 playoff_goals: 0
@@ -36,18 +36,18 @@ previous_goals: 14
 previous_assists: 7
 previous_points: 21
 previous_pim: 2
-career_games: 28
-career_goals: 17
+career_games: 29
+career_goals: 18
 career_assists: 11
-career_points: 28
+career_points: 29
 career_pim: 2
-history_rows_csv: 26-27|regular-season|Germany|Unihockey Igels Dresden|11|3|4|7|0||25-26|playoffs|Germany|Unihockey Igels Dresden|1|0|0|0|0||25-26|regular-season|Germany|Unihockey Igels Dresden|16|14|7|21|2
+history_rows_csv: 26-27|regular-season|Germany|Unihockey Igels Dresden|12|4|4|8|0||25-26|playoffs|Germany|Unihockey Igels Dresden|1|0|0|0|0||25-26|regular-season|Germany|Unihockey Igels Dresden|16|14|7|21|2
 assists: 4
-games: 11
-goals: 3
+games: 12
+goals: 4
 penalties: 0
 phase: regular-season
 pim: 0
-points: 7
-rank: 78
+points: 8
+rank: 73
 season: 26-27

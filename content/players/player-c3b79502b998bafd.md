@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Dominik Hofer
 Category: players
 Slug: player-c3b79502b998bafd

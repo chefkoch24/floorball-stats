@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Michaela Stankušová
 Category: players
 Slug: player-8ae7ea8491b6f2a9
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 0
-rank: 280
+rank: 281
 season: czw-26-27

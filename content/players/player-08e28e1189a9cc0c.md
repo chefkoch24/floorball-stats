@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Emilia Tiihonen
 Category: players
 Slug: player-08e28e1189a9cc0c
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 5
-rank: 93
+rank: 94
 season: fiw-26-27

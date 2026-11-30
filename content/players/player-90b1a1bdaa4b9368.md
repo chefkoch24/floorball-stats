@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Zoja Priečková
 Category: players
 Slug: player-90b1a1bdaa4b9368
@@ -11,15 +11,15 @@ season_count: 1
 current_season: skw-26-27
 current_season_is_tournament: no
 previous_season: n.a.
-current_games: 10
-current_goals: 3
+current_games: 11
+current_goals: 4
 current_assists: 0
-current_points: 3
+current_points: 4
 current_pim: 0
-regular_games: 10
-regular_goals: 3
+regular_games: 11
+regular_goals: 4
 regular_assists: 0
-regular_points: 3
+regular_points: 4
 regular_pim: 0
 playoff_games: 0
 playoff_goals: 0
@@ -36,18 +36,18 @@ previous_goals: 0
 previous_assists: 0
 previous_points: 0
 previous_pim: 0
-career_games: 10
-career_goals: 3
+career_games: 11
+career_goals: 4
 career_assists: 0
-career_points: 3
+career_points: 4
 career_pim: 0
-history_rows_csv: skw-26-27|regular-season|Slovakia Women|MKŠS FBK Kysucké Nové Mesto|10|3|0|3|0
+history_rows_csv: skw-26-27|regular-season|Slovakia Women|MKŠS FBK Kysucké Nové Mesto|11|4|0|4|0
 assists: 0
-games: 10
-goals: 3
+games: 11
+goals: 4
 penalties: 0
 phase: regular-season
 pim: 0
-points: 3
-rank: 65
+points: 4
+rank: 56
 season: skw-26-27

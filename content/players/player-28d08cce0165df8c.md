@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Markuss Šterns
 Category: players
 Slug: player-28d08cce0165df8c
@@ -49,5 +49,5 @@ penalties: 3
 phase: regular-season
 pim: 6
 points: 1
-rank: 160
+rank: 162
 season: lv-26-27

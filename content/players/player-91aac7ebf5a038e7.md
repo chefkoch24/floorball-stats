@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Matúš Gajdoš
 Category: players
 Slug: player-91aac7ebf5a038e7
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 14
-rank: 51
+rank: 54
 season: cz-26-27

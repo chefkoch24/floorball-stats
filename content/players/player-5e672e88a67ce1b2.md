@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Jonáš Kreysa
 Category: players
 Slug: player-5e672e88a67ce1b2
@@ -49,5 +49,5 @@ penalties: 2
 phase: regular-season
 pim: 4
 points: 4
-rank: 162
+rank: 165
 season: cz-26-27

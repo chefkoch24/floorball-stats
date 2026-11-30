@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Ivan Janík
 Category: players
 Slug: player-f59a8b6da2af311f

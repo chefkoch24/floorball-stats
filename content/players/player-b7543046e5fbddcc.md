@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Maarten Mittmann
 Category: players
 Slug: player-b7543046e5fbddcc
@@ -11,15 +11,15 @@ season_count: 2
 current_season: 26-27
 current_season_is_tournament: no
 previous_season: 25-26
-current_games: 13
-current_goals: 5
+current_games: 14
+current_goals: 6
 current_assists: 2
-current_points: 7
+current_points: 8
 current_pim: 4
-regular_games: 12
-regular_goals: 4
+regular_games: 13
+regular_goals: 5
 regular_assists: 2
-regular_points: 6
+regular_points: 7
 regular_pim: 4
 playoff_games: 0
 playoff_goals: 0
@@ -36,18 +36,18 @@ previous_goals: 6
 previous_assists: 8
 previous_points: 14
 previous_pim: 4
-career_games: 34
-career_goals: 10
+career_games: 35
+career_goals: 11
 career_assists: 10
-career_points: 20
+career_points: 21
 career_pim: 8
-history_rows_csv: 26-27|regular-season|Germany|Unihockey Igels Dresden|12|4|2|6|4||26-27|cup|Germany|Unihockey Igels Dresden|1|1|0|1|0||25-26|playoffs|Germany|Unihockey Igels Dresden|2|2|2|4|0||25-26|regular-season|Germany|Unihockey Igels Dresden|20|4|6|10|4
+history_rows_csv: 26-27|regular-season|Germany|Unihockey Igels Dresden|13|5|2|7|4||26-27|cup|Germany|Unihockey Igels Dresden|1|1|0|1|0||25-26|playoffs|Germany|Unihockey Igels Dresden|2|2|2|4|0||25-26|regular-season|Germany|Unihockey Igels Dresden|20|4|6|10|4
 assists: 2
-games: 12
-goals: 4
+games: 13
+goals: 5
 penalties: 2
 phase: regular-season
 pim: 4
-points: 6
-rank: 89
+points: 7
+rank: 82
 season: 26-27

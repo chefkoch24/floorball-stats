@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Niclas Lösel
 Category: players
 Slug: player-ce044bf6486ff3f8
@@ -11,12 +11,12 @@ season_count: 1
 current_season: 26-27
 current_season_is_tournament: no
 previous_season: n.a.
-current_games: 11
+current_games: 12
 current_goals: 0
 current_assists: 3
 current_points: 3
 current_pim: 2
-regular_games: 10
+regular_games: 11
 regular_goals: 0
 regular_assists: 2
 regular_points: 2
@@ -36,18 +36,18 @@ previous_goals: 0
 previous_assists: 0
 previous_points: 0
 previous_pim: 0
-career_games: 10
+career_games: 11
 career_goals: 0
 career_assists: 2
 career_points: 2
 career_pim: 2
-history_rows_csv: 26-27|regular-season|Germany|Berlin Rockets|10|0|2|2|2||26-27|cup|Germany|Berlin Rockets|1|0|1|1|0
+history_rows_csv: 26-27|regular-season|Germany|Berlin Rockets|11|0|2|2|2||26-27|cup|Germany|Berlin Rockets|1|0|1|1|0
 assists: 2
-games: 10
+games: 11
 goals: 0
 penalties: 1
 phase: regular-season
 pim: 2
 points: 2
-rank: 173
+rank: 180
 season: 26-27

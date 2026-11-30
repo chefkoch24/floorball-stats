@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Tuulia Lahti
 Category: players
 Slug: player-fc0cc7695d48a442
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 18
-rank: 12
+rank: 13
 season: fiw-26-27

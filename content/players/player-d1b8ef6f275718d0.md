@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Timo Rother
 Category: players
 Slug: player-d1b8ef6f275718d0
@@ -11,15 +11,15 @@ season_count: 2
 current_season: 26-27
 current_season_is_tournament: no
 previous_season: 25-26
-current_games: 7
-current_goals: 9
+current_games: 8
+current_goals: 14
 current_assists: 4
-current_points: 13
+current_points: 18
 current_pim: 8
-regular_games: 6
-regular_goals: 8
+regular_games: 7
+regular_goals: 13
 regular_assists: 4
-regular_points: 12
+regular_points: 17
 regular_pim: 8
 playoff_games: 0
 playoff_goals: 0
@@ -36,18 +36,18 @@ previous_goals: 9
 previous_assists: 10
 previous_points: 19
 previous_pim: 14
-career_games: 19
-career_goals: 17
+career_games: 20
+career_goals: 22
 career_assists: 14
-career_points: 31
+career_points: 36
 career_pim: 22
-history_rows_csv: 26-27|regular-season|Germany|Blau-Weiß 96 Schenefeld|6|8|4|12|8||26-27|cup|Germany|Blau-Weiß 96 Schenefeld|1|1|0|1|0||25-26|regular-season|Germany|Blau-Weiß 96 Schenefeld|13|9|10|19|14
+history_rows_csv: 26-27|regular-season|Germany|Blau-Weiß 96 Schenefeld|7|13|4|17|8||26-27|cup|Germany|Blau-Weiß 96 Schenefeld|1|1|0|1|0||25-26|regular-season|Germany|Blau-Weiß 96 Schenefeld|13|9|10|19|14
 assists: 4
-games: 6
-goals: 8
+games: 7
+goals: 13
 penalties: 4
 phase: regular-season
 pim: 8
-points: 12
-rank: 39
+points: 17
+rank: 25
 season: 26-27

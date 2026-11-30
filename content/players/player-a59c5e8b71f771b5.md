@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Juvenal Dikacz
 Category: players
 Slug: player-a59c5e8b71f771b5
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 7
-rank: 83
+rank: 85
 season: sk-26-27

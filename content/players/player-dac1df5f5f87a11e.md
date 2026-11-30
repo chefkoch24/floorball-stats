@@ -1,25 +1,25 @@
-Date: 2026-11-29
-Title: Anna Petríková
+Date: 2026-11-30
+Title: Švecová Anna
 Category: players
-Slug: player-6d68ee1f611674c6
+Slug: player-dac1df5f5f87a11e
 type: player
-player: Anna Petríková
-player_uid: player-6d68ee1f611674c6
-team: ŠK Fbk Kométa Spišská Nová Ves
+player: Švecová Anna
+player_uid: player-dac1df5f5f87a11e
+team: ŠK Florbal Modra
 league: Slovakia Women
 season_count: 1
 current_season: skw-26-27
 current_season_is_tournament: no
 previous_season: n.a.
-current_games: 1
-current_goals: 0
+current_games: 10
+current_goals: 1
 current_assists: 0
-current_points: 0
+current_points: 1
 current_pim: 0
-regular_games: 1
-regular_goals: 0
+regular_games: 10
+regular_goals: 1
 regular_assists: 0
-regular_points: 0
+regular_points: 1
 regular_pim: 0
 playoff_games: 0
 playoff_goals: 0
@@ -36,18 +36,18 @@ previous_goals: 0
 previous_assists: 0
 previous_points: 0
 previous_pim: 0
-career_games: 1
-career_goals: 0
+career_games: 10
+career_goals: 1
 career_assists: 0
-career_points: 0
+career_points: 1
 career_pim: 0
-history_rows_csv: skw-26-27|regular-season|Slovakia Women|ŠK Fbk Kométa Spišská Nová Ves|1|0|0|0|0
+history_rows_csv: skw-26-27|regular-season|Slovakia Women|ŠK Florbal Modra|10|1|0|1|0
 assists: 0
-games: 1
-goals: 0
+games: 10
+goals: 1
 penalties: 0
 phase: regular-season
 pim: 0
-points: 0
-rank: 121
+points: 1
+rank: 107
 season: skw-26-27

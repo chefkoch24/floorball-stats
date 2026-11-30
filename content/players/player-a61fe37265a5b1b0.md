@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Jan Malič
 Category: players
 Slug: player-a61fe37265a5b1b0
@@ -49,5 +49,5 @@ penalties: 1
 phase: regular-season
 pim: 2
 points: 14
-rank: 53
+rank: 56
 season: cz-26-27

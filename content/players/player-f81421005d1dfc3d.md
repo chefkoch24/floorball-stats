@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Magnus-Ernst Scholz
 Category: players
 Slug: player-f81421005d1dfc3d
@@ -11,15 +11,15 @@ season_count: 2
 current_season: 26-27
 current_season_is_tournament: no
 previous_season: 25-26
-current_games: 13
-current_goals: 5
+current_games: 14
+current_goals: 6
 current_assists: 4
-current_points: 9
+current_points: 10
 current_pim: 0
-regular_games: 12
-regular_goals: 5
+regular_games: 13
+regular_goals: 6
 regular_assists: 3
-regular_points: 8
+regular_points: 9
 regular_pim: 0
 playoff_games: 0
 playoff_goals: 0
@@ -36,18 +36,18 @@ previous_goals: 14
 previous_assists: 5
 previous_points: 19
 previous_pim: 2
-career_games: 33
-career_goals: 19
+career_games: 34
+career_goals: 20
 career_assists: 8
-career_points: 27
+career_points: 28
 career_pim: 2
-history_rows_csv: 26-27|regular-season|Germany|Floor Fighters Chemnitz|12|5|3|8|0||26-27|cup|Germany|Floor Fighters Chemnitz|1|0|1|1|0||25-26|playoffs|Germany|Floor Fighters Chemnitz|3|1|0|1|0||25-26|regular-season|Germany|Floor Fighters Chemnitz|18|13|5|18|2
+history_rows_csv: 26-27|regular-season|Germany|Floor Fighters Chemnitz|13|6|3|9|0||26-27|cup|Germany|Floor Fighters Chemnitz|1|0|1|1|0||25-26|playoffs|Germany|Floor Fighters Chemnitz|3|1|0|1|0||25-26|regular-season|Germany|Floor Fighters Chemnitz|18|13|5|18|2
 assists: 3
-games: 12
-goals: 5
+games: 13
+goals: 6
 penalties: 0
 phase: regular-season
 pim: 0
-points: 8
-rank: 65
+points: 9
+rank: 64
 season: 26-27

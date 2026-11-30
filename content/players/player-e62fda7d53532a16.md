@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Michal Bačišin
 Category: players
 Slug: player-e62fda7d53532a16
@@ -49,5 +49,5 @@ penalties: 1
 phase: regular-season
 pim: 2
 points: 18
-rank: 19
+rank: 20
 season: sk-26-27

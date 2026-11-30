@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Jana Kulhavá
 Category: players
 Slug: player-08925cf657a4ef7a
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 2
-rank: 143
+rank: 145
 season: czw-26-27

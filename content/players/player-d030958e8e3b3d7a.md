@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Uhrinová Rebeka
 Category: players
 Slug: player-d030958e8e3b3d7a
@@ -49,5 +49,5 @@ penalties: 1
 phase: regular-season
 pim: 2
 points: 1
-rank: 101
+rank: 105
 season: skw-26-27

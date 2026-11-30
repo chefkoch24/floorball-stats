@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Patrik Vykoupil
 Category: players
 Slug: player-dba5ebc5940ac8d7
@@ -49,5 +49,5 @@ penalties: 2
 phase: regular-season
 pim: 4
 points: 15
-rank: 36
+rank: 40
 season: cz-26-27

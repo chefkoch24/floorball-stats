@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Enea Raselli
 Category: players
 Slug: player-dcbd63c59121a55a

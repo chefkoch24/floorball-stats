@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Vítek Engel
 Category: players
 Slug: player-b1dd3dbdad5eb875
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 7
-rank: 109
+rank: 111
 season: cz-26-27

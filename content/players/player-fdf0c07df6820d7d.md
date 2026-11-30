@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Eliška Horáková
 Category: players
 Slug: player-fdf0c07df6820d7d
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 4
-rank: 91
+rank: 100
 season: czw-26-27

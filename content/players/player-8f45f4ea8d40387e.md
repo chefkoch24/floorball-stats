@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Anna Marttala
 Category: players
 Slug: player-8f45f4ea8d40387e
@@ -11,15 +11,15 @@ season_count: 1
 current_season: fiw-26-27
 current_season_is_tournament: no
 previous_season: n.a.
-current_games: 9
+current_games: 10
 current_goals: 7
-current_assists: 12
-current_points: 19
+current_assists: 13
+current_points: 20
 current_pim: 4
-regular_games: 8
+regular_games: 9
 regular_goals: 7
-regular_assists: 11
-regular_points: 18
+regular_assists: 12
+regular_points: 19
 regular_pim: 2
 playoff_games: 0
 playoff_goals: 0
@@ -36,18 +36,18 @@ previous_goals: 0
 previous_assists: 0
 previous_points: 0
 previous_pim: 0
-career_games: 8
+career_games: 9
 career_goals: 7
-career_assists: 11
-career_points: 18
+career_assists: 12
+career_points: 19
 career_pim: 2
-history_rows_csv: fiw-26-27|regular-season|Finland Women|TPS|8|7|11|18|2||fiw-26-27|cup|Finland Women|TPS|1|0|1|1|2
-assists: 11
-games: 8
+history_rows_csv: fiw-26-27|regular-season|Finland Women|TPS|9|7|12|19|2||fiw-26-27|cup|Finland Women|TPS|1|0|1|1|2
+assists: 12
+games: 9
 goals: 7
 penalties: 1
 phase: regular-season
 pim: 2
-points: 18
-rank: 13
+points: 19
+rank: 8
 season: fiw-26-27

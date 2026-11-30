@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Kovaliková Frederika
 Category: players
 Slug: player-fc8f13c67fe802d4
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 1
-rank: 105
+rank: 110
 season: skw-26-27

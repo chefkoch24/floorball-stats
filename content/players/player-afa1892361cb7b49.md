@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Rasmus Pasanen
 Category: players
 Slug: player-afa1892361cb7b49

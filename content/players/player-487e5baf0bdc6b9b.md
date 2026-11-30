@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Patriks Bliska
 Category: players
 Slug: player-487e5baf0bdc6b9b
@@ -49,5 +49,5 @@ penalties: 4
 phase: regular-season
 pim: 8
 points: 12
-rank: 28
+rank: 29
 season: lv-26-27

@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Albin Sjögren
 Category: players
 Slug: player-eb1eb2e3905afd31

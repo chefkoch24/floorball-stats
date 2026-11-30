@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Viktor Záborský
 Category: players
 Slug: player-5ebb0a7c5b05b12f
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 0
-rank: 318
+rank: 319
 season: sk-26-27

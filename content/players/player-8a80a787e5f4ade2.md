@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Emīls Kašs
 Category: players
 Slug: player-8a80a787e5f4ade2
@@ -49,5 +49,5 @@ penalties: 3
 phase: regular-season
 pim: 6
 points: 2
-rank: 129
+rank: 131
 season: lv-26-27

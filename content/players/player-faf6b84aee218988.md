@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Robert Perl
 Category: players
 Slug: player-faf6b84aee218988
@@ -11,12 +11,12 @@ season_count: 2
 current_season: 26-27
 current_season_is_tournament: no
 previous_season: 25-26
-current_games: 11
+current_games: 12
 current_goals: 2
 current_assists: 3
 current_points: 5
 current_pim: 0
-regular_games: 10
+regular_games: 11
 regular_goals: 2
 regular_assists: 1
 regular_points: 3
@@ -36,18 +36,18 @@ previous_goals: 8
 previous_assists: 9
 previous_points: 17
 previous_pim: 0
-career_games: 34
+career_games: 35
 career_goals: 10
 career_assists: 10
 career_points: 20
 career_pim: 0
-history_rows_csv: 26-27|regular-season|Germany|SC DHfK Leipzig|10|2|1|3|0||26-27|cup|Germany|SC DHfK Leipzig|1|0|2|2|0||25-26|playoffs|Germany|SC DHfK Leipzig|8|1|3|4|0||25-26|regular-season|Germany|SC DHfK Leipzig|16|7|6|13|0
+history_rows_csv: 26-27|regular-season|Germany|SC DHfK Leipzig|11|2|1|3|0||26-27|cup|Germany|SC DHfK Leipzig|1|0|2|2|0||25-26|playoffs|Germany|SC DHfK Leipzig|8|1|3|4|0||25-26|regular-season|Germany|SC DHfK Leipzig|16|7|6|13|0
 assists: 1
-games: 10
+games: 11
 goals: 2
 penalties: 0
 phase: regular-season
 pim: 0
 points: 3
-rank: 136
+rank: 140
 season: 26-27

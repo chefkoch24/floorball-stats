@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Šiša Damian
 Category: players
 Slug: player-ceaa5ff4ecf07546
@@ -49,5 +49,5 @@ penalties: 2
 phase: regular-season
 pim: 4
 points: 13
-rank: 37
+rank: 40
 season: sk-26-27

@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Marek Hozman
 Category: players
 Slug: player-7eb47a60a0d9c786
@@ -49,5 +49,5 @@ penalties: 1
 phase: regular-season
 pim: 2
 points: 1
-rank: 227
+rank: 230
 season: cz-26-27

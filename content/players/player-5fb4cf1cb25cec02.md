@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Tuomas Hirn
 Category: players
 Slug: player-5fb4cf1cb25cec02
@@ -11,15 +11,15 @@ season_count: 2
 current_season: 26-27
 current_season_is_tournament: no
 previous_season: 25-26
-current_games: 12
-current_goals: 7
+current_games: 13
+current_goals: 8
 current_assists: 11
-current_points: 18
+current_points: 19
 current_pim: 2
-regular_games: 11
-regular_goals: 7
+regular_games: 12
+regular_goals: 8
 regular_assists: 8
-regular_points: 15
+regular_points: 16
 regular_pim: 2
 playoff_games: 0
 playoff_goals: 0
@@ -36,18 +36,18 @@ previous_goals: 22
 previous_assists: 11
 previous_points: 33
 previous_pim: 12
-career_games: 39
-career_goals: 29
+career_games: 40
+career_goals: 30
 career_assists: 19
-career_points: 48
+career_points: 49
 career_pim: 14
-history_rows_csv: 26-27|regular-season|Germany|SC DHfK Leipzig|11|7|8|15|2||26-27|cup|Germany|SC DHfK Leipzig|1|0|3|3|0||25-26|playoffs|Germany|SC DHfK Leipzig|8|6|4|10|0||25-26|regular-season|Germany|SC DHfK Leipzig|20|16|7|23|12
+history_rows_csv: 26-27|regular-season|Germany|SC DHfK Leipzig|12|8|8|16|2||26-27|cup|Germany|SC DHfK Leipzig|1|0|3|3|0||25-26|playoffs|Germany|SC DHfK Leipzig|8|6|4|10|0||25-26|regular-season|Germany|SC DHfK Leipzig|20|16|7|23|12
 assists: 8
-games: 11
-goals: 7
+games: 12
+goals: 8
 penalties: 1
 phase: regular-season
 pim: 2
-points: 15
-rank: 31
+points: 16
+rank: 29
 season: 26-27

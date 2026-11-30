@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Tomáš Týc
 Category: players
 Slug: player-7ee9187ec0be7ae2
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 1
-rank: 255
+rank: 258
 season: cz-26-27

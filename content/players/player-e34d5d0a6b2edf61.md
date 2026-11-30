@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Jakub Vejs
 Category: players
 Slug: player-e34d5d0a6b2edf61
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 1
-rank: 224
+rank: 227
 season: cz-26-27

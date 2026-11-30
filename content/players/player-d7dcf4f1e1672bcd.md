@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Corina Maurer
 Category: players
 Slug: player-d7dcf4f1e1672bcd

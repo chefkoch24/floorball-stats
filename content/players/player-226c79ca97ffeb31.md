@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Richard Lelák
 Category: players
 Slug: player-226c79ca97ffeb31
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 7
-rank: 86
+rank: 88
 season: sk-26-27

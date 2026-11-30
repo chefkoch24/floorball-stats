@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Lukas Franck
 Category: players
 Slug: player-5e4d1e7f1b676e1d
@@ -11,12 +11,12 @@ season_count: 2
 current_season: 26-27
 current_season_is_tournament: no
 previous_season: 25-26
-current_games: 11
+current_games: 12
 current_goals: 1
 current_assists: 1
 current_points: 2
 current_pim: 2
-regular_games: 11
+regular_games: 12
 regular_goals: 1
 regular_assists: 1
 regular_points: 2
@@ -36,18 +36,18 @@ previous_goals: 4
 previous_assists: 0
 previous_points: 4
 previous_pim: 0
-career_games: 26
+career_games: 27
 career_goals: 5
 career_assists: 1
 career_points: 6
 career_pim: 2
-history_rows_csv: 26-27|regular-season|Germany|Blau-Weiß 96 Schenefeld|11|1|1|2|2||25-26|regular-season|Germany|Blau-Weiß 96 Schenefeld|15|4|0|4|0
+history_rows_csv: 26-27|regular-season|Germany|Blau-Weiß 96 Schenefeld|12|1|1|2|2||25-26|regular-season|Germany|Blau-Weiß 96 Schenefeld|15|4|0|4|0
 assists: 1
-games: 11
+games: 12
 goals: 1
 penalties: 1
 phase: regular-season
 pim: 2
 points: 2
-rank: 156
+rank: 166
 season: 26-27

@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Iliev Mina Rosi
 Category: players
 Slug: player-fe02ffdd19f79603
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 1
-rank: 103
+rank: 108
 season: skw-26-27

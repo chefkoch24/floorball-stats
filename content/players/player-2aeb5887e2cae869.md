@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Ondřej Trčka
 Category: players
 Slug: player-2aeb5887e2cae869
@@ -11,15 +11,15 @@ season_count: 2
 current_season: cz-26-27
 current_season_is_tournament: no
 previous_season: cz-25-26
-current_games: 11
-current_goals: 2
+current_games: 12
+current_goals: 3
 current_assists: 3
-current_points: 5
+current_points: 6
 current_pim: 4
-regular_games: 9
-regular_goals: 1
+regular_games: 10
+regular_goals: 2
 regular_assists: 1
-regular_points: 2
+regular_points: 3
 regular_pim: 4
 playoff_games: 0
 playoff_goals: 0
@@ -36,18 +36,18 @@ previous_goals: 3
 previous_assists: 2
 previous_points: 5
 previous_pim: 4
-career_games: 37
-career_goals: 4
+career_games: 38
+career_goals: 5
 career_assists: 3
-career_points: 7
+career_points: 8
 career_pim: 8
-history_rows_csv: cz-26-27|regular-season|Czech Republic|Florbal Ústí|9|1|1|2|4||cz-26-27|cup|Czech Republic|Florbal Ústí|2|1|2|3|0||cz-25-26|regular-season|Czech Republic|Florbal Ústí|28|3|2|5|4
+history_rows_csv: cz-26-27|regular-season|Czech Republic|Florbal Ústí|10|2|1|3|4||cz-26-27|cup|Czech Republic|Florbal Ústí|2|1|2|3|0||cz-25-26|regular-season|Czech Republic|Florbal Ústí|28|3|2|5|4
 assists: 1
-games: 9
-goals: 1
+games: 10
+goals: 2
 penalties: 2
 phase: regular-season
 pim: 4
-points: 2
-rank: 212
+points: 3
+rank: 183
 season: cz-26-27

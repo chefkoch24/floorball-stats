@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Moa Dybner
 Category: players
 Slug: player-3e1af0cff481798d

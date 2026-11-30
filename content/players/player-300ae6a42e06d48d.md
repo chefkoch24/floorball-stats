@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Silja Collin
 Category: players
 Slug: player-300ae6a42e06d48d
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 3
-rank: 119
+rank: 123
 season: fiw-26-27

@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Jenna Kangas
 Category: players
 Slug: player-655258dc63dd02fd
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 3
-rank: 122
+rank: 126
 season: fiw-26-27

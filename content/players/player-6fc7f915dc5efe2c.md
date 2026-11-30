@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Matthias Störi
 Category: players
 Slug: player-6fc7f915dc5efe2c

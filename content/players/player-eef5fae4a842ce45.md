@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Elli Kylmäluoma
 Category: players
 Slug: player-eef5fae4a842ce45

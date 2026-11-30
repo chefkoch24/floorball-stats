@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Michal Strachota
 Category: players
 Slug: player-840a79255a6afbb1
@@ -49,5 +49,5 @@ penalties: 3
 phase: regular-season
 pim: 6
 points: 15
-rank: 34
+rank: 38
 season: cz-26-27

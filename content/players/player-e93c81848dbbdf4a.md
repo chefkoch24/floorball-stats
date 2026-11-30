@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: David Černý
 Category: players
 Slug: player-e93c81848dbbdf4a
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 0
-rank: 276
+rank: 278
 season: cz-26-27

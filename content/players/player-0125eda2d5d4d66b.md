@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Matěj Kučera
 Category: players
 Slug: player-0125eda2d5d4d66b
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 0
-rank: 331
+rank: 332
 season: cz-26-27

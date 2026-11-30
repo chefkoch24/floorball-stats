@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Miikka Martikainen
 Category: players
 Slug: player-0e1ccce3263d6a19

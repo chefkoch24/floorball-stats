@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Jan Kratochvil
 Category: players
 Slug: player-1f81ef60eb9aefb0
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 2
-rank: 206
+rank: 210
 season: cz-26-27

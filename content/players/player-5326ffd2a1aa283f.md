@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Pit Seifert
 Category: players
 Slug: player-5326ffd2a1aa283f
@@ -11,12 +11,12 @@ season_count: 2
 current_season: 26-27
 current_season_is_tournament: no
 previous_season: 25-26
-current_games: 9
+current_games: 10
 current_goals: 5
 current_assists: 1
 current_points: 6
 current_pim: 0
-regular_games: 9
+regular_games: 10
 regular_goals: 5
 regular_assists: 1
 regular_points: 6
@@ -36,18 +36,18 @@ previous_goals: 1
 previous_assists: 0
 previous_points: 1
 previous_pim: 2
-career_games: 21
+career_games: 22
 career_goals: 6
 career_assists: 1
 career_points: 7
 career_pim: 2
-history_rows_csv: 26-27|regular-season|Germany|SC DHfK Leipzig|9|5|1|6|0||25-26|playoffs|Germany|SC DHfK Leipzig|1|0|0|0|0||25-26|regular-season|Germany|SC DHfK Leipzig|11|1|0|1|2
+history_rows_csv: 26-27|regular-season|Germany|SC DHfK Leipzig|10|5|1|6|0||25-26|playoffs|Germany|SC DHfK Leipzig|1|0|0|0|0||25-26|regular-season|Germany|SC DHfK Leipzig|11|1|0|1|2
 assists: 1
-games: 9
+games: 10
 goals: 5
 penalties: 0
 phase: regular-season
 pim: 0
 points: 6
-rank: 85
+rank: 91
 season: 26-27

@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Samuel Hurajt
 Category: players
 Slug: player-31bd0b7c57b65e49
@@ -49,5 +49,5 @@ penalties: 3
 phase: regular-season
 pim: 6
 points: 9
-rank: 60
+rank: 61
 season: sk-26-27

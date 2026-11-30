@@ -6,19 +6,19 @@ type: game
 game_id: 1308200
 home_team: GMS Florbal Chomutov
 away_team: FBC ČPP MPL STAVEBNINY OSTRAVA
-attendance: None
-away_goal_diffs_csv: 
-away_goal_minutes_csv: 
+attendance: 186.0
+away_goal_diffs_csv: -1,-1,-1,-2,-2,-1
+away_goal_minutes_csv: 12.9,17.68,23.7,25.23,41.25,62.45
 away_major_penalty_minutes_csv: 
 away_penalty_ends_csv: 
 away_penalty_goals_csv: 
 away_penalty_minutes_csv: 
-game_events_b64: 
-game_events_count: 0
-game_state: scheduled
-game_status: Scheduled
-home_goal_diffs_csv: 
-home_goal_minutes_csv: 
+game_events_b64: W3sibWludXRlIjoiMTI6NTQiLCJwZXJpb2QiOjEsInRlYW0iOiJGQkMgxIxQUCBNUEwgU1RBVkVCTklOWSBPU1RSQVZBIiwic2lkZSI6ImF3YXkiLCJzY29yZSI6IjA6MSIsImV2ZW50X2tpbmQiOiJnb2FsIiwidGl0bGUiOiJWZW5kdWxhIFBvZHNlZG7DrWtvdsOhIiwidGl0bGVfdWlkIjoicGxheWVyLWQ1MTEwMWEzNTFmNjIzZGIiLCJhc3Npc3QiOiJCw6FyYSBMeXNrb3bDoSIsImFzc2lzdF91aWQiOiJwbGF5ZXItOTFkNjVjZjVlY2NmYWI3MSIsInRhZyI6ImdvYWwifSx7Im1pbnV0ZSI6IjE1OjQzIiwicGVyaW9kIjoxLCJ0ZWFtIjoiR01TIEZsb3JiYWwgQ2hvbXV0b3YiLCJzaWRlIjoiaG9tZSIsInNjb3JlIjoiMToxIiwiZXZlbnRfa2luZCI6ImdvYWwiLCJ0aXRsZSI6IkxhdXJhIFZ5dHJobMOta292w6EiLCJ0aXRsZV91aWQiOiJwbGF5ZXItNjM3ZGRjNjNhYjkyMTNkYiIsImFzc2lzdCI6Ik1pY2hhZWxhIENlbmRlbMOtbm92w6EiLCJhc3Npc3RfdWlkIjoicGxheWVyLThkNzliZDcxYzlmNmE4ZDYiLCJ0YWciOiJnb2FsIn0seyJtaW51dGUiOiIxNzo0MSIsInBlcmlvZCI6MSwidGVhbSI6IkZCQyDEjFBQIE1QTCBTVEFWRUJOSU5ZIE9TVFJBVkEiLCJzaWRlIjoiYXdheSIsInNjb3JlIjoiMToyIiwiZXZlbnRfa2luZCI6ImdvYWwiLCJ0aXRsZSI6IktyaXN0w71uYSBHYWpkZcSNa292w6EgYmV6IGFzaXN0ZW5jZSIsInRpdGxlX3VpZCI6bnVsbCwiYXNzaXN0IjpudWxsLCJhc3Npc3RfdWlkIjpudWxsLCJ0YWciOiJnb2FsIn0seyJtaW51dGUiOiIxODo1MyIsInBlcmlvZCI6MSwidGVhbSI6IkdNUyBGbG9yYmFsIENob211dG92Iiwic2lkZSI6ImhvbWUiLCJzY29yZSI6IjI6MiIsImV2ZW50X2tpbmQiOiJnb2FsIiwidGl0bGUiOiJLYW1pbGEgVmVyxI1pbcOha292w6EiLCJ0aXRsZV91aWQiOiJwbGF5ZXItNGYyZDE2NGU1YzRlYmM5ZSIsImFzc2lzdCI6IlNpbW9uYSBQaWzDrWtvdsOhIiwiYXNzaXN0X3VpZCI6InBsYXllci1lYzg0MjJiYjJhMjdhZGNhIiwidGFnIjoiZ29hbCJ9LHsibWludXRlIjoiMjA6MDAiLCJwZXJpb2QiOjEsInRlYW0iOm51bGwsInNpZGUiOiJicmVhayIsInNjb3JlIjpudWxsLCJldmVudF9raW5kIjoiYnJlYWsiLCJ0aXRsZSI6IkVuZCAxc3QgcGVyaW9kIiwiYXNzaXN0IjpudWxsLCJ0YWciOm51bGx9LHsibWludXRlIjoiNDA6MDAiLCJwZXJpb2QiOjIsInRlYW0iOm51bGwsInNpZGUiOiJicmVhayIsInNjb3JlIjpudWxsLCJldmVudF9raW5kIjoiYnJlYWsiLCJ0aXRsZSI6IkVuZCAybmQgcGVyaW9kIiwiYXNzaXN0IjpudWxsLCJ0YWciOm51bGx9LHsibWludXRlIjoiMjM6NDIiLCJwZXJpb2QiOjIsInRlYW0iOiJGQkMgxIxQUCBNUEwgU1RBVkVCTklOWSBPU1RSQVZBIiwic2lkZSI6ImF3YXkiLCJzY29yZSI6IjI6MyIsImV2ZW50X2tpbmQiOiJnb2FsIiwidGl0bGUiOiJWZW5kdWxhIFBvZHNlZG7DrWtvdsOhIiwidGl0bGVfdWlkIjoicGxheWVyLWQ1MTEwMWEzNTFmNjIzZGIiLCJhc3Npc3QiOiJCw6FyYSBMeXNrb3bDoSIsImFzc2lzdF91aWQiOiJwbGF5ZXItOTFkNjVjZjVlY2NmYWI3MSIsInRhZyI6ImdvYWwifSx7Im1pbnV0ZSI6IjI1OjE0IiwicGVyaW9kIjoyLCJ0ZWFtIjoiRkJDIMSMUFAgTVBMIFNUQVZFQk5JTlkgT1NUUkFWQSIsInNpZGUiOiJhd2F5Iiwic2NvcmUiOiIyOjQiLCJldmVudF9raW5kIjoiZ29hbCIsInRpdGxlIjoiRGVuaXNhIEtvdHp1cm92w6EiLCJ0aXRsZV91aWQiOiJwbGF5ZXItZTMzYzlhYThhM2Y3OThlMyIsImFzc2lzdCI6IlZhbMOpcmllIMW9acW+a292w6EiLCJhc3Npc3RfdWlkIjoicGxheWVyLWE4YWQ4OGRkNTU3NzEwYWYiLCJ0YWciOiJnb2FsIn0seyJtaW51dGUiOiI2MDowMCIsInBlcmlvZCI6MywidGVhbSI6bnVsbCwic2lkZSI6ImJyZWFrIiwic2NvcmUiOm51bGwsImV2ZW50X2tpbmQiOiJicmVhayIsInRpdGxlIjoiRW5kIG9mIHJlZ3VsYXRpb24iLCJhc3Npc3QiOm51bGwsInRhZyI6bnVsbH0seyJtaW51dGUiOiI0MDoyMyIsInBlcmlvZCI6MywidGVhbSI6IkdNUyBGbG9yYmFsIENob211dG92Iiwic2lkZSI6ImhvbWUiLCJzY29yZSI6IjM6NCIsImV2ZW50X2tpbmQiOiJnb2FsIiwidGl0bGUiOiJTaW1vbmEgUGlsw61rb3bDoSIsInRpdGxlX3VpZCI6InBsYXllci1lYzg0MjJiYjJhMjdhZGNhIiwiYXNzaXN0IjoiRXZhIE3DoXJpYSBLYW1lbnNrw6EiLCJhc3Npc3RfdWlkIjoicGxheWVyLTg3MThlNDRhYTRlNDEwMTEiLCJ0YWciOiJnb2FsIn0seyJtaW51dGUiOiI0MToxNSIsInBlcmlvZCI6MywidGVhbSI6IkZCQyDEjFBQIE1QTCBTVEFWRUJOSU5ZIE9TVFJBVkEiLCJzaWRlIjoiYXdheSIsInNjb3JlIjoiMzo1IiwiZXZlbnRfa2luZCI6ImdvYWwiLCJ0aXRsZSI6IlJvesOhbGllIEphbm/FoW92w6EiLCJ0aXRsZV91aWQiOiJwbGF5ZXItZDdhY2VkM2JhZjJmMmQ3NyIsImFzc2lzdCI6IkFkw6lsYSDEjGVydmVua292w6EiLCJhc3Npc3RfdWlkIjoicGxheWVyLTc2NDBmZDYyNWU5OTMxYmIiLCJ0YWciOiJnb2FsIn0seyJtaW51dGUiOiI0NToxNCIsInBlcmlvZCI6MywidGVhbSI6IkdNUyBGbG9yYmFsIENob211dG92Iiwic2lkZSI6ImhvbWUiLCJzY29yZSI6IjQ6NSIsImV2ZW50X2tpbmQiOiJnb2FsIiwidGl0bGUiOiJBZHJpYW5hIEjDvXNrb3bDoSIsInRpdGxlX3VpZCI6InBsYXllci01ZThkNDNhNDU3YmFlMjdlIiwiYXNzaXN0IjoiU2ltb25hIFBpbMOta292w6EiLCJhc3Npc3RfdWlkIjoicGxheWVyLWVjODQyMmJiMmEyN2FkY2EiLCJ0YWciOiJnb2FsIn0seyJtaW51dGUiOiI1OTo1OSIsInBlcmlvZCI6MywidGVhbSI6IkdNUyBGbG9yYmFsIENob211dG92Iiwic2lkZSI6ImhvbWUiLCJzY29yZSI6IjU6NSIsImV2ZW50X2tpbmQiOiJnb2FsIiwidGl0bGUiOiJTaW1vbmEgUGlsw61rb3bDoSIsInRpdGxlX3VpZCI6InBsYXllci1lYzg0MjJiYjJhMjdhZGNhIiwiYXNzaXN0IjoiS2FtaWxhIFZlcsSNaW3DoWtvdsOhIiwiYXNzaXN0X3VpZCI6InBsYXllci00ZjJkMTY0ZTVjNGViYzllIiwidGFnIjoiZ29hbCJ9LHsibWludXRlIjoiT1QgNjI6MjciLCJwZXJpb2QiOjQsInRlYW0iOiJGQkMgxIxQUCBNUEwgU1RBVkVCTklOWSBPU1RSQVZBIiwic2lkZSI6ImF3YXkiLCJzY29yZSI6IjU6NiIsImV2ZW50X2tpbmQiOiJnb2FsIiwidGl0bGUiOiJEZW5pc2EgS290enVyb3bDoSIsInRpdGxlX3VpZCI6InBsYXllci1lMzNjOWFhOGEzZjc5OGUzIiwiYXNzaXN0IjoiUGF1bMOtbmEgSHVkw6Frb3bDoSIsImFzc2lzdF91aWQiOiJwbGF5ZXItNDU1MTY2YWFkNGM3NjgyYiIsInRhZyI6ImdvYWwifV0=
+game_events_count: 14
+game_state: played
+game_status: None
+home_goal_diffs_csv: 0,0,-1,-1,0
+home_goal_minutes_csv: 15.72,18.88,40.38,45.23,59.98
 home_major_penalty_minutes_csv: 
 home_penalty_ends_csv: 
 home_penalty_goals_csv: 
@@ -71,13 +71,13 @@ pregame_h2h_special_away_pk_eff: 71.43
 pregame_h2h_special_away_pp_eff: 0.0
 pregame_h2h_special_home_pk_eff: 71.43
 pregame_h2h_special_home_pp_eff: 14.29
-result_string: None
-start_time: 15:00
-timeline_away_goals_csv: 0
-timeline_diffs_csv: 0
-timeline_home_goals_csv: 0
-timeline_max_minute: 60.0
-timeline_minutes_csv: 0.0
+result_string: 5:6
+start_time: 12:54
+timeline_away_goals_csv: 0,1,1,2,2,3,4,4,5,5,5,6
+timeline_diffs_csv: 0,-1,0,-1,0,-1,-2,-1,-2,-1,0,-1
+timeline_home_goals_csv: 0,0,1,1,2,2,2,3,3,4,5,5
+timeline_max_minute: 70.0
+timeline_minutes_csv: 0.0,12.9,15.72,17.68,18.88,23.7,25.23,40.38,41.25,45.23,59.98,62.45
 venue: Kategorie I Městská SH Chomutov
 venue_address: Mánesova 4980 Chomutov
 home_away_points: 0
@@ -88,40 +88,40 @@ home_boxplay_overtime: 0
 home_boxplay_second_period: 0
 home_boxplay_seconds: 0
 home_boxplay_third_period: 0
-home_close_game_loss: 0
-home_close_game_overtime: 0
+home_close_game_loss: 1
+home_close_game_overtime: 1
 home_close_game_win: 0
-home_draws: 1
-home_equalizer_goals: 0
+home_draws: 0
+home_equalizer_goals: 3
 home_equalizer_goals_against: 0
 home_first_goal_of_match: 0
-home_first_goal_of_match_against: 0
-home_games: 0
-home_goal_difference: 0
-home_goals: 0
-home_goals_against: 0
+home_first_goal_of_match_against: 1
+home_games: 1
+home_goal_difference: -1
+home_goals: 5
+home_goals_against: 6
 home_goals_against_away: 0
-home_goals_against_home: 0
+home_goals_against_home: 6
 home_goals_against_in_boxplay: 0
 home_goals_against_in_powerplay: 0
 home_goals_away: 0
-home_goals_home: 0
+home_goals_home: 5
 home_goals_in_boxplay: 0
-home_goals_in_first_period: 0
-home_goals_in_first_period_against: 0
+home_goals_in_first_period: 2
+home_goals_in_first_period_against: 2
 home_goals_in_overtime: 0
-home_goals_in_overtime_against: 0
+home_goals_in_overtime_against: 1
 home_goals_in_penalty_shootout: 0
 home_goals_in_penalty_shootout_against: 0
 home_goals_in_powerplay: 0
 home_goals_in_second_period: 0
-home_goals_in_second_period_against: 0
-home_goals_in_third_period: 0
-home_goals_in_third_period_against: 0
+home_goals_in_second_period_against: 2
+home_goals_in_third_period: 3
+home_goals_in_third_period_against: 1
 home_home_points: 1
-home_loss_1: 0
+home_loss_1: 1
 home_losses: 0
-home_over_time_losses: 0
+home_over_time_losses: 1
 home_over_time_wins: 0
 home_penalties: 0
 home_penalty_10: 0
@@ -140,10 +140,11 @@ home_points: 1
 home_points_after_55_min: 0
 home_points_after_58_min: 0
 home_points_after_59_min: 0
-home_points_after_first_period: 0
+home_points_after_first_period: 1
 home_points_after_second_period: 0
-home_points_after_third_period: 0
-home_points_max_difference_2: 0
+home_points_after_third_period: 1
+home_points_against_fbc_cpp_mpl_stavebniny_ostrava: 1
+home_points_max_difference_2: 1
 home_points_more_2_difference: 0
 home_powerplay: 0
 home_powerplay_efficiency: n.a.
@@ -153,10 +154,10 @@ home_powerplay_second_period: 0
 home_powerplay_seconds: 0
 home_powerplay_third_period: 0
 home_take_the_lead_goals: 0
-home_take_the_lead_goals_against: 0
+home_take_the_lead_goals_against: 4
 home_win_1: 0
 home_wins: 0
-away_away_points: 1
+away_away_points: 2
 away_boxplay: 0
 away_boxplay_efficiency: n.a.
 away_boxplay_first_period: 0
@@ -165,40 +166,40 @@ away_boxplay_second_period: 0
 away_boxplay_seconds: 0
 away_boxplay_third_period: 0
 away_close_game_loss: 0
-away_close_game_overtime: 0
-away_close_game_win: 0
-away_draws: 1
+away_close_game_overtime: 1
+away_close_game_win: 1
+away_draws: 0
 away_equalizer_goals: 0
-away_equalizer_goals_against: 0
-away_first_goal_of_match: 0
+away_equalizer_goals_against: 3
+away_first_goal_of_match: 1
 away_first_goal_of_match_against: 0
-away_games: 0
-away_goal_difference: 0
-away_goals: 0
-away_goals_against: 0
-away_goals_against_away: 0
+away_games: 1
+away_goal_difference: 1
+away_goals: 6
+away_goals_against: 5
+away_goals_against_away: 5
 away_goals_against_home: 0
 away_goals_against_in_boxplay: 0
 away_goals_against_in_powerplay: 0
-away_goals_away: 0
+away_goals_away: 6
 away_goals_home: 0
 away_goals_in_boxplay: 0
-away_goals_in_first_period: 0
-away_goals_in_first_period_against: 0
-away_goals_in_overtime: 0
+away_goals_in_first_period: 2
+away_goals_in_first_period_against: 2
+away_goals_in_overtime: 1
 away_goals_in_overtime_against: 0
 away_goals_in_penalty_shootout: 0
 away_goals_in_penalty_shootout_against: 0
 away_goals_in_powerplay: 0
-away_goals_in_second_period: 0
+away_goals_in_second_period: 2
 away_goals_in_second_period_against: 0
-away_goals_in_third_period: 0
-away_goals_in_third_period_against: 0
+away_goals_in_third_period: 1
+away_goals_in_third_period_against: 3
 away_home_points: 0
 away_loss_1: 0
 away_losses: 0
 away_over_time_losses: 0
-away_over_time_wins: 0
+away_over_time_wins: 1
 away_penalties: 0
 away_penalty_10: 0
 away_penalty_2: 0
@@ -212,14 +213,15 @@ away_penalty_shootout_wins: 0
 away_penalty_shot_goals: 0
 away_penalty_shot_goals_against: 0
 away_penalty_third_period: 0
-away_points: 1
-away_points_after_55_min: 0
-away_points_after_58_min: 0
-away_points_after_59_min: 0
-away_points_after_first_period: 0
-away_points_after_second_period: 0
-away_points_after_third_period: 0
-away_points_max_difference_2: 0
+away_points: 2
+away_points_after_55_min: 3
+away_points_after_58_min: 3
+away_points_after_59_min: 3
+away_points_after_first_period: 1
+away_points_after_second_period: 3
+away_points_after_third_period: 1
+away_points_against_gms_florbal_chomutov: 2
+away_points_max_difference_2: 2
 away_points_more_2_difference: 0
 away_powerplay: 0
 away_powerplay_efficiency: n.a.
@@ -228,9 +230,9 @@ away_powerplay_overtime: 0
 away_powerplay_second_period: 0
 away_powerplay_seconds: 0
 away_powerplay_third_period: 0
-away_take_the_lead_goals: 0
+away_take_the_lead_goals: 4
 away_take_the_lead_goals_against: 0
-away_win_1: 0
+away_win_1: 1
 away_wins: 0
 home_pregame_away_points: 0
 home_pregame_boxplay: 14
@@ -323,6 +325,7 @@ home_pregame_points_after_third_period: 0
 home_pregame_points_against_1_sc_tempish_vitkovice: 0
 home_pregame_points_against_crazy_girls_fbc_liberec: 0
 home_pregame_points_against_fat_pipe_florbal_chodov: 0
+home_pregame_points_against_fbc_cpp_mpl_stavebniny_ostrava: 1
 home_pregame_points_against_fbc_intevo_trinec: 0
 home_pregame_points_against_fbs_bohemians: 0
 home_pregame_points_against_fbs_olomouc: 0
@@ -443,6 +446,7 @@ away_pregame_points_against_fbc_intevo_trinec: 3
 away_pregame_points_against_fbs_bohemians: 1
 away_pregame_points_against_fbs_olomouc: 3
 away_pregame_points_against_gc_system_bulldogs_brno: 0
+away_pregame_points_against_gms_florbal_chomutov: 2
 away_pregame_points_against_k1_florbal_brno_zidenice: 3
 away_pregame_points_against_prague_tigers_nehvizdy: 3
 away_pregame_points_against_tatran_stresovice: 1

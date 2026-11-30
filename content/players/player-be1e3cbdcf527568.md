@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Jeanine Bieri
 Category: players
 Slug: player-be1e3cbdcf527568

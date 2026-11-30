@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Lara Feuerstacke
 Category: players
 Slug: player-35bd27b36c052ae8

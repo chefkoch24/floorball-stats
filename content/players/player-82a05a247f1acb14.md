@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Milan Meliš C
 Category: players
 Slug: player-82a05a247f1acb14
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 0
-rank: 338
+rank: 339
 season: cz-26-27

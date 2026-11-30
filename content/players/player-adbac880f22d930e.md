@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Milan Tichy
 Category: players
 Slug: player-adbac880f22d930e
@@ -11,15 +11,15 @@ season_count: 1
 current_season: 26-27
 current_season_is_tournament: no
 previous_season: n.a.
-current_games: 11
-current_goals: 2
+current_games: 12
+current_goals: 4
 current_assists: 5
-current_points: 7
+current_points: 9
 current_pim: 12
-regular_games: 10
-regular_goals: 2
+regular_games: 11
+regular_goals: 4
 regular_assists: 4
-regular_points: 6
+regular_points: 8
 regular_pim: 12
 playoff_games: 0
 playoff_goals: 0
@@ -36,18 +36,18 @@ previous_goals: 0
 previous_assists: 0
 previous_points: 0
 previous_pim: 0
-career_games: 10
-career_goals: 2
+career_games: 11
+career_goals: 4
 career_assists: 4
-career_points: 6
+career_points: 8
 career_pim: 12
-history_rows_csv: 26-27|regular-season|Germany|Unihockey Igels Dresden|10|2|4|6|12||26-27|cup|Germany|Unihockey Igels Dresden|1|0|1|1|0
+history_rows_csv: 26-27|regular-season|Germany|Unihockey Igels Dresden|11|4|4|8|12||26-27|cup|Germany|Unihockey Igels Dresden|1|0|1|1|0
 assists: 4
-games: 10
-goals: 2
+games: 11
+goals: 4
 penalties: 6
 phase: regular-season
 pim: 12
-points: 6
-rank: 95
+points: 8
+rank: 74
 season: 26-27

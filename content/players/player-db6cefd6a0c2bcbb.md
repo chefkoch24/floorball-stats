@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Terezie Gálová
 Category: players
 Slug: player-db6cefd6a0c2bcbb
@@ -49,5 +49,5 @@ penalties: 1
 phase: regular-season
 pim: 2
 points: 0
-rank: 293
+rank: 294
 season: czw-26-27

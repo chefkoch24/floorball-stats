@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Daniel Hulič
 Category: players
 Slug: player-82bbb8a2fcfdfa5e
@@ -11,12 +11,12 @@ season_count: 2
 current_season: 26-27
 current_season_is_tournament: no
 previous_season: 25-26
-current_games: 13
+current_games: 14
 current_goals: 5
 current_assists: 6
 current_points: 11
 current_pim: 6
-regular_games: 12
+regular_games: 13
 regular_goals: 5
 regular_assists: 5
 regular_points: 10
@@ -36,18 +36,18 @@ previous_goals: 9
 previous_assists: 12
 previous_points: 21
 previous_pim: 2
-career_games: 34
+career_games: 35
 career_goals: 14
 career_assists: 17
 career_points: 31
 career_pim: 8
-history_rows_csv: 26-27|regular-season|Germany|Unihockey Igels Dresden|12|5|5|10|6||26-27|cup|Germany|Unihockey Igels Dresden|1|0|1|1|0||25-26|playoffs|Germany|Unihockey Igels Dresden|2|0|3|3|0||25-26|regular-season|Germany|Unihockey Igels Dresden|20|9|9|18|2
+history_rows_csv: 26-27|regular-season|Germany|Unihockey Igels Dresden|13|5|5|10|6||26-27|cup|Germany|Unihockey Igels Dresden|1|0|1|1|0||25-26|playoffs|Germany|Unihockey Igels Dresden|2|0|3|3|0||25-26|regular-season|Germany|Unihockey Igels Dresden|20|9|9|18|2
 assists: 5
-games: 12
+games: 13
 goals: 5
 penalties: 3
 phase: regular-season
 pim: 6
 points: 10
-rank: 52
+rank: 59
 season: 26-27

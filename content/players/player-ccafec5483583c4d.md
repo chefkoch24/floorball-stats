@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Semanová Kristína
 Category: players
 Slug: player-ccafec5483583c4d
@@ -11,15 +11,15 @@ season_count: 1
 current_season: skw-26-27
 current_season_is_tournament: no
 previous_season: n.a.
-current_games: 9
-current_goals: 13
+current_games: 10
+current_goals: 14
 current_assists: 7
-current_points: 20
+current_points: 21
 current_pim: 8
-regular_games: 9
-regular_goals: 13
+regular_games: 10
+regular_goals: 14
 regular_assists: 7
-regular_points: 20
+regular_points: 21
 regular_pim: 8
 playoff_games: 0
 playoff_goals: 0
@@ -36,18 +36,18 @@ previous_goals: 0
 previous_assists: 0
 previous_points: 0
 previous_pim: 0
-career_games: 9
-career_goals: 13
+career_games: 10
+career_goals: 14
 career_assists: 7
-career_points: 20
+career_points: 21
 career_pim: 8
-history_rows_csv: skw-26-27|regular-season|Slovakia Women|ŠK Fbk Kométa Spišská Nová Ves|9|13|7|20|8
+history_rows_csv: skw-26-27|regular-season|Slovakia Women|ŠK Fbk Kométa Spišská Nová Ves|10|14|7|21|8
 assists: 7
-games: 9
-goals: 13
+games: 10
+goals: 14
 penalties: 4
 phase: regular-season
 pim: 8
-points: 20
+points: 21
 rank: 7
 season: skw-26-27

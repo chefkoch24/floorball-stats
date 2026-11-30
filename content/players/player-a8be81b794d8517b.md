@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Mikulčíková Martina
 Category: players
 Slug: player-a8be81b794d8517b
@@ -49,5 +49,5 @@ penalties: 1
 phase: regular-season
 pim: 2
 points: 1
-rank: 96
+rank: 99
 season: skw-26-27

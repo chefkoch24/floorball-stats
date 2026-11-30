@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Šimon Jandák
 Category: players
 Slug: player-5196a453bc0a8de3
@@ -11,15 +11,15 @@ season_count: 2
 current_season: cz-26-27
 current_season_is_tournament: no
 previous_season: cz-25-26
-current_games: 12
-current_goals: 2
-current_assists: 1
-current_points: 3
+current_games: 13
+current_goals: 3
+current_assists: 2
+current_points: 5
 current_pim: 2
-regular_games: 11
-regular_goals: 0
-regular_assists: 1
-regular_points: 1
+regular_games: 12
+regular_goals: 1
+regular_assists: 2
+regular_points: 3
 regular_pim: 2
 playoff_games: 0
 playoff_goals: 0
@@ -36,18 +36,18 @@ previous_goals: 5
 previous_assists: 3
 previous_points: 8
 previous_pim: 2
-career_games: 37
-career_goals: 5
-career_assists: 4
-career_points: 9
+career_games: 38
+career_goals: 6
+career_assists: 5
+career_points: 11
 career_pim: 4
-history_rows_csv: cz-26-27|regular-season|Czech Republic|1. SC TEMPISH Vítkovice|11|0|1|1|2||cz-26-27|cup|Czech Republic|1. SC TEMPISH Vítkovice|1|2|0|2|0||cz-25-26|playoffs|Czech Republic|1. SC NATIOS Vítkovice|6|2|1|3|2||cz-25-26|regular-season|Czech Republic|1. SC NATIOS Vítkovice|20|3|2|5|0
-assists: 1
-games: 11
-goals: 0
+history_rows_csv: cz-26-27|regular-season|Czech Republic|1. SC TEMPISH Vítkovice|12|1|2|3|2||cz-26-27|cup|Czech Republic|1. SC TEMPISH Vítkovice|1|2|0|2|0||cz-25-26|playoffs|Czech Republic|1. SC NATIOS Vítkovice|6|2|1|3|2||cz-25-26|regular-season|Czech Republic|1. SC NATIOS Vítkovice|20|3|2|5|0
+assists: 2
+games: 12
+goals: 1
 penalties: 1
 phase: regular-season
 pim: 2
-points: 1
-rank: 260
+points: 3
+rank: 193
 season: cz-26-27

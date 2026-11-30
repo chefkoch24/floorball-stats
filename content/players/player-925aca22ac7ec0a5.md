@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Konrad Paul
 Category: players
 Slug: player-925aca22ac7ec0a5
@@ -11,15 +11,15 @@ season_count: 2
 current_season: 26-27
 current_season_is_tournament: no
 previous_season: 25-26
-current_games: 11
-current_goals: 9
+current_games: 12
+current_goals: 10
 current_assists: 3
-current_points: 12
+current_points: 13
 current_pim: 0
-regular_games: 10
-regular_goals: 9
+regular_games: 11
+regular_goals: 10
 regular_assists: 3
-regular_points: 12
+regular_points: 13
 regular_pim: 0
 playoff_games: 0
 playoff_goals: 0
@@ -36,18 +36,18 @@ previous_goals: 15
 previous_assists: 10
 previous_points: 25
 previous_pim: 6
-career_games: 33
-career_goals: 24
+career_games: 34
+career_goals: 25
 career_assists: 13
-career_points: 37
+career_points: 38
 career_pim: 6
-history_rows_csv: 26-27|regular-season|Germany|DJK Holzbüttgen|10|9|3|12|0||26-27|cup|Germany|DJK Holzbüttgen|1|0|0|0|0||25-26|playoffs|Germany|DJK Holzbüttgen|3|3|1|4|0||25-26|regular-season|Germany|DJK Holzbüttgen|20|12|9|21|6
+history_rows_csv: 26-27|regular-season|Germany|DJK Holzbüttgen|11|10|3|13|0||26-27|cup|Germany|DJK Holzbüttgen|1|0|0|0|0||25-26|playoffs|Germany|DJK Holzbüttgen|3|3|1|4|0||25-26|regular-season|Germany|DJK Holzbüttgen|20|12|9|21|6
 assists: 3
-games: 10
-goals: 9
+games: 11
+goals: 10
 penalties: 0
 phase: regular-season
 pim: 0
-points: 12
-rank: 36
+points: 13
+rank: 37
 season: 26-27

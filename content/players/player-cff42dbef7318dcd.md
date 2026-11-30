@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Juni Söderqvist
 Category: players
 Slug: player-cff42dbef7318dcd

@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Vincent Jordan
 Category: players
 Slug: player-3f98895ac77bb85b
@@ -11,15 +11,15 @@ season_count: 3
 current_season: 26-27
 current_season_is_tournament: no
 previous_season: 25-26
-current_games: 12
+current_games: 13
 current_goals: 11
-current_assists: 9
-current_points: 20
+current_assists: 11
+current_points: 22
 current_pim: 0
-regular_games: 11
+regular_games: 12
 regular_goals: 10
-regular_assists: 8
-regular_points: 18
+regular_assists: 10
+regular_points: 20
 regular_pim: 0
 playoff_games: 0
 playoff_goals: 0
@@ -36,18 +36,18 @@ previous_goals: 11
 previous_assists: 12
 previous_points: 23
 previous_pim: 0
-career_games: 34
+career_games: 35
 career_goals: 22
-career_assists: 21
-career_points: 43
+career_assists: 23
+career_points: 45
 career_pim: 0
-history_rows_csv: 26-27|regular-season|Germany|Berlin Rockets|11|10|8|18|0||26-27|cup|Germany|Berlin Rockets|1|1|1|2|0||25-26|regular-season|Germany|Berlin Rockets|16|11|12|23|0||wfc-2024|tournament|IFF WFC|Germany|7|1|1|2|0
-assists: 8
-games: 11
+history_rows_csv: 26-27|regular-season|Germany|Berlin Rockets|12|10|10|20|0||26-27|cup|Germany|Berlin Rockets|1|1|1|2|0||25-26|regular-season|Germany|Berlin Rockets|16|11|12|23|0||wfc-2024|tournament|IFF WFC|Germany|7|1|1|2|0
+assists: 10
+games: 12
 goals: 10
 penalties: 0
 phase: regular-season
 pim: 0
-points: 18
+points: 20
 rank: 19
 season: 26-27

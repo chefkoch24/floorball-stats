@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Tjorven Dethlefsen
 Category: players
 Slug: player-0db68fa5b7dd8381
@@ -49,5 +49,5 @@ penalties: 2
 phase: regular-season
 pim: 4
 points: 2
-rank: 163
+rank: 173
 season: 26-27

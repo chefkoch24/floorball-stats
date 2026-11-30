@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Bruno Beķeris
 Category: players
 Slug: player-bb9e7a1eeb673670
@@ -11,15 +11,15 @@ season_count: 3
 current_season: lv-26-27
 current_season_is_tournament: no
 previous_season: lv-25-26
-current_games: 12
+current_games: 13
 current_goals: 8
-current_assists: 2
-current_points: 10
+current_assists: 3
+current_points: 11
 current_pim: 4
-regular_games: 12
+regular_games: 13
 regular_goals: 8
-regular_assists: 2
-regular_points: 10
+regular_assists: 3
+regular_points: 11
 regular_pim: 4
 playoff_games: 0
 playoff_goals: 0
@@ -36,18 +36,18 @@ previous_goals: 22
 previous_assists: 10
 previous_points: 32
 previous_pim: 18
-career_games: 60
+career_games: 61
 career_goals: 31
-career_assists: 12
-career_points: 43
+career_assists: 13
+career_points: 44
 career_pim: 22
-history_rows_csv: lv-26-27|regular-season|Latvia|Lekrings|12|8|2|10|4||lv-25-26|playoffs|Latvia|Lekrings|15|9|4|13|10||lv-25-26|regular-season|Latvia|Lekrings|26|13|6|19|8||wfc-2024|tournament|IFF WFC|Latvia|7|1|0|1|0
-assists: 2
-games: 12
+history_rows_csv: lv-26-27|regular-season|Latvia|Lekrings|13|8|3|11|4||lv-25-26|playoffs|Latvia|Lekrings|15|9|4|13|10||lv-25-26|regular-season|Latvia|Lekrings|26|13|6|19|8||wfc-2024|tournament|IFF WFC|Latvia|7|1|0|1|0
+assists: 3
+games: 13
 goals: 8
 penalties: 2
 phase: regular-season
 pim: 4
-points: 10
-rank: 38
+points: 11
+rank: 32
 season: lv-26-27

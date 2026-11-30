@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Marek Matoušek
 Category: players
 Slug: player-c63f753d3119df9e
@@ -49,5 +49,5 @@ penalties: 2
 phase: regular-season
 pim: 4
 points: 12
-rank: 67
+rank: 68
 season: cz-26-27

@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Eemil Laube
 Category: players
 Slug: player-f9f32ab65d4a38c3
@@ -11,16 +11,16 @@ season_count: 2
 current_season: 26-27
 current_season_is_tournament: no
 previous_season: 25-26
-current_games: 10
+current_games: 11
 current_goals: 7
 current_assists: 4
 current_points: 11
-current_pim: 2
-regular_games: 9
+current_pim: 4
+regular_games: 10
 regular_goals: 6
 regular_assists: 4
 regular_points: 10
-regular_pim: 2
+regular_pim: 4
 playoff_games: 0
 playoff_goals: 0
 playoff_assists: 0
@@ -36,18 +36,18 @@ previous_goals: 8
 previous_assists: 10
 previous_points: 18
 previous_pim: 0
-career_games: 28
+career_games: 29
 career_goals: 14
 career_assists: 14
 career_points: 28
-career_pim: 2
-history_rows_csv: 26-27|regular-season|Germany|Berlin Rockets|9|6|4|10|2||26-27|cup|Germany|Berlin Rockets|1|1|0|1|0||25-26|regular-season|Germany|Berlin Rockets|19|8|10|18|0
+career_pim: 4
+history_rows_csv: 26-27|regular-season|Germany|Berlin Rockets|10|6|4|10|4||26-27|cup|Germany|Berlin Rockets|1|1|0|1|0||25-26|regular-season|Germany|Berlin Rockets|19|8|10|18|0
 assists: 4
-games: 9
+games: 10
 goals: 6
-penalties: 1
+penalties: 2
 phase: regular-season
-pim: 2
+pim: 4
 points: 10
-rank: 50
+rank: 58
 season: 26-27

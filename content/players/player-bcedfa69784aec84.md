@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Jakub Dufek
 Category: players
 Slug: player-bcedfa69784aec84

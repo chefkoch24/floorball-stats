@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Blaz Tomc
 Category: players
 Slug: player-e7f945b53ab58efe

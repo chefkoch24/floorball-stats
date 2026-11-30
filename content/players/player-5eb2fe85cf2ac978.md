@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Eero Karjanlahti
 Category: players
 Slug: player-5eb2fe85cf2ac978

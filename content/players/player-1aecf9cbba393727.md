@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Lene Haas
 Category: players
 Slug: player-1aecf9cbba393727

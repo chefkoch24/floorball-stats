@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Anja Wyss
 Category: players
 Slug: player-8c4895b13eaa250c

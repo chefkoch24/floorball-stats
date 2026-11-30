@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Blaz Kavcic
 Category: players
 Slug: player-689eb03f84c6dad6

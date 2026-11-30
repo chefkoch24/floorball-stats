@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Martin Fronc
 Category: players
 Slug: player-096ccd194a6d3b0b
@@ -49,5 +49,5 @@ penalties: 3
 phase: regular-season
 pim: 6
 points: 0
-rank: 260
+rank: 262
 season: sk-26-27

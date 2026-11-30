@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Radek Dvořák
 Category: players
 Slug: player-f8f17107d288cafb
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 0
-rank: 359
+rank: 360
 season: cz-26-27

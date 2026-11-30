@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Jesaja Hummel
 Category: players
 Slug: player-71bb40efabdf07d9
@@ -11,15 +11,15 @@ season_count: 2
 current_season: 26-27
 current_season_is_tournament: no
 previous_season: 25-26
-current_games: 11
+current_games: 12
 current_goals: 6
-current_assists: 4
-current_points: 10
+current_assists: 6
+current_points: 12
 current_pim: 2
-regular_games: 10
+regular_games: 11
 regular_goals: 5
-regular_assists: 4
-regular_points: 9
+regular_assists: 6
+regular_points: 11
 regular_pim: 2
 playoff_games: 0
 playoff_goals: 0
@@ -36,18 +36,18 @@ previous_goals: 7
 previous_assists: 3
 previous_points: 10
 previous_pim: 2
-career_games: 29
+career_games: 30
 career_goals: 12
-career_assists: 7
-career_points: 19
+career_assists: 9
+career_points: 21
 career_pim: 4
-history_rows_csv: 26-27|regular-season|Germany|SC DHfK Leipzig|10|5|4|9|2||26-27|cup|Germany|SC DHfK Leipzig|1|1|0|1|0||25-26|playoffs|Germany|MFBC Leipzig|4|2|1|3|0||25-26|regular-season|Germany|MFBC Leipzig|15|5|2|7|2
-assists: 4
-games: 10
+history_rows_csv: 26-27|regular-season|Germany|SC DHfK Leipzig|11|5|6|11|2||26-27|cup|Germany|SC DHfK Leipzig|1|1|0|1|0||25-26|playoffs|Germany|MFBC Leipzig|4|2|1|3|0||25-26|regular-season|Germany|MFBC Leipzig|15|5|2|7|2
+assists: 6
+games: 11
 goals: 5
 penalties: 1
 phase: regular-season
 pim: 2
-points: 9
-rank: 57
+points: 11
+rank: 51
 season: 26-27

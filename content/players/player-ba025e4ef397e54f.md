@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Philip Richter
 Category: players
 Slug: player-ba025e4ef397e54f
@@ -11,15 +11,15 @@ season_count: 2
 current_season: 26-27
 current_season_is_tournament: no
 previous_season: 25-26
-current_games: 2
-current_goals: 0
+current_games: 3
+current_goals: 1
 current_assists: 0
-current_points: 0
+current_points: 1
 current_pim: 0
-regular_games: 2
-regular_goals: 0
+regular_games: 3
+regular_goals: 1
 regular_assists: 0
-regular_points: 0
+regular_points: 1
 regular_pim: 0
 playoff_games: 0
 playoff_goals: 0
@@ -36,18 +36,18 @@ previous_goals: 7
 previous_assists: 4
 previous_points: 11
 previous_pim: 2
-career_games: 26
-career_goals: 7
+career_games: 27
+career_goals: 8
 career_assists: 4
-career_points: 11
+career_points: 12
 career_pim: 2
-history_rows_csv: 26-27|regular-season|Germany|MFBC Leipzig|2|0|0|0|0||25-26|playoffs|Germany|MFBC Leipzig|6|2|1|3|0||25-26|regular-season|Germany|MFBC Leipzig|18|5|3|8|2
+history_rows_csv: 26-27|regular-season|Germany|MFBC Leipzig|3|1|0|1|0||25-26|playoffs|Germany|MFBC Leipzig|6|2|1|3|0||25-26|regular-season|Germany|MFBC Leipzig|18|5|3|8|2
 assists: 0
-games: 2
-goals: 0
+games: 3
+goals: 1
 penalties: 0
 phase: regular-season
 pim: 0
-points: 0
-rank: 296
+points: 1
+rank: 193
 season: 26-27

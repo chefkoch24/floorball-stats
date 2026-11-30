@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Vivian Jung
 Category: players
 Slug: player-96117aa40bcfcb20

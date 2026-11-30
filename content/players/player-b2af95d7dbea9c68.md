@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Zuzana Žampachová
 Category: players
 Slug: player-b2af95d7dbea9c68
@@ -11,15 +11,15 @@ season_count: 1
 current_season: czw-26-27
 current_season_is_tournament: no
 previous_season: n.a.
-current_games: 5
-current_goals: 2
+current_games: 6
+current_goals: 3
 current_assists: 2
-current_points: 4
+current_points: 5
 current_pim: 0
-regular_games: 5
-regular_goals: 2
+regular_games: 6
+regular_goals: 3
 regular_assists: 2
-regular_points: 4
+regular_points: 5
 regular_pim: 0
 playoff_games: 0
 playoff_goals: 0
@@ -36,18 +36,18 @@ previous_goals: 0
 previous_assists: 0
 previous_points: 0
 previous_pim: 0
-career_games: 5
-career_goals: 2
+career_games: 6
+career_goals: 3
 career_assists: 2
-career_points: 4
+career_points: 5
 career_pim: 0
-history_rows_csv: czw-26-27|regular-season|Czech Republic Women|K1 Florbal Brno Židenice|5|2|2|4|0
+history_rows_csv: czw-26-27|regular-season|Czech Republic Women|K1 Florbal Brno Židenice|6|3|2|5|0
 assists: 2
-games: 5
-goals: 2
+games: 6
+goals: 3
 penalties: 0
 phase: regular-season
 pim: 0
-points: 4
-rank: 102
+points: 5
+rank: 94
 season: czw-26-27

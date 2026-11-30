@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Annika Hautojärvi
 Category: players
 Slug: player-3971b76d7c33dce6
@@ -11,15 +11,15 @@ season_count: 1
 current_season: fiw-26-27
 current_season_is_tournament: no
 previous_season: n.a.
-current_games: 4
+current_games: 5
 current_goals: 1
-current_assists: 3
-current_points: 4
+current_assists: 4
+current_points: 5
 current_pim: 2
-regular_games: 3
+regular_games: 4
 regular_goals: 1
-regular_assists: 1
-regular_points: 2
+regular_assists: 2
+regular_points: 3
 regular_pim: 2
 playoff_games: 0
 playoff_goals: 0
@@ -36,18 +36,18 @@ previous_goals: 0
 previous_assists: 0
 previous_points: 0
 previous_pim: 0
-career_games: 3
+career_games: 4
 career_goals: 1
-career_assists: 1
-career_points: 2
+career_assists: 2
+career_points: 3
 career_pim: 2
-history_rows_csv: fiw-26-27|regular-season|Finland Women|SB-Pro|3|1|1|2|2||fiw-26-27|cup|Finland Women|SB-Pro|1|0|2|2|0
-assists: 1
-games: 3
+history_rows_csv: fiw-26-27|regular-season|Finland Women|SB-Pro|4|1|2|3|2||fiw-26-27|cup|Finland Women|SB-Pro|1|0|2|2|0
+assists: 2
+games: 4
 goals: 1
 penalties: 1
 phase: regular-season
 pim: 2
-points: 2
-rank: 142
+points: 3
+rank: 119
 season: fiw-26-27

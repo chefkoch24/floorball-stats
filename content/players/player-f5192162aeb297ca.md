@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Zuzana Mrázová
 Category: players
 Slug: player-f5192162aeb297ca
@@ -11,15 +11,15 @@ season_count: 1
 current_season: skw-26-27
 current_season_is_tournament: no
 previous_season: n.a.
-current_games: 10
+current_games: 11
 current_goals: 7
-current_assists: 8
-current_points: 15
+current_assists: 9
+current_points: 16
 current_pim: 2
-regular_games: 10
+regular_games: 11
 regular_goals: 7
-regular_assists: 8
-regular_points: 15
+regular_assists: 9
+regular_points: 16
 regular_pim: 2
 playoff_games: 0
 playoff_goals: 0
@@ -36,18 +36,18 @@ previous_goals: 0
 previous_assists: 0
 previous_points: 0
 previous_pim: 0
-career_games: 10
+career_games: 11
 career_goals: 7
-career_assists: 8
-career_points: 15
+career_assists: 9
+career_points: 16
 career_pim: 2
-history_rows_csv: skw-26-27|regular-season|Slovakia Women|FBK Harvard Partizánske|10|7|8|15|2
-assists: 8
-games: 10
+history_rows_csv: skw-26-27|regular-season|Slovakia Women|FBK Harvard Partizánske|11|7|9|16|2
+assists: 9
+games: 11
 goals: 7
 penalties: 1
 phase: regular-season
 pim: 2
-points: 15
-rank: 13
+points: 16
+rank: 12
 season: skw-26-27

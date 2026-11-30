@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Konstantin Kahlmann
 Category: players
 Slug: player-b659edea459b18ff
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 0
-rank: 260
+rank: 263
 season: 26-27

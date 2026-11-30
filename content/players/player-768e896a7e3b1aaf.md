@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Tim Glindemann
 Category: players
 Slug: player-768e896a7e3b1aaf
@@ -49,5 +49,5 @@ penalties: 1
 phase: regular-season
 pim: 2
 points: 3
-rank: 142
+rank: 149
 season: 26-27

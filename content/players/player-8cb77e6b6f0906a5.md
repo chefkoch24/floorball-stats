@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Johannes Jens Voigt
 Category: players
 Slug: player-8cb77e6b6f0906a5
@@ -11,12 +11,12 @@ season_count: 2
 current_season: 26-27
 current_season_is_tournament: no
 previous_season: 25-26
-current_games: 13
+current_games: 14
 current_goals: 0
 current_assists: 1
 current_points: 1
 current_pim: 0
-regular_games: 12
+regular_games: 13
 regular_goals: 0
 regular_assists: 1
 regular_points: 1
@@ -36,18 +36,18 @@ previous_goals: 2
 previous_assists: 0
 previous_points: 2
 previous_pim: 2
-career_games: 41
+career_games: 42
 career_goals: 2
 career_assists: 1
 career_points: 3
 career_pim: 2
-history_rows_csv: 26-27|regular-season|Germany|UHC Sparkasse Weißenfels|12|0|1|1|0||26-27|cup|Germany|UHC Sparkasse Weißenfels|1|0|0|0|0||25-26|playoffs|Germany|UHC Sparkasse Weißenfels|11|0|0|0|0||25-26|regular-season|Germany|UHC Sparkasse Weißenfels|18|2|0|2|2
+history_rows_csv: 26-27|regular-season|Germany|UHC Sparkasse Weißenfels|13|0|1|1|0||26-27|cup|Germany|UHC Sparkasse Weißenfels|1|0|0|0|0||25-26|playoffs|Germany|UHC Sparkasse Weißenfels|11|0|0|0|0||25-26|regular-season|Germany|UHC Sparkasse Weißenfels|18|2|0|2|2
 assists: 1
-games: 12
+games: 13
 goals: 0
 penalties: 0
 phase: regular-season
 pim: 0
 points: 1
-rank: 206
+rank: 211
 season: 26-27

@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Lasse Vallema
 Category: players
 Slug: player-cf691e8ddead551a
@@ -11,16 +11,16 @@ season_count: 2
 current_season: 26-27
 current_season_is_tournament: no
 previous_season: 25-26
-current_games: 8
+current_games: 9
 current_goals: 0
 current_assists: 2
 current_points: 2
-current_pim: 0
-regular_games: 8
+current_pim: 2
+regular_games: 9
 regular_goals: 0
 regular_assists: 2
 regular_points: 2
-regular_pim: 0
+regular_pim: 2
 playoff_games: 0
 playoff_goals: 0
 playoff_assists: 0
@@ -36,18 +36,18 @@ previous_goals: 1
 previous_assists: 1
 previous_points: 2
 previous_pim: 2
-career_games: 26
+career_games: 27
 career_goals: 1
 career_assists: 3
 career_points: 4
-career_pim: 2
-history_rows_csv: 26-27|regular-season|Germany|DJK Holzbüttgen|8|0|2|2|0||25-26|playoffs|Germany|DJK Holzbüttgen|2|0|0|0|0||25-26|regular-season|Germany|DJK Holzbüttgen|16|1|1|2|2
+career_pim: 4
+history_rows_csv: 26-27|regular-season|Germany|DJK Holzbüttgen|9|0|2|2|2||25-26|playoffs|Germany|DJK Holzbüttgen|2|0|0|0|0||25-26|regular-season|Germany|DJK Holzbüttgen|16|1|1|2|2
 assists: 2
-games: 8
+games: 9
 goals: 0
-penalties: 0
+penalties: 1
 phase: regular-season
-pim: 0
+pim: 2
 points: 2
-rank: 172
+rank: 179
 season: 26-27

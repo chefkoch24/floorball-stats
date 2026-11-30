@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Matej Marioth
 Category: players
 Slug: player-98cd7d3371c24a1a
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 14
-rank: 30
+rank: 32
 season: sk-26-27

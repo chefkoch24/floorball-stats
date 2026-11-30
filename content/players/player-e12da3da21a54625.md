@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Orsolya Gálfi
 Category: players
 Slug: player-e12da3da21a54625
@@ -49,5 +49,5 @@ penalties: 1
 phase: regular-season
 pim: 2
 points: 18
-rank: 8
+rank: 9
 season: skw-26-27

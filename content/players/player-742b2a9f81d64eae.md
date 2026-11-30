@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Šifra Michal
 Category: players
 Slug: player-742b2a9f81d64eae
@@ -49,5 +49,5 @@ penalties: 1
 phase: regular-season
 pim: 2
 points: 28
-rank: 2
+rank: 3
 season: sk-26-27

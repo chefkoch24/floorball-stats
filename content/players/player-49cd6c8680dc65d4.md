@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Šajbenová Petra
 Category: players
 Slug: player-49cd6c8680dc65d4
@@ -11,12 +11,12 @@ season_count: 1
 current_season: skw-26-27
 current_season_is_tournament: no
 previous_season: n.a.
-current_games: 9
+current_games: 10
 current_goals: 3
 current_assists: 2
 current_points: 5
 current_pim: 0
-regular_games: 9
+regular_games: 10
 regular_goals: 3
 regular_assists: 2
 regular_points: 5
@@ -36,18 +36,18 @@ previous_goals: 0
 previous_assists: 0
 previous_points: 0
 previous_pim: 0
-career_games: 9
+career_games: 10
 career_goals: 3
 career_assists: 2
 career_points: 5
 career_pim: 0
-history_rows_csv: skw-26-27|regular-season|Slovakia Women|Oxdog Snipers Bratislava|9|3|2|5|0
+history_rows_csv: skw-26-27|regular-season|Slovakia Women|Oxdog Snipers Bratislava|10|3|2|5|0
 assists: 2
-games: 9
+games: 10
 goals: 3
 penalties: 0
 phase: regular-season
 pim: 0
 points: 5
-rank: 47
+rank: 52
 season: skw-26-27

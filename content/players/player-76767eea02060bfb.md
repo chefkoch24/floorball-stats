@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Blanka Gajdošová
 Category: players
 Slug: player-76767eea02060bfb
@@ -49,5 +49,5 @@ penalties: 1
 phase: regular-season
 pim: 2
 points: 0
-rank: 220
+rank: 224
 season: czw-26-27

@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Petr Koláčný
 Category: players
 Slug: player-fd850a6a82be3a98
@@ -49,5 +49,5 @@ penalties: 5
 phase: regular-season
 pim: 10
 points: 9
-rank: 89
+rank: 92
 season: cz-26-27

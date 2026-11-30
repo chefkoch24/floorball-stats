@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Ivan Čekan
 Category: players
 Slug: player-f3f613faf543575a
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 0
-rank: 242
+rank: 244
 season: sk-26-27

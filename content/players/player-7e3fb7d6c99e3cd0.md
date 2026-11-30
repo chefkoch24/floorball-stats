@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Malin Hansson
 Category: players
 Slug: player-7e3fb7d6c99e3cd0

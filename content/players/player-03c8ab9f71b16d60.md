@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: William Mathias Kuray
 Category: players
 Slug: player-03c8ab9f71b16d60
@@ -49,5 +49,5 @@ penalties: 1
 phase: regular-season
 pim: 2
 points: 2
-rank: 214
+rank: 217
 season: cz-26-27

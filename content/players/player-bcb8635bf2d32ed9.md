@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Andrej Nyitray
 Category: players
 Slug: player-bcb8635bf2d32ed9
@@ -49,5 +49,5 @@ penalties: 1
 phase: regular-season
 pim: 2
 points: 0
-rank: 221
+rank: 223
 season: sk-26-27

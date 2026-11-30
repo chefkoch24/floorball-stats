@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Klára Pabiánová
 Category: players
 Slug: player-ec50ba6ed56bca37
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 2
-rank: 145
+rank: 148
 season: czw-26-27

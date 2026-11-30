@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Samuel Jančo
 Category: players
 Slug: player-ddc6d68df803c354
@@ -11,15 +11,15 @@ season_count: 2
 current_season: sk-26-27
 current_season_is_tournament: no
 previous_season: sk-25-26
-current_games: 7
-current_goals: 6
-current_assists: 6
-current_points: 12
+current_games: 8
+current_goals: 7
+current_assists: 7
+current_points: 14
 current_pim: 2
-regular_games: 7
-regular_goals: 6
-regular_assists: 6
-regular_points: 12
+regular_games: 8
+regular_goals: 7
+regular_assists: 7
+regular_points: 14
 regular_pim: 2
 playoff_games: 0
 playoff_goals: 0
@@ -36,18 +36,18 @@ previous_goals: 23
 previous_assists: 8
 previous_points: 31
 previous_pim: 2
-career_games: 26
-career_goals: 29
-career_assists: 14
-career_points: 43
+career_games: 27
+career_goals: 30
+career_assists: 15
+career_points: 45
 career_pim: 4
-history_rows_csv: sk-26-27|regular-season|Slovakia|FBC Grasshoppers AC UNIZA Žilina|7|6|6|12|2||sk-25-26|playoffs|Slovakia|FBC Grasshoppers AC UNIZA Žilina|8|14|0|14|0||sk-25-26|regular-season|Slovakia|FBC Grasshoppers AC UNIZA Žilina|11|9|8|17|2
-assists: 6
-games: 7
-goals: 6
+history_rows_csv: sk-26-27|regular-season|Slovakia|FBC Grasshoppers AC UNIZA Žilina|8|7|7|14|2||sk-25-26|playoffs|Slovakia|FBC Grasshoppers AC UNIZA Žilina|8|14|0|14|0||sk-25-26|regular-season|Slovakia|FBC Grasshoppers AC UNIZA Žilina|11|9|8|17|2
+assists: 7
+games: 8
+goals: 7
 penalties: 1
 phase: regular-season
 pim: 2
-points: 12
-rank: 45
+points: 14
+rank: 38
 season: sk-26-27

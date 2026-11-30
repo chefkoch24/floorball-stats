@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Albert Haasz
 Category: players
 Slug: player-6a71ab5be9aff71d
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 1
-rank: 237
+rank: 239
 season: cz-26-27

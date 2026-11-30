@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Lukasz Chlebda
 Category: players
 Slug: player-ec970f5d0a5187af

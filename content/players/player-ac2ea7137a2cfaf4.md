@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Oliver Chochol
 Category: players
 Slug: player-ac2ea7137a2cfaf4
@@ -49,5 +49,5 @@ penalties: 3
 phase: regular-season
 pim: 6
 points: 12
-rank: 46
+rank: 48
 season: sk-26-27

@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Markuss Januševskis
 Category: players
 Slug: player-6771da16c4fbc449
@@ -49,5 +49,5 @@ penalties: 4
 phase: regular-season
 pim: 8
 points: 20
-rank: 11
+rank: 16
 season: 26-27

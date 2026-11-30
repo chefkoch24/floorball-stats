@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Laura Pakarinen
 Category: players
 Slug: player-cf8d6def8c5c696e

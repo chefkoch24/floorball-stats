@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Richard Cvacho
 Category: players
 Slug: player-d4d5d9dfeee8c994
@@ -11,15 +11,15 @@ season_count: 2
 current_season: sk-26-27
 current_season_is_tournament: no
 previous_season: sk-25-26
-current_games: 10
-current_goals: 10
+current_games: 11
+current_goals: 11
 current_assists: 11
-current_points: 21
+current_points: 22
 current_pim: 0
-regular_games: 10
-regular_goals: 10
+regular_games: 11
+regular_goals: 11
 regular_assists: 11
-regular_points: 21
+regular_points: 22
 regular_pim: 0
 playoff_games: 0
 playoff_goals: 0
@@ -36,18 +36,18 @@ previous_goals: 19
 previous_assists: 21
 previous_points: 40
 previous_pim: 4
-career_games: 33
-career_goals: 29
+career_games: 34
+career_goals: 30
 career_assists: 32
-career_points: 61
+career_points: 62
 career_pim: 4
-history_rows_csv: sk-26-27|regular-season|Slovakia|FBC Grasshoppers AC UNIZA Žilina|10|10|11|21|0||sk-25-26|playoffs|Slovakia|FBC Grasshoppers AC UNIZA Žilina|8|4|10|14|0||sk-25-26|regular-season|Slovakia|FBC Grasshoppers AC UNIZA Žilina|15|15|11|26|4
+history_rows_csv: sk-26-27|regular-season|Slovakia|FBC Grasshoppers AC UNIZA Žilina|11|11|11|22|0||sk-25-26|playoffs|Slovakia|FBC Grasshoppers AC UNIZA Žilina|8|4|10|14|0||sk-25-26|regular-season|Slovakia|FBC Grasshoppers AC UNIZA Žilina|15|15|11|26|4
 assists: 11
-games: 10
-goals: 10
+games: 11
+goals: 11
 penalties: 0
 phase: regular-season
 pim: 0
-points: 21
-rank: 13
+points: 22
+rank: 11
 season: sk-26-27

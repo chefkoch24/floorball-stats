@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Gabriel Bonifacio
 Category: players
 Slug: player-17a84c4af97aed0b
@@ -11,15 +11,15 @@ season_count: 2
 current_season: 26-27
 current_season_is_tournament: no
 previous_season: 25-26
-current_games: 10
+current_games: 11
 current_goals: 2
-current_assists: 3
-current_points: 5
+current_assists: 4
+current_points: 6
 current_pim: 0
-regular_games: 9
+regular_games: 10
 regular_goals: 2
-regular_assists: 2
-regular_points: 4
+regular_assists: 3
+regular_points: 5
 regular_pim: 0
 playoff_games: 0
 playoff_goals: 0
@@ -36,18 +36,18 @@ previous_goals: 3
 previous_assists: 5
 previous_points: 8
 previous_pim: 0
-career_games: 23
+career_games: 24
 career_goals: 5
-career_assists: 7
-career_points: 12
+career_assists: 8
+career_points: 13
 career_pim: 0
-history_rows_csv: 26-27|regular-season|Germany|Unihockey Igels Dresden|9|2|2|4|0||26-27|cup|Germany|Unihockey Igels Dresden|1|0|1|1|0||25-26|playoffs|Germany|Unihockey Igels Dresden|2|1|0|1|0||25-26|regular-season|Germany|Unihockey Igels Dresden|12|2|5|7|0
-assists: 2
-games: 9
+history_rows_csv: 26-27|regular-season|Germany|Unihockey Igels Dresden|10|2|3|5|0||26-27|cup|Germany|Unihockey Igels Dresden|1|0|1|1|0||25-26|playoffs|Germany|Unihockey Igels Dresden|2|1|0|1|0||25-26|regular-season|Germany|Unihockey Igels Dresden|12|2|5|7|0
+assists: 3
+games: 10
 goals: 2
 penalties: 0
 phase: regular-season
 pim: 0
-points: 4
-rank: 119
+points: 5
+rank: 112
 season: 26-27

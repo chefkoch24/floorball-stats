@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Maroš Kovaľ
 Category: players
 Slug: player-3bb18c85f2cd3ce5
@@ -49,5 +49,5 @@ penalties: 1
 phase: regular-season
 pim: 2
 points: 26
-rank: 5
+rank: 6
 season: sk-26-27

@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Miroslav Slávik
 Category: players
 Slug: player-a7f156fc4d5f40cf
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 0
-rank: 287
+rank: 288
 season: sk-26-27

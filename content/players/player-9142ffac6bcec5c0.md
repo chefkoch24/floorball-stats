@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Loreta Nemiro
 Category: players
 Slug: player-9142ffac6bcec5c0

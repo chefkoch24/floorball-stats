@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Turwoń Mateusz
 Category: players
 Slug: player-1b4f6ddb7217a0e1
@@ -49,5 +49,5 @@ penalties: 1
 phase: regular-season
 pim: 2
 points: 9
-rank: 65
+rank: 66
 season: sk-26-27

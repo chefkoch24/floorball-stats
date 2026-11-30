@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Leo Saarinen
 Category: players
 Slug: player-f453321ff04abfcb
@@ -11,15 +11,15 @@ season_count: 1
 current_season: 26-27
 current_season_is_tournament: no
 previous_season: n.a.
-current_games: 12
-current_goals: 16
+current_games: 13
+current_goals: 18
 current_assists: 7
-current_points: 23
+current_points: 25
 current_pim: 4
-regular_games: 11
-regular_goals: 15
+regular_games: 12
+regular_goals: 17
 regular_assists: 6
-regular_points: 21
+regular_points: 23
 regular_pim: 2
 playoff_games: 0
 playoff_goals: 0
@@ -36,18 +36,18 @@ previous_goals: 0
 previous_assists: 0
 previous_points: 0
 previous_pim: 0
-career_games: 11
-career_goals: 15
+career_games: 12
+career_goals: 17
 career_assists: 6
-career_points: 21
+career_points: 23
 career_pim: 2
-history_rows_csv: 26-27|regular-season|Germany|SC DHfK Leipzig|11|15|6|21|2||26-27|cup|Germany|SC DHfK Leipzig|1|1|1|2|2
+history_rows_csv: 26-27|regular-season|Germany|SC DHfK Leipzig|12|17|6|23|2||26-27|cup|Germany|SC DHfK Leipzig|1|1|1|2|2
 assists: 6
-games: 11
-goals: 15
+games: 12
+goals: 17
 penalties: 1
 phase: regular-season
 pim: 2
-points: 21
-rank: 8
+points: 23
+rank: 9
 season: 26-27

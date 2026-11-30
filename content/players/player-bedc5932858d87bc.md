@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Markuss Jansons
 Category: players
 Slug: player-bedc5932858d87bc
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 0
-rank: 195
+rank: 196
 season: lv-26-27

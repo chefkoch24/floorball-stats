@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Leo Sagmander Kjell
 Category: players
 Slug: player-f09aec8255f55db0

@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Daniel Ludvík
 Category: players
 Slug: player-50e7f952e35cae1b
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 3
-rank: 182
+rank: 187
 season: cz-26-27

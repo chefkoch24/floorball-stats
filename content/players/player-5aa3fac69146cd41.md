@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Jasmin Bieri
 Category: players
 Slug: player-5aa3fac69146cd41

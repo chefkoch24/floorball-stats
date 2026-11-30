@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Martin Bohumský
 Category: players
 Slug: player-aa3a25d78e91b809
@@ -49,5 +49,5 @@ penalties: 2
 phase: regular-season
 pim: 4
 points: 0
-rank: 320
+rank: 321
 season: cz-26-27

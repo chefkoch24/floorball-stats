@@ -439,6 +439,7 @@ away_pregame_points_after_second_period: 11
 away_pregame_points_after_third_period: 15
 away_pregame_points_against_1_fbc_trencin: 0
 away_pregame_points_against_dtf_team_detva_joxers: 3
+away_pregame_points_against_fabk_atu_kosice: 2
 away_pregame_points_against_fbc_predator_sabinov: 3
 away_pregame_points_against_fbk_nizna: 3
 away_pregame_points_against_fk_florko_kosice: 3

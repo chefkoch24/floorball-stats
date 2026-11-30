@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Birger Dethlefsen
 Category: players
 Slug: player-febd74b391e09c0e
@@ -11,15 +11,15 @@ season_count: 2
 current_season: 26-27
 current_season_is_tournament: no
 previous_season: 25-26
-current_games: 12
+current_games: 13
 current_goals: 4
-current_assists: 4
-current_points: 8
+current_assists: 5
+current_points: 9
 current_pim: 2
-regular_games: 11
+regular_games: 12
 regular_goals: 3
-regular_assists: 4
-regular_points: 7
+regular_assists: 5
+regular_points: 8
 regular_pim: 2
 playoff_games: 0
 playoff_goals: 0
@@ -36,18 +36,18 @@ previous_goals: 20
 previous_assists: 12
 previous_points: 32
 previous_pim: 10
-career_games: 39
+career_games: 40
 career_goals: 23
-career_assists: 16
-career_points: 39
+career_assists: 17
+career_points: 40
 career_pim: 12
-history_rows_csv: 26-27|regular-season|Germany|ETV Piranhhas Hamburg|11|3|4|7|2||26-27|cup|Germany|ETV Piranhhas Hamburg|1|1|0|1|0||25-26|playoffs|Germany|ETV Piranhhas Hamburg|8|6|2|8|2||25-26|regular-season|Germany|ETV Piranhhas Hamburg|20|14|10|24|8
-assists: 4
-games: 11
+history_rows_csv: 26-27|regular-season|Germany|ETV Piranhhas Hamburg|12|3|5|8|2||26-27|cup|Germany|ETV Piranhhas Hamburg|1|1|0|1|0||25-26|playoffs|Germany|ETV Piranhhas Hamburg|8|6|2|8|2||25-26|regular-season|Germany|ETV Piranhhas Hamburg|20|14|10|24|8
+assists: 5
+games: 12
 goals: 3
 penalties: 1
 phase: regular-season
 pim: 2
-points: 7
-rank: 75
+points: 8
+rank: 77
 season: 26-27

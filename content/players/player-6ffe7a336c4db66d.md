@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Dominika Lískovcová
 Category: players
 Slug: player-6ffe7a336c4db66d
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 6
-rank: 57
+rank: 61
 season: czw-26-27

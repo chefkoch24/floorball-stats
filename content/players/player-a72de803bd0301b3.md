@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Košinár Filip
 Category: players
 Slug: player-a72de803bd0301b3
@@ -49,5 +49,5 @@ penalties: 5
 phase: regular-season
 pim: 10
 points: 4
-rank: 121
+rank: 122
 season: sk-26-27

@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Sedliak Matej
 Category: players
 Slug: player-f221c257cccb32cc
@@ -49,5 +49,5 @@ penalties: 3
 phase: regular-season
 pim: 6
 points: 15
-rank: 28
+rank: 30
 season: sk-26-27

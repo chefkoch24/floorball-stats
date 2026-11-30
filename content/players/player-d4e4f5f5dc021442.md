@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Daniel Sesulka
 Category: players
 Slug: player-d4e4f5f5dc021442

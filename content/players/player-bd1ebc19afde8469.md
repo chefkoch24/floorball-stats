@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Milla Nordlund
 Category: players
 Slug: player-bd1ebc19afde8469
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 26
-rank: 2
+rank: 3
 season: fiw-26-27

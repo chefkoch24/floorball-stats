@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Filípek Dominik
 Category: players
 Slug: player-9859e9eeaa2f343e
@@ -49,5 +49,5 @@ penalties: 1
 phase: regular-season
 pim: 2
 points: 4
-rank: 119
+rank: 120
 season: sk-26-27

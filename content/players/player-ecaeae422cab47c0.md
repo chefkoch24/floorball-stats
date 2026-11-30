@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Ruben Arheit
 Category: players
 Slug: player-ecaeae422cab47c0

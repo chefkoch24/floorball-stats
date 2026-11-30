@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Šuška Ján
 Category: players
 Slug: player-c794abd5d833e632
@@ -11,12 +11,12 @@ season_count: 2
 current_season: sk-26-27
 current_season_is_tournament: no
 previous_season: sk-25-26
-current_games: 10
+current_games: 11
 current_goals: 3
 current_assists: 3
 current_points: 6
 current_pim: 0
-regular_games: 10
+regular_games: 11
 regular_goals: 3
 regular_assists: 3
 regular_points: 6
@@ -36,14 +36,14 @@ previous_goals: 19
 previous_assists: 6
 previous_points: 25
 previous_pim: 2
-career_games: 36
+career_games: 37
 career_goals: 22
 career_assists: 9
 career_points: 31
 career_pim: 2
-history_rows_csv: sk-26-27|regular-season|Slovakia|FBC Grasshoppers AC UNIZA Žilina|10|3|3|6|0||sk-25-26|playoffs|Slovakia|FBC Grasshoppers AC UNIZA Žilina|8|2|1|3|0||sk-25-26|regular-season|Slovakia|FBC Grasshoppers AC UNIZA Žilina|18|17|5|22|2
+history_rows_csv: sk-26-27|regular-season|Slovakia|FBC Grasshoppers AC UNIZA Žilina|11|3|3|6|0||sk-25-26|playoffs|Slovakia|FBC Grasshoppers AC UNIZA Žilina|8|2|1|3|0||sk-25-26|regular-season|Slovakia|FBC Grasshoppers AC UNIZA Žilina|18|17|5|22|2
 assists: 3
-games: 10
+games: 11
 goals: 3
 penalties: 0
 phase: regular-season

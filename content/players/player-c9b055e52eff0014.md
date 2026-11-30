@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Jarno Pensikkala
 Category: players
 Slug: player-c9b055e52eff0014
@@ -11,15 +11,15 @@ season_count: 2
 current_season: 26-27
 current_season_is_tournament: no
 previous_season: 25-26
-current_games: 12
-current_goals: 11
-current_assists: 18
-current_points: 29
+current_games: 13
+current_goals: 12
+current_assists: 21
+current_points: 33
 current_pim: 0
-regular_games: 11
-regular_goals: 11
-regular_assists: 18
-regular_points: 29
+regular_games: 12
+regular_goals: 12
+regular_assists: 21
+regular_points: 33
 regular_pim: 0
 playoff_games: 0
 playoff_goals: 0
@@ -36,18 +36,18 @@ previous_goals: 36
 previous_assists: 17
 previous_points: 53
 previous_pim: 18
-career_games: 34
-career_goals: 47
-career_assists: 35
-career_points: 82
+career_games: 35
+career_goals: 48
+career_assists: 38
+career_points: 86
 career_pim: 18
-history_rows_csv: 26-27|regular-season|Germany|DJK Holzbüttgen|11|11|18|29|0||26-27|cup|Germany|DJK Holzbüttgen|1|0|0|0|0||25-26|playoffs|Germany|DJK Holzbüttgen|3|3|0|3|2||25-26|regular-season|Germany|DJK Holzbüttgen|20|33|17|50|16
-assists: 18
-games: 11
-goals: 11
+history_rows_csv: 26-27|regular-season|Germany|DJK Holzbüttgen|12|12|21|33|0||26-27|cup|Germany|DJK Holzbüttgen|1|0|0|0|0||25-26|playoffs|Germany|DJK Holzbüttgen|3|3|0|3|2||25-26|regular-season|Germany|DJK Holzbüttgen|20|33|17|50|16
+assists: 21
+games: 12
+goals: 12
 penalties: 0
 phase: regular-season
 pim: 0
-points: 29
+points: 33
 rank: 1
 season: 26-27

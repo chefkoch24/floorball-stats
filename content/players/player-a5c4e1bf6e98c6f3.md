@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Lazor Alex
 Category: players
 Slug: player-a5c4e1bf6e98c6f3
@@ -49,5 +49,5 @@ penalties: 3
 phase: regular-season
 pim: 6
 points: 21
-rank: 12
+rank: 13
 season: sk-26-27

@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Til Robert Franke
 Category: players
 Slug: player-dcfd2e68c4992aa0
@@ -11,12 +11,12 @@ season_count: 2
 current_season: 26-27
 current_season_is_tournament: no
 previous_season: 25-26
-current_games: 13
+current_games: 14
 current_goals: 3
 current_assists: 7
 current_points: 10
 current_pim: 0
-regular_games: 12
+regular_games: 13
 regular_goals: 1
 regular_assists: 5
 regular_points: 6
@@ -36,18 +36,18 @@ previous_goals: 5
 previous_assists: 6
 previous_points: 11
 previous_pim: 10
-career_games: 28
+career_games: 29
 career_goals: 6
 career_assists: 11
 career_points: 17
 career_pim: 10
-history_rows_csv: 26-27|regular-season|Germany|Floor Fighters Chemnitz|12|1|5|6|0||26-27|cup|Germany|Floor Fighters Chemnitz|1|2|2|4|0||25-26|playoffs|Germany|Floor Fighters Chemnitz|3|1|1|2|0||25-26|regular-season|Germany|Floor Fighters Chemnitz|13|4|5|9|10
+history_rows_csv: 26-27|regular-season|Germany|Floor Fighters Chemnitz|13|1|5|6|0||26-27|cup|Germany|Floor Fighters Chemnitz|1|2|2|4|0||25-26|playoffs|Germany|Floor Fighters Chemnitz|3|1|1|2|0||25-26|regular-season|Germany|Floor Fighters Chemnitz|13|4|5|9|10
 assists: 5
-games: 12
+games: 13
 goals: 1
 penalties: 0
 phase: regular-season
 pim: 0
 points: 6
-rank: 97
+rank: 102
 season: 26-27

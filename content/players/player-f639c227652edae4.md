@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Adam Lundgren
 Category: players
 Slug: player-f639c227652edae4

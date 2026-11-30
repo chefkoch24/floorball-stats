@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Patrik Sebek
 Category: players
 Slug: player-9f55b1126beb44e8
@@ -49,5 +49,5 @@ penalties: 1
 phase: regular-season
 pim: 2
 points: 5
-rank: 137
+rank: 138
 season: cz-26-27

@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Carl Kostov Bredberg
 Category: players
 Slug: player-6e6162c9fb7c19d8

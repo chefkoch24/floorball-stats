@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Imo Ziemendorf
 Category: players
 Slug: player-945ad6e13fa0a040
@@ -11,12 +11,12 @@ season_count: 1
 current_season: 26-27
 current_season_is_tournament: no
 previous_season: n.a.
-current_games: 12
+current_games: 13
 current_goals: 8
 current_assists: 8
 current_points: 16
 current_pim: 6
-regular_games: 11
+regular_games: 12
 regular_goals: 8
 regular_assists: 7
 regular_points: 15
@@ -36,18 +36,18 @@ previous_goals: 0
 previous_assists: 0
 previous_points: 0
 previous_pim: 0
-career_games: 11
+career_games: 12
 career_goals: 8
 career_assists: 7
 career_points: 15
 career_pim: 6
-history_rows_csv: 26-27|regular-season|Germany|FBC München|11|8|7|15|6||26-27|cup|Germany|FBC München|1|0|1|1|0
+history_rows_csv: 26-27|regular-season|Germany|FBC München|12|8|7|15|6||26-27|cup|Germany|FBC München|1|0|1|1|0
 assists: 7
-games: 11
+games: 12
 goals: 8
 penalties: 3
 phase: regular-season
 pim: 6
 points: 15
-rank: 28
+rank: 32
 season: 26-27

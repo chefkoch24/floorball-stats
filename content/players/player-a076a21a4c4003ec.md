@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Linn Larsson
 Category: players
 Slug: player-a076a21a4c4003ec

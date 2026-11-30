@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Olekšák Daniel
 Category: players
 Slug: player-9f91cab358bd4437
@@ -11,12 +11,12 @@ season_count: 2
 current_season: sk-26-27
 current_season_is_tournament: no
 previous_season: sk-25-26
-current_games: 3
+current_games: 4
 current_goals: 3
 current_assists: 2
 current_points: 5
 current_pim: 2
-regular_games: 3
+regular_games: 4
 regular_goals: 3
 regular_assists: 2
 regular_points: 5
@@ -36,14 +36,14 @@ previous_goals: 13
 previous_assists: 18
 previous_points: 31
 previous_pim: 2
-career_games: 24
+career_games: 25
 career_goals: 16
 career_assists: 20
 career_points: 36
 career_pim: 4
-history_rows_csv: sk-26-27|regular-season|Slovakia|FaBK ATU Košice|3|3|2|5|2||sk-25-26|playoffs|Slovakia|FaBK ATU Košice|5|3|4|7|2||sk-25-26|regular-season|Slovakia|FaBK ATU Košice|16|10|14|24|0
+history_rows_csv: sk-26-27|regular-season|Slovakia|FaBK ATU Košice|4|3|2|5|2||sk-25-26|playoffs|Slovakia|FaBK ATU Košice|5|3|4|7|2||sk-25-26|regular-season|Slovakia|FaBK ATU Košice|16|10|14|24|0
 assists: 2
-games: 3
+games: 4
 goals: 3
 penalties: 1
 phase: regular-season

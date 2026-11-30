@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Matej Záhora
 Category: players
 Slug: player-e927cba3ad699866
@@ -49,5 +49,5 @@ penalties: 2
 phase: regular-season
 pim: 4
 points: 0
-rank: 269
+rank: 270
 season: sk-26-27

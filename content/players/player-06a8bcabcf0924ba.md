@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Peter Hrabčák
 Category: players
 Slug: player-06a8bcabcf0924ba
@@ -49,5 +49,5 @@ penalties: 6
 phase: regular-season
 pim: 12
 points: 10
-rank: 57
+rank: 58
 season: sk-26-27

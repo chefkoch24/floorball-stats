@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Filip Mazáč
 Category: players
 Slug: player-aa830b5ba8a24132
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 0
-rank: 282
+rank: 283
 season: cz-26-27

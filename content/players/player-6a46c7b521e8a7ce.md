@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Václav Jurdzin
 Category: players
 Slug: player-6a46c7b521e8a7ce
@@ -49,5 +49,5 @@ penalties: 1
 phase: regular-season
 pim: 2
 points: 1
-rank: 259
+rank: 262
 season: cz-26-27

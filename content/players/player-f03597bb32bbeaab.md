@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Florian Böttcher
 Category: players
 Slug: player-f03597bb32bbeaab
@@ -11,15 +11,15 @@ season_count: 2
 current_season: 26-27
 current_season_is_tournament: no
 previous_season: 25-26
-current_games: 13
-current_goals: 8
-current_assists: 13
-current_points: 21
+current_games: 14
+current_goals: 11
+current_assists: 14
+current_points: 25
 current_pim: 8
-regular_games: 12
-regular_goals: 8
-regular_assists: 13
-regular_points: 21
+regular_games: 13
+regular_goals: 11
+regular_assists: 14
+regular_points: 25
 regular_pim: 8
 playoff_games: 0
 playoff_goals: 0
@@ -36,18 +36,18 @@ previous_goals: 15
 previous_assists: 16
 previous_points: 31
 previous_pim: 20
-career_games: 42
-career_goals: 23
-career_assists: 29
-career_points: 52
+career_games: 43
+career_goals: 26
+career_assists: 30
+career_points: 56
 career_pim: 28
-history_rows_csv: 26-27|regular-season|Germany|UHC Sparkasse Weißenfels|12|8|13|21|8||26-27|cup|Germany|UHC Sparkasse Weißenfels|1|0|0|0|0||25-26|playoffs|Germany|UHC Sparkasse Weißenfels|12|5|6|11|6||25-26|regular-season|Germany|UHC Sparkasse Weißenfels|18|10|10|20|14
-assists: 13
-games: 12
-goals: 8
+history_rows_csv: 26-27|regular-season|Germany|UHC Sparkasse Weißenfels|13|11|14|25|8||26-27|cup|Germany|UHC Sparkasse Weißenfels|1|0|0|0|0||25-26|playoffs|Germany|UHC Sparkasse Weißenfels|12|5|6|11|6||25-26|regular-season|Germany|UHC Sparkasse Weißenfels|18|10|10|20|14
+assists: 14
+games: 13
+goals: 11
 penalties: 4
 phase: regular-season
 pim: 8
-points: 21
-rank: 10
+points: 25
+rank: 8
 season: 26-27

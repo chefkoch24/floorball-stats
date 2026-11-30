@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Ričards Orste
 Category: players
 Slug: player-3a2cd191b876a7c6
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 5
-rank: 84
+rank: 89
 season: lv-26-27

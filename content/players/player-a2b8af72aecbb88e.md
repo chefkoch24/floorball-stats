@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Tim Glücki
 Category: players
 Slug: player-a2b8af72aecbb88e

@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Sintija Bāliņa
 Category: players
 Slug: player-d7ffa0ced3462001

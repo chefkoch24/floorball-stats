@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Hilda Lundh
 Category: players
 Slug: player-d5a079d68a3cb561

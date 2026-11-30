@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Nikola Liberdová
 Category: players
 Slug: player-2c1d4f3fe168a9d6
@@ -49,5 +49,5 @@ penalties: 1
 phase: regular-season
 pim: 2
 points: 5
-rank: 74
+rank: 81
 season: czw-26-27

@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Alva Claesson
 Category: players
 Slug: player-0fb3da93dd013570

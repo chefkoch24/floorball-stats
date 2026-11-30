@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Petr Špaček
 Category: players
 Slug: player-bf9a664f131d9f2b
@@ -49,5 +49,5 @@ penalties: 1
 phase: regular-season
 pim: 2
 points: 0
-rank: 357
+rank: 358
 season: cz-26-27

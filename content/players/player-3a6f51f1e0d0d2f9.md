@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Tim Trebal
 Category: players
 Slug: player-3a6f51f1e0d0d2f9
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 5
-rank: 102
+rank: 106
 season: 26-27

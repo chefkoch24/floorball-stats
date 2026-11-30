@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Bartoloměj Smolka
 Category: players
 Slug: player-8fd7b3ac629c04d9
@@ -49,5 +49,5 @@ penalties: 2
 phase: regular-season
 pim: 4
 points: 3
-rank: 181
+rank: 186
 season: cz-26-27

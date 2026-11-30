@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Škvareninová Emma
 Category: players
 Slug: player-deaee3de7d74a1f1
@@ -11,12 +11,12 @@ season_count: 1
 current_season: skw-26-27
 current_season_is_tournament: no
 previous_season: n.a.
-current_games: 10
+current_games: 11
 current_goals: 3
 current_assists: 6
 current_points: 9
 current_pim: 2
-regular_games: 10
+regular_games: 11
 regular_goals: 3
 regular_assists: 6
 regular_points: 9
@@ -36,18 +36,18 @@ previous_goals: 0
 previous_assists: 0
 previous_points: 0
 previous_pim: 0
-career_games: 10
+career_games: 11
 career_goals: 3
 career_assists: 6
 career_points: 9
 career_pim: 2
-history_rows_csv: skw-26-27|regular-season|Slovakia Women|FBK Harvard Partizánske|10|3|6|9|2
+history_rows_csv: skw-26-27|regular-season|Slovakia Women|FBK Harvard Partizánske|11|3|6|9|2
 assists: 6
-games: 10
+games: 11
 goals: 3
 penalties: 1
 phase: regular-season
 pim: 2
 points: 9
-rank: 31
+rank: 36
 season: skw-26-27

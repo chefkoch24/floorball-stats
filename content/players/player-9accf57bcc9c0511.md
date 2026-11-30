@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Rosič Matej
 Category: players
 Slug: player-9accf57bcc9c0511
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 4
-rank: 118
+rank: 119
 season: sk-26-27

@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Jasmin Rautanen
 Category: players
 Slug: player-f6a2c29098b7bfcf

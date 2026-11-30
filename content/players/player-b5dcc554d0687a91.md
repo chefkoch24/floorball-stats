@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Hannes Kowalewicz
 Category: players
 Slug: player-b5dcc554d0687a91
@@ -11,15 +11,15 @@ season_count: 2
 current_season: 26-27
 current_season_is_tournament: no
 previous_season: 25-26
-current_games: 13
-current_goals: 13
+current_games: 14
+current_goals: 14
 current_assists: 4
-current_points: 17
+current_points: 18
 current_pim: 12
-regular_games: 12
-regular_goals: 12
+regular_games: 13
+regular_goals: 13
 regular_assists: 4
-regular_points: 16
+regular_points: 17
 regular_pim: 12
 playoff_games: 0
 playoff_goals: 0
@@ -36,18 +36,18 @@ previous_goals: 4
 previous_assists: 2
 previous_points: 6
 previous_pim: 8
-career_games: 44
-career_goals: 16
+career_games: 45
+career_goals: 17
 career_assists: 6
-career_points: 22
+career_points: 23
 career_pim: 20
-history_rows_csv: 26-27|regular-season|Germany|UHC Sparkasse Weißenfels|12|12|4|16|12||26-27|cup|Germany|UHC Sparkasse Weißenfels|1|1|0|1|0||25-26|playoffs|Germany|UHC Sparkasse Weißenfels|12|2|0|2|2||25-26|regular-season|Germany|UHC Sparkasse Weißenfels|20|2|2|4|6
+history_rows_csv: 26-27|regular-season|Germany|UHC Sparkasse Weißenfels|13|13|4|17|12||26-27|cup|Germany|UHC Sparkasse Weißenfels|1|1|0|1|0||25-26|playoffs|Germany|UHC Sparkasse Weißenfels|12|2|0|2|2||25-26|regular-season|Germany|UHC Sparkasse Weißenfels|20|2|2|4|6
 assists: 4
-games: 12
-goals: 12
+games: 13
+goals: 13
 penalties: 6
 phase: regular-season
 pim: 12
-points: 16
-rank: 26
+points: 17
+rank: 24
 season: 26-27

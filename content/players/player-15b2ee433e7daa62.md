@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Joel Bachmann
 Category: players
 Slug: player-15b2ee433e7daa62

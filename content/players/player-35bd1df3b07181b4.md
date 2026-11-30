@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Markéta Vrlíková
 Category: players
 Slug: player-35bd1df3b07181b4
@@ -49,5 +49,5 @@ penalties: 1
 phase: regular-season
 pim: 2
 points: 6
-rank: 63
+rank: 67
 season: czw-26-27

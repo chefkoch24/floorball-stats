@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Ondřej Kawulok C
 Category: players
 Slug: player-0870ddffb790bc25
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 0
-rank: 345
+rank: 346
 season: cz-26-27

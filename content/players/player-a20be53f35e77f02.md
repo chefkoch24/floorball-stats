@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Kráčmar Boris
 Category: players
 Slug: player-a20be53f35e77f02

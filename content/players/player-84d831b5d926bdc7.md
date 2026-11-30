@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Lauri Lahti
 Category: players
 Slug: player-84d831b5d926bdc7

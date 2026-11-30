@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Vrúbelová Ela
 Category: players
 Slug: player-cb40d00c95fe7b45
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 5
-rank: 50
+rank: 53
 season: skw-26-27

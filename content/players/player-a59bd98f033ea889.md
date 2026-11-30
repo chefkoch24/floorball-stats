@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Paulikovič Patrik
 Category: players
 Slug: player-a59bd98f033ea889
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 1
-rank: 202
+rank: 204
 season: sk-26-27

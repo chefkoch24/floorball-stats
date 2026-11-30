@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Ellen Eos
 Category: players
 Slug: player-9bfa14aa81b54b7f

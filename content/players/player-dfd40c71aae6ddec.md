@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Matěj Adamec
 Category: players
 Slug: player-dfd40c71aae6ddec
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 0
-rank: 327
+rank: 328
 season: cz-26-27

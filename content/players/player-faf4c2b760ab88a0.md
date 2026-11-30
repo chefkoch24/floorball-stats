@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Frederik Bonk
 Category: players
 Slug: player-faf4c2b760ab88a0

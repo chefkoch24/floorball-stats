@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Jānis Goža
 Category: players
 Slug: player-d30ecfe66ba6c5d3

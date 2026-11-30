@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Luis Moes
 Category: players
 Slug: player-b34c0bba250f1f8a
@@ -11,15 +11,15 @@ season_count: 1
 current_season: 26-27
 current_season_is_tournament: no
 previous_season: n.a.
-current_games: 10
-current_goals: 4
+current_games: 11
+current_goals: 6
 current_assists: 3
-current_points: 7
+current_points: 9
 current_pim: 0
-regular_games: 10
-regular_goals: 4
+regular_games: 11
+regular_goals: 6
 regular_assists: 3
-regular_points: 7
+regular_points: 9
 regular_pim: 0
 playoff_games: 0
 playoff_goals: 0
@@ -36,18 +36,18 @@ previous_goals: 0
 previous_assists: 0
 previous_points: 0
 previous_pim: 0
-career_games: 10
-career_goals: 4
+career_games: 11
+career_goals: 6
 career_assists: 3
-career_points: 7
+career_points: 9
 career_pim: 0
-history_rows_csv: 26-27|regular-season|Germany|ETV Piranhhas Hamburg|10|4|3|7|0
+history_rows_csv: 26-27|regular-season|Germany|ETV Piranhhas Hamburg|11|6|3|9|0
 assists: 3
-games: 10
-goals: 4
+games: 11
+goals: 6
 penalties: 0
 phase: regular-season
 pim: 0
-points: 7
-rank: 73
+points: 9
+rank: 63
 season: 26-27

@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Samuel Suutari
 Category: players
 Slug: player-da57107fd9ae9168

@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Santer Martin
 Category: players
 Slug: player-b17ec6fd8616a261
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 11
-rank: 48
+rank: 49
 season: sk-26-27

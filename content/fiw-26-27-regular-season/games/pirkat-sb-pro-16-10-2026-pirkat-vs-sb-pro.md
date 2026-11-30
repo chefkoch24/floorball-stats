@@ -445,7 +445,7 @@ away_pregame_points_against_pirkat: 3
 away_pregame_points_against_pss: 0
 away_pregame_points_against_spv: 3
 away_pregame_points_against_ssra: 0
-away_pregame_points_against_tps: 0
+away_pregame_points_against_tps: 3
 away_pregame_points_max_difference_2: 6
 away_pregame_points_more_2_difference: 3
 away_pregame_points_per_game: 1.8

@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Kriš Jozef
 Category: players
 Slug: player-d84c784fc2c73a04
@@ -49,5 +49,5 @@ penalties: 5
 phase: regular-season
 pim: 10
 points: 10
-rank: 51
+rank: 52
 season: sk-26-27

@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Slezáková Bronislava
 Category: players
 Slug: player-3aae7ae5493a7245
@@ -11,16 +11,16 @@ season_count: 1
 current_season: skw-26-27
 current_season_is_tournament: no
 previous_season: n.a.
-current_games: 7
+current_games: 8
 current_goals: 1
 current_assists: 0
 current_points: 1
-current_pim: 6
-regular_games: 7
+current_pim: 8
+regular_games: 8
 regular_goals: 1
 regular_assists: 0
 regular_points: 1
-regular_pim: 6
+regular_pim: 8
 playoff_games: 0
 playoff_goals: 0
 playoff_assists: 0
@@ -36,18 +36,18 @@ previous_goals: 0
 previous_assists: 0
 previous_points: 0
 previous_pim: 0
-career_games: 7
+career_games: 8
 career_goals: 1
 career_assists: 0
 career_points: 1
-career_pim: 6
-history_rows_csv: skw-26-27|regular-season|Slovakia Women|ŠK Florbal Modra|7|1|0|1|6
+career_pim: 8
+history_rows_csv: skw-26-27|regular-season|Slovakia Women|ŠK Florbal Modra|8|1|0|1|8
 assists: 0
-games: 7
+games: 8
 goals: 1
-penalties: 3
+penalties: 4
 phase: regular-season
-pim: 6
+pim: 8
 points: 1
-rank: 100
+rank: 104
 season: skw-26-27

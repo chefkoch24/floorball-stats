@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Sina Rüdisühli
 Category: players
 Slug: player-77ecca5924c4f03a

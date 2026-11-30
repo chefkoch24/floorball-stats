@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Juuso Suotula
 Category: players
 Slug: player-a3d815a4c52bef79
@@ -11,15 +11,15 @@ season_count: 2
 current_season: 26-27
 current_season_is_tournament: no
 previous_season: 25-26
-current_games: 12
+current_games: 13
 current_goals: 13
-current_assists: 16
-current_points: 29
+current_assists: 18
+current_points: 31
 current_pim: 6
-regular_games: 11
+regular_games: 12
 regular_goals: 10
-regular_assists: 16
-regular_points: 26
+regular_assists: 18
+regular_points: 28
 regular_pim: 6
 playoff_games: 0
 playoff_goals: 0
@@ -36,18 +36,18 @@ previous_goals: 20
 previous_assists: 21
 previous_points: 41
 previous_pim: 16
-career_games: 39
+career_games: 40
 career_goals: 30
-career_assists: 37
-career_points: 67
+career_assists: 39
+career_points: 69
 career_pim: 22
-history_rows_csv: 26-27|regular-season|Germany|SC DHfK Leipzig|11|10|16|26|6||26-27|cup|Germany|SC DHfK Leipzig|1|3|0|3|0||25-26|playoffs|Germany|SC DHfK Leipzig|8|6|2|8|8||25-26|regular-season|Germany|SC DHfK Leipzig|20|14|19|33|8
-assists: 16
-games: 11
+history_rows_csv: 26-27|regular-season|Germany|SC DHfK Leipzig|12|10|18|28|6||26-27|cup|Germany|SC DHfK Leipzig|1|3|0|3|0||25-26|playoffs|Germany|SC DHfK Leipzig|8|6|2|8|8||25-26|regular-season|Germany|SC DHfK Leipzig|20|14|19|33|8
+assists: 18
+games: 12
 goals: 10
 penalties: 3
 phase: regular-season
 pim: 6
-points: 26
-rank: 4
+points: 28
+rank: 5
 season: 26-27

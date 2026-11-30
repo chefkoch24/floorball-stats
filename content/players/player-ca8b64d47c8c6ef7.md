@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Eetu Puntanen
 Category: players
 Slug: player-ca8b64d47c8c6ef7

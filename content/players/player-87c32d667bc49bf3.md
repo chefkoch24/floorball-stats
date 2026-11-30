@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Rina Rautala
 Category: players
 Slug: player-87c32d667bc49bf3
@@ -49,5 +49,5 @@ penalties: 1
 phase: regular-season
 pim: 2
 points: 5
-rank: 90
+rank: 91
 season: fiw-26-27

@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Leon Schweiger
 Category: players
 Slug: player-f252c2eb281c7eba
@@ -49,5 +49,5 @@ penalties: 2
 phase: regular-season
 pim: 4
 points: 12
-rank: 38
+rank: 42
 season: 26-27

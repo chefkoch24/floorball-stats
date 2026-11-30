@@ -6,24 +6,24 @@ type: game
 game_id: 58876
 home_team: VfL Red Hocks Kaufering
 away_team: ETV Piranhhas Hamburg
-attendance: None
-away_goal_diffs_csv: 
-away_goal_minutes_csv: 
+attendance: 214.0
+away_goal_diffs_csv: -1,-2,-3,-4,-5
+away_goal_minutes_csv: 3.37,4.8,5.08,8.12,10.3
 away_major_penalty_minutes_csv: 
 away_penalty_ends_csv: 
 away_penalty_goals_csv: 
 away_penalty_minutes_csv: 
-game_events_b64: 
-game_events_count: 0
-game_state: scheduled
-game_status: Scheduled
-home_goal_diffs_csv: 
-home_goal_minutes_csv: 
+game_events_b64: W3sibWludXRlIjoiMDM6MjIiLCJwZXJpb2QiOjEsInRlYW0iOiJFVFYgUGlyYW5oaGFzIEhhbWJ1cmciLCJzaWRlIjoiYXdheSIsInNjb3JlIjoiMDoxIiwiZXZlbnRfa2luZCI6ImdvYWwiLCJ0aXRsZSI6IkZsZW1taW5nIFBlciBLw7xobCIsInRpdGxlX3VpZCI6InBsYXllci00ZDUxMzk5MWQ5ZDNlYTQwIiwiYXNzaXN0IjpudWxsLCJhc3Npc3RfdWlkIjpudWxsLCJ0YWciOiJyZWd1bGFyIn0seyJtaW51dGUiOiIwNDo0OCIsInBlcmlvZCI6MSwidGVhbSI6IkVUViBQaXJhbmhoYXMgSGFtYnVyZyIsInNpZGUiOiJhd2F5Iiwic2NvcmUiOiIwOjIiLCJldmVudF9raW5kIjoiZ29hbCIsInRpdGxlIjoiTWVpbmVydCBXYXJkZXR6a2kiLCJ0aXRsZV91aWQiOiJwbGF5ZXItYWY1OWNkYjE2ZjAwNTE0NyIsImFzc2lzdCI6IkJpcmdlciBEZXRobGVmc2VuIiwiYXNzaXN0X3VpZCI6InBsYXllci1mZWJkNzRiMzkxZTA5YzBlIiwidGFnIjoicmVndWxhciJ9LHsibWludXRlIjoiMDU6MDUiLCJwZXJpb2QiOjEsInRlYW0iOiJFVFYgUGlyYW5oaGFzIEhhbWJ1cmciLCJzaWRlIjoiYXdheSIsInNjb3JlIjoiMDozIiwiZXZlbnRfa2luZCI6ImdvYWwiLCJ0aXRsZSI6Ik1hdHMgTWljaGVsIERvc2UiLCJ0aXRsZV91aWQiOiJwbGF5ZXItZDdlNjViZTQ2Y2ZlMDYzOSIsImFzc2lzdCI6IlBhdWwgRGFsbCIsImFzc2lzdF91aWQiOiJwbGF5ZXItYjUzZGNiNzBkZDA2NDA4ZSIsInRhZyI6InJlZ3VsYXIifSx7Im1pbnV0ZSI6IjA4OjA3IiwicGVyaW9kIjoxLCJ0ZWFtIjoiRVRWIFBpcmFuaGhhcyBIYW1idXJnIiwic2lkZSI6ImF3YXkiLCJzY29yZSI6IjA6NCIsImV2ZW50X2tpbmQiOiJnb2FsIiwidGl0bGUiOiJMdWlzIE1vZXMiLCJ0aXRsZV91aWQiOiJwbGF5ZXItYjM0YzBiYmEyNTBmMWY4YSIsImFzc2lzdCI6IkphbiBOaWtsYXMgQnVja2VybWFubiIsImFzc2lzdF91aWQiOiJwbGF5ZXItZmU0M2RmYmFjYmM2M2JkZiIsInRhZyI6InJlZ3VsYXIifSx7Im1pbnV0ZSI6IjEwOjE4IiwicGVyaW9kIjoxLCJ0ZWFtIjoiRVRWIFBpcmFuaGhhcyBIYW1idXJnIiwic2lkZSI6ImF3YXkiLCJzY29yZSI6IjA6NSIsImV2ZW50X2tpbmQiOiJnb2FsIiwidGl0bGUiOiJMdWlzIE1vZXMiLCJ0aXRsZV91aWQiOiJwbGF5ZXItYjM0YzBiYmEyNTBmMWY4YSIsImFzc2lzdCI6IlBhdWwgRGFsbCIsImFzc2lzdF91aWQiOiJwbGF5ZXItYjUzZGNiNzBkZDA2NDA4ZSIsInRhZyI6InJlZ3VsYXIifSx7Im1pbnV0ZSI6IjE5OjE1IiwicGVyaW9kIjoxLCJ0ZWFtIjoiVmZMIFJlZCBIb2NrcyBLYXVmZXJpbmciLCJzaWRlIjoiaG9tZSIsInNjb3JlIjoiMTo1IiwiZXZlbnRfa2luZCI6ImdvYWwiLCJ0aXRsZSI6Ikx1a2FzIFRyaWViIiwidGl0bGVfdWlkIjoicGxheWVyLWI0OTRlNjUxNDc2ZTFiODIiLCJhc3Npc3QiOm51bGwsImFzc2lzdF91aWQiOm51bGwsInRhZyI6InJlZ3VsYXIifSx7Im1pbnV0ZSI6IjIwOjAwIiwicGVyaW9kIjoxLCJ0ZWFtIjpudWxsLCJzaWRlIjoiYnJlYWsiLCJzY29yZSI6bnVsbCwiZXZlbnRfa2luZCI6ImJyZWFrIiwidGl0bGUiOiJFbmQgMXN0IHBlcmlvZCIsImFzc2lzdCI6bnVsbCwidGFnIjpudWxsfSx7Im1pbnV0ZSI6IjAwOjQ4IiwicGVyaW9kIjozLCJ0ZWFtIjoiVmZMIFJlZCBIb2NrcyBLYXVmZXJpbmciLCJzaWRlIjoiaG9tZSIsInNjb3JlIjoiMjo1IiwiZXZlbnRfa2luZCI6ImdvYWwiLCJ0aXRsZSI6IkplcmVtaWFzIFByb2JzdCIsInRpdGxlX3VpZCI6InBsYXllci03M2U4NzNmOTgxYjQ2MjBiIiwiYXNzaXN0IjoiSm9uYXRoYW4gS3JldmV0IiwiYXNzaXN0X3VpZCI6InBsYXllci0yMjY0OTM4ZmQ4MGEzZGI4IiwidGFnIjoicmVndWxhciJ9LHsibWludXRlIjoiMTc6NTQiLCJwZXJpb2QiOjMsInRlYW0iOiJWZkwgUmVkIEhvY2tzIEthdWZlcmluZyIsInNpZGUiOiJob21lIiwic2NvcmUiOiIzOjUiLCJldmVudF9raW5kIjoiZ29hbCIsInRpdGxlIjoiTWFyY28gVG9iaXNjaCIsInRpdGxlX3VpZCI6InBsYXllci05YTVkMDk2NDJlN2Q5OTEzIiwiYXNzaXN0IjoiRGFuaWVsIFdpcGZsZXIiLCJhc3Npc3RfdWlkIjoicGxheWVyLWU5MDgyYjk4MzE5ZmU2OTEiLCJ0YWciOiJyZWd1bGFyIn0seyJtaW51dGUiOiIxODozMSIsInBlcmlvZCI6MywidGVhbSI6IlZmTCBSZWQgSG9ja3MgS2F1ZmVyaW5nIiwic2lkZSI6ImhvbWUiLCJzY29yZSI6IjQ6NSIsImV2ZW50X2tpbmQiOiJnb2FsIiwidGl0bGUiOiJHcmVnb3IgRGVuayIsInRpdGxlX3VpZCI6InBsYXllci0xY2IxMjYxNGM4ZDE4NWZlIiwiYXNzaXN0IjoiVG9iaWFzIEh1dHRlciIsImFzc2lzdF91aWQiOiJwbGF5ZXItYzViMTA5ODE0ODJhNTNkZiIsInRhZyI6InJlZ3VsYXIifSx7Im1pbnV0ZSI6IjE4OjM0IiwicGVyaW9kIjozLCJ0ZWFtIjoiVmZMIFJlZCBIb2NrcyBLYXVmZXJpbmciLCJzaWRlIjoiaG9tZSIsInNjb3JlIjoiNTo1IiwiZXZlbnRfa2luZCI6ImdvYWwiLCJ0aXRsZSI6IlBhc2NhbCBSaWXDnyIsInRpdGxlX3VpZCI6InBsYXllci1lNDk1MDJmOWI1M2ZlYzcwIiwiYXNzaXN0IjpudWxsLCJhc3Npc3RfdWlkIjpudWxsLCJ0YWciOiJyZWd1bGFyIn0seyJtaW51dGUiOiI2MDowMCIsInBlcmlvZCI6MywidGVhbSI6bnVsbCwic2lkZSI6ImJyZWFrIiwic2NvcmUiOm51bGwsImV2ZW50X2tpbmQiOiJicmVhayIsInRpdGxlIjoiRW5kIG9mIHJlZ3VsYXRpb24iLCJhc3Npc3QiOm51bGwsInRhZyI6bnVsbH0seyJtaW51dGUiOiJPVCAwMDozMiIsInBlcmlvZCI6NCwidGVhbSI6IlZmTCBSZWQgSG9ja3MgS2F1ZmVyaW5nIiwic2lkZSI6ImhvbWUiLCJzY29yZSI6IjY6NSIsImV2ZW50X2tpbmQiOiJnb2FsIiwidGl0bGUiOiJFZXR1IFNpbW9sYSIsInRpdGxlX3VpZCI6InBsYXllci1lNjYxMzQ2OGUzYmUyYzgxIiwiYXNzaXN0IjoiUmFwaGFlbCBIZWluemVsbWFubiIsImFzc2lzdF91aWQiOiJwbGF5ZXItOGM4NmU5NzY4N2NjZmI0OSIsInRhZyI6InJlZ3VsYXIifV0=
+game_events_count: 13
+game_state: played
+game_status: match_record_closed
+home_goal_diffs_csv: -4,-3,-2,-1,0,1
+home_goal_minutes_csv: 19.25,40.8,57.9,58.52,58.57,60.53
 home_major_penalty_minutes_csv: 
 home_penalty_ends_csv: 
 home_penalty_goals_csv: 
 home_penalty_minutes_csv: 
-ingame_status: None
+ingame_status: extratime
 pregame_h2h_away_split_goal_diff_per_game: -1.57
 pregame_h2h_away_split_points_per_game: 0.57
 pregame_h2h_common_away_goal_diff_per_game: -0.64
@@ -71,13 +71,13 @@ pregame_h2h_special_away_pk_eff: 61.54
 pregame_h2h_special_away_pp_eff: 57.14
 pregame_h2h_special_home_pk_eff: 66.67
 pregame_h2h_special_home_pp_eff: 16.669999999999998
-result_string: None
+result_string: 6:5 n.V.
 start_time: 14:00
-timeline_away_goals_csv: 0
-timeline_diffs_csv: 0
-timeline_home_goals_csv: 0
-timeline_max_minute: 60.0
-timeline_minutes_csv: 0.0
+timeline_away_goals_csv: 0,1,2,3,4,5,5,5,5,5,5,5
+timeline_diffs_csv: 0,-1,-2,-3,-4,-5,-4,-3,-2,-1,0,1
+timeline_home_goals_csv: 0,0,0,0,0,0,1,2,3,4,5,6
+timeline_max_minute: 70.0
+timeline_minutes_csv: 0.0,3.37,4.8,5.08,8.12,10.3,19.25,40.8,57.9,58.52,58.57,60.53
 home_away_points: 0
 home_boxplay: 0
 home_boxplay_efficiency: n.a.
@@ -89,38 +89,38 @@ home_boxplay_third_period: 0
 home_close_game_loss: 0
 home_close_game_overtime: 0
 home_close_game_win: 0
-home_draws: 1
-home_equalizer_goals: 0
+home_draws: 0
+home_equalizer_goals: 1
 home_equalizer_goals_against: 0
 home_first_goal_of_match: 0
-home_first_goal_of_match_against: 0
-home_games: 0
-home_goal_difference: 0
-home_goals: 0
-home_goals_against: 0
+home_first_goal_of_match_against: 1
+home_games: 1
+home_goal_difference: 1
+home_goals: 6
+home_goals_against: 5
 home_goals_against_away: 0
-home_goals_against_home: 0
+home_goals_against_home: 5
 home_goals_against_in_boxplay: 0
 home_goals_against_in_powerplay: 0
 home_goals_away: 0
-home_goals_home: 0
+home_goals_home: 6
 home_goals_in_boxplay: 0
-home_goals_in_first_period: 0
-home_goals_in_first_period_against: 0
-home_goals_in_overtime: 0
+home_goals_in_first_period: 1
+home_goals_in_first_period_against: 5
+home_goals_in_overtime: 1
 home_goals_in_overtime_against: 0
 home_goals_in_penalty_shootout: 0
 home_goals_in_penalty_shootout_against: 0
 home_goals_in_powerplay: 0
 home_goals_in_second_period: 0
 home_goals_in_second_period_against: 0
-home_goals_in_third_period: 0
+home_goals_in_third_period: 4
 home_goals_in_third_period_against: 0
-home_home_points: 1
+home_home_points: 2
 home_loss_1: 0
 home_losses: 0
 home_over_time_losses: 0
-home_over_time_wins: 0
+home_over_time_wins: 1
 home_penalties: 0
 home_penalty_10: 0
 home_penalty_2: 0
@@ -134,15 +134,16 @@ home_penalty_shootout_wins: 0
 home_penalty_shot_goals: 0
 home_penalty_shot_goals_against: 0
 home_penalty_third_period: 0
-home_points: 1
-home_points_after_55_min: 0
-home_points_after_58_min: 0
-home_points_after_59_min: 0
+home_points: 2
+home_points_after_55_min: 1
+home_points_after_58_min: 1
+home_points_after_59_min: 2
 home_points_after_first_period: 0
 home_points_after_second_period: 0
-home_points_after_third_period: 0
+home_points_after_third_period: 1
+home_points_against_etv_piranhhas_hamburg: 2
 home_points_max_difference_2: 0
-home_points_more_2_difference: 0
+home_points_more_2_difference: 2
 home_powerplay: 0
 home_powerplay_efficiency: n.a.
 home_powerplay_first_period: 0
@@ -150,9 +151,9 @@ home_powerplay_overtime: 0
 home_powerplay_second_period: 0
 home_powerplay_seconds: 0
 home_powerplay_third_period: 0
-home_take_the_lead_goals: 0
-home_take_the_lead_goals_against: 0
-home_win_1: 0
+home_take_the_lead_goals: 1
+home_take_the_lead_goals_against: 1
+home_win_1: 1
 home_wins: 0
 away_away_points: 1
 away_boxplay: 0
@@ -165,37 +166,37 @@ away_boxplay_third_period: 0
 away_close_game_loss: 0
 away_close_game_overtime: 0
 away_close_game_win: 0
-away_draws: 1
+away_draws: 0
 away_equalizer_goals: 0
-away_equalizer_goals_against: 0
-away_first_goal_of_match: 0
+away_equalizer_goals_against: 1
+away_first_goal_of_match: 1
 away_first_goal_of_match_against: 0
-away_games: 0
-away_goal_difference: 0
-away_goals: 0
-away_goals_against: 0
-away_goals_against_away: 0
+away_games: 1
+away_goal_difference: -1
+away_goals: 5
+away_goals_against: 6
+away_goals_against_away: 6
 away_goals_against_home: 0
 away_goals_against_in_boxplay: 0
 away_goals_against_in_powerplay: 0
-away_goals_away: 0
+away_goals_away: 5
 away_goals_home: 0
 away_goals_in_boxplay: 0
-away_goals_in_first_period: 0
-away_goals_in_first_period_against: 0
+away_goals_in_first_period: 5
+away_goals_in_first_period_against: 1
 away_goals_in_overtime: 0
-away_goals_in_overtime_against: 0
+away_goals_in_overtime_against: 1
 away_goals_in_penalty_shootout: 0
 away_goals_in_penalty_shootout_against: 0
 away_goals_in_powerplay: 0
 away_goals_in_second_period: 0
 away_goals_in_second_period_against: 0
 away_goals_in_third_period: 0
-away_goals_in_third_period_against: 0
+away_goals_in_third_period_against: 4
 away_home_points: 0
-away_loss_1: 0
+away_loss_1: 1
 away_losses: 0
-away_over_time_losses: 0
+away_over_time_losses: 1
 away_over_time_wins: 0
 away_penalties: 0
 away_penalty_10: 0
@@ -211,14 +212,15 @@ away_penalty_shot_goals: 0
 away_penalty_shot_goals_against: 0
 away_penalty_third_period: 0
 away_points: 1
-away_points_after_55_min: 0
-away_points_after_58_min: 0
-away_points_after_59_min: 0
-away_points_after_first_period: 0
-away_points_after_second_period: 0
-away_points_after_third_period: 0
+away_points_after_55_min: 2
+away_points_after_58_min: 2
+away_points_after_59_min: 1
+away_points_after_first_period: 3
+away_points_after_second_period: 3
+away_points_after_third_period: 1
+away_points_against_vfl_red_hocks_kaufering: 1
 away_points_max_difference_2: 0
-away_points_more_2_difference: 0
+away_points_more_2_difference: 1
 away_powerplay: 0
 away_powerplay_efficiency: n.a.
 away_powerplay_first_period: 0
@@ -226,8 +228,8 @@ away_powerplay_overtime: 0
 away_powerplay_second_period: 0
 away_powerplay_seconds: 0
 away_powerplay_third_period: 0
-away_take_the_lead_goals: 0
-away_take_the_lead_goals_against: 0
+away_take_the_lead_goals: 1
+away_take_the_lead_goals_against: 1
 away_win_1: 0
 away_wins: 0
 home_pregame_away_points: 12
@@ -321,7 +323,7 @@ home_pregame_points_after_third_period: 25
 home_pregame_points_against_berlin_rockets: 0
 home_pregame_points_against_blau_weiss_96_schenefeld: 3
 home_pregame_points_against_djk_holzbuttgen: 6
-home_pregame_points_against_etv_piranhhas_hamburg: 0
+home_pregame_points_against_etv_piranhhas_hamburg: 2
 home_pregame_points_against_fbc_munchen: 3
 home_pregame_points_against_floor_fighters_chemnitz: 3
 home_pregame_points_against_mfbc_leipzig: 3
@@ -445,7 +447,7 @@ away_pregame_points_against_sc_dhfk_leipzig: 0
 away_pregame_points_against_ssf_dragons_bonn: 3
 away_pregame_points_against_uhc_sparkasse_weissenfels: 0
 away_pregame_points_against_unihockey_igels_dresden: 3
-away_pregame_points_against_vfl_red_hocks_kaufering: 3
+away_pregame_points_against_vfl_red_hocks_kaufering: 4
 away_pregame_points_max_difference_2: 4
 away_pregame_points_more_2_difference: 11
 away_pregame_points_per_game: 1.25

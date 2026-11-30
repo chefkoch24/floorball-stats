@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Jan Peška
 Category: players
 Slug: player-5727cdef6cb55fae
@@ -49,5 +49,5 @@ penalties: 4
 phase: regular-season
 pim: 8
 points: 7
-rank: 113
+rank: 115
 season: cz-26-27

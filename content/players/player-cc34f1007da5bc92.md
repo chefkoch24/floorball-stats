@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Hannah Herrmann
 Category: players
 Slug: player-cc34f1007da5bc92

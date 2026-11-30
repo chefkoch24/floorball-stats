@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Tim Döbeli
 Category: players
 Slug: player-f67ef6ef8a88287c

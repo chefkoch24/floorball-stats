@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Maja Helman
 Category: players
 Slug: player-636599e443eecad0
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 17
-rank: 9
+rank: 10
 season: czw-26-27

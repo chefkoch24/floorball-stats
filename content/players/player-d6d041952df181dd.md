@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Anna Sládková
 Category: players
 Slug: player-d6d041952df181dd
@@ -49,5 +49,5 @@ penalties: 4
 phase: regular-season
 pim: 8
 points: 5
-rank: 78
+rank: 85
 season: czw-26-27

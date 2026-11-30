@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Malika Agouzoul
 Category: players
 Slug: player-fd0797fcd7fafcc6

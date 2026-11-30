@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Radim Křenek
 Category: players
 Slug: player-a42e15a6e1ee6bb1
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 7
-rank: 118
+rank: 120
 season: cz-26-27

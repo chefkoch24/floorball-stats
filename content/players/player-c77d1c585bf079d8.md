@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Domenick Rotgang
 Category: players
 Slug: player-c77d1c585bf079d8
@@ -11,12 +11,12 @@ season_count: 2
 current_season: 26-27
 current_season_is_tournament: no
 previous_season: 25-26
-current_games: 11
+current_games: 12
 current_goals: 0
 current_assists: 4
 current_points: 4
 current_pim: 0
-regular_games: 10
+regular_games: 11
 regular_goals: 0
 regular_assists: 2
 regular_points: 2
@@ -36,18 +36,18 @@ previous_goals: 1
 previous_assists: 2
 previous_points: 3
 previous_pim: 2
-career_games: 26
+career_games: 27
 career_goals: 1
 career_assists: 4
 career_points: 5
 career_pim: 2
-history_rows_csv: 26-27|regular-season|Germany|Berlin Rockets|10|0|2|2|0||26-27|cup|Germany|Berlin Rockets|1|0|2|2|0||25-26|regular-season|Germany|Berlin Rockets|16|1|2|3|2
+history_rows_csv: 26-27|regular-season|Germany|Berlin Rockets|11|0|2|2|0||26-27|cup|Germany|Berlin Rockets|1|0|2|2|0||25-26|regular-season|Germany|Berlin Rockets|16|1|2|3|2
 assists: 2
-games: 10
+games: 11
 goals: 0
 penalties: 0
 phase: regular-season
 pim: 0
 points: 2
-rank: 164
+rank: 174
 season: 26-27

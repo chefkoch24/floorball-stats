@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Linda Fuchsova
 Category: players
 Slug: player-dabf243360ad5510
@@ -11,15 +11,15 @@ season_count: 1
 current_season: czw-26-27
 current_season_is_tournament: no
 previous_season: n.a.
-current_games: 8
-current_goals: 8
-current_assists: 5
-current_points: 13
+current_games: 9
+current_goals: 13
+current_assists: 6
+current_points: 19
 current_pim: 0
-regular_games: 8
-regular_goals: 8
-regular_assists: 5
-regular_points: 13
+regular_games: 9
+regular_goals: 13
+regular_assists: 6
+regular_points: 19
 regular_pim: 0
 playoff_games: 0
 playoff_goals: 0
@@ -36,18 +36,18 @@ previous_goals: 0
 previous_assists: 0
 previous_points: 0
 previous_pim: 0
-career_games: 9
-career_goals: 9
-career_assists: 5
-career_points: 14
+career_games: 10
+career_goals: 14
+career_assists: 6
+career_points: 20
 career_pim: 0
-history_rows_csv: czw-26-27|regular-season|Czech Republic Women|Tatran Střešovice|8|8|5|13|0||ccw-26-27|tournament|IFF Champions Cup Women|Tatran Střešovice|1|1|0|1|0
-assists: 5
-games: 8
-goals: 8
+history_rows_csv: czw-26-27|regular-season|Czech Republic Women|Tatran Střešovice|9|13|6|19|0||ccw-26-27|tournament|IFF Champions Cup Women|Tatran Střešovice|1|1|0|1|0
+assists: 6
+games: 9
+goals: 13
 penalties: 0
 phase: regular-season
 pim: 0
-points: 13
-rank: 15
+points: 19
+rank: 5
 season: czw-26-27

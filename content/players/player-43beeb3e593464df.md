@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Nooa Laurila
 Category: players
 Slug: player-43beeb3e593464df
@@ -11,12 +11,12 @@ season_count: 1
 current_season: 26-27
 current_season_is_tournament: no
 previous_season: n.a.
-current_games: 13
+current_games: 14
 current_goals: 2
 current_assists: 9
 current_points: 11
 current_pim: 0
-regular_games: 12
+regular_games: 13
 regular_goals: 2
 regular_assists: 8
 regular_points: 10
@@ -36,18 +36,18 @@ previous_goals: 0
 previous_assists: 0
 previous_points: 0
 previous_pim: 0
-career_games: 12
+career_games: 13
 career_goals: 2
 career_assists: 8
 career_points: 10
 career_pim: 0
-history_rows_csv: 26-27|regular-season|Germany|Floor Fighters Chemnitz|12|2|8|10|0||26-27|cup|Germany|Floor Fighters Chemnitz|1|0|1|1|0
+history_rows_csv: 26-27|regular-season|Germany|Floor Fighters Chemnitz|13|2|8|10|0||26-27|cup|Germany|Floor Fighters Chemnitz|1|0|1|1|0
 assists: 8
-games: 12
+games: 13
 goals: 2
 penalties: 0
 phase: regular-season
 pim: 0
 points: 10
-rank: 54
+rank: 61
 season: 26-27

@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Wille Knuthas
 Category: players
 Slug: player-3ff0be2631b3481e

@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Joel Lindberg
 Category: players
 Slug: player-b7eca8dcbdd7a5c6

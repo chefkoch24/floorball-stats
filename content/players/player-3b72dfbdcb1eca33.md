@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Marek Polakovič
 Category: players
 Slug: player-3b72dfbdcb1eca33
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 0
-rank: 257
+rank: 259
 season: sk-26-27

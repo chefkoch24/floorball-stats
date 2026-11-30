@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Helmi Järvi
 Category: players
 Slug: player-ebd4f61d90f18461

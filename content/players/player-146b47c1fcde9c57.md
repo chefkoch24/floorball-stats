@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Kateřina Vrlová
 Category: players
 Slug: player-146b47c1fcde9c57
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 0
-rank: 254
+rank: 257
 season: czw-26-27

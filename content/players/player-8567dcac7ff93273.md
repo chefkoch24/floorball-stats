@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Gabriela Vaculová
 Category: players
 Slug: player-8567dcac7ff93273
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 6
-rank: 62
+rank: 66
 season: czw-26-27

@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Markéta Prontekerová
 Category: players
 Slug: player-5d73c7be1f0e03bb
@@ -49,5 +49,5 @@ penalties: 2
 phase: regular-season
 pim: 4
 points: 10
-rank: 32
+rank: 35
 season: czw-26-27

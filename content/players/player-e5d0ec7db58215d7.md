@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Vilma Lehtola
 Category: players
 Slug: player-e5d0ec7db58215d7

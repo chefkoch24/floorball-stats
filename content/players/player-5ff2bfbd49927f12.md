@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Martin Hempfling
 Category: players
 Slug: player-5ff2bfbd49927f12
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 1
-rank: 212
+rank: 217
 season: 26-27

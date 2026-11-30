@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Nicol Fryčová
 Category: players
 Slug: player-a0f0c8f821ee5eb4
@@ -49,5 +49,5 @@ penalties: 1
 phase: regular-season
 pim: 2
 points: 9
-rank: 34
+rank: 37
 season: czw-26-27

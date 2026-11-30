@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Nicolas Fedorčák
 Category: players
 Slug: player-eb53619de774b8ef
@@ -11,15 +11,15 @@ season_count: 2
 current_season: sk-26-27
 current_season_is_tournament: no
 previous_season: sk-25-26
-current_games: 9
-current_goals: 14
-current_assists: 11
-current_points: 25
+current_games: 10
+current_goals: 17
+current_assists: 12
+current_points: 29
 current_pim: 0
-regular_games: 9
-regular_goals: 14
-regular_assists: 11
-regular_points: 25
+regular_games: 10
+regular_goals: 17
+regular_assists: 12
+regular_points: 29
 regular_pim: 0
 playoff_games: 0
 playoff_goals: 0
@@ -36,18 +36,18 @@ previous_goals: 12
 previous_assists: 18
 previous_points: 30
 previous_pim: 2
-career_games: 30
-career_goals: 26
-career_assists: 29
-career_points: 55
+career_games: 31
+career_goals: 29
+career_assists: 30
+career_points: 59
 career_pim: 2
-history_rows_csv: sk-26-27|regular-season|Slovakia|FaBK ATU Košice|9|14|11|25|0||sk-25-26|playoffs|Slovakia|FaBK ATU Košice|4|0|3|3|2||sk-25-26|regular-season|Slovakia|FaBK ATU Košice|17|12|15|27|0
-assists: 11
-games: 9
-goals: 14
+history_rows_csv: sk-26-27|regular-season|Slovakia|FaBK ATU Košice|10|17|12|29|0||sk-25-26|playoffs|Slovakia|FaBK ATU Košice|4|0|3|3|2||sk-25-26|regular-season|Slovakia|FaBK ATU Košice|17|12|15|27|0
+assists: 12
+games: 10
+goals: 17
 penalties: 0
 phase: regular-season
 pim: 0
-points: 25
-rank: 6
+points: 29
+rank: 2
 season: sk-26-27

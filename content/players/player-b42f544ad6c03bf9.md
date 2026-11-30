@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Luca-Leon Beyrich
 Category: players
 Slug: player-b42f544ad6c03bf9
@@ -11,16 +11,16 @@ season_count: 2
 current_season: 26-27
 current_season_is_tournament: no
 previous_season: 25-26
-current_games: 12
+current_games: 13
 current_goals: 4
 current_assists: 2
 current_points: 6
-current_pim: 0
-regular_games: 11
+current_pim: 2
+regular_games: 12
 regular_goals: 4
 regular_assists: 2
 regular_points: 6
-regular_pim: 0
+regular_pim: 2
 playoff_games: 0
 playoff_goals: 0
 playoff_assists: 0
@@ -36,18 +36,18 @@ previous_goals: 3
 previous_assists: 1
 previous_points: 4
 previous_pim: 4
-career_games: 31
+career_games: 32
 career_goals: 7
 career_assists: 3
 career_points: 10
-career_pim: 4
-history_rows_csv: 26-27|regular-season|Germany|UHC Sparkasse Weißenfels|11|4|2|6|0||26-27|cup|Germany|UHC Sparkasse Weißenfels|1|0|0|0|0||25-26|playoffs|Germany|UHC Sparkasse Weißenfels|12|1|0|1|2||25-26|regular-season|Germany|UHC Sparkasse Weißenfels|8|2|1|3|2
+career_pim: 6
+history_rows_csv: 26-27|regular-season|Germany|UHC Sparkasse Weißenfels|12|4|2|6|2||26-27|cup|Germany|UHC Sparkasse Weißenfels|1|0|0|0|0||25-26|playoffs|Germany|UHC Sparkasse Weißenfels|12|1|0|1|2||25-26|regular-season|Germany|UHC Sparkasse Weißenfels|8|2|1|3|2
 assists: 2
-games: 11
+games: 12
 goals: 4
-penalties: 0
+penalties: 1
 phase: regular-season
-pim: 0
+pim: 2
 points: 6
-rank: 88
+rank: 94
 season: 26-27

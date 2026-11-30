@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Adam Šmíd
 Category: players
 Slug: player-77da65e123f02eb7
@@ -11,15 +11,15 @@ season_count: 2
 current_season: cz-26-27
 current_season_is_tournament: no
 previous_season: cz-25-26
-current_games: 13
+current_games: 14
 current_goals: 3
-current_assists: 1
-current_points: 4
+current_assists: 2
+current_points: 5
 current_pim: 2
-regular_games: 8
+regular_games: 9
 regular_goals: 2
-regular_assists: 0
-regular_points: 2
+regular_assists: 1
+regular_points: 3
 regular_pim: 2
 playoff_games: 0
 playoff_goals: 0
@@ -36,18 +36,18 @@ previous_goals: 10
 previous_assists: 7
 previous_points: 17
 previous_pim: 4
-career_games: 36
+career_games: 37
 career_goals: 12
-career_assists: 7
-career_points: 19
+career_assists: 8
+career_points: 20
 career_pim: 6
-history_rows_csv: cz-26-27|regular-season|Czech Republic|1. SC TEMPISH Vítkovice|8|2|0|2|2||cz-26-27|cup|Czech Republic|1. SC TEMPISH Vítkovice / Sokol Benátky n/J / Sokol Benátky n/J / 1. SC TEMPISH Vítkovice|5|1|1|2|0||cz-25-26|playoffs|Czech Republic|1. SC NATIOS Vítkovice|6|0|1|1|0||cz-25-26|regular-season|Czech Republic|1. SC NATIOS Vítkovice|22|10|6|16|4
-assists: 0
-games: 8
+history_rows_csv: cz-26-27|regular-season|Czech Republic|1. SC TEMPISH Vítkovice|9|2|1|3|2||cz-26-27|cup|Czech Republic|1. SC TEMPISH Vítkovice / Sokol Benátky n/J / Sokol Benátky n/J / 1. SC TEMPISH Vítkovice|5|1|1|2|0||cz-25-26|playoffs|Czech Republic|1. SC NATIOS Vítkovice|6|0|1|1|0||cz-25-26|regular-season|Czech Republic|1. SC NATIOS Vítkovice|22|10|6|16|4
+assists: 1
+games: 9
 goals: 2
 penalties: 1
 phase: regular-season
 pim: 2
-points: 2
-rank: 191
+points: 3
+rank: 171
 season: cz-26-27

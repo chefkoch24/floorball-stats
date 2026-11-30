@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Vojtek Erik
 Category: players
 Slug: player-68af552aacdc9182
@@ -49,5 +49,5 @@ penalties: 2
 phase: regular-season
 pim: 4
 points: 14
-rank: 32
+rank: 34
 season: sk-26-27

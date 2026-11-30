@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Dominik Vinárek
 Category: players
 Slug: player-cda05be4437502a3
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 3
-rank: 170
+rank: 173
 season: cz-26-27

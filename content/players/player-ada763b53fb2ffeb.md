@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Lara Ulrich
 Category: players
 Slug: player-ada763b53fb2ffeb

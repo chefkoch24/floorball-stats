@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: David Dürler
 Category: players
 Slug: player-a1dc252fdf79b2e6

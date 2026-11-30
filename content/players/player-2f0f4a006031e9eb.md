@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Viljami Virtanen
 Category: players
 Slug: player-2f0f4a006031e9eb

@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Jonas-Fynn Wende
 Category: players
 Slug: player-b851e73708e0d0ac
@@ -11,12 +11,12 @@ season_count: 2
 current_season: 26-27
 current_season_is_tournament: no
 previous_season: 25-26
-current_games: 13
+current_games: 14
 current_goals: 4
 current_assists: 4
 current_points: 8
 current_pim: 2
-regular_games: 12
+regular_games: 13
 regular_goals: 3
 regular_assists: 4
 regular_points: 7
@@ -36,18 +36,18 @@ previous_goals: 4
 previous_assists: 1
 previous_points: 5
 previous_pim: 14
-career_games: 31
+career_games: 32
 career_goals: 7
 career_assists: 5
 career_points: 12
 career_pim: 16
-history_rows_csv: 26-27|regular-season|Germany|ETV Piranhhas Hamburg|12|3|4|7|2||26-27|cup|Germany|ETV Piranhhas Hamburg|1|1|0|1|0||25-26|regular-season|Germany|Blau-Weiß 96 Schenefeld|19|4|1|5|14
+history_rows_csv: 26-27|regular-season|Germany|ETV Piranhhas Hamburg|13|3|4|7|2||26-27|cup|Germany|ETV Piranhhas Hamburg|1|1|0|1|0||25-26|regular-season|Germany|Blau-Weiß 96 Schenefeld|19|4|1|5|14
 assists: 4
-games: 12
+games: 13
 goals: 3
 penalties: 1
 phase: regular-season
 pim: 2
 points: 7
-rank: 77
+rank: 85
 season: 26-27

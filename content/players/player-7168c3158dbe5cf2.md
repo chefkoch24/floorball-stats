@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Arttu Äijälä
 Category: players
 Slug: player-7168c3158dbe5cf2
@@ -11,15 +11,15 @@ season_count: 1
 current_season: 26-27
 current_season_is_tournament: no
 previous_season: n.a.
-current_games: 12
-current_goals: 3
-current_assists: 7
-current_points: 10
+current_games: 13
+current_goals: 5
+current_assists: 8
+current_points: 13
 current_pim: 6
-regular_games: 11
-regular_goals: 3
-regular_assists: 6
-regular_points: 9
+regular_games: 12
+regular_goals: 5
+regular_assists: 7
+regular_points: 12
 regular_pim: 6
 playoff_games: 0
 playoff_goals: 0
@@ -36,18 +36,18 @@ previous_goals: 0
 previous_assists: 0
 previous_points: 0
 previous_pim: 0
-career_games: 11
-career_goals: 3
-career_assists: 6
-career_points: 9
+career_games: 12
+career_goals: 5
+career_assists: 7
+career_points: 12
 career_pim: 6
-history_rows_csv: 26-27|regular-season|Germany|Berlin Rockets|11|3|6|9|6||26-27|cup|Germany|Berlin Rockets|1|0|1|1|0
-assists: 6
-games: 11
-goals: 3
+history_rows_csv: 26-27|regular-season|Germany|Berlin Rockets|12|5|7|12|6||26-27|cup|Germany|Berlin Rockets|1|0|1|1|0
+assists: 7
+games: 12
+goals: 5
 penalties: 3
 phase: regular-season
 pim: 6
-points: 9
-rank: 61
+points: 12
+rank: 46
 season: 26-27

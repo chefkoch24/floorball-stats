@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Juliet Lehtilä
 Category: players
 Slug: player-6dd76c859f816ba3
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 2
-rank: 131
+rank: 134
 season: fiw-26-27

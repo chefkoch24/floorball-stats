@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Tomáš Jurica
 Category: players
 Slug: player-83f2aab4f87079ec
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 17
-rank: 21
+rank: 22
 season: sk-26-27

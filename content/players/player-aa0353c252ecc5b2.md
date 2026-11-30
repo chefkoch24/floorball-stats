@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Elvira Nässén
 Category: players
 Slug: player-aa0353c252ecc5b2

@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Michal Franek
 Category: players
 Slug: player-ce3158ee6252abd7
@@ -49,5 +49,5 @@ penalties: 4
 phase: regular-season
 pim: 8
 points: 7
-rank: 78
+rank: 80
 season: sk-26-27

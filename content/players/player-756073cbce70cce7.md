@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Elias Amstutz
 Category: players
 Slug: player-756073cbce70cce7

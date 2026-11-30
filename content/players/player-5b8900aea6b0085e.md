@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Šimon Hatala
 Category: players
 Slug: player-5b8900aea6b0085e
@@ -49,5 +49,5 @@ penalties: 3
 phase: regular-season
 pim: 6
 points: 19
-rank: 18
+rank: 19
 season: sk-26-27

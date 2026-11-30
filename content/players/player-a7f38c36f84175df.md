@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Nikola Pieczonková
 Category: players
 Slug: player-a7f38c36f84175df

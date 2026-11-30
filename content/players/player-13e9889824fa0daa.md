@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Marius Schwartz
 Category: players
 Slug: player-13e9889824fa0daa
@@ -11,15 +11,15 @@ season_count: 2
 current_season: 26-27
 current_season_is_tournament: no
 previous_season: 25-26
-current_games: 12
-current_goals: 7
+current_games: 13
+current_goals: 8
 current_assists: 3
-current_points: 10
+current_points: 11
 current_pim: 10
-regular_games: 11
-regular_goals: 7
+regular_games: 12
+regular_goals: 8
 regular_assists: 3
-regular_points: 10
+regular_points: 11
 regular_pim: 10
 playoff_games: 0
 playoff_goals: 0
@@ -36,18 +36,18 @@ previous_goals: 15
 previous_assists: 10
 previous_points: 25
 previous_pim: 12
-career_games: 31
-career_goals: 22
+career_games: 32
+career_goals: 23
 career_assists: 13
-career_points: 35
+career_points: 36
 career_pim: 22
-history_rows_csv: 26-27|regular-season|Germany|Blau-Weiß 96 Schenefeld|11|7|3|10|10||26-27|cup|Germany|Blau-Weiß 96 Schenefeld|1|0|0|0|0||25-26|regular-season|Germany|Blau-Weiß 96 Schenefeld|20|15|10|25|12
+history_rows_csv: 26-27|regular-season|Germany|Blau-Weiß 96 Schenefeld|12|8|3|11|10||26-27|cup|Germany|Blau-Weiß 96 Schenefeld|1|0|0|0|0||25-26|regular-season|Germany|Blau-Weiß 96 Schenefeld|20|15|10|25|12
 assists: 3
-games: 11
-goals: 7
+games: 12
+goals: 8
 penalties: 5
 phase: regular-season
 pim: 10
-points: 10
+points: 11
 rank: 49
 season: 26-27

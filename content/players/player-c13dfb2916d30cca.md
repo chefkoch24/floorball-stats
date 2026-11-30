@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Jakub Baksay
 Category: players
 Slug: player-c13dfb2916d30cca
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 26
-rank: 4
+rank: 5
 season: sk-26-27

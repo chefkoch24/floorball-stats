@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Jakub Smutný
 Category: players
 Slug: player-46db0ecad9ef0f2d
@@ -49,5 +49,5 @@ penalties: 1
 phase: regular-season
 pim: 2
 points: 4
-rank: 163
+rank: 166
 season: cz-26-27

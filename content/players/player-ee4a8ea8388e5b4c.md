@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Conrad Lehwalder
 Category: players
 Slug: player-ee4a8ea8388e5b4c
@@ -11,15 +11,15 @@ season_count: 2
 current_season: 26-27
 current_season_is_tournament: no
 previous_season: 25-26
-current_games: 11
+current_games: 12
 current_goals: 4
-current_assists: 5
-current_points: 9
+current_assists: 6
+current_points: 10
 current_pim: 0
-regular_games: 10
+regular_games: 11
 regular_goals: 4
-regular_assists: 4
-regular_points: 8
+regular_assists: 5
+regular_points: 9
 regular_pim: 0
 playoff_games: 0
 playoff_goals: 0
@@ -36,18 +36,18 @@ previous_goals: 3
 previous_assists: 2
 previous_points: 5
 previous_pim: 4
-career_games: 29
+career_games: 30
 career_goals: 7
-career_assists: 6
-career_points: 13
+career_assists: 7
+career_points: 14
 career_pim: 4
-history_rows_csv: 26-27|regular-season|Germany|DJK Holzbüttgen|10|4|4|8|0||26-27|cup|Germany|DJK Holzbüttgen|1|0|1|1|0||25-26|playoffs|Germany|DJK Holzbüttgen|3|0|0|0|0||25-26|regular-season|Germany|DJK Holzbüttgen|16|3|2|5|4
-assists: 4
-games: 10
+history_rows_csv: 26-27|regular-season|Germany|DJK Holzbüttgen|11|4|5|9|0||26-27|cup|Germany|DJK Holzbüttgen|1|0|1|1|0||25-26|playoffs|Germany|DJK Holzbüttgen|3|0|0|0|0||25-26|regular-season|Germany|DJK Holzbüttgen|16|3|2|5|4
+assists: 5
+games: 11
 goals: 4
 penalties: 0
 phase: regular-season
 pim: 0
-points: 8
-rank: 66
+points: 9
+rank: 67
 season: 26-27

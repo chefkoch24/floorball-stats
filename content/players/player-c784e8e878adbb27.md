@@ -1,4 +1,4 @@
-Date: 2026-11-29
+Date: 2026-11-30
 Title: Jakub Faksa
 Category: players
 Slug: player-c784e8e878adbb27
@@ -11,15 +11,15 @@ season_count: 2
 current_season: cz-26-27
 current_season_is_tournament: no
 previous_season: se-25-26
-current_games: 18
-current_goals: 15
-current_assists: 15
-current_points: 30
+current_games: 19
+current_goals: 16
+current_assists: 16
+current_points: 32
 current_pim: 8
-regular_games: 14
-regular_goals: 11
-regular_assists: 10
-regular_points: 21
+regular_games: 15
+regular_goals: 12
+regular_assists: 11
+regular_points: 23
 regular_pim: 6
 playoff_games: 0
 playoff_goals: 0
@@ -36,18 +36,18 @@ previous_goals: 19
 previous_assists: 7
 previous_points: 26
 previous_pim: 4
-career_games: 42
-career_goals: 30
-career_assists: 17
-career_points: 47
+career_games: 43
+career_goals: 31
+career_assists: 18
+career_points: 49
 career_pim: 10
-history_rows_csv: cz-26-27|regular-season|Czech Republic|FBC Liberec|14|11|10|21|6||cz-26-27|cup|Czech Republic|FBC Liberec|4|4|5|9|2||se-25-26|playoffs|Sweden|Pixbo IBK|5|4|1|5|0||se-25-26|regular-season|Sweden|Pixbo IBK|23|15|6|21|4
-assists: 10
-games: 14
-goals: 11
+history_rows_csv: cz-26-27|regular-season|Czech Republic|FBC Liberec|15|12|11|23|6||cz-26-27|cup|Czech Republic|FBC Liberec|4|4|5|9|2||se-25-26|playoffs|Sweden|Pixbo IBK|5|4|1|5|0||se-25-26|regular-season|Sweden|Pixbo IBK|23|15|6|21|4
+assists: 11
+games: 15
+goals: 12
 penalties: 3
 phase: regular-season
 pim: 6
-points: 21
-rank: 17
+points: 23
+rank: 15
 season: cz-26-27
