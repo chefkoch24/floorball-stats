@@ -1,4 +1,4 @@
-Date: 2026-11-30
+Date: 2026-12-01
 Title: Jānis Miķelis Bitmanis
 Category: players
 Slug: player-b50e38abcbe6e748

@@ -1,4 +1,4 @@
-Date: 2026-11-30
+Date: 2026-12-01
 Title: Karl-Erik Kruusmaa
 Category: players
 Slug: player-1061bada9c1e178f

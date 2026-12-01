@@ -1,4 +1,4 @@
-Date: 2026-11-30
+Date: 2026-12-01
 Title: Florian Hannes
 Category: players
 Slug: player-10faaef74d47e3f7

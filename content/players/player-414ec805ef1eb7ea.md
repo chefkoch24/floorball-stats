@@ -1,4 +1,4 @@
-Date: 2026-11-30
+Date: 2026-12-01
 Title: Viktória Jelenčiaková
 Category: players
 Slug: player-414ec805ef1eb7ea

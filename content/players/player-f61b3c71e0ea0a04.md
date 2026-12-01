@@ -1,4 +1,4 @@
-Date: 2026-11-30
+Date: 2026-12-01
 Title: Ella Sundstrom
 Category: players
 Slug: player-f61b3c71e0ea0a04

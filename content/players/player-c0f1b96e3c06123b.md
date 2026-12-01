@@ -1,4 +1,4 @@
-Date: 2026-11-30
+Date: 2026-12-01
 Title: Nikola Kašparová
 Category: players
 Slug: player-c0f1b96e3c06123b
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 1
-rank: 197
+rank: 200
 season: czw-26-27

@@ -1,4 +1,4 @@
-Date: 2026-11-30
+Date: 2026-12-01
 Title: Artis Matīss Fogels
 Category: players
 Slug: player-7fa3aa752c06cc04

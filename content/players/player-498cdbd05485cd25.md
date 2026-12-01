@@ -1,4 +1,4 @@
-Date: 2026-11-30
+Date: 2026-12-01
 Title: Lorén Oliva
 Category: players
 Slug: player-498cdbd05485cd25

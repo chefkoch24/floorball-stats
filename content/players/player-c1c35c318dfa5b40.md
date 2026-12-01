@@ -1,4 +1,4 @@
-Date: 2026-11-30
+Date: 2026-12-01
 Title: Karla Weser
 Category: players
 Slug: player-c1c35c318dfa5b40

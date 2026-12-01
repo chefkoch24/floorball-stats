@@ -1,4 +1,4 @@
-Date: 2026-11-30
+Date: 2026-12-01
 Title: Aldis Banders
 Category: players
 Slug: player-d3ae9a303532cba9

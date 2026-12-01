@@ -1,4 +1,4 @@
-Date: 2026-11-30
+Date: 2026-12-01
 Title: Veera Vilenius
 Category: players
 Slug: player-2ffe188b1afb5aaa

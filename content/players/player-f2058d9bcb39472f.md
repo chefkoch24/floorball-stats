@@ -1,4 +1,4 @@
-Date: 2026-11-30
+Date: 2026-12-01
 Title: Denisa Vyborna
 Category: players
 Slug: player-f2058d9bcb39472f

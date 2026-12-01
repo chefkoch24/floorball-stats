@@ -1,4 +1,4 @@
-Date: 2026-11-30
+Date: 2026-12-01
 Title: Tomass Šelengovs
 Category: players
 Slug: player-a8d2c8075e6c645e

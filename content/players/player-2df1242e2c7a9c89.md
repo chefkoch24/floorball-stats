@@ -1,4 +1,4 @@
-Date: 2026-11-30
+Date: 2026-12-01
 Title: Markus Jonsson
 Category: players
 Slug: player-2df1242e2c7a9c89

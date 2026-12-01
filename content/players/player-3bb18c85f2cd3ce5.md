@@ -1,4 +1,4 @@
-Date: 2026-11-30
+Date: 2026-12-01
 Title: Maroš Kovaľ
 Category: players
 Slug: player-3bb18c85f2cd3ce5

@@ -1,4 +1,4 @@
-Date: 2026-11-30
+Date: 2026-12-01
 Title: Anton Lundquist
 Category: players
 Slug: player-d2785dab023e9c6b

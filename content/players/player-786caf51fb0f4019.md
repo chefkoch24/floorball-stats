@@ -1,4 +1,4 @@
-Date: 2026-11-30
+Date: 2026-12-01
 Title: Eetu Roponen
 Category: players
 Slug: player-786caf51fb0f4019

@@ -1,4 +1,4 @@
-Date: 2026-11-30
+Date: 2026-12-01
 Title: Nico Branger
 Category: players
 Slug: player-bad076e0a880bcbc

@@ -1,4 +1,4 @@
-Date: 2026-11-30
+Date: 2026-12-01
 Title: Gwen Bleckmann
 Category: players
 Slug: player-20cc9ccaccdf27b2

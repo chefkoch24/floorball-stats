@@ -1,4 +1,4 @@
-Date: 2026-11-30
+Date: 2026-12-01
 Title: Lukáš Herblich
 Category: players
 Slug: player-d4eba17ba9138ca7

@@ -1,4 +1,4 @@
-Date: 2026-11-30
+Date: 2026-12-01
 Title: Martin Máťuš
 Category: players
 Slug: player-9da44bf07a0fbffb

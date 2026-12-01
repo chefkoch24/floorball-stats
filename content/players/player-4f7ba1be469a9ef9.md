@@ -1,4 +1,4 @@
-Date: 2026-11-30
+Date: 2026-12-01
 Title: Nicola Brütsch
 Category: players
 Slug: player-4f7ba1be469a9ef9

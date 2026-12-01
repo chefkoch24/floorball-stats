@@ -1,4 +1,4 @@
-Date: 2026-11-30
+Date: 2026-12-01
 Title: IFF Champions Cup Women Player Stats 26/27 Tournament
 Category: ccw-26-27-players
 Slug: ccw-26-27-players

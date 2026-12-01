@@ -1,4 +1,4 @@
-Date: 2026-11-30
+Date: 2026-12-01
 Title: Veeti Koivisto
 Category: players
 Slug: player-eeadc69928b43650

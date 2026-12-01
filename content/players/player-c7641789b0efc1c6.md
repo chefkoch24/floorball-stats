@@ -1,4 +1,4 @@
-Date: 2026-11-30
+Date: 2026-12-01
 Title: Alpo Laitila
 Category: players
 Slug: player-c7641789b0efc1c6

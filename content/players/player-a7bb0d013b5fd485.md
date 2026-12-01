@@ -1,4 +1,4 @@
-Date: 2026-11-30
+Date: 2026-12-01
 Title: Jakub Jirsa
 Category: players
 Slug: player-a7bb0d013b5fd485

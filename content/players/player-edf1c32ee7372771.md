@@ -1,4 +1,4 @@
-Date: 2026-11-30
+Date: 2026-12-01
 Title: Lia Edwertz
 Category: players
 Slug: player-edf1c32ee7372771

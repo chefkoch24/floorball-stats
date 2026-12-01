@@ -1,4 +1,4 @@
-Date: 2026-11-30
+Date: 2026-12-01
 Title: Julien Huther
 Category: players
 Slug: player-dd3b0f61dc3f7265

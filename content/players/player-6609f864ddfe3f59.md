@@ -1,4 +1,4 @@
-Date: 2026-11-30
+Date: 2026-12-01
 Title: Lilly Geppert
 Category: players
 Slug: player-6609f864ddfe3f59

@@ -1,4 +1,4 @@
-Date: 2026-11-30
+Date: 2026-12-01
 Title: Tomáš Kamarýt
 Category: players
 Slug: player-d6451f96dbe4ab45

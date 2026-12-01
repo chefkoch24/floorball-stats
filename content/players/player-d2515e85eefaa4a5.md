@@ -1,4 +1,4 @@
-Date: 2026-11-30
+Date: 2026-12-01
 Title: Klára Horčičková
 Category: players
 Slug: player-d2515e85eefaa4a5
@@ -11,15 +11,15 @@ season_count: 1
 current_season: czw-26-27
 current_season_is_tournament: no
 previous_season: n.a.
-current_games: 10
-current_goals: 3
+current_games: 11
+current_goals: 4
 current_assists: 7
-current_points: 10
+current_points: 11
 current_pim: 0
-regular_games: 9
-regular_goals: 3
+regular_games: 10
+regular_goals: 4
 regular_assists: 7
-regular_points: 10
+regular_points: 11
 regular_pim: 0
 playoff_games: 0
 playoff_goals: 0
@@ -36,18 +36,18 @@ previous_goals: 0
 previous_assists: 0
 previous_points: 0
 previous_pim: 0
-career_games: 9
-career_goals: 3
+career_games: 10
+career_goals: 4
 career_assists: 7
-career_points: 10
+career_points: 11
 career_pim: 0
-history_rows_csv: czw-26-27|regular-season|Czech Republic Women|1. SC TEMPISH Vítkovice|9|3|7|10|0||czw-26-27|cup|Czech Republic Women|1. SC TEMPISH Vítkovice|1|0|0|0|0
+history_rows_csv: czw-26-27|regular-season|Czech Republic Women|1. SC TEMPISH Vítkovice|10|4|7|11|0||czw-26-27|cup|Czech Republic Women|1. SC TEMPISH Vítkovice|1|0|0|0|0
 assists: 7
-games: 9
-goals: 3
+games: 10
+goals: 4
 penalties: 0
 phase: regular-season
 pim: 0
-points: 10
-rank: 36
+points: 11
+rank: 30
 season: czw-26-27

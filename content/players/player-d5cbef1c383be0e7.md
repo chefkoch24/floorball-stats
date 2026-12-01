@@ -1,4 +1,4 @@
-Date: 2026-11-30
+Date: 2026-12-01
 Title: Jonna Westerholm
 Category: players
 Slug: player-d5cbef1c383be0e7

@@ -1,4 +1,4 @@
-Date: 2026-11-30
+Date: 2026-12-01
 Title: Linda Fuchsova
 Category: players
 Slug: player-dabf243360ad5510
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 19
-rank: 5
+rank: 6
 season: czw-26-27

@@ -1,4 +1,4 @@
-Date: 2026-11-30
+Date: 2026-12-01
 Title: Aneta Machulková
 Category: players
 Slug: player-90e3731bf1fc6dc5
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 1
-rank: 165
+rank: 166
 season: czw-26-27

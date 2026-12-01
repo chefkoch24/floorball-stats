@@ -1,4 +1,4 @@
-Date: 2026-11-30
+Date: 2026-12-01
 Title: Ema Varošová
 Category: players
 Slug: player-50f9c69aa7fcdd5e
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 1
-rank: 185
+rank: 187
 season: czw-26-27

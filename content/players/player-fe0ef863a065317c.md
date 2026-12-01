@@ -1,4 +1,4 @@
-Date: 2026-11-30
+Date: 2026-12-01
 Title: Eliška Planková
 Category: players
 Slug: player-fe0ef863a065317c

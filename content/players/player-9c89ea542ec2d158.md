@@ -1,4 +1,4 @@
-Date: 2026-11-30
+Date: 2026-12-01
 Title: Sofie Gocova
 Category: players
 Slug: player-9c89ea542ec2d158

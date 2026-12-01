@@ -1,4 +1,4 @@
-Date: 2026-11-30
+Date: 2026-12-01
 Title: Lukas Franck
 Category: players
 Slug: player-5e4d1e7f1b676e1d

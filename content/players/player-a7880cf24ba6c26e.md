@@ -1,4 +1,4 @@
-Date: 2026-11-30
+Date: 2026-12-01
 Title: Benjamin Schill
 Category: players
 Slug: player-a7880cf24ba6c26e

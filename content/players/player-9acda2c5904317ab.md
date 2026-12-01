@@ -1,4 +1,4 @@
-Date: 2026-11-30
+Date: 2026-12-01
 Title: Alexander Måhlberg
 Category: players
 Slug: player-9acda2c5904317ab

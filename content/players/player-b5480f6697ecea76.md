@@ -1,4 +1,4 @@
-Date: 2026-11-30
+Date: 2026-12-01
 Title: Jakub Pokorný
 Category: players
 Slug: player-b5480f6697ecea76

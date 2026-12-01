@@ -1,4 +1,4 @@
-Date: 2026-11-30
+Date: 2026-12-01
 Title: Valérie Žižková
 Category: players
 Slug: player-a8ad88dd557710af
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 2
-rank: 164
+rank: 165
 season: czw-26-27

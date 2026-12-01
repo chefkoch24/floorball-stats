@@ -1,4 +1,4 @@
-Date: 2026-11-30
+Date: 2026-12-01
 Title: Renārs Liepiņš
 Category: players
 Slug: player-f47cccc9ec2e9690

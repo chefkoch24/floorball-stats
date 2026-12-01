@@ -1,4 +1,4 @@
-Date: 2026-11-30
+Date: 2026-12-01
 Title: Auratai Märgel
 Category: players
 Slug: player-c81f24ebadcc8283

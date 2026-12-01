@@ -1,4 +1,4 @@
-Date: 2026-11-30
+Date: 2026-12-01
 Title: Miroslav Fazekaš
 Category: players
 Slug: player-cbacbc59c702251d

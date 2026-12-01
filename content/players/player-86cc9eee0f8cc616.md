@@ -1,4 +1,4 @@
-Date: 2026-11-30
+Date: 2026-12-01
 Title: Céline Stäubli
 Category: players
 Slug: player-86cc9eee0f8cc616

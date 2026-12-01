@@ -1,4 +1,4 @@
-Date: 2026-11-30
+Date: 2026-12-01
 Title: Maurin Klesse
 Category: players
 Slug: player-daf4d7e5934f2cf4

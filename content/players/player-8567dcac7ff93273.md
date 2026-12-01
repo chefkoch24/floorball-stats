@@ -1,4 +1,4 @@
-Date: 2026-11-30
+Date: 2026-12-01
 Title: Gabriela Vaculová
 Category: players
 Slug: player-8567dcac7ff93273

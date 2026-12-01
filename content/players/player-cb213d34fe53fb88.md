@@ -1,4 +1,4 @@
-Date: 2026-11-30
+Date: 2026-12-01
 Title: Ebba Selin
 Category: players
 Slug: player-cb213d34fe53fb88

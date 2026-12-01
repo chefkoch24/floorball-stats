@@ -1,4 +1,4 @@
-Date: 2026-11-30
+Date: 2026-12-01
 Title: Max Bandrock
 Category: players
 Slug: player-3e2d53b34fb2f853

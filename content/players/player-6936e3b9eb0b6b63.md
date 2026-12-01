@@ -1,4 +1,4 @@
-Date: 2026-11-30
+Date: 2026-12-01
 Title: Albert Švindrych
 Category: players
 Slug: player-6936e3b9eb0b6b63

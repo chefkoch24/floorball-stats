@@ -1,4 +1,4 @@
-Date: 2026-11-30
+Date: 2026-12-01
 Title: Marius Suominen
 Category: players
 Slug: player-04d0ab62e600ed24

@@ -1,4 +1,4 @@
-Date: 2026-11-30
+Date: 2026-12-01
 Title: Matias Kyykoski
 Category: players
 Slug: player-cff2ee8eb6cd3d42

@@ -1,4 +1,4 @@
-Date: 2026-11-30
+Date: 2026-12-01
 Title: Sebastian Thorberg
 Category: players
 Slug: player-cdda8cc47cf2e368

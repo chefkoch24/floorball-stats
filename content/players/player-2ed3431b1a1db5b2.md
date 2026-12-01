@@ -1,4 +1,4 @@
-Date: 2026-11-30
+Date: 2026-12-01
 Title: Petra Škodová
 Category: players
 Slug: player-2ed3431b1a1db5b2

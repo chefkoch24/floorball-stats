@@ -1,4 +1,4 @@
-Date: 2026-11-30
+Date: 2026-12-01
 Title: Šimon Masár
 Category: players
 Slug: player-de734d228dbe68a5

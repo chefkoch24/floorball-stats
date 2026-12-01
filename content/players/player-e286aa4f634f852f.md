@@ -1,4 +1,4 @@
-Date: 2026-11-30
+Date: 2026-12-01
 Title: Lina Meier
 Category: players
 Slug: player-e286aa4f634f852f

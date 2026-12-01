@@ -1,4 +1,4 @@
-Date: 2026-11-30
+Date: 2026-12-01
 Title: Chantal Renz
 Category: players
 Slug: player-268bca48d0c1e768

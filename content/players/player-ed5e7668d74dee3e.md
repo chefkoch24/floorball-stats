@@ -1,4 +1,4 @@
-Date: 2026-11-30
+Date: 2026-12-01
 Title: Marek Gajdošík
 Category: players
 Slug: player-ed5e7668d74dee3e

@@ -1,4 +1,4 @@
-Date: 2026-11-30
+Date: 2026-12-01
 Title: Aleksis Šērs
 Category: players
 Slug: player-fd7ac852e132bf65

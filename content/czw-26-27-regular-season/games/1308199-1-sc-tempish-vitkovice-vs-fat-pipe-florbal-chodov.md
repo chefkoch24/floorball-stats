@@ -6,23 +6,23 @@ type: game
 game_id: 1308199
 home_team: 1. SC TEMPISH Vítkovice
 away_team: FAT PIPE FLORBAL CHODOV
-attendance: None
-away_goal_diffs_csv: 
-away_goal_minutes_csv: 
+attendance: 116.0
+away_goal_diffs_csv: 4
+away_goal_minutes_csv: 59.98
 away_major_penalty_minutes_csv: 
 away_penalty_ends_csv: 
 away_penalty_goals_csv: 
 away_penalty_minutes_csv: 
-game_events_b64: 
-game_events_count: 0
-game_state: scheduled
-game_status: Scheduled
-home_goal_diffs_csv: 
-home_goal_minutes_csv: 
+game_events_b64: W3sibWludXRlIjoiNDA6MDAiLCJwZXJpb2QiOjIsInRlYW0iOm51bGwsInNpZGUiOiJicmVhayIsInNjb3JlIjpudWxsLCJldmVudF9raW5kIjoiYnJlYWsiLCJ0aXRsZSI6IkVuZCAybmQgcGVyaW9kIiwiYXNzaXN0IjpudWxsLCJ0YWciOm51bGx9LHsibWludXRlIjoiMjA6MjUiLCJwZXJpb2QiOjIsInRlYW0iOiIxLiBTQyBURU1QSVNIIFbDrXRrb3ZpY2UiLCJzaWRlIjoiaG9tZSIsInNjb3JlIjoiMTowIiwiZXZlbnRfa2luZCI6ImdvYWwiLCJ0aXRsZSI6Ik1hamEgSGVsbWFuIiwidGl0bGVfdWlkIjoicGxheWVyLTYzNjU5OWU0NDNlZWNhZDAiLCJhc3Npc3QiOiJBZ8OhdGEgUHJvY2jDoXprb3bDoSIsImFzc2lzdF91aWQiOiJwbGF5ZXItMjI5NDQzNTk1Yzk2OTQ5NyIsInRhZyI6ImdvYWwifSx7Im1pbnV0ZSI6IjI3OjA2IiwicGVyaW9kIjoyLCJ0ZWFtIjoiMS4gU0MgVEVNUElTSCBWw610a292aWNlIiwic2lkZSI6ImhvbWUiLCJzY29yZSI6IjI6MCIsImV2ZW50X2tpbmQiOiJnb2FsIiwidGl0bGUiOiJWZW5kdWxhIE1hcm9zem92w6EiLCJ0aXRsZV91aWQiOiJwbGF5ZXItMDVjNjIzNjIyMDFiZjdiMSIsImFzc2lzdCI6IkxlbmthIMSMZXJ2ZW7DoSIsImFzc2lzdF91aWQiOiJwbGF5ZXItODZhNGE1MTZlMzQxNWY0NCIsInRhZyI6ImdvYWwifSx7Im1pbnV0ZSI6IjMzOjA1IiwicGVyaW9kIjoyLCJ0ZWFtIjoiMS4gU0MgVEVNUElTSCBWw610a292aWNlIiwic2lkZSI6ImhvbWUiLCJzY29yZSI6IjM6MCIsImV2ZW50X2tpbmQiOiJnb2FsIiwidGl0bGUiOiJLbMOhcmEgSG9yxI1pxI1rb3bDoSIsInRpdGxlX3VpZCI6InBsYXllci1kMjUxNWU4NWVlZmFhNGE1IiwiYXNzaXN0IjoiVmVuZHVsYSBNYXJvc3pvdsOhIiwiYXNzaXN0X3VpZCI6InBsYXllci0wNWM2MjM2MjIwMWJmN2IxIiwidGFnIjoiZ29hbCJ9LHsibWludXRlIjoiNTI6NDYiLCJwZXJpb2QiOjMsInRlYW0iOiIxLiBTQyBURU1QSVNIIFbDrXRrb3ZpY2UiLCJzaWRlIjoiaG9tZSIsInNjb3JlIjoiNDowIiwiZXZlbnRfa2luZCI6ImdvYWwiLCJ0aXRsZSI6IkFnw6F0YSBQcm9jaMOhemtvdsOhIiwidGl0bGVfdWlkIjoicGxheWVyLTIyOTQ0MzU5NWM5Njk0OTciLCJhc3Npc3QiOiJMZW5rYSDEjGVydmVuw6EiLCJhc3Npc3RfdWlkIjoicGxheWVyLTg2YTRhNTE2ZTM0MTVmNDQiLCJ0YWciOiJnb2FsIn0seyJtaW51dGUiOiI1Mzo0MiIsInBlcmlvZCI6MywidGVhbSI6IjEuIFNDIFRFTVBJU0ggVsOtdGtvdmljZSIsInNpZGUiOiJob21lIiwic2NvcmUiOiIwOjAiLCJldmVudF9raW5kIjoicGVuYWx0eSIsInRpdGxlIjoiMiBtaW4gcGVuYWx0eSIsImFzc2lzdCI6IkV2YSDFmEVIw4FLT1bDgSIsImFzc2lzdF91aWQiOiJwbGF5ZXItZWYyZGFjNDYxMWYzOGIwYiIsInRhZyI6InBlbmFsdHlfMiJ9LHsibWludXRlIjoiNTg6MTQiLCJwZXJpb2QiOjMsInRlYW0iOiIxLiBTQyBURU1QSVNIIFbDrXRrb3ZpY2UiLCJzaWRlIjoiaG9tZSIsInNjb3JlIjoiNTowIiwiZXZlbnRfa2luZCI6ImdvYWwiLCJ0aXRsZSI6Ik1hamEgSGVsbWFuIiwidGl0bGVfdWlkIjoicGxheWVyLTYzNjU5OWU0NDNlZWNhZDAiLCJhc3Npc3QiOiJLYXRlxZlpbmEgVnJsb3bDoSIsImFzc2lzdF91aWQiOiJwbGF5ZXItMTQ2YjQ3YzFmY2RlOWM1NyIsInRhZyI6ImdvYWwifSx7Im1pbnV0ZSI6IjU5OjU5IiwicGVyaW9kIjozLCJ0ZWFtIjoiRkFUIFBJUEUgRkxPUkJBTCBDSE9ET1YiLCJzaWRlIjoiYXdheSIsInNjb3JlIjoiNToxIiwiZXZlbnRfa2luZCI6ImdvYWwiLCJ0aXRsZSI6Ikthcm9sw61uYSBMw61za292Y292w6EiLCJ0aXRsZV91aWQiOiJwbGF5ZXItMThlM2JmYTRhYTUwN2NkMCIsImFzc2lzdCI6IkVsacWha2EgU3ZyxI1rb3bDoSIsImFzc2lzdF91aWQiOiJwbGF5ZXItZGJhNTM3NjY1ODg4ZWI5OSIsInRhZyI6ImdvYWwifV0=
+game_events_count: 8
+game_state: played
+game_status: None
+home_goal_diffs_csv: 1,2,3,4,5
+home_goal_minutes_csv: 20.42,27.1,33.08,52.77,58.23
 home_major_penalty_minutes_csv: 
-home_penalty_ends_csv: 
-home_penalty_goals_csv: 
-home_penalty_minutes_csv: 
+home_penalty_ends_csv: 55.7
+home_penalty_goals_csv: 4
+home_penalty_minutes_csv: 53.7
 ingame_status: None
 pregame_h2h_away_split_goal_diff_per_game: 5.4
 pregame_h2h_away_split_points_per_game: 3.0
@@ -71,41 +71,41 @@ pregame_h2h_special_away_pk_eff: 100.0
 pregame_h2h_special_away_pp_eff: 30.0
 pregame_h2h_special_home_pk_eff: 100.0
 pregame_h2h_special_home_pp_eff: 66.67
-result_string: None
-start_time: 19:30
-timeline_away_goals_csv: 0
-timeline_diffs_csv: 0
-timeline_home_goals_csv: 0
+result_string: 5:1
+start_time: 20:25
+timeline_away_goals_csv: 0,0,0,0,0,0,1
+timeline_diffs_csv: 0,1,2,3,4,5,4
+timeline_home_goals_csv: 0,1,2,3,4,5,5
 timeline_max_minute: 60.0
-timeline_minutes_csv: 0.0
+timeline_minutes_csv: 0.0,20.42,27.1,33.08,52.77,58.23,59.98
 venue: Kategorie I SC Dubina Ostrava
 venue_address: Horní 287/81 Ostrava
 home_away_points: 0
-home_boxplay: 0
-home_boxplay_efficiency: n.a.
+home_boxplay: 1
+home_boxplay_efficiency: 100.0
 home_boxplay_first_period: 0
 home_boxplay_overtime: 0
 home_boxplay_second_period: 0
-home_boxplay_seconds: 0
-home_boxplay_third_period: 0
+home_boxplay_seconds: 120
+home_boxplay_third_period: 1
 home_close_game_loss: 0
 home_close_game_overtime: 0
 home_close_game_win: 0
-home_draws: 1
+home_draws: 0
 home_equalizer_goals: 0
 home_equalizer_goals_against: 0
-home_first_goal_of_match: 0
+home_first_goal_of_match: 1
 home_first_goal_of_match_against: 0
-home_games: 0
-home_goal_difference: 0
-home_goals: 0
-home_goals_against: 0
+home_games: 1
+home_goal_difference: 4
+home_goals: 5
+home_goals_against: 1
 home_goals_against_away: 0
-home_goals_against_home: 0
+home_goals_against_home: 1
 home_goals_against_in_boxplay: 0
 home_goals_against_in_powerplay: 0
 home_goals_away: 0
-home_goals_home: 0
+home_goals_home: 5
 home_goals_in_boxplay: 0
 home_goals_in_first_period: 0
 home_goals_in_first_period_against: 0
@@ -114,18 +114,18 @@ home_goals_in_overtime_against: 0
 home_goals_in_penalty_shootout: 0
 home_goals_in_penalty_shootout_against: 0
 home_goals_in_powerplay: 0
-home_goals_in_second_period: 0
+home_goals_in_second_period: 3
 home_goals_in_second_period_against: 0
-home_goals_in_third_period: 0
-home_goals_in_third_period_against: 0
-home_home_points: 1
+home_goals_in_third_period: 2
+home_goals_in_third_period_against: 1
+home_home_points: 3
 home_loss_1: 0
 home_losses: 0
 home_over_time_losses: 0
 home_over_time_wins: 0
-home_penalties: 0
+home_penalties: 1
 home_penalty_10: 0
-home_penalty_2: 0
+home_penalty_2: 1
 home_penalty_2and2: 0
 home_penalty_first_period: 0
 home_penalty_ms: 0
@@ -135,16 +135,17 @@ home_penalty_shootout_losses: 0
 home_penalty_shootout_wins: 0
 home_penalty_shot_goals: 0
 home_penalty_shot_goals_against: 0
-home_penalty_third_period: 0
-home_points: 1
-home_points_after_55_min: 0
-home_points_after_58_min: 0
-home_points_after_59_min: 0
+home_penalty_third_period: 1
+home_points: 3
+home_points_after_55_min: 3
+home_points_after_58_min: 3
+home_points_after_59_min: 3
 home_points_after_first_period: 0
-home_points_after_second_period: 0
-home_points_after_third_period: 0
+home_points_after_second_period: 3
+home_points_after_third_period: 3
+home_points_against_fat_pipe_florbal_chodov: 3
 home_points_max_difference_2: 0
-home_points_more_2_difference: 0
+home_points_more_2_difference: 3
 home_powerplay: 0
 home_powerplay_efficiency: n.a.
 home_powerplay_first_period: 0
@@ -152,11 +153,11 @@ home_powerplay_overtime: 0
 home_powerplay_second_period: 0
 home_powerplay_seconds: 0
 home_powerplay_third_period: 0
-home_take_the_lead_goals: 0
+home_take_the_lead_goals: 1
 home_take_the_lead_goals_against: 0
 home_win_1: 0
-home_wins: 0
-away_away_points: 1
+home_wins: 1
+away_away_points: 0
 away_boxplay: 0
 away_boxplay_efficiency: n.a.
 away_boxplay_first_period: 0
@@ -167,20 +168,20 @@ away_boxplay_third_period: 0
 away_close_game_loss: 0
 away_close_game_overtime: 0
 away_close_game_win: 0
-away_draws: 1
+away_draws: 0
 away_equalizer_goals: 0
 away_equalizer_goals_against: 0
 away_first_goal_of_match: 0
-away_first_goal_of_match_against: 0
-away_games: 0
-away_goal_difference: 0
-away_goals: 0
-away_goals_against: 0
-away_goals_against_away: 0
+away_first_goal_of_match_against: 1
+away_games: 1
+away_goal_difference: -4
+away_goals: 1
+away_goals_against: 5
+away_goals_against_away: 5
 away_goals_against_home: 0
 away_goals_against_in_boxplay: 0
 away_goals_against_in_powerplay: 0
-away_goals_away: 0
+away_goals_away: 1
 away_goals_home: 0
 away_goals_in_boxplay: 0
 away_goals_in_first_period: 0
@@ -191,12 +192,12 @@ away_goals_in_penalty_shootout: 0
 away_goals_in_penalty_shootout_against: 0
 away_goals_in_powerplay: 0
 away_goals_in_second_period: 0
-away_goals_in_second_period_against: 0
-away_goals_in_third_period: 0
-away_goals_in_third_period_against: 0
+away_goals_in_second_period_against: 3
+away_goals_in_third_period: 1
+away_goals_in_third_period_against: 2
 away_home_points: 0
 away_loss_1: 0
-away_losses: 0
+away_losses: 1
 away_over_time_losses: 0
 away_over_time_wins: 0
 away_penalties: 0
@@ -212,24 +213,25 @@ away_penalty_shootout_wins: 0
 away_penalty_shot_goals: 0
 away_penalty_shot_goals_against: 0
 away_penalty_third_period: 0
-away_points: 1
+away_points: 0
 away_points_after_55_min: 0
 away_points_after_58_min: 0
 away_points_after_59_min: 0
 away_points_after_first_period: 0
 away_points_after_second_period: 0
 away_points_after_third_period: 0
+away_points_against_1_sc_tempish_vitkovice: 0
 away_points_max_difference_2: 0
 away_points_more_2_difference: 0
-away_powerplay: 0
-away_powerplay_efficiency: n.a.
+away_powerplay: 1
+away_powerplay_efficiency: 0.0
 away_powerplay_first_period: 0
 away_powerplay_overtime: 0
 away_powerplay_second_period: 0
-away_powerplay_seconds: 0
-away_powerplay_third_period: 0
+away_powerplay_seconds: 120
+away_powerplay_third_period: 1
 away_take_the_lead_goals: 0
-away_take_the_lead_goals_against: 0
+away_take_the_lead_goals_against: 1
 away_win_1: 0
 away_wins: 0
 home_pregame_away_points: 13
@@ -321,6 +323,7 @@ home_pregame_points_after_first_period_per_game: 2.4
 home_pregame_points_after_second_period: 21
 home_pregame_points_after_third_period: 22
 home_pregame_points_against_crazy_girls_fbc_liberec: 3
+home_pregame_points_against_fat_pipe_florbal_chodov: 3
 home_pregame_points_against_fbc_cpp_mpl_stavebniny_ostrava: 1
 home_pregame_points_against_fbc_intevo_trinec: 3
 home_pregame_points_against_fbs_bohemians: 3
@@ -436,6 +439,7 @@ away_pregame_points_after_first_period: 17
 away_pregame_points_after_first_period_per_game: 1.7
 away_pregame_points_after_second_period: 13
 away_pregame_points_after_third_period: 21
+away_pregame_points_against_1_sc_tempish_vitkovice: 0
 away_pregame_points_against_crazy_girls_fbc_liberec: 3
 away_pregame_points_against_fbc_cpp_mpl_stavebniny_ostrava: 3
 away_pregame_points_against_fbc_intevo_trinec: 3

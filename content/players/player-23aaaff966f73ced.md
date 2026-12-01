@@ -1,4 +1,4 @@
-Date: 2026-11-30
+Date: 2026-12-01
 Title: Kasper Tähkä
 Category: players
 Slug: player-23aaaff966f73ced

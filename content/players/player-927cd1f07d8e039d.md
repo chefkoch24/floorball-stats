@@ -1,4 +1,4 @@
-Date: 2026-11-30
+Date: 2026-12-01
 Title: Krišjānis Tiltiņš
 Category: players
 Slug: player-927cd1f07d8e039d

@@ -1,4 +1,4 @@
-Date: 2026-11-30
+Date: 2026-12-01
 Title: Vanesa Goldčiterová
 Category: players
 Slug: player-4db409f332f17ad1

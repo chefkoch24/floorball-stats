@@ -1,4 +1,4 @@
-Date: 2026-11-30
+Date: 2026-12-01
 Title: Sebastian Daniško
 Category: players
 Slug: player-92b4c521bbd84c8e

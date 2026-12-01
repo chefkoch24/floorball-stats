@@ -1,4 +1,4 @@
-Date: 2026-11-30
+Date: 2026-12-01
 Title: Semanová Kristína
 Category: players
 Slug: player-ccafec5483583c4d

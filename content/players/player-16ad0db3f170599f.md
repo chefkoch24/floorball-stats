@@ -1,4 +1,4 @@
-Date: 2026-11-30
+Date: 2026-12-01
 Title: Mathéo Stohler
 Category: players
 Slug: player-16ad0db3f170599f

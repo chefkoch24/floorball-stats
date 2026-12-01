@@ -1,4 +1,4 @@
-Date: 2026-11-30
+Date: 2026-12-01
 Title: Ville Hietaranta
 Category: players
 Slug: player-3ef9eeef6fe1df26

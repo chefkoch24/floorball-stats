@@ -1,4 +1,4 @@
-Date: 2026-11-30
+Date: 2026-12-01
 Title: Peško Adam
 Category: players
 Slug: player-bf7bb5404681f01a

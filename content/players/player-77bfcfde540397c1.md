@@ -1,4 +1,4 @@
-Date: 2026-11-30
+Date: 2026-12-01
 Title: Malte Wåhlin
 Category: players
 Slug: player-77bfcfde540397c1

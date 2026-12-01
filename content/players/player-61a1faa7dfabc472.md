@@ -1,4 +1,4 @@
-Date: 2026-11-30
+Date: 2026-12-01
 Title: Ratúzky Andrej
 Category: players
 Slug: player-61a1faa7dfabc472

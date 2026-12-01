@@ -1,4 +1,4 @@
-Date: 2026-11-30
+Date: 2026-12-01
 Title: Severin Ott
 Category: players
 Slug: player-54d0a0d00e3ee9e7

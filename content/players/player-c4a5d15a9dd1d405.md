@@ -1,4 +1,4 @@
-Date: 2026-11-30
+Date: 2026-12-01
 Title: Marius Pedersen
 Category: players
 Slug: player-c4a5d15a9dd1d405

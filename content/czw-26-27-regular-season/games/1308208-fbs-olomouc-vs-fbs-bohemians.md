@@ -72,14 +72,14 @@ pregame_h2h_special_away_pp_eff: 33.33
 pregame_h2h_special_home_pk_eff: 83.33
 pregame_h2h_special_home_pp_eff: 33.33
 result_string: None
-start_time: 14:30
+start_time: 16:00
 timeline_away_goals_csv: 0
 timeline_diffs_csv: 0
 timeline_home_goals_csv: 0
 timeline_max_minute: 60.0
 timeline_minutes_csv: 0.0
-venue: Kategorie III SH Čajkaréna Olomouc
-venue_address: Čajkovského 68/9 Olomouc
+venue: Kategorie I SH ZŠ Vítězná Litovel
+venue_address: Vítězná 1250/31 Litovel
 home_away_points: 0
 home_boxplay: 0
 home_boxplay_efficiency: n.a.

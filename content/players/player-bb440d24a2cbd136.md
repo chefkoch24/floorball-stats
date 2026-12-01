@@ -1,4 +1,4 @@
-Date: 2026-11-30
+Date: 2026-12-01
 Title: Keita Balode
 Category: players
 Slug: player-bb440d24a2cbd136

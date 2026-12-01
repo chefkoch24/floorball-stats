@@ -1,4 +1,4 @@
-Date: 2026-11-30
+Date: 2026-12-01
 Title: Sofianna Tuominen
 Category: players
 Slug: player-a59e2703d99ddafc

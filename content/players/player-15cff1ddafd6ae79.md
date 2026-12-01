@@ -1,4 +1,4 @@
-Date: 2026-11-30
+Date: 2026-12-01
 Title: Tadeáš Dittrich
 Category: players
 Slug: player-15cff1ddafd6ae79

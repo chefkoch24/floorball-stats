@@ -1,4 +1,4 @@
-Date: 2026-11-30
+Date: 2026-12-01
 Title: Ľubomír Drga
 Category: players
 Slug: player-17c4b0abf8aa5768

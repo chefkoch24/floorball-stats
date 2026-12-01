@@ -1,4 +1,4 @@
-Date: 2026-11-30
+Date: 2026-12-01
 Title: Kristers Keišs
 Category: players
 Slug: player-ea317723bed5528b

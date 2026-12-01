@@ -1,4 +1,4 @@
-Date: 2026-11-30
+Date: 2026-12-01
 Title: Petr Vávra
 Category: players
 Slug: player-cafd6c66261afdab

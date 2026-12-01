@@ -1,4 +1,4 @@
-Date: 2026-11-30
+Date: 2026-12-01
 Title: Stina Kampe
 Category: players
 Slug: player-321240aae82ad0a8

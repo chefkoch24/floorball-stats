@@ -1,4 +1,4 @@
-Date: 2026-11-30
+Date: 2026-12-01
 Title: Miroslav Slávik
 Category: players
 Slug: player-a7f156fc4d5f40cf

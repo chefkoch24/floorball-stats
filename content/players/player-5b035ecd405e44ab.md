@@ -1,4 +1,4 @@
-Date: 2026-11-30
+Date: 2026-12-01
 Title: Julius-Emil Huppunen
 Category: players
 Slug: player-5b035ecd405e44ab

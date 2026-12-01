@@ -1,4 +1,4 @@
-Date: 2026-11-30
+Date: 2026-12-01
 Title: Anna Sládková
 Category: players
 Slug: player-d6d041952df181dd

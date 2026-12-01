@@ -1,4 +1,4 @@
-Date: 2026-11-30
+Date: 2026-12-01
 Title: Roberts Trofimenko
 Category: players
 Slug: player-b6026c7acb31d283

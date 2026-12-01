@@ -1,4 +1,4 @@
-Date: 2026-11-30
+Date: 2026-12-01
 Title: Evelīna Drozdova
 Category: players
 Slug: player-ce8fed42f71ce222

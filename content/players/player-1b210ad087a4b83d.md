@@ -1,4 +1,4 @@
-Date: 2026-11-30
+Date: 2026-12-01
 Title: Kenne Kemoh
 Category: players
 Slug: player-1b210ad087a4b83d

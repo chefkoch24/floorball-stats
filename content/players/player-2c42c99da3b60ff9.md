@@ -1,4 +1,4 @@
-Date: 2026-11-30
+Date: 2026-12-01
 Title: Lucie Waloszková
 Category: players
 Slug: player-2c42c99da3b60ff9

@@ -1,4 +1,4 @@
-Date: 2026-11-30
+Date: 2026-12-01
 Title: Tomáš Trnka
 Category: players
 Slug: player-42966c7ac00f5bbf

@@ -1,4 +1,4 @@
-Date: 2026-11-30
+Date: 2026-12-01
 Title: Vojtěch Kún
 Category: players
 Slug: player-c5dfb9c20a0aae28

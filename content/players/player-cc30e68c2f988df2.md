@@ -1,4 +1,4 @@
-Date: 2026-11-30
+Date: 2026-12-01
 Title: Barbora Suková
 Category: players
 Slug: player-cc30e68c2f988df2

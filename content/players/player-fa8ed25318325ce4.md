@@ -1,4 +1,4 @@
-Date: 2026-11-30
+Date: 2026-12-01
 Title: Mona Lisa Lusti
 Category: players
 Slug: player-fa8ed25318325ce4

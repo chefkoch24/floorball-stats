@@ -1,4 +1,4 @@
-Date: 2026-11-30
+Date: 2026-12-01
 Title: Santtu Rehu
 Category: players
 Slug: player-b55105fddf68ac10

@@ -1,4 +1,4 @@
-Date: 2026-11-30
+Date: 2026-12-01
 Title: Oscar Weinert
 Category: players
 Slug: player-0fdff78f896a2711

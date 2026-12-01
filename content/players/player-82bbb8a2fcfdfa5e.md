@@ -1,4 +1,4 @@
-Date: 2026-11-30
+Date: 2026-12-01
 Title: Daniel Hulič
 Category: players
 Slug: player-82bbb8a2fcfdfa5e

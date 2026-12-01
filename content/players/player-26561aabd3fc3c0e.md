@@ -1,4 +1,4 @@
-Date: 2026-11-30
+Date: 2026-12-01
 Title: Lisa Devenoge
 Category: players
 Slug: player-26561aabd3fc3c0e

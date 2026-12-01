@@ -1,4 +1,4 @@
-Date: 2026-11-30
+Date: 2026-12-01
 Title: Renārs Eglītis
 Category: players
 Slug: player-f95be4d8baecb6e0

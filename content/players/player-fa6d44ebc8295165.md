@@ -1,4 +1,4 @@
-Date: 2026-11-30
+Date: 2026-12-01
 Title: Matej Jusko
 Category: players
 Slug: player-fa6d44ebc8295165

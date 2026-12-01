@@ -1,4 +1,4 @@
-Date: 2026-11-30
+Date: 2026-12-01
 Title: Edwin Körberg
 Category: players
 Slug: player-af4337d0debcd3a4

@@ -1,4 +1,4 @@
-Date: 2026-11-30
+Date: 2026-12-01
 Title: Michal Chamilla
 Category: players
 Slug: player-3d3d43206bff5eac

@@ -1,4 +1,4 @@
-Date: 2026-11-30
+Date: 2026-12-01
 Title: David Horký
 Category: players
 Slug: player-ea63f51cf2db9768

@@ -1,4 +1,4 @@
-Date: 2026-11-30
+Date: 2026-12-01
 Title: Erik Brosius
 Category: players
 Slug: player-4b2e4491d1999abf

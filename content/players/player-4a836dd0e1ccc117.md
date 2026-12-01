@@ -1,4 +1,4 @@
-Date: 2026-11-30
+Date: 2026-12-01
 Title: Lukáš Täuber
 Category: players
 Slug: player-4a836dd0e1ccc117

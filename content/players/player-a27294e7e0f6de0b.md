@@ -1,4 +1,4 @@
-Date: 2026-11-30
+Date: 2026-12-01
 Title: Livia Ankli
 Category: players
 Slug: player-a27294e7e0f6de0b

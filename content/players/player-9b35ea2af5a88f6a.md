@@ -1,4 +1,4 @@
-Date: 2026-11-30
+Date: 2026-12-01
 Title: Sini-Tuulia Liljavirta
 Category: players
 Slug: player-9b35ea2af5a88f6a

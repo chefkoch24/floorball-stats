@@ -1,4 +1,4 @@
-Date: 2026-11-30
+Date: 2026-12-01
 Title: Barbora Vávrová
 Category: players
 Slug: player-ab96c3c8f55cdab8
@@ -11,12 +11,12 @@ season_count: 1
 current_season: czw-26-27
 current_season_is_tournament: no
 previous_season: n.a.
-current_games: 10
+current_games: 11
 current_goals: 2
 current_assists: 4
 current_points: 6
 current_pim: 2
-regular_games: 10
+regular_games: 11
 regular_goals: 2
 regular_assists: 4
 regular_points: 6
@@ -36,14 +36,14 @@ previous_goals: 0
 previous_assists: 0
 previous_points: 0
 previous_pim: 0
-career_games: 10
+career_games: 11
 career_goals: 2
 career_assists: 4
 career_points: 6
 career_pim: 2
-history_rows_csv: czw-26-27|regular-season|Czech Republic Women|FAT PIPE FLORBAL CHODOV|10|2|4|6|2
+history_rows_csv: czw-26-27|regular-season|Czech Republic Women|FAT PIPE FLORBAL CHODOV|11|2|4|6|2
 assists: 4
-games: 10
+games: 11
 goals: 2
 penalties: 1
 phase: regular-season

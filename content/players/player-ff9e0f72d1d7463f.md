@@ -1,4 +1,4 @@
-Date: 2026-11-30
+Date: 2026-12-01
 Title: Ondrej Nemecek
 Category: players
 Slug: player-ff9e0f72d1d7463f

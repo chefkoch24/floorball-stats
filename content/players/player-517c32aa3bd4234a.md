@@ -1,4 +1,4 @@
-Date: 2026-11-30
+Date: 2026-12-01
 Title: Sarah Kritzler
 Category: players
 Slug: player-517c32aa3bd4234a

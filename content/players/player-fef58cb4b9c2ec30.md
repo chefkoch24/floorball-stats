@@ -1,4 +1,4 @@
-Date: 2026-11-30
+Date: 2026-12-01
 Title: Marcus Burman
 Category: players
 Slug: player-fef58cb4b9c2ec30

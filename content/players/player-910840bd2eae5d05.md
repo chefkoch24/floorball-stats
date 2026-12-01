@@ -1,4 +1,4 @@
-Date: 2026-11-30
+Date: 2026-12-01
 Title: Jānis Plāte
 Category: players
 Slug: player-910840bd2eae5d05

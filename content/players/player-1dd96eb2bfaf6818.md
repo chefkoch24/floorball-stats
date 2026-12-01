@@ -1,4 +1,4 @@
-Date: 2026-11-30
+Date: 2026-12-01
 Title: Nikolas Sleziak
 Category: players
 Slug: player-1dd96eb2bfaf6818

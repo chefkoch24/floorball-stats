@@ -1,4 +1,4 @@
-Date: 2026-11-30
+Date: 2026-12-01
 Title: Matej Hrabovský
 Category: players
 Slug: player-238e094b6a12b7ea

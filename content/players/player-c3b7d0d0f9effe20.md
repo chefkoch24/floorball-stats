@@ -1,4 +1,4 @@
-Date: 2026-11-30
+Date: 2026-12-01
 Title: Marylin Thomi
 Category: players
 Slug: player-c3b7d0d0f9effe20

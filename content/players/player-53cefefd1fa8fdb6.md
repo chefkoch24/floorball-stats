@@ -1,4 +1,4 @@
-Date: 2026-11-30
+Date: 2026-12-01
 Title: Kateřina Radostová
 Category: players
 Slug: player-53cefefd1fa8fdb6

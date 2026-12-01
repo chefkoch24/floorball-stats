@@ -1,4 +1,4 @@
-Date: 2026-11-30
+Date: 2026-12-01
 Title: von Pritzbuer
 Category: players
 Slug: player-de3213ba86de7174

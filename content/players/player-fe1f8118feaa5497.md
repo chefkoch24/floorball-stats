@@ -1,4 +1,4 @@
-Date: 2026-11-30
+Date: 2026-12-01
 Title: Kerttu Rusanen
 Category: players
 Slug: player-fe1f8118feaa5497

@@ -1,4 +1,4 @@
-Date: 2026-11-30
+Date: 2026-12-01
 Title: Michal Strachota
 Category: players
 Slug: player-840a79255a6afbb1

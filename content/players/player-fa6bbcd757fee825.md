@@ -1,4 +1,4 @@
-Date: 2026-11-30
+Date: 2026-12-01
 Title: Nela Severová
 Category: players
 Slug: player-fa6bbcd757fee825
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 1
-rank: 196
+rank: 199
 season: czw-26-27

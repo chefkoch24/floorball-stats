@@ -1,4 +1,4 @@
-Date: 2026-11-30
+Date: 2026-12-01
 Title: Daniel Štěrba
 Category: players
 Slug: player-a603b94d68e79eb0
