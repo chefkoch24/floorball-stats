@@ -1,4 +1,4 @@
-Date: 2026-12-01
+Date: 2026-12-02
 Title: Filip Mazáč
 Category: players
 Slug: player-aa830b5ba8a24132

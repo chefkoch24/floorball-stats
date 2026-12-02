@@ -1,4 +1,4 @@
-Date: 2026-12-01
+Date: 2026-12-02
 Title: Marcel Stucki
 Category: players
 Slug: player-8fbb6101eebe5869

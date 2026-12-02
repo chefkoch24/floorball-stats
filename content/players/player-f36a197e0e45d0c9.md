@@ -1,4 +1,4 @@
-Date: 2026-12-01
+Date: 2026-12-02
 Title: Linnea Hedman
 Category: players
 Slug: player-f36a197e0e45d0c9

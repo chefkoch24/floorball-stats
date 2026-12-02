@@ -1,4 +1,4 @@
-Date: 2026-12-01
+Date: 2026-12-02
 Title: Mats Michel Dose
 Category: players
 Slug: player-d7e65be46cfe0639

@@ -1,4 +1,4 @@
-Date: 2026-12-01
+Date: 2026-12-02
 Title: Gvido Lauga
 Category: players
 Slug: player-97fb21327dae3fcb

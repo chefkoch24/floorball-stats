@@ -1,4 +1,4 @@
-Date: 2026-12-01
+Date: 2026-12-02
 Title: Florian Knüsel
 Category: players
 Slug: player-ca7687f94a8fe4c2

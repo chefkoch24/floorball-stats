@@ -1,4 +1,4 @@
-Date: 2026-12-01
+Date: 2026-12-02
 Title: Karolina Klubalova
 Category: players
 Slug: player-11d4cdda8a08e208

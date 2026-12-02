@@ -1,4 +1,4 @@
-Date: 2026-12-01
+Date: 2026-12-02
 Title: Erik Schnecke
 Category: players
 Slug: player-993bf0bd2ba01171

@@ -1,4 +1,4 @@
-Date: 2026-12-01
+Date: 2026-12-02
 Title: Klára Hodulíková
 Category: players
 Slug: player-f7299761ddd98a1c

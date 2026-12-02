@@ -1,4 +1,4 @@
-Date: 2026-12-01
+Date: 2026-12-02
 Title: Karita Silde
 Category: players
 Slug: player-8a3aad05198fccdb

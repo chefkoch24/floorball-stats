@@ -1,4 +1,4 @@
-Date: 2026-12-01
+Date: 2026-12-02
 Title: Ilmari Aarela
 Category: players
 Slug: player-fa9f4dacc54534bc

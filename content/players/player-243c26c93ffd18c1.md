@@ -1,4 +1,4 @@
-Date: 2026-12-01
+Date: 2026-12-02
 Title: Pontus Nilsson
 Category: players
 Slug: player-243c26c93ffd18c1

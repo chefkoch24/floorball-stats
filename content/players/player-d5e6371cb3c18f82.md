@@ -1,4 +1,4 @@
-Date: 2026-12-01
+Date: 2026-12-02
 Title: Andri Bass
 Category: players
 Slug: player-d5e6371cb3c18f82

@@ -1,4 +1,4 @@
-Date: 2026-12-01
+Date: 2026-12-02
 Title: Nico Niemack
 Category: players
 Slug: player-37ff6a1487f6dd97

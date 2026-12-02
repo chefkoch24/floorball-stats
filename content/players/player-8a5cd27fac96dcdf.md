@@ -1,4 +1,4 @@
-Date: 2026-12-01
+Date: 2026-12-02
 Title: Pintérová Monika
 Category: players
 Slug: player-8a5cd27fac96dcdf

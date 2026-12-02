@@ -1,4 +1,4 @@
-Date: 2026-12-01
+Date: 2026-12-02
 Title: Vanessa Weikum
 Category: players
 Slug: player-7a89917db0c39db6

@@ -1,4 +1,4 @@
-Date: 2026-12-01
+Date: 2026-12-02
 Title: Lowe Jellnor
 Category: players
 Slug: player-a55f7b094869fc8e

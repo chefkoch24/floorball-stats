@@ -1,4 +1,4 @@
-Date: 2026-12-01
+Date: 2026-12-02
 Title: Adam Pettersson
 Category: players
 Slug: player-ebbc7ae57c2497cb

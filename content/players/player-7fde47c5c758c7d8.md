@@ -1,4 +1,4 @@
-Date: 2026-12-01
+Date: 2026-12-02
 Title: Ken Pahn
 Category: players
 Slug: player-7fde47c5c758c7d8

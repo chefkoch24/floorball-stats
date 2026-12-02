@@ -1,4 +1,4 @@
-Date: 2026-12-01
+Date: 2026-12-02
 Title: Veronika Šmídková
 Category: players
 Slug: player-ae0cfd21c795b366

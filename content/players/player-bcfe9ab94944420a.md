@@ -1,4 +1,4 @@
-Date: 2026-12-01
+Date: 2026-12-02
 Title: Sofia Pykäläinen
 Category: players
 Slug: player-bcfe9ab94944420a

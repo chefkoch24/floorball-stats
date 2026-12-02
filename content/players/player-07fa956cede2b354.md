@@ -1,4 +1,4 @@
-Date: 2026-12-01
+Date: 2026-12-02
 Title: Lisa Gottmo
 Category: players
 Slug: player-07fa956cede2b354

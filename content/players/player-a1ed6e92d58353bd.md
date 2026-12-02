@@ -1,4 +1,4 @@
-Date: 2026-12-01
+Date: 2026-12-02
 Title: Nathalie Gustafsson
 Category: players
 Slug: player-a1ed6e92d58353bd

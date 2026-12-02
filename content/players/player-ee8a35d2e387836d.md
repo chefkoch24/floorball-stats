@@ -1,4 +1,4 @@
-Date: 2026-12-01
+Date: 2026-12-02
 Title: Vendula Beránková
 Category: players
 Slug: player-ee8a35d2e387836d

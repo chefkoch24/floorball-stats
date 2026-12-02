@@ -1,4 +1,4 @@
-Date: 2026-12-01
+Date: 2026-12-02
 Title: Jenna Jolkkonen
 Category: players
 Slug: player-db95e36c4a3396cb

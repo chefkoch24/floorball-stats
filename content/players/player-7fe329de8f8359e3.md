@@ -1,4 +1,4 @@
-Date: 2026-12-01
+Date: 2026-12-02
 Title: Ričards Riba
 Category: players
 Slug: player-7fe329de8f8359e3

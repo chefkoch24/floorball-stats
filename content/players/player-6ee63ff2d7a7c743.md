@@ -1,4 +1,4 @@
-Date: 2026-12-01
+Date: 2026-12-02
 Title: Johanna Spetz
 Category: players
 Slug: player-6ee63ff2d7a7c743

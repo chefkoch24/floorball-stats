@@ -1,4 +1,4 @@
-Date: 2026-12-01
+Date: 2026-12-02
 Title: Denisa Ulčová
 Category: players
 Slug: player-debc44c41e7c14bf

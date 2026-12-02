@@ -1,4 +1,4 @@
-Date: 2026-12-01
+Date: 2026-12-02
 Title: Eva Böhmová
 Category: players
 Slug: player-9bce8a7efc1cf1d6

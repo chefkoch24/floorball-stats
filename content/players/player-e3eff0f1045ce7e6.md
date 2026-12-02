@@ -1,4 +1,4 @@
-Date: 2026-12-01
+Date: 2026-12-02
 Title: Jorina Rutschi
 Category: players
 Slug: player-e3eff0f1045ce7e6

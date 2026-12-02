@@ -1,4 +1,4 @@
-Date: 2026-12-01
+Date: 2026-12-02
 Title: Nevio Principe
 Category: players
 Slug: player-ab16c9d353adc853

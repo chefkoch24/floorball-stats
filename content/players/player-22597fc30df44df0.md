@@ -1,4 +1,4 @@
-Date: 2026-12-01
+Date: 2026-12-02
 Title: Matěj Hronek
 Category: players
 Slug: player-22597fc30df44df0

@@ -1,4 +1,4 @@
-Date: 2026-12-01
+Date: 2026-12-02
 Title: Kerstin Domeij
 Category: players
 Slug: player-f041ba0101bfa412

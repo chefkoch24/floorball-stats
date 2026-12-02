@@ -1,4 +1,4 @@
-Date: 2026-12-01
+Date: 2026-12-02
 Title: Marta Reke
 Category: players
 Slug: player-fccbe5435fb958a0

@@ -1,4 +1,4 @@
-Date: 2026-12-01
+Date: 2026-12-02
 Title: Milan Kováč
 Category: players
 Slug: player-7a8321da3b90f41d

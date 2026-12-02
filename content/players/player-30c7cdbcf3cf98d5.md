@@ -1,4 +1,4 @@
-Date: 2026-12-01
+Date: 2026-12-02
 Title: Jenna Potinoja
 Category: players
 Slug: player-30c7cdbcf3cf98d5

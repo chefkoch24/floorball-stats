@@ -1,4 +1,4 @@
-Date: 2026-12-01
+Date: 2026-12-02
 Title: Felix Sunell
 Category: players
 Slug: player-1f27d4824f2eab48

@@ -1,4 +1,4 @@
-Date: 2026-12-01
+Date: 2026-12-02
 Title: Radim Ottel
 Category: players
 Slug: player-c8b86a566c310ecc

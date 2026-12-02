@@ -1,4 +1,4 @@
-Date: 2026-12-01
+Date: 2026-12-02
 Title: Arwid Hedlund
 Category: players
 Slug: player-96efb45bef3defa8

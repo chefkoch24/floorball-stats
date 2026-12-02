@@ -1,4 +1,4 @@
-Date: 2026-12-01
+Date: 2026-12-02
 Title: Marylou Jau
 Category: players
 Slug: player-6bcd57e39a09a363

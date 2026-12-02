@@ -1,4 +1,4 @@
-Date: 2026-12-01
+Date: 2026-12-02
 Title: Michaela Strnadová
 Category: players
 Slug: player-d66ad7027b4c2e93

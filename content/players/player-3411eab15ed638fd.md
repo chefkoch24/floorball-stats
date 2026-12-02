@@ -1,4 +1,4 @@
-Date: 2026-12-01
+Date: 2026-12-02
 Title: Wilma Selin
 Category: players
 Slug: player-3411eab15ed638fd

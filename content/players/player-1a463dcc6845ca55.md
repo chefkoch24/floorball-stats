@@ -1,4 +1,4 @@
-Date: 2026-12-01
+Date: 2026-12-02
 Title: Ben Grote
 Category: players
 Slug: player-1a463dcc6845ca55

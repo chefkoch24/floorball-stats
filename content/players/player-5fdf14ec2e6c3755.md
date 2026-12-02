@@ -1,4 +1,4 @@
-Date: 2026-12-01
+Date: 2026-12-02
 Title: Klara Roos
 Category: players
 Slug: player-5fdf14ec2e6c3755

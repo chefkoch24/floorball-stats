@@ -1,4 +1,4 @@
-Date: 2026-12-01
+Date: 2026-12-02
 Title: Matěj Bednář
 Category: players
 Slug: player-be684cad3acbe9c8

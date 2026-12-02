@@ -1,4 +1,4 @@
-Date: 2026-12-01
+Date: 2026-12-02
 Title: Nikola Liberdová C
 Category: players
 Slug: player-e6f95da62be6f4d9

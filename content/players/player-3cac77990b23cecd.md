@@ -1,4 +1,4 @@
-Date: 2026-12-01
+Date: 2026-12-02
 Title: Pinja Pesonen
 Category: players
 Slug: player-3cac77990b23cecd

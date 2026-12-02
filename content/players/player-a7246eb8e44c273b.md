@@ -1,4 +1,4 @@
-Date: 2026-12-01
+Date: 2026-12-02
 Title: Patrick Mahoney
 Category: players
 Slug: player-a7246eb8e44c273b

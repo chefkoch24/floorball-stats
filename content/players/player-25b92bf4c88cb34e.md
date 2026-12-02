@@ -1,4 +1,4 @@
-Date: 2026-12-01
+Date: 2026-12-02
 Title: Dennis Andersson
 Category: players
 Slug: player-25b92bf4c88cb34e

@@ -1,4 +1,4 @@
-Date: 2026-12-01
+Date: 2026-12-02
 Title: Michal Bujna
 Category: players
 Slug: player-53d42a5f887cab4f

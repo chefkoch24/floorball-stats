@@ -1,4 +1,4 @@
-Date: 2026-12-01
+Date: 2026-12-02
 Title: WG
 Category: players
 Slug: player-0db95466e90a6aec

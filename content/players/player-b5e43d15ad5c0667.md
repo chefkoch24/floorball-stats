@@ -1,4 +1,4 @@
-Date: 2026-12-01
+Date: 2026-12-02
 Title: Tomáš Matula
 Category: players
 Slug: player-b5e43d15ad5c0667

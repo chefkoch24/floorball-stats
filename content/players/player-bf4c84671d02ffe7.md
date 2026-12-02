@@ -1,4 +1,4 @@
-Date: 2026-12-01
+Date: 2026-12-02
 Title: Joel Nyström
 Category: players
 Slug: player-bf4c84671d02ffe7

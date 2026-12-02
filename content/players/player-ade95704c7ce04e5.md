@@ -1,4 +1,4 @@
-Date: 2026-12-01
+Date: 2026-12-02
 Title: Gian Boner
 Category: players
 Slug: player-ade95704c7ce04e5

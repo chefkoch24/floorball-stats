@@ -1,4 +1,4 @@
-Date: 2026-12-01
+Date: 2026-12-02
 Title: Šponiarová Michaela
 Category: players
 Slug: player-0d5d4bdf2736dc11

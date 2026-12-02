@@ -1,4 +1,4 @@
-Date: 2026-12-01
+Date: 2026-12-02
 Title: Engla Blomberg
 Category: players
 Slug: player-9e97252bcd5a420f

@@ -1,4 +1,4 @@
-Date: 2026-12-01
+Date: 2026-12-02
 Title: Petr Majer
 Category: players
 Slug: player-bda1d67da20b966b

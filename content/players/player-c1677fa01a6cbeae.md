@@ -1,4 +1,4 @@
-Date: 2026-12-01
+Date: 2026-12-02
 Title: Hannah Kost
 Category: players
 Slug: player-c1677fa01a6cbeae

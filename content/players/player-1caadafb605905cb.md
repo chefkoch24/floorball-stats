@@ -1,4 +1,4 @@
-Date: 2026-12-01
+Date: 2026-12-02
 Title: Emma Cederklev
 Category: players
 Slug: player-1caadafb605905cb

@@ -1,4 +1,4 @@
-Date: 2026-12-01
+Date: 2026-12-02
 Title: Milan Tomašík C
 Category: players
 Slug: player-3a1f09c8d915e89a

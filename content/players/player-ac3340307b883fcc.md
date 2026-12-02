@@ -1,4 +1,4 @@
-Date: 2026-12-01
+Date: 2026-12-02
 Title: Damian Šiša
 Category: players
 Slug: player-ac3340307b883fcc

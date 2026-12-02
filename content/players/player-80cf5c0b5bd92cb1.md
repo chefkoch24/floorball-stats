@@ -1,4 +1,4 @@
-Date: 2026-12-01
+Date: 2026-12-02
 Title: Martha Nylund
 Category: players
 Slug: player-80cf5c0b5bd92cb1

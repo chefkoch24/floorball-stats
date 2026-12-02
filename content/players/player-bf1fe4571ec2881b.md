@@ -1,4 +1,4 @@
-Date: 2026-12-01
+Date: 2026-12-02
 Title: Kristína Kujanová
 Category: players
 Slug: player-bf1fe4571ec2881b

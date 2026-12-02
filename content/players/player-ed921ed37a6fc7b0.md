@@ -1,4 +1,4 @@
-Date: 2026-12-01
+Date: 2026-12-02
 Title: Adam Vágner
 Category: players
 Slug: player-ed921ed37a6fc7b0

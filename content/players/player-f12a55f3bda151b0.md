@@ -1,4 +1,4 @@
-Date: 2026-12-01
+Date: 2026-12-02
 Title: Simona Pleisch
 Category: players
 Slug: player-f12a55f3bda151b0

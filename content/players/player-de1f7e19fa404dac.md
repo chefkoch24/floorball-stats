@@ -1,4 +1,4 @@
-Date: 2026-12-01
+Date: 2026-12-02
 Title: Matthias Flatten
 Category: players
 Slug: player-de1f7e19fa404dac

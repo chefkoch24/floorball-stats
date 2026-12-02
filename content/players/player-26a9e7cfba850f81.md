@@ -1,4 +1,4 @@
-Date: 2026-12-01
+Date: 2026-12-02
 Title: Jack Keene
 Category: players
 Slug: player-26a9e7cfba850f81

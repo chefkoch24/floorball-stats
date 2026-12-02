@@ -1,4 +1,4 @@
-Date: 2026-12-01
+Date: 2026-12-02
 Title: Annika Ebeling
 Category: players
 Slug: player-f58c726b1ca041d7

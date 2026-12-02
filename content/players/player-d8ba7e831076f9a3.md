@@ -1,4 +1,4 @@
-Date: 2026-12-01
+Date: 2026-12-02
 Title: Daniel Gidske
 Category: players
 Slug: player-d8ba7e831076f9a3

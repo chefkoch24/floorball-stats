@@ -1,4 +1,4 @@
-Date: 2026-12-01
+Date: 2026-12-02
 Title: Jan Buzík
 Category: players
 Slug: player-27e6e84dbe38ada8

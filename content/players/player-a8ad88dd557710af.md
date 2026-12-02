@@ -1,4 +1,4 @@
-Date: 2026-12-01
+Date: 2026-12-02
 Title: Valérie Žižková
 Category: players
 Slug: player-a8ad88dd557710af

@@ -1,4 +1,4 @@
-Date: 2026-12-01
+Date: 2026-12-02
 Title: Jana Kulhavá
 Category: players
 Slug: player-08925cf657a4ef7a

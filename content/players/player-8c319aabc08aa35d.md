@@ -1,4 +1,4 @@
-Date: 2026-12-01
+Date: 2026-12-02
 Title: Agnes Engberg
 Category: players
 Slug: player-8c319aabc08aa35d

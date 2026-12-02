@@ -1,4 +1,4 @@
-Date: 2026-12-01
+Date: 2026-12-02
 Title: Alina Rieder
 Category: players
 Slug: player-1f4d3faa7593aece

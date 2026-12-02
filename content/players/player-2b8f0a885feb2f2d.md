@@ -1,4 +1,4 @@
-Date: 2026-12-01
+Date: 2026-12-02
 Title: Rasmus Vanhala
 Category: players
 Slug: player-2b8f0a885feb2f2d

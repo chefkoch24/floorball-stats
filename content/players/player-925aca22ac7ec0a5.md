@@ -1,4 +1,4 @@
-Date: 2026-12-01
+Date: 2026-12-02
 Title: Konrad Paul
 Category: players
 Slug: player-925aca22ac7ec0a5

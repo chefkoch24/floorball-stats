@@ -1,4 +1,4 @@
-Date: 2026-12-01
+Date: 2026-12-02
 Title: Veronika Straková
 Category: players
 Slug: player-7d3bb9a4472a519e

@@ -1,4 +1,4 @@
-Date: 2026-12-01
+Date: 2026-12-02
 Title: Alice Abrahamsson
 Category: players
 Slug: player-be621919cb2da220

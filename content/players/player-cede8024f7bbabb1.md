@@ -1,4 +1,4 @@
-Date: 2026-12-01
+Date: 2026-12-02
 Title: Alice Jirásková
 Category: players
 Slug: player-cede8024f7bbabb1

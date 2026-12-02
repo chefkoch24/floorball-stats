@@ -1,4 +1,4 @@
-Date: 2026-12-01
+Date: 2026-12-02
 Title: Martin Fronc
 Category: players
 Slug: player-096ccd194a6d3b0b

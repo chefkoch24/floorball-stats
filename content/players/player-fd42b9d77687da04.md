@@ -1,4 +1,4 @@
-Date: 2026-12-01
+Date: 2026-12-02
 Title: Valtteri Molkka
 Category: players
 Slug: player-fd42b9d77687da04

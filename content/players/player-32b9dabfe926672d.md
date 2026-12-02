@@ -1,4 +1,4 @@
-Date: 2026-12-01
+Date: 2026-12-02
 Title: Martin Kvisvik
 Category: players
 Slug: player-32b9dabfe926672d

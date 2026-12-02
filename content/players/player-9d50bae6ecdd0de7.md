@@ -1,4 +1,4 @@
-Date: 2026-12-01
+Date: 2026-12-02
 Title: Elizabete Malnača
 Category: players
 Slug: player-9d50bae6ecdd0de7

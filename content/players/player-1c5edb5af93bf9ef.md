@@ -1,4 +1,4 @@
-Date: 2026-12-01
+Date: 2026-12-02
 Title: Elina Koskinen
 Category: players
 Slug: player-1c5edb5af93bf9ef

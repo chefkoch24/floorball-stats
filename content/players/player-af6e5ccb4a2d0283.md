@@ -1,4 +1,4 @@
-Date: 2026-12-01
+Date: 2026-12-02
 Title: Nina Káčeríkova
 Category: players
 Slug: player-af6e5ccb4a2d0283

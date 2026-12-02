@@ -1,4 +1,4 @@
-Date: 2026-12-01
+Date: 2026-12-02
 Title: Patrizia Eikhorst
 Category: players
 Slug: player-74840cb9abb94fe2

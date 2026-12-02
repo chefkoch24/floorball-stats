@@ -1,4 +1,4 @@
-Date: 2026-12-01
+Date: 2026-12-02
 Title: Edla Similä
 Category: players
 Slug: player-bd5eea093fc249dd

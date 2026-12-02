@@ -1,4 +1,4 @@
-Date: 2026-12-01
+Date: 2026-12-02
 Title: Mikael Kiukkonen
 Category: players
 Slug: player-7111eba0480c03ab

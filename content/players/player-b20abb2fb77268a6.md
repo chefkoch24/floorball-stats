@@ -1,4 +1,4 @@
-Date: 2026-12-01
+Date: 2026-12-02
 Title: Anna Bruchackova
 Category: players
 Slug: player-b20abb2fb77268a6

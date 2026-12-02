@@ -1,4 +1,4 @@
-Date: 2026-12-01
+Date: 2026-12-02
 Title: Marek Stodola
 Category: players
 Slug: player-846f7be0e6f68a24

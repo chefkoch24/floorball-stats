@@ -1,4 +1,4 @@
-Date: 2026-12-01
+Date: 2026-12-02
 Title: Andrei Taima
 Category: players
 Slug: player-5dcd14f70c8d3e2c

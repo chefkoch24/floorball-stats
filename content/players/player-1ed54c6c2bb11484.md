@@ -1,4 +1,4 @@
-Date: 2026-12-01
+Date: 2026-12-02
 Title: Annija Dārta Dankfelde
 Category: players
 Slug: player-1ed54c6c2bb11484

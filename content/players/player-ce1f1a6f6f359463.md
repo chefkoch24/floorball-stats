@@ -1,4 +1,4 @@
-Date: 2026-12-01
+Date: 2026-12-02
 Title: Antonín Votava
 Category: players
 Slug: player-ce1f1a6f6f359463

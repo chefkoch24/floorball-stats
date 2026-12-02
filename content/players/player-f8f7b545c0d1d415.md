@@ -1,4 +1,4 @@
-Date: 2026-12-01
+Date: 2026-12-02
 Title: Radim Chamula
 Category: players
 Slug: player-f8f7b545c0d1d415

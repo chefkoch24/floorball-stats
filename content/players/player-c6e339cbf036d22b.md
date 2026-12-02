@@ -1,4 +1,4 @@
-Date: 2026-12-01
+Date: 2026-12-02
 Title: Štěpán Dvořák
 Category: players
 Slug: player-c6e339cbf036d22b

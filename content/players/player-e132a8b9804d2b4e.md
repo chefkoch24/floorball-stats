@@ -1,4 +1,4 @@
-Date: 2026-12-01
+Date: 2026-12-02
 Title: Vanessa Schmuki
 Category: players
 Slug: player-e132a8b9804d2b4e

@@ -1,4 +1,4 @@
-Date: 2026-12-01
+Date: 2026-12-02
 Title: Ronja Niemi
 Category: players
 Slug: player-6ca8736b6332edce

@@ -1,4 +1,4 @@
-Date: 2026-12-01
+Date: 2026-12-02
 Title: Markéta Lenfeldová
 Category: players
 Slug: player-dc9480482fb5d01f

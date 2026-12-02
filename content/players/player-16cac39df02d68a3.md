@@ -1,4 +1,4 @@
-Date: 2026-12-01
+Date: 2026-12-02
 Title: Treneris Morten Talviste
 Category: players
 Slug: player-16cac39df02d68a3

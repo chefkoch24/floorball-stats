@@ -1,4 +1,4 @@
-Date: 2026-12-01
+Date: 2026-12-02
 Title: Niclas Schreitz
 Category: players
 Slug: player-d49ec0ce2cd21f48

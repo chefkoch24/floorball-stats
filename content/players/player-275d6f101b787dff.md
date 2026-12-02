@@ -1,4 +1,4 @@
-Date: 2026-12-01
+Date: 2026-12-02
 Title: Jana Birová
 Category: players
 Slug: player-275d6f101b787dff

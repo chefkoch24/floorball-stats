@@ -1,4 +1,4 @@
-Date: 2026-12-01
+Date: 2026-12-02
 Title: Justýna Šigutová
 Category: players
 Slug: player-9aa0bb27a21f1b69

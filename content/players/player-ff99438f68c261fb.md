@@ -1,4 +1,4 @@
-Date: 2026-12-01
+Date: 2026-12-02
 Title: Abigail Mojová
 Category: players
 Slug: player-ff99438f68c261fb

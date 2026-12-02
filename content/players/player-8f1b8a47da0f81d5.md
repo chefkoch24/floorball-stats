@@ -1,4 +1,4 @@
-Date: 2026-12-01
+Date: 2026-12-02
 Title: Ida Vinberg
 Category: players
 Slug: player-8f1b8a47da0f81d5

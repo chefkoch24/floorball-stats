@@ -1,4 +1,4 @@
-Date: 2026-12-01
+Date: 2026-12-02
 Title: Šimek Filip
 Category: players
 Slug: player-070c12df56fcc23a

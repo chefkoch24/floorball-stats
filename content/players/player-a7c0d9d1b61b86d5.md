@@ -1,4 +1,4 @@
-Date: 2026-12-01
+Date: 2026-12-02
 Title: Lilly Fiedler
 Category: players
 Slug: player-a7c0d9d1b61b86d5

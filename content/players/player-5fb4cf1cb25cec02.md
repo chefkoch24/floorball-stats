@@ -1,4 +1,4 @@
-Date: 2026-12-01
+Date: 2026-12-02
 Title: Tuomas Hirn
 Category: players
 Slug: player-5fb4cf1cb25cec02

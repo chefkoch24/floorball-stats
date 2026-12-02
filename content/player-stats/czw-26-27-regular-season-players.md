@@ -1,4 +1,4 @@
-Date: 2026-12-01
+Date: 2026-12-02
 Title: Czech Republic Women Player Stats 26/27 Regular Season
 Category: czw-26-27-regular-season-players
 Slug: czw-26-27-regular-season-players

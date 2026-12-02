@@ -1,4 +1,4 @@
-Date: 2026-12-01
+Date: 2026-12-02
 Title: Henri Kukkonen
 Category: players
 Slug: player-5abddc7b4313e602

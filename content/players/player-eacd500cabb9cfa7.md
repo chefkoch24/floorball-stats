@@ -1,4 +1,4 @@
-Date: 2026-12-01
+Date: 2026-12-02
 Title: Michal Pešák
 Category: players
 Slug: player-eacd500cabb9cfa7

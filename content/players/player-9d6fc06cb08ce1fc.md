@@ -1,4 +1,4 @@
-Date: 2026-12-01
+Date: 2026-12-02
 Title: Anton Breicha
 Category: players
 Slug: player-9d6fc06cb08ce1fc

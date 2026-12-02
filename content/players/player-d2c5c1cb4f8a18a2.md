@@ -1,4 +1,4 @@
-Date: 2026-12-01
+Date: 2026-12-02
 Title: Tobias Schroers
 Category: players
 Slug: player-d2c5c1cb4f8a18a2

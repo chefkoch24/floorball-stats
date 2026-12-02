@@ -1,4 +1,4 @@
-Date: 2026-12-01
+Date: 2026-12-02
 Title: Anton Svanberg
 Category: players
 Slug: player-c38559c94dcc7eea

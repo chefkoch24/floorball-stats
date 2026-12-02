@@ -1,4 +1,4 @@
-Date: 2026-12-01
+Date: 2026-12-02
 Title: Matejička Jakub
 Category: players
 Slug: player-26667bcbd3c26ed8

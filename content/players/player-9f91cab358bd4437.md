@@ -1,4 +1,4 @@
-Date: 2026-12-01
+Date: 2026-12-02
 Title: Olekšák Daniel
 Category: players
 Slug: player-9f91cab358bd4437

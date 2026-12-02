@@ -1,4 +1,4 @@
-Date: 2026-12-01
+Date: 2026-12-02
 Title: Alexander Isberg
 Category: players
 Slug: player-60bcd1aed01af558

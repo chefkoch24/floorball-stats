@@ -1,4 +1,4 @@
-Date: 2026-12-01
+Date: 2026-12-02
 Title: Matyáš Bachmaier
 Category: players
 Slug: player-ba0b9cc76798e0aa

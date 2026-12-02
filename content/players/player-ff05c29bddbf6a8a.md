@@ -1,4 +1,4 @@
-Date: 2026-12-01
+Date: 2026-12-02
 Title: Petra Miková
 Category: players
 Slug: player-ff05c29bddbf6a8a

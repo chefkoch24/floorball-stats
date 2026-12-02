@@ -1,4 +1,4 @@
-Date: 2026-12-01
+Date: 2026-12-02
 Title: Daniela Křížová
 Category: players
 Slug: player-f584d3009bbce6da

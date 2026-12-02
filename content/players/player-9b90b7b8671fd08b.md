@@ -1,4 +1,4 @@
-Date: 2026-12-01
+Date: 2026-12-02
 Title: Gints Siliņš
 Category: players
 Slug: player-9b90b7b8671fd08b

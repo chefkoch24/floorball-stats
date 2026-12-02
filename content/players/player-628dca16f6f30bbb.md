@@ -1,4 +1,4 @@
-Date: 2026-12-01
+Date: 2026-12-02
 Title: Jakub Šváb
 Category: players
 Slug: player-628dca16f6f30bbb

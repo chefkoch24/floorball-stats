@@ -1,4 +1,4 @@
-Date: 2026-12-01
+Date: 2026-12-02
 Title: Taimi Mikkola
 Category: players
 Slug: player-bdbce3fb1545eb2a

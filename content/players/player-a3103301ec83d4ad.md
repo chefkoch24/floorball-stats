@@ -1,4 +1,4 @@
-Date: 2026-12-01
+Date: 2026-12-02
 Title: Hanna Kamrad
 Category: players
 Slug: player-a3103301ec83d4ad

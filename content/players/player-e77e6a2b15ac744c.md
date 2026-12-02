@@ -1,4 +1,4 @@
-Date: 2026-12-01
+Date: 2026-12-02
 Title: Denisa Ratajova
 Category: players
 Slug: player-e77e6a2b15ac744c

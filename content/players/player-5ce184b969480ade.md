@@ -1,4 +1,4 @@
-Date: 2026-12-01
+Date: 2026-12-02
 Title: Jonathan Böhlendorf
 Category: players
 Slug: player-5ce184b969480ade

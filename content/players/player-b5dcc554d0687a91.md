@@ -1,4 +1,4 @@
-Date: 2026-12-01
+Date: 2026-12-02
 Title: Hannes Kowalewicz
 Category: players
 Slug: player-b5dcc554d0687a91

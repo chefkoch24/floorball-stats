@@ -1,4 +1,4 @@
-Date: 2026-12-01
+Date: 2026-12-02
 Title: Martin Kupec
 Category: players
 Slug: player-ba727f70cf1e9fe2

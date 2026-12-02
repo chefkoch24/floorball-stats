@@ -1,4 +1,4 @@
-Date: 2026-12-01
+Date: 2026-12-02
 Title: Moa Andersson
 Category: players
 Slug: player-c1ca9bba1cf3f0e6

@@ -1,4 +1,4 @@
-Date: 2026-12-01
+Date: 2026-12-02
 Title: Jan Blažek
 Category: players
 Slug: player-de29a321cbfff189

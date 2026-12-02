@@ -1,4 +1,4 @@
-Date: 2026-12-01
+Date: 2026-12-02
 Title: Oona Kauppi
 Category: players
 Slug: player-7b45e64a6bd791b0

@@ -1,4 +1,4 @@
-Date: 2026-12-01
+Date: 2026-12-02
 Title: Olli Halkola
 Category: players
 Slug: player-14d1c82bbf7831d0

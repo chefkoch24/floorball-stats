@@ -1,4 +1,4 @@
-Date: 2026-12-01
+Date: 2026-12-02
 Title: David Winzinger
 Category: players
 Slug: player-aeaa82055ed664c2

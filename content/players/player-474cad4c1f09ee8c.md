@@ -1,4 +1,4 @@
-Date: 2026-12-01
+Date: 2026-12-02
 Title: Mateo Viturin Christen
 Category: players
 Slug: player-474cad4c1f09ee8c

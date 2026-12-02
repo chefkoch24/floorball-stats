@@ -1,4 +1,4 @@
-Date: 2026-12-01
+Date: 2026-12-02
 Title: Siro Laurino
 Category: players
 Slug: player-33dc8ee0efab3feb

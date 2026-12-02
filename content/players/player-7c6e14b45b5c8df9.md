@@ -1,4 +1,4 @@
-Date: 2026-12-01
+Date: 2026-12-02
 Title: Hampus Öhgren
 Category: players
 Slug: player-7c6e14b45b5c8df9

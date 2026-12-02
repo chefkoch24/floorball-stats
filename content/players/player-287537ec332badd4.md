@@ -1,4 +1,4 @@
-Date: 2026-12-01
+Date: 2026-12-02
 Title: Paula Kuschel
 Category: players
 Slug: player-287537ec332badd4

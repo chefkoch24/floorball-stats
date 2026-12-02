@@ -1,4 +1,4 @@
-Date: 2026-12-01
+Date: 2026-12-02
 Title: Marta Drille
 Category: players
 Slug: player-4ae35addb190bec9

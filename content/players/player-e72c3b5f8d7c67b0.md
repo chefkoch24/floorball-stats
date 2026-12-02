@@ -1,4 +1,4 @@
-Date: 2026-12-01
+Date: 2026-12-02
 Title: Almiro Stüdeli
 Category: players
 Slug: player-e72c3b5f8d7c67b0

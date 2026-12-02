@@ -1,4 +1,4 @@
-Date: 2026-12-01
+Date: 2026-12-02
 Title: Sami Johansson
 Category: players
 Slug: player-bad99b26f77ae879

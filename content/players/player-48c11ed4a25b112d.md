@@ -1,4 +1,4 @@
-Date: 2026-12-01
+Date: 2026-12-02
 Title: Ivana Hrehušová
 Category: players
 Slug: player-48c11ed4a25b112d

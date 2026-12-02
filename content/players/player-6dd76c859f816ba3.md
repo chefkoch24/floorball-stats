@@ -1,4 +1,4 @@
-Date: 2026-12-01
+Date: 2026-12-02
 Title: Juliet Lehtilä
 Category: players
 Slug: player-6dd76c859f816ba3

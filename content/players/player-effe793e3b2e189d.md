@@ -1,4 +1,4 @@
-Date: 2026-12-01
+Date: 2026-12-02
 Title: Emma Tamara Kušnierová
 Category: players
 Slug: player-effe793e3b2e189d

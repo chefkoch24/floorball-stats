@@ -1,4 +1,4 @@
-Date: 2026-12-01
+Date: 2026-12-02
 Title: Sarina Knechtle
 Category: players
 Slug: player-3c15aec3b7c13ee5

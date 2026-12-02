@@ -1,4 +1,4 @@
-Date: 2026-12-01
+Date: 2026-12-02
 Title: Eeli Süar
 Category: players
 Slug: player-7153db2e5dedbb35

@@ -1,4 +1,4 @@
-Date: 2026-12-01
+Date: 2026-12-02
 Title: Barbora Soušková
 Category: players
 Slug: player-ea349c09ea965c62
