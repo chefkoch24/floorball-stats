@@ -71,3 +71,14 @@ def test_leaders_keep_points_and_goals_boards() -> None:
     assert out["men"][0]["entries"][0]["url"] == "https://stats.example/player-a.html"
 
     assert out["men"][0]["entries"][0]["logo"] == "https://stats.example/theme/team-logos/t.png"
+
+
+def test_power_puts_a_running_world_championship_first() -> None:
+    rows = [{"power_rank": rank, "team": name, "rating": 1700 - rank, "trend": None, "url": None} for rank, name in enumerate(["Sweden", "Finland"], start=1)]
+    insights = {"wfc-2026-regular-season": {"tournament_power": {"rows": rows}}}
+    out = feed.power(insights, {**SETTINGS, "CURRENT_TOURNAMENTS": ["wfc-2026"]}, FILTERS)
+    card = out["men"][0]
+    assert card["league"] == "IFF WFC 2026" and card["url"] == "https://stats.example/wfc-2026.html"
+    assert [team["team"] for team in card["teams"]] == ["Sweden", "Finland"]
+    assert card["teams"][0]["url"] == "https://stats.example/wfc-2026.html"
+    assert feed.power(insights, SETTINGS, FILTERS)["men"] == []

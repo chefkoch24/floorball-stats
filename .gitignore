@@ -38,6 +38,8 @@ env/
 # Custom stuff here
 
 /data/*
+# Committed input of the WFC power ranking (src/national_team_history.py).
+!/data/national-team-games.csv
 /notebooks/.iypnb_checkpoints
 /output/
 

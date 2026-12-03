@@ -327,6 +327,15 @@ old one, which stays DB-first via `"db_first": true`). The elimination step may 
 is over; that is expected. `refresh-all-leagues` runs `refresh-wfc-live`, which only refreshes between
 `WFC_LIVE_FROM` and `WFC_LIVE_UNTIL`.
 
+WFC power ranking (hub page and the floorballconnect.com home page): the `insights` plugin runs one Elo
+chain over `data/national-team-games.csv` and then the `wfc-*` game pages. The CSV holds the men's
+national-team games the IFF app has since 2021 (earlier world championships, World Games, qualifiers,
+Euro Floorball Tour, regional cups, friendlies; event list in `src/national_team_history.py`). Only games
+between world championship nations count, events other than a WFC or the World Games at half weight, all
+on neutral ice. Start ratings follow the WFC 2020 final standing (30 points per place, nations that were not
+there below 16th), and each new year pulls ratings only 10% towards 1500. Refresh it after new internationals with `make refresh-national-team-history`; new events
+need their league organizer ID added to `EVENTS`.
+
 ## Cups (national cup competitions)
 
 Cups are their own season phase `cup`, next to `regular-season` and `playoffs`:

@@ -26,7 +26,7 @@ import json
 import re
 import sys
 from collections import defaultdict
-from datetime import timedelta
+from datetime import date, timedelta
 from pathlib import Path
 
 from pelican import signals
@@ -45,11 +45,14 @@ from src import game_flow as gf  # noqa: E402
 from src import stakes as st  # noqa: E402
 from src.competitions import is_cup_phase  # noqa: E402
 from src import team_trends as tt  # noqa: E402
+from src import national_team_history as nth  # noqa: E402
 
 CONFIG_DIR = ROOT / "config" / "leagues"
 # Cup games have no ratings (a cup brings teams from outside the league), so their story starts level.
 EVEN_CHANCE = 0.5
 CATEGORY_PATTERN = re.compile(r"^(?P<prefix>[a-z]*-?)(?P<season>\d{2}-\d{2})-(?P<phase>regular-season|playoffs)$")
+# National-team tournaments: one category pair per edition, e.g. wfc-2026-regular-season.
+TOURNAMENT_PATTERN = re.compile(r"^(?P<prefix>wfc-)(?P<season>\d{4})-(?P<phase>regular-season|playoffs)$")
 # "Game of the week" is picked among the games of the next round (days from the first upcoming game).
 NEXT_ROUND_DAYS = 6
 # Leaders boards need a sample: team goals for the goal share, home games for the crowds.
@@ -176,6 +179,7 @@ def collect(generator) -> None:
     league_context: dict[str, dict] = defaultdict(dict)
     _attach_player_insights(articles, games_by_category, teams_by_category, player_slugs, league_context, settings["JINJA_FILTERS"]["league_context"])
     _attach_power(games_by_category, teams_by_category, current_season, league_context)
+    _attach_tournament_power(games_by_category, teams_by_category, league_context)
     _attach_cup_stories(games_by_category, settings["JINJA_FILTERS"]["league_context"])
     _attach_table_history(games_by_category, teams_by_category, settings["JINJA_FILTERS"]["crest_index"], league_context)
     _attach_trends(generator, articles, games_by_category, teams_by_category, player_slugs, league_context)
@@ -426,6 +430,81 @@ def _attach_power(games_by_category, teams_by_category, current_season, league_c
         if not team_articles or not any(result.played for result in season_results):
             continue
         _league_power(prefix, category, current_season, run, results, season_results, team_articles, entries, league_context)
+
+
+def _attach_tournament_power(games_by_category, teams_by_category, league_context, history=None) -> None:
+    """Elo power ranking for the world championships.
+
+    One chain over the men's national-team games we have: the history in
+    ``data/national-team-games.csv`` (earlier world championships, qualifiers, World Games,
+    Euro Floorball Tour, friendlies; see ``src/national_team_history.py``), limited to games
+    between world championship nations, and then the world championship pages. Teams start from
+    their WFC 2020 place (A tree above B tree), minor events count half, each new year pulls
+    ratings 10% towards 1500, and all games are on neutral ice.
+    Stored as ``LEAGUE_INSIGHTS["wfc-YYYY-regular-season"]["tournament_power"]``.
+    """
+    entries = []
+    for category, items in games_by_category.items():
+        match = TOURNAMENT_PATTERN.match(category)
+        if not match:
+            continue
+        for article in items:
+            if _meta(article, "home_team") and _meta(article, "away_team"):
+                entries.append((match["prefix"], _game_result(article, match["season"], match["phase"])))
+    if history is None:
+        history = nth.load()
+    content_ids = {result.game_id for _, result in entries}
+    history = nth.among_wfc_nations(history, {team for _, result in entries for team in (result.home, result.away)})
+    earlier = [
+        pr.GameResult(
+            game_id=game.game_id, season=game.date[:4], phase="history", day=date.fromisoformat(game.date), order="",
+            home=game.home, away=game.away, played=True, home_goals=game.home_goals, away_goals=game.away_goals,
+            decision=game.decision, weight=nth.event_weight(game.event),
+        )
+        for game in history
+        if game.game_id not in content_ids
+    ]
+    for prefix in {prefix for prefix, _ in entries}:
+        tournament = [result for entry_prefix, result in entries if entry_prefix == prefix]
+        results = earlier + tournament
+        run = pr.run_elo(results, home_advantage=0.0, initial_ratings=nth.seed_ratings(),
+                         unknown_rating=nth.SEED_UNKNOWN, season_regression=nth.SEASON_REGRESSION)
+        editions = sorted({result.season for result in tournament})
+        for position, season in enumerate(editions):
+            edition = sorted((result for result in tournament if result.season == season), key=lambda result: result.sort_key)
+            ids = {result.game_id for result in edition}
+            start: dict[str, float] = {}
+            played: dict[str, int] = defaultdict(int)
+            for result in edition:
+                home_rating, away_rating, _ = run.pregame[result.game_id]
+                start.setdefault(result.home, home_rating)
+                start.setdefault(result.away, away_rating)
+                if result.played:
+                    played[result.home] += 1
+                    played[result.away] += 1
+            latest = position == len(editions) - 1
+            ratings = {}
+            for team in start:
+                in_edition = [value for _, value, game_id in run.history.get(team, []) if game_id in ids]
+                ratings[team] = run.ratings.get(team, start[team]) if latest else (in_edition[-1] if in_edition else start[team])
+            category = f"{prefix}{season}-regular-season"
+            pages = {(_meta(article, "team") or _meta(article, "title")): article.url for article in teams_by_category.get(category, [])}
+            order = sorted(start, key=lambda team: (-ratings[team], team))
+            league_context[category]["tournament_power"] = {
+                "started": any(played.values()),
+                "rows": [
+                    {
+                        "power_rank": rank,
+                        "team": team,
+                        "rating": round(ratings[team]),
+                        "start": round(start[team]),
+                        "trend": round(ratings[team] - start[team]) if played[team] else None,
+                        "played": played[team],
+                        "url": pages.get(team),
+                    }
+                    for rank, team in enumerate(order, start=1)
+                ],
+            }
 
 
 def _clock(minute: float) -> str:

@@ -71,6 +71,7 @@ Not yet planned. Move an idea into **Open** (with a concept doc if it is bigger 
 
 ### Leagues and playoffs
 
+- [x] WFC power ranking: Elo for the national teams from every men's international between world championship nations since 2021 (`data/national-team-games.csv`, `make refresh-national-team-history`), seeded by the WFC 2020 standing; table on `/wfc-2026.html` and the WFC card on the floorballconnect.com home page. Power-ranking cards there now sit in two aligned columns
 - [x] IFF Men's WFC 2026 (Tampere, 5-13 Dec 2026): group tables, schedule, game pages and the elimination round from IFF organizer 217, refreshed nightly during the tournament (`refresh-wfc-live`), page `/wfc-2026.html`
 - [x] Research and implement a way to integrate the Slovakian top mens league similar to all other leagues
 - [x] Research and implement a way to integrate the Latvian top mens league similar to all other leagues (research: [league portals](docs/research/league-portals.md))
