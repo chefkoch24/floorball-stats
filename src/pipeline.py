@@ -174,6 +174,7 @@ def run_pipeline(
     latvia_calendar_urls: list[str] | None = None,
     latvia_season_start_year: int | None = None,
     wfc_league_organizer_id: int | None = None,
+    wfc_db_first: bool = False,
     cup_name: str | None = None,
     cup_sweden_category_id: int | None = None,
     cup_swiss_tournament_ids: list[int] | None = None,
@@ -322,8 +323,8 @@ def run_pipeline(
                 phase=phase,
             )
         elif backend == "wfc":
-            if database_url:
-                pass  # DB-first: events loaded below, no scrape needed
+            if database_url and wfc_db_first:
+                pass  # DB-first (finished WFC 2024): events loaded below, no scrape needed
             else:
                 if not wfc_league_organizer_id:
                     raise ValueError("wfc_league_organizer_id is required when backend=wfc without --database-url")
@@ -354,7 +355,7 @@ def run_pipeline(
 
     # For WFC with a database URL, load events from DB directly (no CSV needed).
     wfc_db_frame: pd.DataFrame | None = None
-    if backend == "wfc" and database_url:
+    if backend == "wfc" and database_url and wfc_db_first:
         wfc_db_frame = _load_wfc_events_from_db(database_url, season, phase)
     elif not raw_csv.exists():
         raise FileNotFoundError(f"Expected input CSV at {raw_csv} but file does not exist.")
@@ -528,6 +529,7 @@ def main():
         latvia_calendar_urls=args.latvia_calendar_url,
         latvia_season_start_year=args.latvia_season_start_year,
         wfc_league_organizer_id=args.wfc_league_organizer_id,
+        wfc_db_first=bool(getattr(args, "wfc_db_first", False)),
         cup_name=args.cup_name,
         cup_sweden_category_id=args.cup_sweden_category_id,
         cup_swiss_tournament_ids=cup_swiss_tournament_ids,

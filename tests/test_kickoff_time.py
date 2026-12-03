@@ -84,7 +84,7 @@ def test_wfc_times_are_stored_in_utc_and_shown_in_the_host_city():
 
 
 def test_unlisted_tournament_is_labelled_utc_with_the_german_time():
-    assert plain(kickoff_label(tournament_kickoff_parts(date(2026, 12, 11), "08:30", "wfc-2026-playoffs"))) == "08:30 UTC (09:30 CET)"
+    assert plain(kickoff_label(tournament_kickoff_parts(date(2028, 12, 11), "08:30", "wfc-2028-playoffs"))) == "08:30 UTC (09:30 CET)"
 
 
 def test_tournament_helper_ignores_league_categories():

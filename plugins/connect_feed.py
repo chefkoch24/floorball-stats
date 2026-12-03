@@ -50,7 +50,9 @@ def games(articles, settings, filters, today: date) -> list[dict]:
     rows = []
     for article in articles:
         category = article.category.shortname if getattr(article, "category", None) else ""
-        if _value(article, "type") != "game" or season not in category or not getattr(article, "date", None):
+        tournaments = settings.get("CURRENT_TOURNAMENTS", [])
+        current = season in category or any(category.startswith(f"{t}-") for t in tournaments)
+        if _value(article, "type") != "game" or not current or not getattr(article, "date", None):
             continue
         day = article.date.date() if isinstance(article.date, datetime) else article.date
         if not (today - timedelta(days=DAYS_BACK) <= day <= today + timedelta(days=DAYS_AHEAD)):

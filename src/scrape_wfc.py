@@ -68,6 +68,22 @@ def _parse_dotnet_datetime(value: object) -> tuple[str | None, str | None]:
     return dt.strftime("%Y-%m-%d"), dt.strftime("%H:%M")
 
 
+def _parse_game_time(value: object) -> tuple[str | None, str | None]:
+    """Kick-off date and time in UTC. Older feeds send /Date(ms)/, the 2026 feed ISO timestamps."""
+    text = str(value or "").strip()
+    if not text:
+        return None, None
+    if DOTNET_DATE_RE.search(text):
+        return _parse_dotnet_datetime(text)
+    try:
+        moment = datetime.fromisoformat(text.replace("Z", "+00:00"))
+    except ValueError:
+        return None, None
+    if moment.tzinfo is not None:
+        moment = moment.astimezone(timezone.utc)
+    return moment.strftime("%Y-%m-%d"), moment.strftime("%H:%M")
+
+
 def _parse_int(value: object) -> int | None:
     text = str(value or "").strip()
     if text == "":
@@ -161,6 +177,21 @@ def _stage_metadata(game: dict[str, Any]) -> dict[str, Any]:
         "tournament_round": None,
         "tournament_round_order": None,
     }
+
+
+GAME_STATUS_FINISHED = 3
+
+
+def _game_scores(game: dict[str, Any]) -> tuple[int | None, int | None]:
+    """Final score, or (None, None) for a game that is not over yet.
+
+    Scheduled and running games come with a 0-0 score in the 2026 feed, so the score
+    alone does not mark a result. Older feeds without GameStatusID only list played games.
+    """
+    status = _parse_int(game.get("GameStatusID"))
+    if status is not None and status != GAME_STATUS_FINISHED:
+        return None, None
+    return _parse_int(game.get("HomeTeamScore")), _parse_int(game.get("AwayTeamScore"))
 
 
 def _game_status(game: dict[str, Any], home_goals: int | None, away_goals: int | None) -> str:
@@ -300,7 +331,7 @@ def _overview_event_to_row(
     player_lookup: dict[tuple[str, str], str],
     *,
     normalize_team: Callable[[object], str | None] = _normalize_team_name,
-    parse_game_time: Callable[[object], tuple[str | None, str | None]] = _parse_dotnet_datetime,
+    parse_game_time: Callable[[object], tuple[str | None, str | None]] = _parse_game_time,
     period_seconds: int = 20 * 60,
 ) -> dict[str, Any] | None:
     is_goal = bool(blurb.get("IsGoal"))
@@ -379,8 +410,7 @@ def _fetch_game_overview(game_id: int, auth: WfcAuth) -> dict[str, Any]:
 def _build_rows_from_game(game: dict[str, Any], auth: WfcAuth | None = None) -> list[dict[str, Any]]:
     stage_metadata = _stage_metadata(game)
     base_row = _build_game_row(game)
-    home_goals = _parse_int(game.get("HomeTeamScore"))
-    away_goals = _parse_int(game.get("AwayTeamScore"))
+    home_goals, away_goals = _game_scores(game)
     game_id = _parse_int(game.get("GameID"))
 
     rows: list[dict[str, Any]] = [base_row]
@@ -412,9 +442,8 @@ def _build_game_row(game: dict[str, Any]) -> dict[str, Any]:
     game_id = game.get("GameID")
     home_team = _normalize_team_name(game.get("HomeTeamDisplayName"))
     away_team = _normalize_team_name(game.get("AwayTeamDisplayName"))
-    home_goals = _parse_int(game.get("HomeTeamScore"))
-    away_goals = _parse_int(game.get("AwayTeamScore"))
-    game_date, game_start_time = _parse_dotnet_datetime(game.get("GameTime"))
+    home_goals, away_goals = _game_scores(game)
+    game_date, game_start_time = _parse_game_time(game.get("GameTime"))
     attendance = _parse_int(game.get("Spectators"))
     game_status = _game_status(game, home_goals, away_goals)
     result_string = None
@@ -461,6 +490,9 @@ def _build_game_row(game: dict[str, Any]) -> dict[str, Any]:
 
 
 def _matches_stage(game: dict[str, Any], phase: str | None) -> bool:
+    # The IFF books its draw as a pseudo game ("Group Ballot", "WFC 2027 Ballot"); it is no game.
+    if "ballot" in str(game.get("LeagueName") or "").lower():
+        return False
     if phase in (None, "", "all"):
         return True
     league_name = str(game.get("LeagueName") or "").strip().lower()
@@ -536,9 +568,29 @@ def fetch_previous_league_organizer_games(
     return games
 
 
+def fetch_league_organizer_games(
+    league_organizer_id: int, *, phase: str | None = None, auth: WfcAuth | None = None
+) -> list[dict[str, Any]]:
+    """Played games plus, with an IFF login, the published schedule of a running tournament."""
+    endpoints = ["getpreviousleagueorganizergames"]
+    if auth is not None:
+        endpoints.append("getcomingleagueorganizergames")
+    games: dict[int, dict[str, Any]] = {}
+    for endpoint in endpoints:
+        for game in fetch_previous_league_organizer_games(league_organizer_id, phase=phase, auth=auth, endpoint=endpoint):
+            game_id = _parse_int(game.get("GameID"))
+            if game_id is None:
+                continue
+            # A game can move from "coming" to "previous" between the two calls; keep the played copy.
+            if game_id in games and endpoint == "getcomingleagueorganizergames":
+                continue
+            games[game_id] = game
+    return list(games.values())
+
+
 def scrape_league_organizer_games(league_organizer_id: int, output_path: str, *, phase: str | None = None) -> pd.DataFrame:
     auth = _load_auth_from_env()
-    raw_games = fetch_previous_league_organizer_games(league_organizer_id, phase=phase, auth=auth)
+    raw_games = fetch_league_organizer_games(league_organizer_id, phase=phase, auth=auth)
     rows = [row for game in raw_games for row in _build_rows_from_game(game, auth)]
     rows.sort(
         key=lambda row: (

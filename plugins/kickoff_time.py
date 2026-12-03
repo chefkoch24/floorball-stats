@@ -29,7 +29,10 @@ COUNTRY_TIMEZONES = {
 
 # The IFF feed (src/scrape_wfc.py) stores tournament kick-offs in UTC. Category slug prefix ->
 # time zone of the host city; add the next tournament here. An unlisted "wfc-" tournament is shown in UTC.
-UTC_TOURNAMENT_ZONES = {"wfc-2024": "Europe/Stockholm"}  # Malmö
+UTC_TOURNAMENT_ZONES = {
+    "wfc-2024": "Europe/Stockholm",  # Malmö
+    "wfc-2026": "Europe/Helsinki",  # Tampere
+}
 
 _CLOCK = re.compile(r"(\d{2}):(\d{2})(?::\d{2})?")
 

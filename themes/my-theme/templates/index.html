@@ -50,7 +50,7 @@
         {% for article in articles|homepage_games %}
             {% set article_type = article.type|default('') %}
             {% set category_short = article.category.shortname if article.category else '' %}
-            {% if (article_type == "game" or article|string_in_category_path('game')) and CURRENT_SEASON in category_short and article.date %}
+            {% if (article_type == "game" or article|string_in_category_path('game')) and category_short|is_current_games_category and article.date %}
                 {% set game_league = category_short|league_context %}
                 {% set ps_goals = (article.home_goals_in_penalty_shootout|default(0)|int) + (article.away_goals_in_penalty_shootout|default(0)|int) %}
                 {% set ot_goals = (article.home_goals_in_overtime|default(0)|int) + (article.away_goals_in_overtime|default(0)|int) %}
@@ -117,8 +117,9 @@
         {% endif %}
         {% endfor %}
         {% if division == 'men' %}
-        {% set links %}<a class="fs-chip" href="{{ SITEURL }}/wfc-2024.html">Tournament hub</a>{% endset %}
-        {{ league_card('World Championship', 'IFF WFC', '2024', links, '') }}
+        {% set links %}<a class="fs-chip" href="{{ SITEURL }}/{{ WFC_TOURNAMENTS[0] }}.html">Tournament hub</a>{% endset %}
+        {% set earlier %}{% for wfc in WFC_TOURNAMENTS[1:] %}{% if not loop.first %} · {% endif %}<a href="{{ SITEURL }}/{{ wfc }}.html">{{ wfc.split('-')[1] }}</a>{% endfor %}{% endset %}
+        {{ league_card('World Championship', 'IFF WFC', WFC_TOURNAMENTS[0].split('-')[1], links, earlier|trim) }}
         {% endif %}
     </div>
 </section>

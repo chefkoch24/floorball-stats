@@ -7,6 +7,7 @@ from datetime import date
 from pathlib import Path
 
 from plugins.kickoff_time import kickoff_label, tournament_kickoff_parts
+from pelicanconf import national_flag
 
 
 ROUND_LABELS = {
@@ -56,6 +57,7 @@ class GameRow:
     away_ot_goals: str
     home_ps_goals: str
     away_ps_goals: str
+    season: str = "wfc-2024"
 
 
 def _parse_metadata(path: Path) -> dict[str, str]:
@@ -93,8 +95,10 @@ def _load_team_rows(directory: Path) -> list[TeamRow]:
     return rows
 
 
-def _load_game_rows(directory: Path, *, group_key: str, round_key: str) -> list[GameRow]:
+def _load_game_rows(directory: Path, *, group_key: str, round_key: str, season: str = "wfc-2024") -> list[GameRow]:
     rows: list[GameRow] = []
+    if not directory.exists():
+        return rows
     for path in sorted(directory.glob("*.md")):
         meta = _parse_metadata(path)
         rows.append(
@@ -115,6 +119,7 @@ def _load_game_rows(directory: Path, *, group_key: str, round_key: str) -> list[
                 away_ot_goals=meta.get("away_ot_goals", "0"),
                 home_ps_goals=meta.get("home_penalty_shootout_goals", "0"),
                 away_ps_goals=meta.get("away_penalty_shootout_goals", "0"),
+                season=season,
             )
         )
     return rows
@@ -150,11 +155,42 @@ def _result_cell_html(game: GameRow) -> str:
     return f"<td class=\"wfc-result-col\"><span class=\"wfc-scoreline\">{html.escape(game.home_goals)} : {html.escape(game.away_goals)}</span>{extra}</td>"
 
 
-def _team_row_html(team: TeamRow, *, rank: int) -> str:
+def _scheduled_team_rows(teams: list[TeamRow], regular_games: list[GameRow]) -> list[TeamRow]:
+    """Before the first result the pipeline writes no team pages; list each group's teams from the schedule."""
+    groups_with_tables = {team.group for team in teams}
+    placeholders: dict[tuple[str, str], TeamRow] = {}
+    for game in regular_games:
+        if not game.group or game.group in groups_with_tables:
+            continue
+        for name in (game.home_team, game.away_team):
+            if name and (game.group, name) not in placeholders:
+                placeholders[(game.group, name)] = TeamRow(
+                    title=name, slug="", team=name, games="0", points="0", goals="0",
+                    goals_against="0", goal_difference="0", rank=999, group=game.group,
+                )
+    ordered = sorted(placeholders.values(), key=lambda team: (team.group, team.team))
+    return teams + ordered
+
+
+def _flag_html(team: str, season: str) -> str:
+    flag = national_flag(team, f"{season}-regular-season")
+    if not flag:
+        return ""
+    return (
+        f'<img src="/{html.escape(flag)}" alt="" width="20" height="13" loading="lazy" '
+        'style="display:inline-block;vertical-align:-2px;margin-right:6px;border-radius:2px;'
+        'box-shadow:0 0 0 1px rgba(0,0,0,.08)">'
+    )
+
+
+def _team_row_html(team: TeamRow, *, rank: int, season: str = "wfc-2024") -> str:
+    name_html = (
+        f"<a href=\"/{html.escape(team.slug)}.html\">{html.escape(team.team)}</a>" if team.slug else html.escape(team.team)
+    )
     return (
         "<tr>"
         f"<td>{rank}</td>"
-        f"<td><a href=\"/{html.escape(team.slug)}.html\">{html.escape(team.team)}</a></td>"
+        f"<td>{_flag_html(team.team, season)}{name_html}</td>"
         f"<td>{html.escape(team.games)}</td>"
         f"<td>{html.escape(team.points)}</td>"
         f"<td>{html.escape(team.goals)}</td>"
@@ -189,6 +225,8 @@ def _game_row_html(game: GameRow, *, include_group: bool) -> str:
     away_class = "game-team-winner" if (not is_draw and away_winner) else ""
     home_team_html = f"<span class=\"{home_class}\">{html.escape(game.home_team)}</span>" if home_class else html.escape(game.home_team)
     away_team_html = f"<span class=\"{away_class}\">{html.escape(game.away_team)}</span>" if away_class else html.escape(game.away_team)
+    home_team_html = _flag_html(game.home_team, game.season) + home_team_html
+    away_team_html = _flag_html(game.away_team, game.season) + away_team_html
     return (
         "<tr>"
         f"<td>{html.escape(game.date)}</td>"
@@ -220,19 +258,26 @@ def _kickoff_text(game: GameRow) -> str:
         day = date.fromisoformat(game.date[:10])
     except ValueError:
         return game.start_time
-    return kickoff_label(tournament_kickoff_parts(day, game.start_time, "wfc-2024")) or game.start_time
+    return kickoff_label(tournament_kickoff_parts(day, game.start_time, game.season)) or game.start_time
 
 
 def _game_sort_key(game: GameRow) -> tuple[str, str, str]:
     return ((game.date or "9999-12-31"), _normalized_time_value(game.start_time), game.title)
 
 
-def _build_page_content(teams: list[TeamRow], regular_games: list[GameRow], playoff_games: list[GameRow]) -> str:
+def _build_page_content(
+    teams: list[TeamRow],
+    regular_games: list[GameRow],
+    playoff_games: list[GameRow],
+    *,
+    title: str = "IFF WFC 2024",
+    season: str = "wfc-2024",
+) -> str:
     parts: list[str] = []
     parts.append('<section class="hero">')
-    parts.append('  <div class="hero-top"><div><h1 class="hero-title">IFF WFC 2024</h1><p class="hero-subtitle">Group tables, game reports, and the full elimination path in one place.</p></div></div>')
+    parts.append(f'  <div class="hero-top"><div><h1 class="hero-title">{html.escape(title)}</h1><p class="hero-subtitle">Group tables, game reports, and the full elimination path in one place.</p></div></div>')
     parts.append('  <div class="chip-row">')
-    parts.append(f'    <span class="chip">Teams: {len(teams)}</span>')
+    parts.append(f'    <span class="chip">Teams: {len({team.team for team in teams})}</span>')
     parts.append(f'    <span class="chip">Group games: {len(regular_games)}</span>')
     parts.append(f'    <span class="chip">Elimination games: {len(playoff_games)}</span>')
     parts.append('  </div>')
@@ -247,7 +292,7 @@ def _build_page_content(teams: list[TeamRow], regular_games: list[GameRow], play
         for rank in range(1, 5):
             idx = rank - 1
             if idx < len(group_teams):
-                parts.append(_team_row_html(group_teams[idx], rank=rank))
+                parts.append(_team_row_html(group_teams[idx], rank=rank, season=season))
             else:
                 parts.append(_empty_team_row_html(rank))
         parts.append('  </tbody></table></div>')
@@ -293,19 +338,23 @@ def generate_wfc_tournament_page(
     regular_games_dir: Path,
     playoffs_games_dir: Path,
     output_path: Path,
+    season: str = "wfc-2024",
 ) -> None:
+    year = season.split("-", 1)[1]
+    title = f"IFF WFC {year}"
     teams = _load_team_rows(regular_teams_dir)
-    regular_games = _load_game_rows(regular_games_dir, group_key="tournament_group", round_key="tournament_round")
-    playoff_games = _load_game_rows(playoffs_games_dir, group_key="tournament_group", round_key="tournament_round")
+    regular_games = _load_game_rows(regular_games_dir, group_key="tournament_group", round_key="tournament_round", season=season)
+    playoff_games = _load_game_rows(playoffs_games_dir, group_key="tournament_group", round_key="tournament_round", season=season)
 
-    content = _build_page_content(teams, regular_games, playoff_games)
+    content = _build_page_content(_scheduled_team_rows(teams, regular_games), regular_games, playoff_games, title=title, season=season)
+    all_dates = [game.date for game in playoff_games + regular_games if game.date]
     output_path.parent.mkdir(parents=True, exist_ok=True)
     output_path.write_text(
         "\n".join(
             [
-                "Title: IFF WFC 2024",
-                "Slug: wfc-2024",
-                f"Date: {max([game.date for game in playoff_games if game.date] or ['2024-12-15'])}",
+                f"Title: {title}",
+                f"Slug: {season}",
+                f"Date: {max(all_dates or [f'{year}-12-15'])}",
                 "",
                 content,
                 "",
@@ -317,16 +366,19 @@ def generate_wfc_tournament_page(
 
 def main() -> None:
     parser = argparse.ArgumentParser()
-    parser.add_argument("--regular-teams-dir", default="content/wfc-2024-regular-season/teams")
-    parser.add_argument("--regular-games-dir", default="content/wfc-2024-regular-season/games")
-    parser.add_argument("--playoffs-games-dir", default="content/wfc-2024-playoffs/games")
-    parser.add_argument("--output-path", default="content/pages/wfc-2024.md")
+    parser.add_argument("--season", default="wfc-2024", help="Tournament season slug, e.g. wfc-2026")
+    parser.add_argument("--regular-teams-dir")
+    parser.add_argument("--regular-games-dir")
+    parser.add_argument("--playoffs-games-dir")
+    parser.add_argument("--output-path")
     args = parser.parse_args()
+    season = args.season
     generate_wfc_tournament_page(
-        regular_teams_dir=Path(args.regular_teams_dir),
-        regular_games_dir=Path(args.regular_games_dir),
-        playoffs_games_dir=Path(args.playoffs_games_dir),
-        output_path=Path(args.output_path),
+        regular_teams_dir=Path(args.regular_teams_dir or f"content/{season}-regular-season/teams"),
+        regular_games_dir=Path(args.regular_games_dir or f"content/{season}-regular-season/games"),
+        playoffs_games_dir=Path(args.playoffs_games_dir or f"content/{season}-playoffs/games"),
+        output_path=Path(args.output_path or f"content/pages/{season}.md"),
+        season=season,
     )
 
 

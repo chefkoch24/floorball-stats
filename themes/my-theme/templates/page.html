@@ -3,9 +3,9 @@
 {% set seo_description = page.summary|default('Historical floorball seasons, standings and results.')|striptags %}
 {% set seo_canonical_path = page.url %}
 
-{% if page.slug == 'wfc-2024' %}
-{% set seo_title = "IFF WFC 2024 Tournament Hub | " ~ SITENAME %}
-{% set seo_description = "Group tables, elimination results, teams, and all games for IFF WFC 2024 on " ~ SITENAME ~ "." %}
+{% if page.slug in WFC_TOURNAMENTS %}
+{% set seo_title = page.title ~ " Tournament Hub | " ~ SITENAME %}
+{% set seo_description = "Group tables, elimination results, teams, and all games for " ~ page.title ~ " on " ~ SITENAME ~ "." %}
 {% set seo_type = 'website' %}
 {% set seo_canonical_path = page.url %}
 {% endif %}

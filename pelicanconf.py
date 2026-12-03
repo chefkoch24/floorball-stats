@@ -80,6 +80,17 @@ AUTHOR_FEED_RSS = None
 SEASONS = ['26-27', '25-26']
 CURRENT_SEASON = SEASONS[0]
 SEASON_PHASES = ['regular-season', 'playoffs']
+# National-team tournaments that run during CURRENT_SEASON and belong in the game lists
+# ("Today's games", connect feed). Drop one once it is over.
+CURRENT_TOURNAMENTS = ['wfc-2026']
+# Men's world championships with a hub page /<slug>.html, newest first (navigation, home page).
+WFC_TOURNAMENTS = ['wfc-2026', 'wfc-2024']
+
+
+def is_current_games_category(category):
+    """Category whose games the home page and the connect feed list."""
+    category = str(category or '')
+    return CURRENT_SEASON in category or any(category.startswith(f"{t}-") for t in CURRENT_TOURNAMENTS)
 
 # Category prefix per league (Germany has none), in navigation order.
 # `division` drives the men/women switch in the navigation and the home page groups.
@@ -139,6 +150,12 @@ ARTICLE_PATHS = ['22-23-regular-season/teams', '22-23-regular-season/liga', '22-
                  'wfc-2024-playoffs/teams',
                  'wfc-2024-playoffs/games',
                  'wfc-2024-playoffs/liga',
+                 'wfc-2026-regular-season/teams',
+                 'wfc-2026-regular-season/games',
+                 'wfc-2026-regular-season/liga',
+                 'wfc-2026-playoffs/teams',
+                 'wfc-2026-playoffs/games',
+                 'wfc-2026-playoffs/liga',
                  'players',
                  'player-stats',
                  ]
@@ -178,7 +195,7 @@ MENUITEMS = tuple(
         for league in LEAGUES
         for phase in SEASON_PHASES
     ]
-    + [('IFF WFC 2024', '/wfc-2024.html')]
+    + [('IFF WFC 2026', '/wfc-2026.html'), ('IFF WFC 2024', '/wfc-2024.html')]
 )
 
 def string_in_category_path(article, string_to_check):
@@ -266,7 +283,7 @@ def homepage_games(articles):
     divisions = {}
     for article in articles:
         category = getattr(getattr(article, 'category', None), 'slug', '')
-        if getattr(article, 'type', '') != 'game' or not getattr(article, 'date', None) or CURRENT_SEASON not in category:
+        if getattr(article, 'type', '') != 'game' or not getattr(article, 'date', None) or not is_current_games_category(category):
             continue
         context = league_context(category)
         division = context['division'] if context else 'men'
@@ -373,8 +390,30 @@ TEAM_LOGOS_PATH = Path(__file__).resolve().parent / 'config' / 'team_logos.json'
 TEAM_LOGOS_ASSET_DIR = Path(__file__).resolve().parent / 'themes' / 'my-theme' / 'static' / 'team-logos'
 
 
+# National-team flags for the world championships (PNG from flagcdn.com, the flags are public domain).
+NATIONAL_TEAM_FLAGS = {
+    'canada': 'ca', 'czechia': 'cz', 'denmark': 'dk', 'estonia': 'ee', 'finland': 'fi',
+    'germany': 'de', 'japan': 'jp', 'latvia': 'lv', 'norway': 'no', 'philippines': 'ph',
+    'singapore': 'sg', 'slovakia': 'sk', 'slovenia': 'si', 'sweden': 'se', 'switzerland': 'ch',
+    'thailand': 'th',
+}
+
+
+def national_flag(name, category):
+    """Flag of a national team in a WFC category, or None."""
+    if not str(category or '').startswith('wfc-'):
+        return None
+    code = NATIONAL_TEAM_FLAGS.get(str(name or '').strip().casefold())
+    if not code or not (TEAM_LOGOS_ASSET_DIR / 'flags' / f'{code}.png').is_file():
+        return None
+    return f'theme/team-logos/flags/{code}.png'
+
+
 def team_logo(name, category, purpose="website"):
     """Return a local approved logo path, or None for the monogram fallback."""
+    flag = national_flag(name, category)
+    if flag:
+        return flag
     context = league_context(category)
     if not context:
         return None
@@ -600,6 +639,7 @@ JINJA_FILTERS = {
     'category2string': category2string,
     'category_seo_label': category_seo_label,
     'homepage_games': homepage_games,
+    'is_current_games_category': is_current_games_category,
     'league_watch_path': league_watch_path,
     'category2title': category2title,
     'category2breadcrumb': category2breadcrumb,

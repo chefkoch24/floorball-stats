@@ -9,6 +9,7 @@
     { "name": "Final",          "teams": 2, "series_type": "single-game", "wins_to_advance": 1 }
   ],
   "wfc": {
-    "league_organizer_id": 187
+    "league_organizer_id": 187,
+    "db_first": true
   }
 }

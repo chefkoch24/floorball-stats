@@ -89,9 +89,10 @@
             {% endfor %}
         {% endif %}
     {% endfor %}
-    {% if (not player_stats.article) and category.shortname.startswith('wfc-2024-') %}
+    {% if (not player_stats.article) and category.shortname.startswith('wfc-') %}
+        {% set wfc_slug = category.shortname.split('-')[:2]|join('-') %}
         {% for stats_category, stats_articles in categories %}
-            {% if stats_category.shortname == 'wfc-2024-players' %}
+            {% if stats_category.shortname == wfc_slug ~ '-players' %}
                 {% for candidate in stats_articles %}
                     {% if candidate.type == 'player_stats' %}
                         {% set player_stats.article = candidate %}
