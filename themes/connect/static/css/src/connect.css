@@ -94,18 +94,23 @@
   .fc-live__label, .fc-live__hint { margin: 0; color: var(--ink-muted); font-size: 14px; }
   .fc-live__hint { margin: 4px 0 var(--space-3); }
   .fc-live__grid { display: grid; grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr); gap: var(--space-8); }
-  .fc-live__leagues { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 210px), 1fr)); gap: var(--space-3); }
+  .fc-live__leagues { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-3); }
+  /* An odd league out spans the row instead of leaving a hole next to it. */
+  .fc-live__leagues > :last-child:nth-child(odd) { grid-column: 1 / -1; }
   .fc-league { display: grid; gap: 4px; padding: var(--space-3) var(--space-4); border: 1px solid var(--line); border-radius: var(--radius-md); background: var(--surface); color: var(--ink); }
   .fc-league:hover { border-color: var(--rink); text-decoration: none; }
   .fc-league strong { font: 700 17px/1.2 var(--font-display); font-stretch: 85%; }
   .fc-league ol { display: grid; gap: 6px; margin: var(--space-2) 0 0; padding: 0; list-style: none; }
   .fc-league li, .fc-live__leaders li { display: flex; align-items: center; gap: var(--space-2); font-size: 14px; }
   .fc-league { min-width: 0; overflow: hidden; }
-  .fc-league li { min-width: 0; }
+  /* Fixed columns, so rank, crest and rating line up whatever the length of the team name. */
+  .fc-league li { display: grid; grid-template-columns: 1.4rem minmax(0, 1fr) 2.6rem; min-width: 0; }
+  .fc-league .fs-crest { flex: none; }
+  .fc-league__rating { text-align: right; }
   .fc-league .fs-team { display: flex; flex: 1 1 auto; min-width: 0; }
   .fc-league .fs-team > span:last-child { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
   .fc-league__rating { flex: none; }
-  .fc-league__rank { width: 1.2rem; color: var(--ink-muted); font-weight: 700; text-align: right; }
+  .fc-league__rank { flex: none; width: 1.4rem; color: var(--ink-muted); font-weight: 700; text-align: right; }
   .fc-league__rating { color: var(--ink-muted); font-size: 13px; }
   .fc-live__leaders { display: grid; gap: var(--space-3); margin: 0 0 var(--space-3); padding: 0; list-style: none; }
   .fc-leader__who { display: grid; flex: 1; min-width: 0; color: var(--ink); font-weight: 600; }
@@ -116,8 +121,11 @@
   @media (max-width: 800px) {
     .fc-live { padding: var(--space-4); }
     .fc-live__grid { grid-template-columns: minmax(0, 1fr); gap: var(--space-6); }
+  }
+  /* Phones: one league per swipe, the next one peeking in. Wider screens keep the two-column grid. */
+  @media (max-width: 560px) {
     .fc-live__leagues { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; }
-    .fc-live__leagues > * { flex: 0 0 80%; scroll-snap-align: start; }
+    .fc-live__leagues > * { flex: 0 0 85%; scroll-snap-align: start; }
   }
 
   /* Newsletter sign-up */

@@ -66,6 +66,7 @@ class GameResult:
     decision: str = REGULATION
     home_points: int | None = None
     away_points: int | None = None
+    weight: float = 1.0  # share of the K factor; minor events count less
 
     @property
     def sort_key(self) -> tuple:
@@ -148,8 +149,14 @@ def run_elo(
     season_regression: float = SEASON_REGRESSION,
     newcomer_rating: float = NEWCOMER_RATING,
     extra_time_score: float = EXTRA_TIME_SCORE,
+    initial_ratings: dict[str, float] | None = None,
+    unknown_rating: float | None = None,
 ) -> EloRun:
-    """Ratings after all played games, plus the pre-game view of every game (played or scheduled)."""
+    """Ratings after all played games, plus the pre-game view of every game (played or scheduled).
+
+    ``initial_ratings`` seeds known teams (e.g. by an earlier final standing); ``unknown_rating``
+    replaces the base and newcomer rating for every other team.
+    """
     run = EloRun()
     ordered = sorted(games, key=lambda game: (_season_order(game.season), game.sort_key))
     current_season = None
@@ -162,8 +169,11 @@ def run_elo(
             current_season = game.season
             seen_seasons.append(game.season)
         start = newcomer_rating if len(seen_seasons) > 1 else BASE_RATING
+        if unknown_rating is not None:
+            start = unknown_rating
         for team in (game.home, game.away):
-            run.ratings.setdefault(team, start)
+            if team not in run.ratings:
+                run.ratings[team] = (initial_ratings or {}).get(team, start)
             run.season_teams[game.season].add(team)
         home_rating, away_rating = run.ratings[game.home], run.ratings[game.away]
         expected = win_probability(home_rating, away_rating, home_advantage)
@@ -174,7 +184,7 @@ def run_elo(
         goal_diff = game.home_goals - game.away_goals
         winner_diff = (home_rating + home_advantage - away_rating) * (1 if goal_diff >= 0 else -1)
         multiplier = _margin_multiplier(goal_diff, winner_diff) if goal_diff else 1.0
-        change = k_factor * multiplier * (actual - expected)
+        change = k_factor * game.weight * multiplier * (actual - expected)
         run.ratings[game.home] = home_rating + change
         run.ratings[game.away] = away_rating - change
         run.history[game.home].append((game.day, run.ratings[game.home], game.game_id))

@@ -52,3 +52,73 @@ def test_bump_chart_puts_first_place_on_top_and_draws_each_team():
     focused = insights._bump_chart(history, {}, lambda team: 1, highlight="B")
     # The followed team is drawn last, on top of the others.
     assert focused["lines"][-1]["team"] == "B" and focused["lines"][-1]["active"]
+
+
+def _wfc_game(game_id, season, day, home, away, home_goals=None, away_goals=None):
+    from types import SimpleNamespace
+    played = home_goals is not None
+    return SimpleNamespace(
+        slug=f"g{game_id}", url=f"g{game_id}.html", date=date(int(season), 12, day),
+        category=SimpleNamespace(slug=f"wfc-{season}-regular-season"),
+        game_id=str(game_id), home_team=home, away_team=away, start_time="12:00",
+        game_state="played" if played else "scheduled",
+        home_goals=str(home_goals or 0), away_goals=str(away_goals or 0), result_string="",
+    )
+
+
+def test_world_championship_power_carries_the_last_edition_into_the_next():
+    from collections import defaultdict
+    games = defaultdict(list)
+    games["wfc-2024-regular-season"] = [
+        _wfc_game(1, "2024", 7, "Sweden", "Latvia", 9, 1),
+        _wfc_game(2, "2024", 8, "Latvia", "Finland", 2, 6),
+    ]
+    games["wfc-2026-regular-season"] = [
+        _wfc_game(3, "2026", 5, "Latvia", "Sweden"),
+        _wfc_game(4, "2026", 5, "Japan", "Finland"),
+    ]
+    context = defaultdict(dict)
+    insights._attach_tournament_power(games, {}, context, history=[])
+    upcoming = context["wfc-2026-regular-season"]["tournament_power"]
+    assert not upcoming["started"]
+    rows = {row["team"]: row for row in upcoming["rows"]}
+    assert rows["Sweden"]["rating"] > rows["Finland"]["rating"] > rows["Latvia"]["rating"]
+    assert rows["Japan"]["rating"] == round(insights.nth.SEED_UNKNOWN)  # not at the WFC 2020: below its 16th place
+    assert rows["Japan"]["trend"] is None and rows["Japan"]["url"] is None
+    assert [row["power_rank"] for row in upcoming["rows"]] == [1, 2, 3, 4]
+    past = context["wfc-2024-regular-season"]["tournament_power"]
+    assert past["started"] and {row["team"] for row in past["rows"]} == {"Sweden", "Latvia", "Finland"}
+
+
+def test_world_championship_power_starts_from_the_national_team_history():
+    from collections import defaultdict
+    from src.national_team_history import HistoryGame
+    history = [HistoryGame("2022-11-05", "WFC 2022", "iff-1", "Switzerland", "Japan", 12, 0, "REG")]
+    games = defaultdict(list)
+    games["wfc-2026-regular-season"] = [_wfc_game(3, "2026", 5, "Japan", "Switzerland")]
+    context = defaultdict(dict)
+    insights._attach_tournament_power(games, {}, context, history=history)
+    rows = {row["team"]: row for row in context["wfc-2026-regular-season"]["tournament_power"]["rows"]}
+    assert rows["Switzerland"]["power_rank"] == 1 and rows["Japan"]["rating"] < 1500
+    assert "wfc-2022-regular-season" not in context  # history is input only, no ranking of its own
+
+
+def test_history_rows_skip_clubs_youth_teams_and_open_games():
+    from src.national_team_history import rows_from_api_games
+    base = {"GameStatusID": 3, "GameTime": "2025-06-07T16:00:00.000Z", "HomeTeamScore": "5", "AwayTeamScore": "4",
+            "HomeTeamTeamName": "Men", "AwayTeamTeamName": "Men", "HomeTeamClubName": "Czechia", "AwayTeamClubName": "Sweden",
+            "FinalResultTypeID": 1, "GameID": 9}
+    rows = rows_from_api_games([
+        base,
+        {**base, "AwayTeamTeamName": "Men U19"},
+        {**base, "AwayTeamClubName": "Slevik IBK (NOR)"},
+        {**base, "GameStatusID": 1},
+    ], 237, "Friendly")
+    assert len(rows) == 1
+    assert rows[0]["decision"] == "OT" and rows[0]["home"] == "Czechia" and rows[0]["game_id"] == "iff-9"
+
+
+def test_seeds_follow_the_wfc_2020_standing():
+    from src import national_team_history as nth
+    seeds = nth.seed_ratings()
+    assert seeds["Sweden"] > seeds["Estonia"] > seeds["Germany"] > seeds["Thailand"] > nth.SEED_UNKNOWN

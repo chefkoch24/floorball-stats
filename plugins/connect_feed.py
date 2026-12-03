@@ -107,6 +107,25 @@ def power(league_insights, settings, filters) -> dict[str, list[dict]]:
                 for row in block["rows"][:POWER_TOP]
             ],
         })
+    # A world championship that is on now leads the men's list (national teams, so flags as logos).
+    for tournament in reversed(settings.get("CURRENT_TOURNAMENTS", [])):
+        category = f"{tournament}-regular-season"
+        block = (league_insights.get(category) or {}).get("tournament_power")
+        if not block or not block.get("rows"):
+            continue
+        hub = f"{site}/{tournament}.html"
+        out.setdefault("men", []).insert(0, {
+            "league": f"IFF {tournament.split('-')[0].upper()} {tournament.split('-')[-1]}",
+            "country": "World Championship",
+            "url": hub,
+            "teams": [
+                {"rank": row["power_rank"], "team": row["team"], "rating": row["rating"], "trend": row["trend"],
+                 "crest": filters["crest_index"](row["team"]), "initials": filters["team_initials"](row["team"]),
+                 "logo": logo_url(filters["team_logo"](row["team"], category), site),
+                 "url": f"{site}/{row['url']}" if row.get("url") else hub}
+                for row in block["rows"][:POWER_TOP]
+            ],
+        })
     return out
 
 

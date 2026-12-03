@@ -24,4 +24,53 @@
         {{ page.content }}
     </div>
 </section>
+{% if page.slug in WFC_TOURNAMENTS %}
+{% from "team_crest.html" import crest %}
+{% set wfc_category = page.slug ~ '-regular-season' %}
+{% set tournament_power = (LEAGUE_INSIGHTS or {}).get(wfc_category, {}).get('tournament_power') %}
+{% if tournament_power and tournament_power.rows %}
+<section id="power-ranking" class="panel scroll-mt-24" aria-labelledby="power-title">
+    <div class="panel-body grid gap-3">
+        <div class="grid gap-1">
+            <h2 id="power-title" class="panel-title">Power ranking</h2>
+            <p class="m-0 text-sm text-ink-muted">
+                National teams ordered by Elo rating from every men's international game between world championship nations since 2021: world championships, World Games, qualifiers, Euro Floorball Tour and friendlies, the minor events at half weight. Teams start from their place at the 2020 world championship, so the A tree starts above the B tree.
+                {% if not tournament_power.started %}These are the ratings going into the tournament; they move with every result.{% endif %}
+                <a href="{{ SITEURL }}/stats-explained.html#power-ranking">How it works</a>
+            </p>
+        </div>
+        <div class="fs-table-wrap">
+            <table class="fs-table">
+                <thead>
+                <tr>
+                    <th scope="col">#</th>
+                    <th scope="col" class="fs-table__team">Team</th>
+                    <th scope="col" title="Elo rating; 1500 is an average team">Rating</th>
+                    {% if tournament_power.started %}
+                    <th scope="col" title="Rating change since the tournament began">Change</th>
+                    <th scope="col" title="Games played at this tournament">GP</th>
+                    {% endif %}
+                </tr>
+                </thead>
+                <tbody>
+                {% for row in tournament_power.rows %}
+                <tr>
+                    <td>{{ row.power_rank }}</td>
+                    <td class="fs-table__team">
+                        {% if row.url %}<a class="fs-team" href="{{ SITEURL }}/{{ row.url }}">{% else %}<span class="fs-team">{% endif %}{{ crest(row.team, wfc_category) }}<span>{{ row.team }}</span>{% if row.url %}</a>{% else %}</span>{% endif %}
+                    </td>
+                    <td class="fs-table__pts">{{ row.rating }}</td>
+                    {% if tournament_power.started %}
+                    <td>{% if row.trend is none %}–{% elif row.trend > 0 %}+{{ row.trend }}{% else %}{{ row.trend }}{% endif %}</td>
+                    <td>{{ row.played }}</td>
+                    {% endif %}
+                </tr>
+                {% endfor %}
+                </tbody>
+            </table>
+        </div>
+    </div>
+</section>
+{% endif %}
+{% endif %}
 {% endblock %}

@@ -1,0 +1,421 @@
+date,organizer_id,event,game_id,home,away,home_goals,away_goals,decision
+2021-12-03,91,WFC 2020,iff-6947,Sweden,Latvia,11,1,REG
+2021-12-03,91,WFC 2020,iff-6948,Finland,Denmark,7,0,REG
+2021-12-03,91,WFC 2020,iff-6955,Poland,Thailand,8,6,REG
+2021-12-03,91,WFC 2020,iff-6956,Slovakia,USA,15,1,REG
+2021-12-03,91,WFC 2020,iff-6961,Singapore,Canada,8,9,REG
+2021-12-03,91,WFC 2020,iff-6971,Germany,Czechia,0,11,REG
+2021-12-04,91,WFC 2020,iff-6949,Denmark,Latvia,5,5,REG
+2021-12-04,91,WFC 2020,iff-6950,Finland,Sweden,7,3,REG
+2021-12-04,91,WFC 2020,iff-6957,Thailand,USA,9,3,REG
+2021-12-04,91,WFC 2020,iff-6958,Poland,Slovakia,4,8,REG
+2021-12-04,91,WFC 2020,iff-6962,Philippines,Estonia,6,13,REG
+2021-12-04,91,WFC 2020,iff-6972,Norway,Switzerland,5,7,REG
+2021-12-05,91,WFC 2020,iff-6951,Latvia,Finland,2,7,REG
+2021-12-05,91,WFC 2020,iff-6959,Thailand,Slovakia,2,15,REG
+2021-12-05,91,WFC 2020,iff-6963,Singapore,Philippines,4,9,REG
+2021-12-05,91,WFC 2020,iff-6964,Canada,Estonia,4,21,REG
+2021-12-05,91,WFC 2020,iff-6973,Germany,Norway,4,7,REG
+2021-12-05,91,WFC 2020,iff-6974,Czechia,Switzerland,2,4,REG
+2021-12-06,91,WFC 2020,iff-6952,Denmark,Sweden,1,15,REG
+2021-12-06,91,WFC 2020,iff-6960,USA,Poland,0,18,REG
+2021-12-06,91,WFC 2020,iff-6965,Estonia,Singapore,13,2,REG
+2021-12-06,91,WFC 2020,iff-6966,Canada,Philippines,13,8,REG
+2021-12-06,91,WFC 2020,iff-6975,Switzerland,Germany,9,2,REG
+2021-12-06,91,WFC 2020,iff-6976,Czechia,Norway,7,3,REG
+2021-12-07,91,WFC 2020,iff-929,Denmark,Estonia,3,5,REG
+2021-12-07,91,WFC 2020,iff-930,Germany,Slovakia,3,7,REG
+2021-12-07,91,WFC 2020,iff-931,Philippines,USA,10,5,REG
+2021-12-07,91,WFC 2020,iff-932,Latvia,Canada,16,3,REG
+2021-12-07,91,WFC 2020,iff-933,Thailand,Singapore,11,6,REG
+2021-12-07,91,WFC 2020,iff-934,Norway,Poland,7,3,REG
+2021-12-08,91,WFC 2020,iff-935,Canada,Germany,7,15,REG
+2021-12-08,91,WFC 2020,iff-936,Poland,Denmark,3,7,REG
+2021-12-08,91,WFC 2020,iff-937,USA,Singapore,4,2,REG
+2021-12-08,91,WFC 2020,iff-938,Czechia,Latvia,9,1,REG
+2021-12-08,91,WFC 2020,iff-939,Philippines,Thailand,8,9,PS
+2021-12-08,91,WFC 2020,iff-940,Finland,Slovakia,5,1,REG
+2021-12-09,91,WFC 2020,iff-941,Poland,Canada,6,5,PS
+2021-12-09,91,WFC 2020,iff-942,Denmark,Germany,3,6,REG
+2021-12-09,91,WFC 2020,iff-943,Switzerland,Estonia,9,0,REG
+2021-12-09,91,WFC 2020,iff-944,Sweden,Norway,8,2,REG
+2021-12-10,91,WFC 2020,iff-945,Slovakia,Latvia,2,6,REG
+2021-12-10,91,WFC 2020,iff-946,Estonia,Norway,4,5,OT
+2021-12-10,91,WFC 2020,iff-947,Switzerland,Sweden,1,6,REG
+2021-12-10,91,WFC 2020,iff-948,Finland,Czechia,3,2,REG
+2021-12-11,91,WFC 2020,iff-949,Slovakia,Estonia,8,7,OT
+2021-12-11,91,WFC 2020,iff-950,Latvia,Norway,4,2,REG
+2021-12-11,91,WFC 2020,iff-951,Czechia,Switzerland,4,3,OT
+2021-12-11,91,WFC 2020,iff-952,Finland,Sweden,4,6,REG
+2022-07-08,73,World Games 2022,iff-9162,Sweden,Latvia,6,6,REG
+2022-07-08,73,World Games 2022,iff-9163,Switzerland,Thailand,10,3,REG
+2022-07-08,73,World Games 2022,iff-9168,Finland,Canada,18,0,REG
+2022-07-08,73,World Games 2022,iff-9169,Czechia,USA,13,1,REG
+2022-07-09,73,World Games 2022,iff-9164,Thailand,Sweden,1,20,REG
+2022-07-09,73,World Games 2022,iff-9165,Switzerland,Latvia,5,6,REG
+2022-07-09,73,World Games 2022,iff-9170,Finland,Czechia,5,3,REG
+2022-07-09,73,World Games 2022,iff-9171,USA,Canada,3,9,REG
+2022-07-10,73,World Games 2022,iff-9166,Thailand,Latvia,2,15,REG
+2022-07-10,73,World Games 2022,iff-9167,Switzerland,Sweden,0,3,REG
+2022-07-10,73,World Games 2022,iff-9172,Czechia,Canada,17,0,REG
+2022-07-10,73,World Games 2022,iff-9173,USA,Finland,0,16,REG
+2022-07-11,73,World Games 2022,iff-9174,Sweden,Czechia,6,1,REG
+2022-07-11,73,World Games 2022,iff-9175,Finland,Latvia,5,1,REG
+2022-07-11,73,World Games 2022,iff-9176,USA,Thailand,3,7,REG
+2022-07-11,73,World Games 2022,iff-9177,Switzerland,Canada,12,1,REG
+2022-07-12,73,World Games 2022,iff-9178,Czechia,Latvia,7,3,REG
+2022-07-12,73,World Games 2022,iff-9179,Sweden,Finland,6,5,REG
+2022-09-02,29,Euro Floorball Tour 2022,iff-9187,Sweden,Czechia,6,7,PS
+2022-09-02,29,Euro Floorball Tour 2022,iff-9188,Switzerland,Finland,3,4,PS
+2022-09-03,29,Euro Floorball Tour 2022,iff-9189,Czechia,Finland,5,4,PS
+2022-09-03,29,Euro Floorball Tour 2022,iff-9190,Switzerland,Sweden,6,5,PS
+2022-09-04,29,Euro Floorball Tour 2022,iff-9191,Finland,Sweden,6,5,PS
+2022-09-04,29,Euro Floorball Tour 2022,iff-9192,Czechia,Switzerland,2,1,REG
+2022-11-05,53,WFC 2022,iff-338,Germany,Sweden,4,19,REG
+2022-11-05,53,WFC 2022,iff-339,Czechia,Latvia,6,3,REG
+2022-11-05,53,WFC 2022,iff-340,Finland,Slovakia,8,1,REG
+2022-11-05,53,WFC 2022,iff-341,Switzerland,Norway,4,4,REG
+2022-11-05,53,WFC 2022,iff-342,Singapore,Estonia,4,12,REG
+2022-11-05,53,WFC 2022,iff-343,Thailand,Canada,4,9,REG
+2022-11-06,53,WFC 2022,iff-344,Sweden,Latvia,11,2,REG
+2022-11-06,53,WFC 2022,iff-345,Finland,Switzerland,5,7,REG
+2022-11-06,53,WFC 2022,iff-346,Germany,Czechia,6,8,REG
+2022-11-06,53,WFC 2022,iff-347,Slovakia,Norway,7,6,REG
+2022-11-06,53,WFC 2022,iff-348,Australia,Denmark,2,6,REG
+2022-11-06,53,WFC 2022,iff-349,Philippines,Poland,2,9,REG
+2022-11-07,53,WFC 2022,iff-350,Singapore,Thailand,7,11,REG
+2022-11-07,53,WFC 2022,iff-351,Denmark,Poland,6,3,REG
+2022-11-07,53,WFC 2022,iff-352,Australia,Philippines,6,2,REG
+2022-11-07,53,WFC 2022,iff-353,Estonia,Canada,13,5,REG
+2022-11-07,53,WFC 2022,iff-354,Sweden,Czechia,3,3,REG
+2022-11-07,53,WFC 2022,iff-355,Latvia,Germany,4,6,REG
+2022-11-08,53,WFC 2022,iff-356,Denmark,Philippines,14,3,REG
+2022-11-08,53,WFC 2022,iff-357,Estonia,Thailand,16,4,REG
+2022-11-08,53,WFC 2022,iff-358,Canada,Singapore,8,4,REG
+2022-11-08,53,WFC 2022,iff-359,Poland,Australia,4,3,REG
+2022-11-08,53,WFC 2022,iff-360,Norway,Finland,2,7,REG
+2022-11-08,53,WFC 2022,iff-361,Slovakia,Switzerland,3,9,REG
+2022-11-09,53,WFC 2022,iff-362,Slovakia,Poland,9,1,REG
+2022-11-09,53,WFC 2022,iff-363,Germany,Canada,21,3,REG
+2022-11-09,53,WFC 2022,iff-364,Norway,Denmark,7,6,OT
+2022-11-09,53,WFC 2022,iff-365,Latvia,Estonia,5,2,REG
+2022-11-10,53,WFC 2022,iff-366,Australia,Singapore,7,4,REG
+2022-11-10,53,WFC 2022,iff-367,Thailand,Philippines,10,6,REG
+2022-11-10,53,WFC 2022,iff-368,Poland,Estonia,4,9,REG
+2022-11-10,53,WFC 2022,iff-369,Canada,Denmark,4,8,REG
+2022-11-10,53,WFC 2022,iff-371,Sweden,Norway,18,2,REG
+2022-11-10,53,WFC 2022,iff-377,Switzerland,Latvia,3,1,REG
+2022-11-11,53,WFC 2022,iff-370,Finland,Germany,11,2,REG
+2022-11-11,53,WFC 2022,iff-372,Australia,Thailand,6,5,REG
+2022-11-11,53,WFC 2022,iff-373,Canada,Poland,7,8,OT
+2022-11-11,53,WFC 2022,iff-374,Singapore,Philippines,5,6,OT
+2022-11-11,53,WFC 2022,iff-375,Denmark,Estonia,4,5,REG
+2022-11-11,53,WFC 2022,iff-376,Czechia,Slovakia,9,4,REG
+2022-11-12,53,WFC 2022,iff-378,Norway,Germany,5,6,OT
+2022-11-12,53,WFC 2022,iff-379,Latvia,Slovakia,8,5,REG
+2022-11-12,53,WFC 2022,iff-380,Switzerland,Czechia,3,11,REG
+2022-11-12,53,WFC 2022,iff-381,Sweden,Finland,4,3,PS
+2022-11-13,53,WFC 2022,iff-382,Latvia,Germany,8,3,REG
+2022-11-13,53,WFC 2022,iff-383,Slovakia,Norway,10,5,REG
+2022-11-13,53,WFC 2022,iff-384,Finland,Switzerland,5,3,REG
+2022-11-13,53,WFC 2022,iff-385,Sweden,Czechia,9,3,REG
+2023-02-03,105,Friendly,iff-536,Czechia,Switzerland,5,3,REG
+2023-02-03,106,Nord Sea Tournament 2023,iff-538,France,Belgium,4,5,REG
+2023-02-03,106,Nord Sea Tournament 2023,iff-539,Italy,Netherlands,6,2,REG
+2023-02-04,105,Friendly,iff-537,Czechia,Switzerland,6,3,REG
+2023-02-04,106,Nord Sea Tournament 2023,iff-540,France,Italy,3,2,REG
+2023-02-04,106,Nord Sea Tournament 2023,iff-542,France,Netherlands,10,0,REG
+2023-02-04,106,Nord Sea Tournament 2023,iff-543,Netherlands,Belgium,2,5,REG
+2023-02-05,106,Nord Sea Tournament 2023,iff-541,Belgium,Italy,4,2,REG
+2023-04-21,108,Euroville Cup 2023,iff-594,Austria,Germany,1,9,REG
+2023-04-22,108,Euroville Cup 2023,iff-597,Germany,Belgium,6,5,REG
+2023-04-23,108,Euroville Cup 2023,iff-598,Belgium,Austria,8,4,REG
+2023-05-11,115,SEA Games 2023,iff-630,Thailand,Malaysia,10,2,REG
+2023-05-11,115,SEA Games 2023,iff-631,Cambodia,Singapore,1,12,REG
+2023-05-12,115,SEA Games 2023,iff-632,Singapore,Malaysia,6,0,REG
+2023-05-12,115,SEA Games 2023,iff-633,Philippines,Thailand,6,4,REG
+2023-05-13,115,SEA Games 2023,iff-634,Malaysia,Philippines,3,8,REG
+2023-05-13,115,SEA Games 2023,iff-635,Thailand,Cambodia,18,1,REG
+2023-05-14,115,SEA Games 2023,iff-636,Philippines,Singapore,2,1,REG
+2023-05-14,115,SEA Games 2023,iff-637,Cambodia,Malaysia,1,10,REG
+2023-05-15,115,SEA Games 2023,iff-638,Thailand,Singapore,4,3,REG
+2023-05-15,115,SEA Games 2023,iff-639,Cambodia,Philippines,3,13,REG
+2023-05-16,115,SEA Games 2023,iff-640,Singapore,Malaysia,3,1,REG
+2023-05-16,115,SEA Games 2023,iff-641,Philippines,Thailand,2,3,REG
+2023-09-01,129,4-Nations Tournament 2023,iff-730,Czechia,Estonia,20,4,REG
+2023-09-01,129,4-Nations Tournament 2023,iff-731,Latvia,Switzerland,2,1,REG
+2023-09-01,130,EuroPower 2023,iff-736,Spain,Italy,7,1,REG
+2023-09-01,131,Nordic Challenge 2023,iff-742,Sweden,Finland,4,8,REG
+2023-09-02,129,4-Nations Tournament 2023,iff-732,Estonia,Switzerland,1,17,REG
+2023-09-02,129,4-Nations Tournament 2023,iff-733,Latvia,Czechia,4,11,REG
+2023-09-02,130,EuroPower 2023,iff-738,Italy,Ukraine,6,10,REG
+2023-09-02,131,Nordic Challenge 2023,iff-743,Finland,Sweden,3,8,REG
+2023-09-03,129,4-Nations Tournament 2023,iff-734,Switzerland,Czechia,6,5,REG
+2023-09-03,129,4-Nations Tournament 2023,iff-735,Latvia,Estonia,7,2,REG
+2023-09-03,130,EuroPower 2023,iff-741,Spain,Ukraine,8,5,REG
+2023-09-16,136,Africa Floorball Cup 2023,iff-3091,Cameroon,Côte d´Ivoire,2,3,REG
+2023-09-16,136,Africa Floorball Cup 2023,iff-3092,Kenya,Burkina Faso,0,9,REG
+2023-09-16,136,Africa Floorball Cup 2023,iff-3093,Côte d´Ivoire,Togo,4,0,REG
+2023-09-16,136,Africa Floorball Cup 2023,iff-3094,Morocco,Kenya,0,8,REG
+2023-09-16,136,Africa Floorball Cup 2023,iff-3095,Togo,Cameroon,1,6,REG
+2023-09-16,136,Africa Floorball Cup 2023,iff-3096,Burkina Faso,Morocco,15,0,REG
+2023-09-17,136,Africa Floorball Cup 2023,iff-3097,Côte d´Ivoire,Kenya,3,2,REG
+2023-09-17,136,Africa Floorball Cup 2023,iff-3098,Burkina Faso,Cameroon,9,0,REG
+2023-09-17,136,Africa Floorball Cup 2023,iff-3099,Togo,Morocco,9,0,REG
+2023-09-17,136,Africa Floorball Cup 2023,iff-3100,Kenya,Cameroon,6,2,REG
+2023-09-17,136,Africa Floorball Cup 2023,iff-3101,Côte d´Ivoire,Burkina Faso,2,3,REG
+2023-10-09,137,AOFC Cup 2023,iff-3103,New Zealand,Malaysia,4,2,REG
+2023-10-09,137,AOFC Cup 2023,iff-3108,Philippines,Korea,0,13,REG
+2023-10-10,137,AOFC Cup 2023,iff-3105,Malaysia,Thailand,0,6,REG
+2023-10-10,137,AOFC Cup 2023,iff-3111,Korea,Singapore,2,8,REG
+2023-10-11,137,AOFC Cup 2023,iff-3106,Thailand,New Zealand,12,2,REG
+2023-10-11,137,AOFC Cup 2023,iff-3113,Philippines,Singapore,0,21,REG
+2023-10-12,137,AOFC Cup 2023,iff-3115,New Zealand,Philippines,3,0,REG
+2023-10-13,137,AOFC Cup 2023,iff-3117,Thailand,Korea,4,1,REG
+2023-10-14,137,AOFC Cup 2023,iff-3119,Malaysia,New Zealand,8,6,REG
+2023-10-14,137,AOFC Cup 2023,iff-3121,Thailand,Singapore,4,2,REG
+2023-11-10,159,Friendly,iff-3261,Ukraine,Italy,9,5,REG
+2023-11-11,158,EuroPower 2023,iff-3258,Italy,Spain,12,6,REG
+2023-11-11,158,EuroPower 2023,iff-3259,Spain,Ukraine,7,10,REG
+2023-11-12,158,EuroPower 2023,iff-3260,Ukraine,Italy,7,4,REG
+2024-01-31,149,WFCQ 2024 EUR1,iff-3162,Netherlands,Finland,1,20,REG
+2024-01-31,149,WFCQ 2024 EUR1,iff-3163,France,Estonia,2,19,REG
+2024-01-31,149,WFCQ 2024 EUR1,iff-3168,Germany,Iceland,16,1,REG
+2024-01-31,149,WFCQ 2024 EUR1,iff-3169,Liechtenstein,Latvia,3,29,REG
+2024-01-31,154,WFCQ 2024 EUR3,iff-3223,Switzerland,Italy,16,2,REG
+2024-01-31,154,WFCQ 2024 EUR3,iff-3224,Denmark,Slovenia,2,3,REG
+2024-02-01,149,WFCQ 2024 EUR1,iff-3164,France,Netherlands,10,5,REG
+2024-02-01,149,WFCQ 2024 EUR1,iff-3165,Estonia,Finland,1,21,REG
+2024-02-01,149,WFCQ 2024 EUR1,iff-3170,Iceland,Liechtenstein,7,6,REG
+2024-02-01,149,WFCQ 2024 EUR1,iff-3171,Latvia,Germany,10,1,REG
+2024-02-01,150,WFCQ 2024 EUR2,iff-3178,Great Britain,Slovakia,8,19,REG
+2024-02-01,150,WFCQ 2024 EUR2,iff-3179,Spain,Norway,5,10,REG
+2024-02-01,150,WFCQ 2024 EUR2,iff-3184,Czechia,Hungary,16,1,REG
+2024-02-01,150,WFCQ 2024 EUR2,iff-3185,Austria,Poland,6,6,REG
+2024-02-01,154,WFCQ 2024 EUR3,iff-3225,Belgium,Switzerland,2,13,REG
+2024-02-01,154,WFCQ 2024 EUR3,iff-3226,Italy,Slovenia,2,11,REG
+2024-02-02,149,WFCQ 2024 EUR1,iff-3166,Estonia,Netherlands,12,3,REG
+2024-02-02,149,WFCQ 2024 EUR1,iff-3167,Finland,France,24,0,REG
+2024-02-02,149,WFCQ 2024 EUR1,iff-3172,Germany,Liechtenstein,19,1,REG
+2024-02-02,149,WFCQ 2024 EUR1,iff-3173,Iceland,Latvia,1,21,REG
+2024-02-02,150,WFCQ 2024 EUR2,iff-3180,Spain,Great Britain,6,3,REG
+2024-02-02,150,WFCQ 2024 EUR2,iff-3181,Norway,Slovakia,5,5,REG
+2024-02-02,150,WFCQ 2024 EUR2,iff-3186,Czechia,Austria,20,2,REG
+2024-02-02,150,WFCQ 2024 EUR2,iff-3187,Hungary,Poland,0,2,REG
+2024-02-02,154,WFCQ 2024 EUR3,iff-3227,Italy,Belgium,5,2,REG
+2024-02-02,154,WFCQ 2024 EUR3,iff-3228,Switzerland,Denmark,11,3,REG
+2024-02-03,149,WFCQ 2024 EUR1,iff-3174,Liechtenstein,Netherlands,2,6,REG
+2024-02-03,149,WFCQ 2024 EUR1,iff-3175,Estonia,Iceland,14,2,REG
+2024-02-03,149,WFCQ 2024 EUR1,iff-3176,Germany,France,12,0,REG
+2024-02-03,149,WFCQ 2024 EUR1,iff-3177,Finland,Latvia,11,3,REG
+2024-02-03,150,WFCQ 2024 EUR2,iff-3182,Norway,Great Britain,26,3,REG
+2024-02-03,150,WFCQ 2024 EUR2,iff-3183,Slovakia,Spain,23,0,REG
+2024-02-03,150,WFCQ 2024 EUR2,iff-3188,Hungary,Austria,6,4,REG
+2024-02-03,150,WFCQ 2024 EUR2,iff-3189,Poland,Czechia,0,15,REG
+2024-02-03,154,WFCQ 2024 EUR3,iff-3229,Denmark,Italy,5,4,REG
+2024-02-03,154,WFCQ 2024 EUR3,iff-3230,Slovenia,Belgium,6,6,REG
+2024-02-04,150,WFCQ 2024 EUR2,iff-3190,Austria,Great Britain,8,4,REG
+2024-02-04,150,WFCQ 2024 EUR2,iff-3191,Norway,Hungary,16,3,REG
+2024-02-04,150,WFCQ 2024 EUR2,iff-3192,Poland,Spain,9,6,REG
+2024-02-04,150,WFCQ 2024 EUR2,iff-3193,Slovakia,Czechia,1,10,REG
+2024-02-04,154,WFCQ 2024 EUR3,iff-3231,Belgium,Denmark,1,10,REG
+2024-02-04,154,WFCQ 2024 EUR3,iff-3232,Slovenia,Switzerland,2,13,REG
+2024-02-17,152,WFCQ 2024 AMER,iff-3212,USA,Canada,2,11,REG
+2024-02-18,152,WFCQ 2024 AMER,iff-3213,Canada,USA,15,5,REG
+2024-05-04,174,Friendly,iff-4266,Malaysia,Singapore,4,13,REG
+2024-05-05,174,Friendly,iff-4267,Singapore,Malaysia,12,3,REG
+2024-05-15,175,Tri-Nations 2024,iff-4268,Australia,Singapore,9,5,REG
+2024-05-16,175,Tri-Nations 2024,iff-4269,Singapore,New Zealand,7,7,PS
+2024-05-17,175,Tri-Nations 2024,iff-4270,New Zealand,Australia,7,14,REG
+2024-05-21,151,WFCQ 2024 AOFC,iff-3194,China,Australia,1,17,REG
+2024-05-21,151,WFCQ 2024 AOFC,iff-3195,Japan,Singapore,5,5,REG
+2024-05-21,151,WFCQ 2024 AOFC,iff-3200,New Zealand,Philippines,2,4,REG
+2024-05-21,151,WFCQ 2024 AOFC,iff-3201,Thailand,Korea,18,1,REG
+2024-05-22,151,WFCQ 2024 AOFC,iff-3196,Japan,China,14,5,REG
+2024-05-22,151,WFCQ 2024 AOFC,iff-3197,Singapore,Australia,3,8,REG
+2024-05-22,151,WFCQ 2024 AOFC,iff-3202,Korea,Philippines,4,12,REG
+2024-05-22,151,WFCQ 2024 AOFC,iff-3203,Thailand,New Zealand,6,3,REG
+2024-05-23,151,WFCQ 2024 AOFC,iff-3198,Singapore,China,19,0,REG
+2024-05-23,151,WFCQ 2024 AOFC,iff-3199,Australia,Japan,7,3,REG
+2024-05-23,151,WFCQ 2024 AOFC,iff-3204,Philippines,Thailand,3,8,REG
+2024-05-23,151,WFCQ 2024 AOFC,iff-3205,Korea,New Zealand,6,3,REG
+2024-05-24,151,WFCQ 2024 AOFC,iff-3206,New Zealand,China,9,3,REG
+2024-05-24,151,WFCQ 2024 AOFC,iff-3207,Australia,Philippines,3,5,REG
+2024-05-24,151,WFCQ 2024 AOFC,iff-3208,Thailand,Singapore,10,1,REG
+2024-05-25,151,WFCQ 2024 AOFC,iff-3209,Japan,Korea,5,4,OT
+2024-05-25,151,WFCQ 2024 AOFC,iff-3210,Australia,Singapore,4,3,REG
+2024-05-25,151,WFCQ 2024 AOFC,iff-3211,Philippines,Thailand,6,5,REG
+2024-06-17,176,Friendly,iff-7095,Finland,Latvia,7,3,REG
+2024-06-18,176,Friendly,iff-7096,Latvia,Finland,3,4,REG
+2024-09-06,190,Euro Floorball Tour 2024,iff-7176,Sweden,Czechia,3,2,REG
+2024-09-06,190,Euro Floorball Tour 2024,iff-7177,Switzerland,Finland,4,1,REG
+2024-09-06,197,Nations Tournament 2024,iff-7264,Slovakia,Germany,4,5,REG
+2024-09-07,190,Euro Floorball Tour 2024,iff-7178,Finland,Czechia,3,5,REG
+2024-09-07,190,Euro Floorball Tour 2024,iff-7179,Switzerland,Sweden,0,5,REG
+2024-09-08,190,Euro Floorball Tour 2024,iff-7180,Finland,Sweden,6,3,REG
+2024-09-08,190,Euro Floorball Tour 2024,iff-7181,Switzerland,Czechia,8,3,REG
+2024-09-08,197,Nations Tournament 2024,iff-7270,Slovakia,Latvia,3,2,REG
+2024-09-14,228,Africa Cup 2024,iff-7532,Kenya,Cameroon,4,4,REG
+2024-09-14,228,Africa Cup 2024,iff-7533,Cameroon,Uganda,12,2,REG
+2024-09-14,228,Africa Cup 2024,iff-7534,Uganda,Kenya,4,18,REG
+2024-09-15,228,Africa Cup 2024,iff-7537,Uganda,Kenya,0,12,REG
+2024-09-15,228,Africa Cup 2024,iff-7538,Cameroon,Uganda,11,2,REG
+2024-09-15,228,Africa Cup 2024,iff-7539,Kenya,Cameroon,3,4,PS
+2024-10-18,204,6 Nations Challenge 2024,iff-7298,Poland,Norway,1,6,REG
+2024-10-18,204,6 Nations Challenge 2024,iff-7299,Slovakia,Denmark,7,2,REG
+2024-10-18,204,6 Nations Challenge 2024,iff-7300,Latvia,Germany,4,2,REG
+2024-10-18,204,6 Nations Challenge 2024,iff-7301,Slovakia,Poland,10,5,REG
+2024-10-18,204,6 Nations Challenge 2024,iff-7302,Germany,Norway,4,0,REG
+2024-10-18,204,6 Nations Challenge 2024,iff-7303,Denmark,Latvia,5,1,REG
+2024-10-18,205,EuroPower 2024,iff-7318,Italy,France,3,5,REG
+2024-10-18,205,EuroPower 2024,iff-7319,Belgium,Ukraine,2,1,REG
+2024-10-19,204,6 Nations Challenge 2024,iff-7304,Germany,Slovakia,2,3,REG
+2024-10-19,204,6 Nations Challenge 2024,iff-7305,Denmark,Poland,2,2,REG
+2024-10-19,204,6 Nations Challenge 2024,iff-7306,Latvia,Norway,5,2,REG
+2024-10-19,204,6 Nations Challenge 2024,iff-7307,Denmark,Germany,2,5,REG
+2024-10-19,204,6 Nations Challenge 2024,iff-7308,Norway,Slovakia,2,5,REG
+2024-10-19,204,6 Nations Challenge 2024,iff-7309,Poland,Latvia,1,5,REG
+2024-10-19,205,EuroPower 2024,iff-7320,Ukraine,Italy,9,11,REG
+2024-10-19,205,EuroPower 2024,iff-7321,France,Belgium,2,2,REG
+2024-10-20,204,6 Nations Challenge 2024,iff-7310,Norway,Denmark,4,2,REG
+2024-10-20,204,6 Nations Challenge 2024,iff-7311,Latvia,Slovakia,4,1,REG
+2024-10-20,204,6 Nations Challenge 2024,iff-7312,Poland,Germany,2,8,REG
+2024-10-20,205,EuroPower 2024,iff-7322,Belgium,Italy,5,5,REG
+2024-10-20,205,EuroPower 2024,iff-7323,France,Ukraine,4,8,REG
+2024-11-22,214,Tri-Nation Friendly 2024,iff-7409,Thailand,Malaysia,12,6,REG
+2024-11-23,214,Tri-Nation Friendly 2024,iff-7410,Malaysia,Singapore,5,20,REG
+2024-11-24,214,Tri-Nation Friendly 2024,iff-7413,Singapore,Thailand,6,2,REG
+2025-04-26,231,Friendly,iff-7553,Italy,France,6,12,REG
+2025-04-27,231,Friendly,iff-7552,France,Italy,4,5,OT
+2025-05-31,233,Friendly,iff-7679,Switzerland,Latvia,7,0,REG
+2025-05-31,238,AOFC Cup 2025,iff-7743,Singapore,Thailand,4,6,REG
+2025-05-31,238,AOFC Cup 2025,iff-7744,"Hong Kong, China",Korea,0,22,REG
+2025-05-31,238,AOFC Cup 2025,iff-7745,China,"Macau, China",16,4,REG
+2025-06-01,233,Friendly,iff-7680,Latvia,Switzerland,5,6,PS
+2025-06-01,238,AOFC Cup 2025,iff-7746,"Hong Kong, China",Thailand,0,29,REG
+2025-06-01,238,AOFC Cup 2025,iff-7747,"Macau, China",Singapore,1,35,REG
+2025-06-01,238,AOFC Cup 2025,iff-7748,China,Korea,2,10,REG
+2025-06-02,238,AOFC Cup 2025,iff-7749,"Macau, China","Hong Kong, China",4,4,REG
+2025-06-02,238,AOFC Cup 2025,iff-7750,Thailand,Korea,4,3,REG
+2025-06-02,238,AOFC Cup 2025,iff-7751,Singapore,China,6,1,REG
+2025-06-03,238,AOFC Cup 2025,iff-7752,Thailand,"Macau, China",18,1,REG
+2025-06-03,238,AOFC Cup 2025,iff-7753,Korea,Singapore,3,6,REG
+2025-06-03,238,AOFC Cup 2025,iff-7754,"Hong Kong, China",China,0,13,REG
+2025-06-04,238,AOFC Cup 2025,iff-7755,Korea,"Macau, China",19,0,REG
+2025-06-04,238,AOFC Cup 2025,iff-7756,Singapore,"Hong Kong, China",30,1,REG
+2025-06-04,238,AOFC Cup 2025,iff-7757,Thailand,China,11,2,REG
+2025-06-05,238,AOFC Cup 2025,iff-7775,"Macau, China","Hong Kong, China",3,5,REG
+2025-06-05,238,AOFC Cup 2025,iff-7777,Korea,China,13,5,REG
+2025-06-05,238,AOFC Cup 2025,iff-7778,Thailand,Singapore,7,8,REG
+2025-06-06,237,Friendly,iff-7741,Czechia,Sweden,2,1,REG
+2025-06-07,237,Friendly,iff-7742,Czechia,Sweden,3,4,REG
+2025-08-16,246,Africa Cup 2025,iff-8148,Côte d´Ivoire,Benin,9,0,REG
+2025-08-16,246,Africa Cup 2025,iff-8149,Morocco,Cameroon,0,13,REG
+2025-08-16,246,Africa Cup 2025,iff-8150,Côte d´Ivoire,Morocco,7,2,REG
+2025-08-16,246,Africa Cup 2025,iff-8151,Benin,Cameroon,0,19,REG
+2025-08-16,246,Africa Cup 2025,iff-8152,Côte d´Ivoire,Cameroon,2,3,REG
+2025-08-16,246,Africa Cup 2025,iff-8153,Benin,Morocco,2,2,REG
+2025-08-17,246,Africa Cup 2025,iff-8156,Cameroon,Côte d´Ivoire,8,1,REG
+2025-08-17,246,Africa Cup 2025,iff-8157,Morocco,Benin,6,1,REG
+2025-09-06,249,Friendly,iff-8141,Italy,Austria,5,4,REG
+2025-09-07,249,Friendly,iff-8142,Austria,Italy,6,11,REG
+2025-11-07,265,Friendly,iff-8356,Iceland,Canada,6,9,REG
+2025-11-08,242,Friendly,iff-7783,Belgium,USA,9,1,REG
+2025-11-08,263,EuroPower 2025,iff-8344,Italy,Spain,2,7,REG
+2025-11-08,263,EuroPower 2025,iff-8345,France,Ukraine,8,3,REG
+2025-11-08,263,EuroPower 2025,iff-8346,Spain,France,5,5,REG
+2025-11-08,263,EuroPower 2025,iff-8347,Ukraine,Italy,3,4,REG
+2025-11-08,265,Friendly,iff-8357,Iceland,Canada,5,13,REG
+2025-11-08,267,Friendly,iff-8366,Slovakia,Slovenia,6,3,REG
+2025-11-09,242,Friendly,iff-7784,USA,Belgium,2,18,REG
+2025-11-09,263,EuroPower 2025,iff-8348,Spain,Ukraine,4,4,REG
+2025-11-09,263,EuroPower 2025,iff-8349,Italy,France,4,4,REG
+2025-11-09,267,Friendly,iff-8367,Slovakia,Slovenia,3,4,REG
+2025-12-13,271,SEA Games 2025,iff-8419,Singapore,Malaysia,14,3,REG
+2025-12-13,271,SEA Games 2025,iff-8420,Thailand,Laos,45,0,REG
+2025-12-14,271,SEA Games 2025,iff-8421,Philippines,Laos,37,0,REG
+2025-12-14,271,SEA Games 2025,iff-8422,Thailand,Singapore,9,5,REG
+2025-12-15,271,SEA Games 2025,iff-8423,Philippines,Malaysia,9,2,REG
+2025-12-15,271,SEA Games 2025,iff-8424,Laos,Singapore,0,36,REG
+2025-12-16,271,SEA Games 2025,iff-8425,Singapore,Philippines,4,6,REG
+2025-12-16,271,SEA Games 2025,iff-8426,Malaysia,Thailand,3,15,REG
+2025-12-17,271,SEA Games 2025,iff-8427,Malaysia,Laos,19,0,REG
+2025-12-17,271,SEA Games 2025,iff-8428,Thailand,Philippines,7,2,REG
+2025-12-19,271,SEA Games 2025,iff-8435,Thailand,Philippines,6,2,REG
+2026-01-12,253,WFCQ 2026 AOFC,iff-8274,"Hong Kong, China",Thailand,2,42,REG
+2026-01-13,253,WFCQ 2026 AOFC,iff-8264,Solomon Islands,Philippines,1,22,REG
+2026-01-13,253,WFCQ 2026 AOFC,iff-8265,China,New Zealand,3,12,REG
+2026-01-13,253,WFCQ 2026 AOFC,iff-8275,Australia,Korea,4,3,REG
+2026-01-13,253,WFCQ 2026 AOFC,iff-8276,Japan,"Hong Kong, China",36,0,REG
+2026-01-14,253,WFCQ 2026 AOFC,iff-8266,Singapore,China,16,0,REG
+2026-01-14,253,WFCQ 2026 AOFC,iff-8267,New Zealand,Solomon Islands,10,2,REG
+2026-01-14,253,WFCQ 2026 AOFC,iff-8277,Thailand,Australia,10,2,REG
+2026-01-14,253,WFCQ 2026 AOFC,iff-8278,Japan,Thailand,4,7,REG
+2026-01-15,253,WFCQ 2026 AOFC,iff-8268,Philippines,China,15,2,REG
+2026-01-15,253,WFCQ 2026 AOFC,iff-8269,Singapore,New Zealand,6,4,REG
+2026-01-15,253,WFCQ 2026 AOFC,iff-8279,Korea,"Hong Kong, China",31,1,REG
+2026-01-15,253,WFCQ 2026 AOFC,iff-8280,Korea,Japan,3,10,REG
+2026-01-16,253,WFCQ 2026 AOFC,iff-8270,Philippines,Singapore,7,7,REG
+2026-01-16,253,WFCQ 2026 AOFC,iff-8271,China,Solomon Islands,7,4,REG
+2026-01-16,253,WFCQ 2026 AOFC,iff-8281,"Hong Kong, China",Australia,0,24,REG
+2026-01-16,253,WFCQ 2026 AOFC,iff-8282,Thailand,Korea,4,4,REG
+2026-01-17,253,WFCQ 2026 AOFC,iff-8272,Solomon Islands,Singapore,3,31,REG
+2026-01-17,253,WFCQ 2026 AOFC,iff-8273,New Zealand,Philippines,5,5,REG
+2026-01-17,253,WFCQ 2026 AOFC,iff-8283,Australia,Japan,5,6,REG
+2026-01-17,253,WFCQ 2026 AOFC,iff-8284,Solomon Islands,"Hong Kong, China",8,1,REG
+2026-01-18,253,WFCQ 2026 AOFC,iff-8285,Korea,China,6,3,REG
+2026-01-18,253,WFCQ 2026 AOFC,iff-8286,Philippines,Australia,9,6,REG
+2026-01-18,253,WFCQ 2026 AOFC,iff-8287,Japan,New Zealand,7,3,REG
+2026-01-18,253,WFCQ 2026 AOFC,iff-8288,Australia,New Zealand,9,4,REG
+2026-01-18,253,WFCQ 2026 AOFC,iff-8289,Philippines,Japan,4,5,REG
+2026-01-19,253,WFCQ 2026 AOFC,iff-8290,Singapore,Thailand,1,5,REG
+2026-02-03,251,WFCQ 2026 EUR2,iff-8228,Germany,Italy,13,5,REG
+2026-02-03,251,WFCQ 2026 EUR2,iff-8229,Czechia,Spain,20,1,REG
+2026-02-03,251,WFCQ 2026 EUR2,iff-8230,Belgium,Estonia,3,10,REG
+2026-02-04,250,WFCQ 2026 EUR1,iff-8216,Great Britain,Norway,3,10,REG
+2026-02-04,250,WFCQ 2026 EUR1,iff-8217,Netherlands,Switzerland,1,27,REG
+2026-02-04,250,WFCQ 2026 EUR1,iff-8222,Slovenia,Hungary,2,0,REG
+2026-02-04,250,WFCQ 2026 EUR1,iff-8223,Ukraine,Latvia,1,15,REG
+2026-02-04,251,WFCQ 2026 EUR2,iff-8231,Spain,Germany,2,10,REG
+2026-02-04,251,WFCQ 2026 EUR2,iff-8232,Estonia,Italy,9,9,REG
+2026-02-04,251,WFCQ 2026 EUR2,iff-8233,Belgium,Czechia,3,29,REG
+2026-02-05,250,WFCQ 2026 EUR1,iff-8218,Norway,Netherlands,23,2,REG
+2026-02-05,250,WFCQ 2026 EUR1,iff-8219,Switzerland,Great Britain,21,0,REG
+2026-02-05,250,WFCQ 2026 EUR1,iff-8224,Slovenia,Ukraine,10,6,REG
+2026-02-05,250,WFCQ 2026 EUR1,iff-8225,Hungary,Latvia,1,16,REG
+2026-02-05,251,WFCQ 2026 EUR2,iff-8234,Italy,Spain,7,5,REG
+2026-02-05,251,WFCQ 2026 EUR2,iff-8235,Germany,Belgium,10,4,REG
+2026-02-05,251,WFCQ 2026 EUR2,iff-8236,Czechia,Estonia,14,1,REG
+2026-02-05,252,WFCQ 2026 EUR3,iff-8248,Iceland,Denmark,2,13,REG
+2026-02-05,252,WFCQ 2026 EUR3,iff-8249,Liechtenstein,Sweden,0,44,REG
+2026-02-05,252,WFCQ 2026 EUR3,iff-8254,Poland,Austria,6,3,REG
+2026-02-05,252,WFCQ 2026 EUR3,iff-8255,France,Slovakia,1,10,REG
+2026-02-06,250,WFCQ 2026 EUR1,iff-8220,Great Britain,Netherlands,16,3,REG
+2026-02-06,250,WFCQ 2026 EUR1,iff-8221,Norway,Switzerland,2,6,REG
+2026-02-06,250,WFCQ 2026 EUR1,iff-8226,Hungary,Ukraine,7,4,REG
+2026-02-06,250,WFCQ 2026 EUR1,iff-8227,Latvia,Slovenia,8,2,REG
+2026-02-06,251,WFCQ 2026 EUR2,iff-8237,Spain,Belgium,7,4,REG
+2026-02-06,251,WFCQ 2026 EUR2,iff-8238,Italy,Czechia,0,25,REG
+2026-02-06,251,WFCQ 2026 EUR2,iff-8239,Estonia,Germany,5,11,REG
+2026-02-06,252,WFCQ 2026 EUR3,iff-8250,Iceland,Liechtenstein,2,3,REG
+2026-02-06,252,WFCQ 2026 EUR3,iff-8251,Denmark,Sweden,1,10,REG
+2026-02-06,252,WFCQ 2026 EUR3,iff-8256,Poland,France,9,3,REG
+2026-02-06,252,WFCQ 2026 EUR3,iff-8257,Austria,Slovakia,3,9,REG
+2026-02-07,251,WFCQ 2026 EUR2,iff-8240,Italy,Belgium,4,1,REG
+2026-02-07,251,WFCQ 2026 EUR2,iff-8241,Germany,Czechia,2,9,REG
+2026-02-07,251,WFCQ 2026 EUR2,iff-8242,Estonia,Spain,9,3,REG
+2026-02-07,250,WFCQ 2026 EUR1,iff-8244,Ukraine,Netherlands,5,6,REG
+2026-02-07,250,WFCQ 2026 EUR1,iff-8245,Great Britain,Hungary,6,7,OT
+2026-02-07,250,WFCQ 2026 EUR1,iff-8246,Slovenia,Norway,4,3,PS
+2026-02-07,250,WFCQ 2026 EUR1,iff-8247,Switzerland,Latvia,3,4,PS
+2026-02-07,252,WFCQ 2026 EUR3,iff-8252,Denmark,Liechtenstein,14,1,REG
+2026-02-07,252,WFCQ 2026 EUR3,iff-8253,Sweden,Iceland,46,0,REG
+2026-02-07,252,WFCQ 2026 EUR3,iff-8258,France,Austria,4,5,REG
+2026-02-07,252,WFCQ 2026 EUR3,iff-8259,Slovakia,Poland,8,2,REG
+2026-02-08,252,WFCQ 2026 EUR3,iff-8260,France,Iceland,13,8,REG
+2026-02-08,252,WFCQ 2026 EUR3,iff-8261,Liechtenstein,Austria,5,9,REG
+2026-02-08,252,WFCQ 2026 EUR3,iff-8262,Poland,Denmark,3,11,REG
+2026-02-08,252,WFCQ 2026 EUR3,iff-8263,Sweden,Slovakia,15,3,REG
+2026-03-20,262,WFCQ 2026 AMER,iff-8341,USA,Canada,1,13,REG
+2026-03-21,262,WFCQ 2026 AMER,iff-8342,Canada,USA,8,2,REG
+2026-03-21,262,WFCQ 2026 AMER,iff-8343,USA,Canada,6,11,REG
