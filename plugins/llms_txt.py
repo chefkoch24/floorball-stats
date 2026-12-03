@@ -137,8 +137,13 @@ def build(settings, exists) -> str:
             older += league_lines(league, old)
     if older:
         optional += ["### Earlier seasons", "", *older, ""]
-    if exists("wfc-2024.html"):
-        optional += ["### National teams", "", link("wfc-2024.html", "IFF Men's World Floorball Championships 2024"), ""]
+    wfc_links = [
+        link(f"wfc-{year}.html", f"IFF Men's World Floorball Championships {year}")
+        for year in ("2026", "2024")
+        if exists(f"wfc-{year}.html")
+    ]
+    if wfc_links:
+        optional += ["### National teams", "", *wfc_links, ""]
     if optional:
         out += ["", "## Optional", "", *optional]
 

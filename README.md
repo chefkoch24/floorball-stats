@@ -319,6 +319,14 @@ make refresh-wfc-full
 Since 2026 the public `app.floorball.sport/api/leagueorganizerapi` feed answers 404; with the tokens set,
 the scraper reads the same endpoints from `iff-api.azurewebsites.net` instead.
 
+WFC 2026 (Tampere, 5-13 Dec 2026) is league organizer `217` (`config/leagues/iff-mens-wfc-2026*.json`).
+With the tokens set, the scraper reads the played games and the published schedule
+(`getcomingleagueorganizergames`); scheduled games carry a 0-0 score in the feed and only count once
+`GameStatusID` is 3 (finished). `make refresh-wfc` builds `wfc-2026` by default (`WFC_SEASON=wfc-2024` for the
+old one, which stays DB-first via `"db_first": true`). The elimination step may fail until the group stage
+is over; that is expected. `refresh-all-leagues` runs `refresh-wfc-live`, which only refreshes between
+`WFC_LIVE_FROM` and `WFC_LIVE_UNTIL`.
+
 ## Cups (national cup competitions)
 
 Cups are their own season phase `cup`, next to `regular-season` and `playoffs`:

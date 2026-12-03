@@ -4,10 +4,11 @@
 {% set current_category = article.categories[0].shortname if article.categories else '' %}
 {% set category_label = current_category|category_seo_label if current_category else '' %}
 {% set breadcrumb_category_label = current_category|category2breadcrumb if current_category else '' %}
-{% if current_category.startswith('wfc-2024') %}
-    {% set category_label = "IFF WFC 2024" %}
-    {% set breadcrumb_category_label = "IFF WFC 2024" %}
-    {% set category_url_override = 'wfc-2024.html' %}
+{% if current_category.startswith('wfc-') %}
+    {% set wfc_slug = current_category.split('-')[:2]|join('-') %}
+    {% set category_label = "IFF WFC " ~ wfc_slug.split('-')[1] %}
+    {% set breadcrumb_category_label = category_label %}
+    {% set category_url_override = wfc_slug ~ '.html' %}
 {% else %}
     {% set category_url_override = article.category.url if article.category else '' %}
 {% endif %}

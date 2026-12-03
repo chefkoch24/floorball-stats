@@ -162,13 +162,13 @@ if (window.Chart) {
                 <div class="nav-league" data-division="men">
                     <div class="nav-league__label">
                         <div class="nav-league__head">
-                            <a class="nav-league__name" href="{{ SITEURL }}/wfc-2024.html">World Championship</a>
-                            <span class="nav-league__season">2024</span>
+                            <a class="nav-league__name" href="{{ SITEURL }}/{{ WFC_TOURNAMENTS[0] }}.html">World Championship</a>
+                            <span class="nav-league__season">{{ WFC_TOURNAMENTS[0].split('-')[1] }}</span>
                         </div>
                         <span class="nav-league__title">IFF WFC</span>
                     </div>
                     <div class="nav-league__links">
-                        <a class="nav-league__link" href="{{ SITEURL }}/wfc-2024.html">Tournament</a>
+                        {% for wfc in WFC_TOURNAMENTS %}<a class="nav-league__link" href="{{ SITEURL }}/{{ wfc }}.html">{{ 'Tournament' if loop.first else wfc.split('-')[1] }}</a>{% endfor %}
                     </div>
                 </div>
             </div>

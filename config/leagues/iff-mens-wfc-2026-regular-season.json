@@ -1,0 +1,8 @@
+{
+  "backend": "wfc",
+  "season": "wfc-2026",
+  "phase": "regular-season",
+  "wfc": {
+    "league_organizer_id": 217
+  }
+}

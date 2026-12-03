@@ -75,3 +75,19 @@ def test_league_context_resolves_prefix_season_and_phase():
     assert league_context("26-27-playoffs")["name"] == "Germany"
     assert league_context("se-26-27-players")["phase"] == "players"
     assert league_context("wfc-2024-regular-season") is None
+
+
+def test_current_tournament_games_are_listed_with_the_club_season():
+    from pelicanconf import is_current_games_category
+    assert is_current_games_category("wfc-2026-regular-season")
+    assert is_current_games_category("se-26-27-regular-season")
+    assert not is_current_games_category("wfc-2024-playoffs")
+    assert not is_current_games_category("se-25-26-playoffs")
+
+
+def test_wfc_teams_get_their_flag():
+    from pelicanconf import team_logo
+    assert team_logo("Finland", "wfc-2026-regular-season") == "theme/team-logos/flags/fi.png"
+    assert team_logo("Czechia", "wfc-2024-playoffs") == "theme/team-logos/flags/cz.png"
+    assert team_logo("Atlantis", "wfc-2026-regular-season") is None
+    assert team_logo("Finland", "fi-26-27-regular-season") is None

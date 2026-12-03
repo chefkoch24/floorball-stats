@@ -76,6 +76,8 @@ def apply_league_config(args: Any, config: dict[str, Any]) -> None:
 
     wfc = config.get("wfc", {}) or {}
     args.wfc_league_organizer_id = wfc.get("league_organizer_id", getattr(args, "wfc_league_organizer_id", None))
+    # The finished WFC 2024 is built from events stored in Postgres; a live tournament is scraped.
+    args.wfc_db_first = bool(wfc.get("db_first", getattr(args, "wfc_db_first", False)))
 
     champions_cup = config.get("champions_cup", {}) or {}
     args.champions_cup_league_organizer_id = champions_cup.get(
