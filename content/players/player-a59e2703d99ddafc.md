@@ -1,4 +1,4 @@
-Date: 2026-12-02
+Date: 2026-12-04
 Title: Sofianna Tuominen
 Category: players
 Slug: player-a59e2703d99ddafc
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 7
-rank: 56
+rank: 57
 season: fiw-26-27

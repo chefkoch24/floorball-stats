@@ -1,4 +1,4 @@
-Date: 2026-12-02
+Date: 2026-12-04
 Title: Johan Palmqvist
 Category: players
 Slug: player-df50edc6573e7a07

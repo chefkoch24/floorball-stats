@@ -1,4 +1,4 @@
-Date: 2026-12-02
+Date: 2026-12-04
 Title: Nela Blažková
 Category: players
 Slug: player-c6be9d1acc60c982

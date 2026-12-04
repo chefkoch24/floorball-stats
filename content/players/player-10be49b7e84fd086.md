@@ -1,4 +1,4 @@
-Date: 2026-12-02
+Date: 2026-12-04
 Title: Kasper Kulmala
 Category: players
 Slug: player-10be49b7e84fd086

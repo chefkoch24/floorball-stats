@@ -1,4 +1,4 @@
-Date: 2026-12-02
+Date: 2026-12-04
 Title: Tessa Pietilä
 Category: players
 Slug: player-d3da285b25f029bb
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 6
-rank: 74
+rank: 76
 season: fiw-26-27

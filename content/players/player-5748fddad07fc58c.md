@@ -1,4 +1,4 @@
-Date: 2026-12-02
+Date: 2026-12-04
 Title: Michal Antonín Malhocký
 Category: players
 Slug: player-5748fddad07fc58c

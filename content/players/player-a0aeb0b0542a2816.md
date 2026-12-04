@@ -1,4 +1,4 @@
-Date: 2026-12-02
+Date: 2026-12-04
 Title: Taylor Walsh
 Category: players
 Slug: player-a0aeb0b0542a2816

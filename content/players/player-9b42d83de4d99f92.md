@@ -1,4 +1,4 @@
-Date: 2026-12-02
+Date: 2026-12-04
 Title: Thea Ernberg
 Category: players
 Slug: player-9b42d83de4d99f92

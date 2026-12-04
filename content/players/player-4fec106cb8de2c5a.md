@@ -1,4 +1,4 @@
-Date: 2026-12-02
+Date: 2026-12-04
 Title: Pārstāvis Edvards Staķis
 Category: players
 Slug: player-4fec106cb8de2c5a
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 0
-rank: 71
+rank: 73
 season: lvw-26-27

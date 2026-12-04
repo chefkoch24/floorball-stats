@@ -1,4 +1,4 @@
-Date: 2026-12-02
+Date: 2026-12-04
 Title: Saara Romandi
 Category: players
 Slug: player-e7638b766aadad28
@@ -49,5 +49,5 @@ penalties: 1
 phase: regular-season
 pim: 2
 points: 0
-rank: 77
+rank: 79
 season: lvw-26-27

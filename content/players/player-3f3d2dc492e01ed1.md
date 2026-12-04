@@ -1,4 +1,4 @@
-Date: 2026-12-02
+Date: 2026-12-04
 Title: Vladyslav Bachurin
 Category: players
 Slug: player-3f3d2dc492e01ed1

@@ -1,4 +1,4 @@
-Date: 2026-12-02
+Date: 2026-12-04
 Title: Maja Helman
 Category: players
 Slug: player-636599e443eecad0

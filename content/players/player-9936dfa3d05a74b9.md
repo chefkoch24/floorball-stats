@@ -1,4 +1,4 @@
-Date: 2026-12-02
+Date: 2026-12-04
 Title: Philip Kampe
 Category: players
 Slug: player-9936dfa3d05a74b9

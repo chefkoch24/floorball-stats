@@ -1,4 +1,4 @@
-Date: 2026-12-02
+Date: 2026-12-04
 Title: Klára Jiříková
 Category: players
 Slug: player-8dbe9ac6f7c10b4a

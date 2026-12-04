@@ -1,4 +1,4 @@
-Date: 2026-12-02
+Date: 2026-12-04
 Title: Mona Lisa Lusti
 Category: players
 Slug: player-fa8ed25318325ce4
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 0
-rank: 70
+rank: 72
 season: lvw-26-27

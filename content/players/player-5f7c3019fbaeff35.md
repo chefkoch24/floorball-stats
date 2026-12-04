@@ -1,4 +1,4 @@
-Date: 2026-12-02
+Date: 2026-12-04
 Title: Jan Fousek
 Category: players
 Slug: player-5f7c3019fbaeff35

@@ -1,4 +1,4 @@
-Date: 2026-12-02
+Date: 2026-12-04
 Title: Artūrs Bergs
 Category: players
 Slug: player-c9d6c7e24dd5d344

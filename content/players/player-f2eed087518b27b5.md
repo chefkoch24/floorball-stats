@@ -1,4 +1,4 @@
-Date: 2026-12-02
+Date: 2026-12-04
 Title: Yannick Lindroos
 Category: players
 Slug: player-f2eed087518b27b5

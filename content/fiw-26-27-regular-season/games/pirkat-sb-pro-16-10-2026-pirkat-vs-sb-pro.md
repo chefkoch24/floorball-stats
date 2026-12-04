@@ -440,7 +440,7 @@ away_pregame_points_against_classic: 1
 away_pregame_points_against_eraviikingit: 3
 away_pregame_points_against_fbc_loisto: 3
 away_pregame_points_against_koovee: 3
-away_pregame_points_against_northern_stars: 2
+away_pregame_points_against_northern_stars: 5
 away_pregame_points_against_pirkat: 3
 away_pregame_points_against_pss: 0
 away_pregame_points_against_spv: 3

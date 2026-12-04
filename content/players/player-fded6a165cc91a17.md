@@ -1,4 +1,4 @@
-Date: 2026-12-02
+Date: 2026-12-04
 Title: Niko Latvakoski
 Category: players
 Slug: player-fded6a165cc91a17

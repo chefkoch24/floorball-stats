@@ -1,4 +1,4 @@
-Date: 2026-12-02
+Date: 2026-12-04
 Title: Jan Ždímal
 Category: players
 Slug: player-abe3049eabad867f

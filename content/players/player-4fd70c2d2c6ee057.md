@@ -1,4 +1,4 @@
-Date: 2026-12-02
+Date: 2026-12-04
 Title: Noah Püntener
 Category: players
 Slug: player-4fd70c2d2c6ee057

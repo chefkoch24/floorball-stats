@@ -1,4 +1,4 @@
-Date: 2026-12-02
+Date: 2026-12-04
 Title: Mia-Maria Mõttus
 Category: players
 Slug: player-bdb6bc054e946e8a
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 0
-rank: 69
+rank: 71
 season: lvw-26-27

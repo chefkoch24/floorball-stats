@@ -1,4 +1,4 @@
-Date: 2026-11-26
+Date: 2026-12-03
 Title: NND/RJTC
 Category: lvw-26-27-regular-season, teams
 Slug: nnd-rjtc-lvw-26-27-regular-season-lvw-26-27-regular-season
@@ -107,7 +107,7 @@ powerplay_seconds: 771
 powerplay_third_period: 5
 powerplay_time: 12:51
 powerplay_time_per_goal: 3:13
-rank: 1
+rank: 2
 scoring_ratio: 2.36
 take_the_lead_goals: 7
 take_the_lead_goals_against: 4

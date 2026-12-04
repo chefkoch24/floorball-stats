@@ -1,4 +1,4 @@
-Date: 2026-12-02
+Date: 2026-12-04
 Title: Ondřej Adamec
 Category: players
 Slug: player-95a5eaedf57daf04

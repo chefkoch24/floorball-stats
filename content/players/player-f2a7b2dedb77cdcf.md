@@ -1,4 +1,4 @@
-Date: 2026-12-02
+Date: 2026-12-04
 Title: Sebastian Theorin
 Category: players
 Slug: player-f2a7b2dedb77cdcf

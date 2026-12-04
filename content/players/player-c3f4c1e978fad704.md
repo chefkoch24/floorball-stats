@@ -1,4 +1,4 @@
-Date: 2026-12-02
+Date: 2026-12-04
 Title: Ema Plevková
 Category: players
 Slug: player-c3f4c1e978fad704

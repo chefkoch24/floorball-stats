@@ -1,4 +1,4 @@
-Date: 2026-12-02
+Date: 2026-12-04
 Title: Lovisa Andersson
 Category: players
 Slug: player-b81c30d627b3dbfa

@@ -1,4 +1,4 @@
-Date: 2026-12-02
+Date: 2026-12-04
 Title: Noah Mühlebach
 Category: players
 Slug: player-3b3726caf2c0c171

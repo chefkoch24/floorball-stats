@@ -1,4 +1,4 @@
-Date: 2026-12-02
+Date: 2026-12-04
 Title: Lina Großer
 Category: players
 Slug: player-1486cd2c717cdd98

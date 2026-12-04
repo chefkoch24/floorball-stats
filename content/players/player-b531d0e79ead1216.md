@@ -1,4 +1,4 @@
-Date: 2026-12-02
+Date: 2026-12-04
 Title: Gusts Jurēvics
 Category: players
 Slug: player-b531d0e79ead1216

@@ -1,4 +1,4 @@
-Date: 2026-12-02
+Date: 2026-12-04
 Title: Tabea Pantzier
 Category: players
 Slug: player-dd69f3d003374cda

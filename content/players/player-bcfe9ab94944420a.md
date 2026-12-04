@@ -1,4 +1,4 @@
-Date: 2026-12-02
+Date: 2026-12-04
 Title: Sofia Pykäläinen
 Category: players
 Slug: player-bcfe9ab94944420a
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 9
-rank: 36
+rank: 37
 season: fiw-26-27

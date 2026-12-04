@@ -1,4 +1,4 @@
-Date: 2026-12-02
+Date: 2026-12-04
 Title: Lukas Cordes
 Category: players
 Slug: player-d6a3ed10b8ca8c40

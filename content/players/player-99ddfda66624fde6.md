@@ -1,4 +1,4 @@
-Date: 2026-12-02
+Date: 2026-12-04
 Title: Vojtěch Doleček
 Category: players
 Slug: player-99ddfda66624fde6

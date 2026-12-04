@@ -1,4 +1,4 @@
-Date: 2026-12-02
+Date: 2026-12-04
 Title: Mike Jäger
 Category: players
 Slug: player-bbddf44782ab46ce

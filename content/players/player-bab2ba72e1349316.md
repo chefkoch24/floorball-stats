@@ -1,4 +1,4 @@
-Date: 2026-12-02
+Date: 2026-12-04
 Title: Ben-Nicklas Löser
 Category: players
 Slug: player-bab2ba72e1349316

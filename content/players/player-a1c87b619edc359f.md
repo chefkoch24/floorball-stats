@@ -1,4 +1,4 @@
-Date: 2026-12-02
+Date: 2026-12-04
 Title: Lorenčíková Bianka
 Category: players
 Slug: player-a1c87b619edc359f

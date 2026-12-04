@@ -1,4 +1,4 @@
-Date: 2026-12-02
+Date: 2026-12-04
 Title: Jesse van Oosten
 Category: players
 Slug: player-bb35e9fff49804a6

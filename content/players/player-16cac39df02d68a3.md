@@ -1,4 +1,4 @@
-Date: 2026-12-02
+Date: 2026-12-04
 Title: Treneris Morten Talviste
 Category: players
 Slug: player-16cac39df02d68a3
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 0
-rank: 82
+rank: 84
 season: lvw-26-27

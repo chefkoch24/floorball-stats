@@ -1,4 +1,4 @@
-Date: 2026-12-02
+Date: 2026-12-04
 Title: Niklas Äijälä
 Category: players
 Slug: player-ab663c2478fe201b

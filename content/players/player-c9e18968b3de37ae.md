@@ -1,4 +1,4 @@
-Date: 2026-12-02
+Date: 2026-12-04
 Title: Nikola Laure
 Category: players
 Slug: player-c9e18968b3de37ae
@@ -11,16 +11,16 @@ season_count: 1
 current_season: lvw-26-27
 current_season_is_tournament: no
 previous_season: n.a.
-current_games: 8
-current_goals: 8
+current_games: 9
+current_goals: 9
 current_assists: 1
-current_points: 9
-current_pim: 6
-regular_games: 8
-regular_goals: 8
+current_points: 10
+current_pim: 8
+regular_games: 9
+regular_goals: 9
 regular_assists: 1
-regular_points: 9
-regular_pim: 6
+regular_points: 10
+regular_pim: 8
 playoff_games: 0
 playoff_goals: 0
 playoff_assists: 0
@@ -36,18 +36,18 @@ previous_goals: 0
 previous_assists: 0
 previous_points: 0
 previous_pim: 0
-career_games: 8
-career_goals: 8
+career_games: 9
+career_goals: 9
 career_assists: 1
-career_points: 9
-career_pim: 6
-history_rows_csv: lvw-26-27|regular-season|Latvia Women|Lekrings/CPSS|8|8|1|9|6
+career_points: 10
+career_pim: 8
+history_rows_csv: lvw-26-27|regular-season|Latvia Women|Lekrings/CPSS|9|9|1|10|8
 assists: 1
-games: 8
-goals: 8
-penalties: 3
+games: 9
+goals: 9
+penalties: 4
 phase: regular-season
-pim: 6
-points: 9
+pim: 8
+points: 10
 rank: 8
 season: lvw-26-27

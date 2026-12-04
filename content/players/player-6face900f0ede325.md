@@ -1,4 +1,4 @@
-Date: 2026-12-02
+Date: 2026-12-04
 Title: Nils Boman
 Category: players
 Slug: player-6face900f0ede325

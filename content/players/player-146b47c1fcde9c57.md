@@ -1,4 +1,4 @@
-Date: 2026-12-02
+Date: 2026-12-04
 Title: Kateřina Vrlová
 Category: players
 Slug: player-146b47c1fcde9c57

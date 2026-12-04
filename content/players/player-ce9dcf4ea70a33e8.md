@@ -1,4 +1,4 @@
-Date: 2026-12-02
+Date: 2026-12-04
 Title: Roberts Blumbergs
 Category: players
 Slug: player-ce9dcf4ea70a33e8

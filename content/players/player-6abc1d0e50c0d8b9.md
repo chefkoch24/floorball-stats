@@ -1,4 +1,4 @@
-Date: 2026-12-02
+Date: 2026-12-04
 Title: Joris Werner
 Category: players
 Slug: player-6abc1d0e50c0d8b9

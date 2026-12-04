@@ -1,24 +1,24 @@
 Date: 2026-12-03
-Title: 929484-sb-pro-vs-northern-stars
+Title: sb-pro-northern-stars-3-12-2026-sb-pro-vs-northern-stars
 Category: fiw-26-27-regular-season, game
-Slug: 929484-sb-pro-vs-northern-stars-fiw-26-27-regular-season
+Slug: sb-pro-northern-stars-3-12-2026-sb-pro-vs-northern-stars-fiw-26-27-regular-season
 type: game
-game_id: 929484
+game_id: sb-pro-northern-stars-3-12-2026
 home_team: SB-Pro
 away_team: Northern Stars
-attendance: None
+attendance: 226.0
 away_goal_diffs_csv: 
 away_goal_minutes_csv: 
 away_major_penalty_minutes_csv: 
-away_penalty_ends_csv: 
-away_penalty_goals_csv: 
-away_penalty_minutes_csv: 
-game_events_b64: 
-game_events_count: 0
-game_state: scheduled
-game_status: Scheduled
-home_goal_diffs_csv: 
-home_goal_minutes_csv: 
+away_penalty_ends_csv: 16.68
+away_penalty_goals_csv: 0
+away_penalty_minutes_csv: 14.68
+game_events_b64: W3sibWludXRlIjoiMTQ6NDEiLCJwZXJpb2QiOjEsInRlYW0iOiJOb3J0aGVybiBTdGFycyIsInNpZGUiOiJhd2F5Iiwic2NvcmUiOiIwOjAiLCJldmVudF9raW5kIjoicGVuYWx0eSIsInRpdGxlIjoiMiBtaW4gcGVuYWx0eSIsImFzc2lzdCI6bnVsbCwiYXNzaXN0X3VpZCI6bnVsbCwidGFnIjoicGVuYWx0eV8yIn0seyJtaW51dGUiOiIyMDowMCIsInBlcmlvZCI6MSwidGVhbSI6bnVsbCwic2lkZSI6ImJyZWFrIiwic2NvcmUiOm51bGwsImV2ZW50X2tpbmQiOiJicmVhayIsInRpdGxlIjoiRW5kIDFzdCBwZXJpb2QiLCJhc3Npc3QiOm51bGwsInRhZyI6bnVsbH0seyJtaW51dGUiOiIwMzo1MiIsInBlcmlvZCI6MiwidGVhbSI6IlNCLVBybyIsInNpZGUiOiJob21lIiwic2NvcmUiOiIxOjAiLCJldmVudF9raW5kIjoiZ29hbCIsInRpdGxlIjoiRW1pbGlhIEthYXJ0b2FobyIsInRpdGxlX3VpZCI6InBsYXllci0wMzQ5NThjNDgxYmI3YzE1IiwiYXNzaXN0IjpudWxsLCJhc3Npc3RfdWlkIjpudWxsLCJ0YWciOiJnb2FsIn0seyJtaW51dGUiOiIwODozMiIsInBlcmlvZCI6MiwidGVhbSI6IlNCLVBybyIsInNpZGUiOiJob21lIiwic2NvcmUiOiIyOjAiLCJldmVudF9raW5kIjoiZ29hbCIsInRpdGxlIjoiTGF1cmEgSGlldGFtw6RraSIsInRpdGxlX3VpZCI6InBsYXllci0wYmQ5OWY5YmY5NjQ2YjZjIiwiYXNzaXN0IjoiSmFzbWluIErDpG5rw6QiLCJhc3Npc3RfdWlkIjoicGxheWVyLWIwYmVlOTIwMWEwNDY5OTEiLCJ0YWciOiJnb2FsIn0seyJtaW51dGUiOiI0MDowMCIsInBlcmlvZCI6MiwidGVhbSI6bnVsbCwic2lkZSI6ImJyZWFrIiwic2NvcmUiOm51bGwsImV2ZW50X2tpbmQiOiJicmVhayIsInRpdGxlIjoiRW5kIDJuZCBwZXJpb2QiLCJhc3Npc3QiOm51bGwsInRhZyI6bnVsbH0seyJtaW51dGUiOiIwMjo1NyIsInBlcmlvZCI6MywidGVhbSI6IlNCLVBybyIsInNpZGUiOiJob21lIiwic2NvcmUiOiIzOjAiLCJldmVudF9raW5kIjoiZ29hbCIsInRpdGxlIjoiUGV0cmEgQWFsbG9uZW4iLCJ0aXRsZV91aWQiOiJwbGF5ZXItNzljZWExMDBhZGIyMzE5ZSIsImFzc2lzdCI6IkxhdXJhIEhpZXRhbcOka2kiLCJhc3Npc3RfdWlkIjoicGxheWVyLTBiZDk5ZjliZjk2NDZiNmMiLCJ0YWciOiJnb2FsIn0seyJtaW51dGUiOiIxODo0NiIsInBlcmlvZCI6MywidGVhbSI6IlNCLVBybyIsInNpZGUiOiJob21lIiwic2NvcmUiOiI0OjAiLCJldmVudF9raW5kIjoiZ29hbCIsInRpdGxlIjoiTWlsamEtTWFyaWEgU2Fhcmlrb3NraSIsInRpdGxlX3VpZCI6InBsYXllci1jNTJlOWQ2YmI3YTNmM2EzIiwiYXNzaXN0IjoiU2FhbmEgS3VydmluZW4iLCJhc3Npc3RfdWlkIjoicGxheWVyLWE3NGY5ZTk4NTc1YTJjYTciLCJ0YWciOiJnb2FsIn1d
+game_events_count: 7
+game_state: played
+game_status: Played
+home_goal_diffs_csv: 1,2,3,4
+home_goal_minutes_csv: 23.87,28.53,42.95,58.77
 home_major_penalty_minutes_csv: 
 home_penalty_ends_csv: 
 home_penalty_goals_csv: 
@@ -71,13 +71,13 @@ pregame_h2h_special_away_pk_eff: 85.71000000000001
 pregame_h2h_special_away_pp_eff: 0.0
 pregame_h2h_special_home_pk_eff: 40.0
 pregame_h2h_special_home_pp_eff: 33.33
-result_string: None
+result_string: 4-0
 start_time: 18:45
-timeline_away_goals_csv: 0
-timeline_diffs_csv: 0
-timeline_home_goals_csv: 0
+timeline_away_goals_csv: 0,0,0,0,0
+timeline_diffs_csv: 0,1,2,3,4
+timeline_home_goals_csv: 0,1,2,3,4
 timeline_max_minute: 60.0
-timeline_minutes_csv: 0.0
+timeline_minutes_csv: 0.0,23.87,28.53,42.95,58.77
 home_away_points: 0
 home_boxplay: 0
 home_boxplay_efficiency: n.a.
@@ -89,21 +89,21 @@ home_boxplay_third_period: 0
 home_close_game_loss: 0
 home_close_game_overtime: 0
 home_close_game_win: 0
-home_draws: 1
+home_draws: 0
 home_equalizer_goals: 0
 home_equalizer_goals_against: 0
-home_first_goal_of_match: 0
+home_first_goal_of_match: 1
 home_first_goal_of_match_against: 0
-home_games: 0
-home_goal_difference: 0
-home_goals: 0
+home_games: 1
+home_goal_difference: 4
+home_goals: 4
 home_goals_against: 0
 home_goals_against_away: 0
 home_goals_against_home: 0
 home_goals_against_in_boxplay: 0
 home_goals_against_in_powerplay: 0
 home_goals_away: 0
-home_goals_home: 0
+home_goals_home: 4
 home_goals_in_boxplay: 0
 home_goals_in_first_period: 0
 home_goals_in_first_period_against: 0
@@ -112,11 +112,11 @@ home_goals_in_overtime_against: 0
 home_goals_in_penalty_shootout: 0
 home_goals_in_penalty_shootout_against: 0
 home_goals_in_powerplay: 0
-home_goals_in_second_period: 0
+home_goals_in_second_period: 2
 home_goals_in_second_period_against: 0
-home_goals_in_third_period: 0
+home_goals_in_third_period: 2
 home_goals_in_third_period_against: 0
-home_home_points: 1
+home_home_points: 3
 home_loss_1: 0
 home_losses: 0
 home_over_time_losses: 0
@@ -134,47 +134,48 @@ home_penalty_shootout_wins: 0
 home_penalty_shot_goals: 0
 home_penalty_shot_goals_against: 0
 home_penalty_third_period: 0
-home_points: 1
-home_points_after_55_min: 0
-home_points_after_58_min: 0
-home_points_after_59_min: 0
-home_points_after_first_period: 0
-home_points_after_second_period: 0
-home_points_after_third_period: 0
+home_points: 3
+home_points_after_55_min: 3
+home_points_after_58_min: 3
+home_points_after_59_min: 3
+home_points_after_first_period: 1
+home_points_after_second_period: 3
+home_points_after_third_period: 3
+home_points_against_northern_stars: 3
 home_points_max_difference_2: 0
-home_points_more_2_difference: 0
-home_powerplay: 0
-home_powerplay_efficiency: n.a.
-home_powerplay_first_period: 0
+home_points_more_2_difference: 3
+home_powerplay: 1
+home_powerplay_efficiency: 0.0
+home_powerplay_first_period: 1
 home_powerplay_overtime: 0
 home_powerplay_second_period: 0
-home_powerplay_seconds: 0
+home_powerplay_seconds: 120
 home_powerplay_third_period: 0
-home_take_the_lead_goals: 0
+home_take_the_lead_goals: 1
 home_take_the_lead_goals_against: 0
 home_win_1: 0
-home_wins: 0
-away_away_points: 1
-away_boxplay: 0
-away_boxplay_efficiency: n.a.
-away_boxplay_first_period: 0
+home_wins: 1
+away_away_points: 0
+away_boxplay: 1
+away_boxplay_efficiency: 100.0
+away_boxplay_first_period: 1
 away_boxplay_overtime: 0
 away_boxplay_second_period: 0
-away_boxplay_seconds: 0
+away_boxplay_seconds: 120
 away_boxplay_third_period: 0
 away_close_game_loss: 0
 away_close_game_overtime: 0
 away_close_game_win: 0
-away_draws: 1
+away_draws: 0
 away_equalizer_goals: 0
 away_equalizer_goals_against: 0
 away_first_goal_of_match: 0
-away_first_goal_of_match_against: 0
-away_games: 0
-away_goal_difference: 0
+away_first_goal_of_match_against: 1
+away_games: 1
+away_goal_difference: -4
 away_goals: 0
-away_goals_against: 0
-away_goals_against_away: 0
+away_goals_against: 4
+away_goals_against_away: 4
 away_goals_against_home: 0
 away_goals_against_in_boxplay: 0
 away_goals_against_in_powerplay: 0
@@ -189,19 +190,19 @@ away_goals_in_penalty_shootout: 0
 away_goals_in_penalty_shootout_against: 0
 away_goals_in_powerplay: 0
 away_goals_in_second_period: 0
-away_goals_in_second_period_against: 0
+away_goals_in_second_period_against: 2
 away_goals_in_third_period: 0
-away_goals_in_third_period_against: 0
+away_goals_in_third_period_against: 2
 away_home_points: 0
 away_loss_1: 0
-away_losses: 0
+away_losses: 1
 away_over_time_losses: 0
 away_over_time_wins: 0
-away_penalties: 0
+away_penalties: 1
 away_penalty_10: 0
-away_penalty_2: 0
+away_penalty_2: 1
 away_penalty_2and2: 0
-away_penalty_first_period: 0
+away_penalty_first_period: 1
 away_penalty_ms: 0
 away_penalty_overtime: 0
 away_penalty_second_period: 0
@@ -210,13 +211,14 @@ away_penalty_shootout_wins: 0
 away_penalty_shot_goals: 0
 away_penalty_shot_goals_against: 0
 away_penalty_third_period: 0
-away_points: 1
+away_points: 0
 away_points_after_55_min: 0
 away_points_after_58_min: 0
 away_points_after_59_min: 0
-away_points_after_first_period: 0
+away_points_after_first_period: 1
 away_points_after_second_period: 0
 away_points_after_third_period: 0
+away_points_against_sb_pro: 0
 away_points_max_difference_2: 0
 away_points_more_2_difference: 0
 away_powerplay: 0
@@ -227,7 +229,7 @@ away_powerplay_second_period: 0
 away_powerplay_seconds: 0
 away_powerplay_third_period: 0
 away_take_the_lead_goals: 0
-away_take_the_lead_goals_against: 0
+away_take_the_lead_goals_against: 1
 away_win_1: 0
 away_wins: 0
 home_pregame_away_points: 12
@@ -322,7 +324,7 @@ home_pregame_points_against_classic: 1
 home_pregame_points_against_eraviikingit: 3
 home_pregame_points_against_fbc_loisto: 3
 home_pregame_points_against_koovee: 3
-home_pregame_points_against_northern_stars: 2
+home_pregame_points_against_northern_stars: 5
 home_pregame_points_against_pirkat: 3
 home_pregame_points_against_pss: 0
 home_pregame_points_against_spv: 3

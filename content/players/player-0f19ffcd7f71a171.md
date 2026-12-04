@@ -1,4 +1,4 @@
-Date: 2026-12-02
+Date: 2026-12-04
 Title: Ryan Ulrich
 Category: players
 Slug: player-0f19ffcd7f71a171

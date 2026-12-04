@@ -1,4 +1,4 @@
-Date: 2026-12-02
+Date: 2026-12-04
 Title: Annika Hautojärvi
 Category: players
 Slug: player-3971b76d7c33dce6
@@ -49,5 +49,5 @@ penalties: 1
 phase: regular-season
 pim: 2
 points: 3
-rank: 119
+rank: 121
 season: fiw-26-27

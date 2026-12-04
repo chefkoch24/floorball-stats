@@ -1,4 +1,4 @@
-Date: 2026-12-02
+Date: 2026-12-04
 Title: Jenna Jolkkonen
 Category: players
 Slug: player-db95e36c4a3396cb
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 3
-rank: 112
+rank: 115
 season: fiw-26-27

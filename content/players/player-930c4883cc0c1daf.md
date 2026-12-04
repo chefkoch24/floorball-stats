@@ -1,4 +1,4 @@
-Date: 2026-12-02
+Date: 2026-12-04
 Title: Melani Arusalu
 Category: players
 Slug: player-930c4883cc0c1daf
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 3
-rank: 26
+rank: 27
 season: lvw-26-27

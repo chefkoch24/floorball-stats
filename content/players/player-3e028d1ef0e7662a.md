@@ -1,4 +1,4 @@
-Date: 2026-12-02
+Date: 2026-12-04
 Title: Matúš Pintér
 Category: players
 Slug: player-3e028d1ef0e7662a

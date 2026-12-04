@@ -1,4 +1,4 @@
-Date: 2026-12-02
+Date: 2026-12-04
 Title: Sandris Virsnītis
 Category: players
 Slug: player-c75eae8faa26d464

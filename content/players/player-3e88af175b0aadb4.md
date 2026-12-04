@@ -1,4 +1,4 @@
-Date: 2026-12-02
+Date: 2026-12-04
 Title: Adam Bures
 Category: players
 Slug: player-3e88af175b0aadb4

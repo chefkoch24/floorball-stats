@@ -1,4 +1,4 @@
-Date: 2026-12-02
+Date: 2026-12-04
 Title: Marek Mandler
 Category: players
 Slug: player-8bf2f39e02bf9609

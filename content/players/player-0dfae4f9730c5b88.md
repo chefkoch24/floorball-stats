@@ -1,4 +1,4 @@
-Date: 2026-12-02
+Date: 2026-12-04
 Title: Helmer Hernegran
 Category: players
 Slug: player-0dfae4f9730c5b88

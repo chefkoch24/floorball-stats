@@ -1,4 +1,4 @@
-Date: 2026-12-02
+Date: 2026-12-04
 Title: Adam Karel
 Category: players
 Slug: player-bc12d0ac64b31279

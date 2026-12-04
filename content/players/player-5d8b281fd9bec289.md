@@ -1,4 +1,4 @@
-Date: 2026-12-02
+Date: 2026-12-04
 Title: Kallai Fanni Anna
 Category: players
 Slug: player-5d8b281fd9bec289

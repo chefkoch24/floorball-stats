@@ -1,4 +1,4 @@
-Date: 2026-12-02
+Date: 2026-12-04
 Title: Josef Loučka
 Category: players
 Slug: player-51d1b5a5bf0aaa9d

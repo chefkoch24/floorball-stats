@@ -1,4 +1,4 @@
-Date: 2026-12-02
+Date: 2026-12-04
 Title: Treneris Santa Muceniece
 Category: players
 Slug: player-1262128ff7babfbe
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 0
-rank: 84
+rank: 86
 season: lvw-26-27

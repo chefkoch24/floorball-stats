@@ -1,4 +1,4 @@
-Date: 2026-12-02
+Date: 2026-12-04
 Title: Joëlle Laura Schaad
 Category: players
 Slug: player-1df15bfca07e4fd2

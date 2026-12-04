@@ -73,7 +73,7 @@ pregame_h2h_special_away_pp_eff: 55.559999999999995
 pregame_h2h_special_home_pk_eff: 40.0
 pregame_h2h_special_home_pp_eff: 30.0
 result_string: None
-start_time: 00:00
+start_time: 19:30
 timeline_away_goals_csv: 0
 timeline_diffs_csv: 0
 timeline_home_goals_csv: 0

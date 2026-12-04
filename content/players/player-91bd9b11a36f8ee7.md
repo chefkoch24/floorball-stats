@@ -1,4 +1,4 @@
-Date: 2026-12-02
+Date: 2026-12-04
 Title: Elizabete Bērziņa
 Category: players
 Slug: player-91bd9b11a36f8ee7
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 0
-rank: 48
+rank: 50
 season: lvw-26-27

@@ -320,6 +320,7 @@ home_pregame_points_after_first_period: 25
 home_pregame_points_after_first_period_per_game: 2.78
 home_pregame_points_after_second_period: 21
 home_pregame_points_after_third_period: 25
+home_pregame_points_against_eraviikingit: 2
 home_pregame_points_against_fbc_loisto: 3
 home_pregame_points_against_koovee: 3
 home_pregame_points_against_northern_stars: 3

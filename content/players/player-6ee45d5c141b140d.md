@@ -1,4 +1,4 @@
-Date: 2026-12-02
+Date: 2026-12-04
 Title: Janella Järvinen
 Category: players
 Slug: player-6ee45d5c141b140d
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 13
-rank: 24
+rank: 25
 season: fiw-26-27

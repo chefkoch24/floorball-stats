@@ -1,4 +1,4 @@
-Date: 2026-12-02
+Date: 2026-12-04
 Title: Sára Adamcová
 Category: players
 Slug: player-50ff0a7e71cece8d

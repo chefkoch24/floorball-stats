@@ -1,4 +1,4 @@
-Date: 2026-12-02
+Date: 2026-12-04
 Title: Ondřej Kolajta
 Category: players
 Slug: player-5a39619228ca4eda

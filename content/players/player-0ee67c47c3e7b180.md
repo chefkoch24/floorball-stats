@@ -1,4 +1,4 @@
-Date: 2026-12-02
+Date: 2026-12-04
 Title: Zara Gauffin-kauste
 Category: players
 Slug: player-0ee67c47c3e7b180
@@ -49,5 +49,5 @@ penalties: 1
 phase: regular-season
 pim: 2
 points: 7
-rank: 62
+rank: 63
 season: fiw-26-27

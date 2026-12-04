@@ -1,4 +1,4 @@
-Date: 2026-12-02
+Date: 2026-12-04
 Title: Måns Höglin
 Category: players
 Slug: player-446ec8b08bea71ab

@@ -1,4 +1,4 @@
-Date: 2026-12-02
+Date: 2026-12-04
 Title: Rebeka Laure
 Category: players
 Slug: player-ec276edf75669f15
@@ -49,5 +49,5 @@ penalties: 1
 phase: regular-season
 pim: 2
 points: 0
-rank: 76
+rank: 78
 season: lvw-26-27

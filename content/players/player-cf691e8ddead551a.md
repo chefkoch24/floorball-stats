@@ -1,4 +1,4 @@
-Date: 2026-12-02
+Date: 2026-12-04
 Title: Lasse Vallema
 Category: players
 Slug: player-cf691e8ddead551a

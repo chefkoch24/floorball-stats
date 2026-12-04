@@ -1,4 +1,4 @@
-Date: 2026-12-02
+Date: 2026-12-04
 Title: Martin Sulc
 Category: players
 Slug: player-9520c85c0df7d1b2

@@ -1,4 +1,4 @@
-Date: 2026-12-02
+Date: 2026-12-04
 Title: Luise Matthes
 Category: players
 Slug: player-ef99bda0d15073c1

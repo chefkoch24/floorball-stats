@@ -1,4 +1,4 @@
-Date: 2026-12-02
+Date: 2026-12-04
 Title: Dāvis Zēmelis
 Category: players
 Slug: player-ed2ef970bc7a821e

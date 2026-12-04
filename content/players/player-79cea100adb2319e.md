@@ -1,4 +1,4 @@
-Date: 2026-12-02
+Date: 2026-12-04
 Title: Petra Aallonen
 Category: players
 Slug: player-79cea100adb2319e
@@ -11,15 +11,15 @@ season_count: 1
 current_season: fiw-26-27
 current_season_is_tournament: no
 previous_season: n.a.
-current_games: 8
-current_goals: 7
+current_games: 9
+current_goals: 8
 current_assists: 3
-current_points: 10
+current_points: 11
 current_pim: 0
-regular_games: 7
-regular_goals: 5
+regular_games: 8
+regular_goals: 6
 regular_assists: 2
-regular_points: 7
+regular_points: 8
 regular_pim: 0
 playoff_games: 0
 playoff_goals: 0
@@ -36,18 +36,18 @@ previous_goals: 0
 previous_assists: 0
 previous_points: 0
 previous_pim: 0
-career_games: 7
-career_goals: 5
+career_games: 8
+career_goals: 6
 career_assists: 2
-career_points: 7
+career_points: 8
 career_pim: 0
-history_rows_csv: fiw-26-27|regular-season|Finland Women|SB-Pro|7|5|2|7|0||fiw-26-27|cup|Finland Women|SB-Pro|1|2|1|3|0
+history_rows_csv: fiw-26-27|regular-season|Finland Women|SB-Pro|8|6|2|8|0||fiw-26-27|cup|Finland Women|SB-Pro|1|2|1|3|0
 assists: 2
-games: 7
-goals: 5
+games: 8
+goals: 6
 penalties: 0
 phase: regular-season
 pim: 0
-points: 7
-rank: 58
+points: 8
+rank: 49
 season: fiw-26-27

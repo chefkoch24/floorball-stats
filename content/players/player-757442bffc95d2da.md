@@ -1,4 +1,4 @@
-Date: 2026-12-02
+Date: 2026-12-04
 Title: Klinta Mārtiņjēkaba
 Category: players
 Slug: player-757442bffc95d2da

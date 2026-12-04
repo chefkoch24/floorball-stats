@@ -1,4 +1,4 @@
-Date: 2026-12-02
+Date: 2026-12-04
 Title: Keita Balode
 Category: players
 Slug: player-bb440d24a2cbd136
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 0
-rank: 60
+rank: 62
 season: lvw-26-27

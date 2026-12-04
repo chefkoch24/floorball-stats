@@ -1,4 +1,4 @@
-Date: 2026-12-02
+Date: 2026-12-04
 Title: Kirils Namļinskis
 Category: players
 Slug: player-df7b667f366ccc54

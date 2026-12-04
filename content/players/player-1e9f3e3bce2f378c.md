@@ -1,4 +1,4 @@
-Date: 2026-12-02
+Date: 2026-12-04
 Title: Milja Tuomisalo
 Category: players
 Slug: player-1e9f3e3bce2f378c
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 4
-rank: 109
+rank: 111
 season: fiw-26-27

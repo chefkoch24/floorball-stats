@@ -1,4 +1,4 @@
-Date: 2026-12-02
+Date: 2026-12-04
 Title: Alice Hägglund
 Category: players
 Slug: player-9c1fa162be37f5c8
