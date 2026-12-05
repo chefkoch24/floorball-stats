@@ -1,4 +1,4 @@
-Date: 2026-12-04
+Date: 2026-12-05
 Title: Kerttu Rusanen
 Category: players
 Slug: player-fe1f8118feaa5497
@@ -49,5 +49,5 @@ penalties: 2
 phase: regular-season
 pim: 4
 points: 7
-rank: 56
+rank: 57
 season: fiw-26-27

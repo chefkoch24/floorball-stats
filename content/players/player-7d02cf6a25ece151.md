@@ -1,4 +1,4 @@
-Date: 2026-12-04
+Date: 2026-12-05
 Title: Nikola Štekerová
 Category: players
 Slug: player-7d02cf6a25ece151

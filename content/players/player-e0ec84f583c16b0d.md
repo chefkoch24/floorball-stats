@@ -1,4 +1,4 @@
-Date: 2026-12-04
+Date: 2026-12-05
 Title: Felix Skand
 Category: players
 Slug: player-e0ec84f583c16b0d

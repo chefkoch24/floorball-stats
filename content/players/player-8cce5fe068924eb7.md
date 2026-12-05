@@ -1,4 +1,4 @@
-Date: 2026-12-04
+Date: 2026-12-05
 Title: Mario Bardill
 Category: players
 Slug: player-8cce5fe068924eb7

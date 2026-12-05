@@ -1,4 +1,4 @@
-Date: 2026-12-04
+Date: 2026-12-05
 Title: Turwoń Mateusz
 Category: players
 Slug: player-1b4f6ddb7217a0e1

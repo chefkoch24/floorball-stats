@@ -1,4 +1,4 @@
-Date: 2026-12-04
+Date: 2026-12-05
 Title: Karolína Vlachová
 Category: players
 Slug: player-fb6be5273d23a2ec

@@ -1,4 +1,4 @@
-Date: 2026-12-04
+Date: 2026-12-05
 Title: Emmi Pölönen
 Category: players
 Slug: player-aa0759df41b74d81
@@ -49,5 +49,5 @@ penalties: 1
 phase: regular-season
 pim: 2
 points: 0
-rank: 205
+rank: 207
 season: fiw-26-27

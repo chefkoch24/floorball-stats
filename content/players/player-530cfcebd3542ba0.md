@@ -1,4 +1,4 @@
-Date: 2026-12-04
+Date: 2026-12-05
 Title: Matěj Pěnička
 Category: players
 Slug: player-530cfcebd3542ba0

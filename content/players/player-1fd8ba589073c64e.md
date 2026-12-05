@@ -1,4 +1,4 @@
-Date: 2026-12-04
+Date: 2026-12-05
 Title: Barbora Bartoňová
 Category: players
 Slug: player-1fd8ba589073c64e

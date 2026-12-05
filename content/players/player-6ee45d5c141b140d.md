@@ -1,4 +1,4 @@
-Date: 2026-12-04
+Date: 2026-12-05
 Title: Janella Järvinen
 Category: players
 Slug: player-6ee45d5c141b140d

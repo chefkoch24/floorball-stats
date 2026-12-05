@@ -1,4 +1,4 @@
-Date: 2026-12-04
+Date: 2026-12-05
 Title: Benedikt Fiedrich
 Category: players
 Slug: player-dc8c53973bae5933

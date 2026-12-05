@@ -1,4 +1,4 @@
-Date: 2026-12-04
+Date: 2026-12-05
 Title: Svens Balodis
 Category: players
 Slug: player-fc9c634454cde9d6

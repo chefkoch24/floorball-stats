@@ -1,4 +1,4 @@
-Date: 2026-12-04
+Date: 2026-12-05
 Title: Noel Seiler
 Category: players
 Slug: player-5dba3e28ca5a2ddf

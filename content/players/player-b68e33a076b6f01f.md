@@ -1,4 +1,4 @@
-Date: 2026-12-04
+Date: 2026-12-05
 Title: Ivo Sikora
 Category: players
 Slug: player-b68e33a076b6f01f

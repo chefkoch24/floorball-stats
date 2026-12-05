@@ -1,4 +1,4 @@
-Date: 2026-12-04
+Date: 2026-12-05
 Title: Bára Lysková
 Category: players
 Slug: player-91d65cf5eccfab71

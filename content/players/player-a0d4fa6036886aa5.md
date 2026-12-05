@@ -1,4 +1,4 @@
-Date: 2026-12-04
+Date: 2026-12-05
 Title: Hugo Bertilsson
 Category: players
 Slug: player-a0d4fa6036886aa5

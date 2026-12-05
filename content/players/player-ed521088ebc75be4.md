@@ -1,4 +1,4 @@
-Date: 2026-12-04
+Date: 2026-12-05
 Title: Dominik Bürger
 Category: players
 Slug: player-ed521088ebc75be4

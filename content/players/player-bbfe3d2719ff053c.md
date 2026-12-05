@@ -1,4 +1,4 @@
-Date: 2026-12-04
+Date: 2026-12-05
 Title: Oskars Kuzins
 Category: players
 Slug: player-bbfe3d2719ff053c

@@ -1,4 +1,4 @@
-Date: 2026-12-04
+Date: 2026-12-05
 Title: Christopher Ostwald
 Category: players
 Slug: player-1fcdf7b72af185da

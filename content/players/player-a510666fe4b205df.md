@@ -1,4 +1,4 @@
-Date: 2026-12-04
+Date: 2026-12-05
 Title: Jenni Rautanen
 Category: players
 Slug: player-a510666fe4b205df
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 5
-rank: 83
+rank: 84
 season: fiw-26-27

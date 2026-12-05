@@ -1,4 +1,4 @@
-Date: 2026-12-04
+Date: 2026-12-05
 Title: Matěj Adamec
 Category: players
 Slug: player-dfd40c71aae6ddec

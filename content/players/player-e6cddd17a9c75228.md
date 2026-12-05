@@ -1,4 +1,4 @@
-Date: 2026-12-04
+Date: 2026-12-05
 Title: Pinja Koivumäki
 Category: players
 Slug: player-e6cddd17a9c75228
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 1
-rank: 180
+rank: 181
 season: fiw-26-27

@@ -1,4 +1,4 @@
-Date: 2026-12-04
+Date: 2026-12-05
 Title: Ronja Niederberger
 Category: players
 Slug: player-55e50fe0b1c80b99

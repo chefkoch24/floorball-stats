@@ -1,4 +1,4 @@
-Date: 2026-12-04
+Date: 2026-12-05
 Title: Pelegrin Patrik
 Category: players
 Slug: player-a387fe15c42fd9fa

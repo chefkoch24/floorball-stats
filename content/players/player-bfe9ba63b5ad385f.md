@@ -1,4 +1,4 @@
-Date: 2026-12-04
+Date: 2026-12-05
 Title: Jonas Knofe
 Category: players
 Slug: player-bfe9ba63b5ad385f

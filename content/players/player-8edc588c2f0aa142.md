@@ -1,4 +1,4 @@
-Date: 2026-12-04
+Date: 2026-12-05
 Title: Jesper Lindström
 Category: players
 Slug: player-8edc588c2f0aa142

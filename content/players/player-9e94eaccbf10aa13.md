@@ -1,4 +1,4 @@
-Date: 2026-12-04
+Date: 2026-12-05
 Title: Annika Sormunen
 Category: players
 Slug: player-9e94eaccbf10aa13
@@ -49,5 +49,5 @@ penalties: 1
 phase: regular-season
 pim: 2
 points: 0
-rank: 203
+rank: 205
 season: fiw-26-27

@@ -1,4 +1,4 @@
-Date: 2026-12-04
+Date: 2026-12-05
 Title: Matěj Bendlmajer
 Category: players
 Slug: player-6d59fd76a4b249dc

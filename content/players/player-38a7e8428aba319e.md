@@ -1,4 +1,4 @@
-Date: 2026-12-04
+Date: 2026-12-05
 Title: Lukáš Pešat
 Category: players
 Slug: player-38a7e8428aba319e

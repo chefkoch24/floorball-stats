@@ -1,4 +1,4 @@
-Date: 2026-12-04
+Date: 2026-12-05
 Title: Mikuláš Krbec
 Category: players
 Slug: player-1bf211a52b9e699a

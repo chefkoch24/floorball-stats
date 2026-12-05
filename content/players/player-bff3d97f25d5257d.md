@@ -1,4 +1,4 @@
-Date: 2026-12-04
+Date: 2026-12-05
 Title: Eetu Ijäs
 Category: players
 Slug: player-bff3d97f25d5257d

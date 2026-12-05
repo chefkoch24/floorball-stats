@@ -1,4 +1,4 @@
-Date: 2026-12-04
+Date: 2026-12-05
 Title: Adam Kos
 Category: players
 Slug: player-b48ec5ea5dc5059c

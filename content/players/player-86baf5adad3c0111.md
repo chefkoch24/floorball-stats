@@ -1,4 +1,4 @@
-Date: 2026-12-04
+Date: 2026-12-05
 Title: Nicola Hocevar
 Category: players
 Slug: player-86baf5adad3c0111

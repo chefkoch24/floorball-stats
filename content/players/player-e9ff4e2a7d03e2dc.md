@@ -1,4 +1,4 @@
-Date: 2026-12-04
+Date: 2026-12-05
 Title: Clara Lindblom
 Category: players
 Slug: player-e9ff4e2a7d03e2dc

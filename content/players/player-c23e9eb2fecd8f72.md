@@ -1,4 +1,4 @@
-Date: 2026-12-04
+Date: 2026-12-05
 Title: Iida Kuoppala
 Category: players
 Slug: player-c23e9eb2fecd8f72
@@ -49,5 +49,5 @@ penalties: 1
 phase: regular-season
 pim: 2
 points: 1
-rank: 190
+rank: 191
 season: fiw-26-27

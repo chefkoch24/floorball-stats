@@ -1,4 +1,4 @@
-Date: 2026-12-04
+Date: 2026-12-05
 Title: Jānis Plots
 Category: players
 Slug: player-ef355c819e74ffd8

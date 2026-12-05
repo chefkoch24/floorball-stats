@@ -1,4 +1,4 @@
-Date: 2026-12-04
+Date: 2026-12-05
 Title: Elisa Virtanen
 Category: players
 Slug: player-60ef821b2ca36b61
@@ -49,5 +49,5 @@ penalties: 2
 phase: regular-season
 pim: 4
 points: 5
-rank: 82
+rank: 83
 season: fiw-26-27

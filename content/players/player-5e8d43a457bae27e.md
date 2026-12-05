@@ -1,4 +1,4 @@
-Date: 2026-12-04
+Date: 2026-12-05
 Title: Adriana Hýsková
 Category: players
 Slug: player-5e8d43a457bae27e

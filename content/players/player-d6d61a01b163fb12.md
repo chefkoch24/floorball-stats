@@ -1,4 +1,4 @@
-Date: 2026-12-04
+Date: 2026-12-05
 Title: Karolina Johansson
 Category: players
 Slug: player-d6d61a01b163fb12

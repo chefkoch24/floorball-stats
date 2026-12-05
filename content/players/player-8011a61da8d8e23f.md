@@ -1,4 +1,4 @@
-Date: 2026-12-04
+Date: 2026-12-05
 Title: Veera Ihamäki
 Category: players
 Slug: player-8011a61da8d8e23f
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 1
-rank: 183
+rank: 184
 season: fiw-26-27

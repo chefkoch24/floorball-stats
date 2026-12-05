@@ -1,4 +1,4 @@
-Date: 2026-12-04
+Date: 2026-12-05
 Title: Elena Paananen
 Category: players
 Slug: player-8abc84e27630f5e6
@@ -49,5 +49,5 @@ penalties: 2
 phase: regular-season
 pim: 4
 points: 1
-rank: 186
+rank: 187
 season: fiw-26-27

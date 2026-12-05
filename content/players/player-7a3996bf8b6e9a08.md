@@ -1,4 +1,4 @@
-Date: 2026-12-04
+Date: 2026-12-05
 Title: Natalie Sandstrom
 Category: players
 Slug: player-7a3996bf8b6e9a08
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 17
-rank: 16
+rank: 17
 season: fiw-26-27

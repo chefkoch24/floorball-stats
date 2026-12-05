@@ -1,4 +1,4 @@
-Date: 2026-12-04
+Date: 2026-12-05
 Title: Patrik Neterder
 Category: players
 Slug: player-8eed1cb58dc11d7c

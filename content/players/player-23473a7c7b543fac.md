@@ -1,4 +1,4 @@
-Date: 2026-12-04
+Date: 2026-12-05
 Title: Čekan Jakub
 Category: players
 Slug: player-23473a7c7b543fac

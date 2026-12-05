@@ -1,4 +1,4 @@
-Date: 2026-12-04
+Date: 2026-12-05
 Title: Emmi Palonen
 Category: players
 Slug: player-9da7968ca8c3bba6
@@ -49,5 +49,5 @@ penalties: 1
 phase: regular-season
 pim: 2
 points: 0
-rank: 204
+rank: 206
 season: fiw-26-27

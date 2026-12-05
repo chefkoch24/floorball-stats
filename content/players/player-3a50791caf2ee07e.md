@@ -1,4 +1,4 @@
-Date: 2026-12-04
+Date: 2026-12-05
 Title: Jorens Štāls
 Category: players
 Slug: player-3a50791caf2ee07e
