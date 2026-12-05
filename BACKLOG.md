@@ -23,6 +23,7 @@ Reach work that Claude can do alone. Details: [SEO plan](docs/features/seo.md). 
 
 ### P2: next
 
+- [ ] Mobile layout leftovers: league pages are about 20,000 px long on a phone (decide which sections to collapse), the player career table and the playoff bracket scroll sideways. Schedules, crests, game events, player list and WFC hub are done, see Done · M · [concept](docs/features/mobile-layout.md)
 - [ ] Search for games: players, teams and leagues/cups are searchable in scopes; games are not (search by team pair or date). Decide first whether people look for games by name · S to M
 - [ ] Share images for past seasons and for players without a club logo: today only current-season games, teams, leagues and players with a logo have their own `og:image`, the rest gets `og/default.png` · S, low reach
 - [ ] SEO, homepage: today's games are drawn by JavaScript ("Loading games…"), so crawlers see an empty list. Render the games of the build date into the HTML, keep the script for the date strip · S, not urgent
@@ -56,6 +57,7 @@ Not yet planned. Move an idea into **Open** (with a concept doc if it is bigger 
 
 ### Games and results
 
+- [x] Mobile schedules (2026-12-05): every game list is one compact row per game on phones (kickoff left, both teams, score), the home page lists today's games by league instead of a sideways strip; team schedule as rows (date, `vs`/`@` opponent, score from the team's view, W/L) with jump links; WFC hub game list by day and round; crests keep tall logos inside; compact goal events on game pages; player list shows points without scrolling ([concept](docs/features/mobile-layout.md))
 - [x] Kick-off times in the league's local time with the German equivalent, e.g. `18:30 EET (17:30 CET)` for Finland and Latvia, plain `18:30` where the zone matches Berlin, `18:30 CET` for the Champions Cup; the WFC feed (UTC) is converted to the host city's time (`UTC_TOURNAMENT_ZONES`). On game, league, cup, team, WFC and home pages, in the connect feed, share images and the WFC page generator (`plugins/kickoff_time.py`, `fmt_kickoff` in `pelicanconf.py`, `tests/test_kickoff_time.py`)
 - [x] Share links in the share studio: copy link, copy text, device share sheet, WhatsApp, Telegram, X, Facebook, LinkedIn, Reddit, Bluesky, e-mail; links tagged `utm_source=share`; PostHog events `share_link_clicked/_completed/_failed` ([`share-links.js`](themes/my-theme/static/js/share-links.js), [analytics events](docs/operations/analytics-events.md))
 - [x] Share studio: Instagram cards (Story and Post, dark or light) for game, team, player and table, drawn in the browser (`themes/my-theme/static/js/share-card.js`), with download and native share of the image

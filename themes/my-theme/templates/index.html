@@ -44,7 +44,8 @@
         <div class="fs-dates__days" id="games-date-days"></div>
         <button type="button" class="fs-dates__nav" data-dates-shift="7" aria-label="Next week">›</button>
     </div>
-    <div id="today-games-list" class="fs-strip"></div>
+    {# One block per league: phones show each game as a compact row, wider screens as cards. #}
+    <div id="today-games-list" class="grid gap-6"></div>
     <noscript><ul>{% for game in articles if game.type|default('') == 'game' and game.date and game.date.date() == BUILD_DATE %}<li><a href="{{ SITEURL }}/{{ game.url }}">{{ game.home_team|e }} vs {{ game.away_team|e }}</a></li>{% endfor %}</ul></noscript>
     <div id="today-games-source" hidden>
         {% for article in articles|homepage_games %}
@@ -314,7 +315,7 @@
         }
         if (!isToday) addJump(todayKey, 'Back to today');
         shown.sort((a, b) => (a.state === 'played') - (b.state === 'played') || String(a.time).localeCompare(String(b.time)));
-        list.innerHTML = shown.map((game) => {
+        const card = (game) => {
             const played = game.state === 'played' && game.homeGoals !== '' && game.awayGoals !== '';
             const hg = Number(game.homeGoals);
             const ag = Number(game.awayGoals);
@@ -323,11 +324,23 @@
                 : `<span class="fs-status">${escapeHtml(game.timeLabel || game.time)}</span>`;
             return `
                 <a class="fs-match" href="${game.url}">
-                    <div class="fs-match__meta"><span>${escapeHtml(game.league)}</span>${status}</div>
+                    <div class="fs-match__meta">${status}</div>
                     <div class="fs-match__teams">${side(game.home, game.homeCrest, game.homeInitials, played && hg < ag, game.homeLogo)}${side(game.away, game.awayCrest, game.awayInitials, played && ag < hg, game.awayLogo)}</div>
                     <div class="fs-match__scores">${played ? `<span class="${hg < ag ? 'fs-match__loser' : ''}">${hg}</span><span class="${ag < hg ? 'fs-match__loser' : ''}">${ag}</span>` : '<span class="fs-match__loser">–</span><span class="fs-match__loser">–</span>'}</div>
                 </a>`;
-        }).join('');
+        };
+        // Group the day's games by league, in the order of their first game.
+        const leagues = [];
+        shown.forEach((game) => {
+            let entry = leagues.find((item) => item.name === game.league);
+            if (!entry) leagues.push(entry = { name: game.league, games: [] });
+            entry.games.push(game);
+        });
+        list.innerHTML = leagues.map((entry) => `
+            <div class="grid gap-2">
+                <h3 class="fs-label m-0">${escapeHtml(entry.name)}</h3>
+                <div class="fs-match-list grid gap-0 sm:gap-3 sm:grid-cols-2 xl:grid-cols-3">${entry.games.map(card).join('')}</div>
+            </div>`).join('');
     };
 
     const buttons = Array.from(document.querySelectorAll('[data-games-division] [data-division-option]'));

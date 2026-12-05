@@ -79,7 +79,7 @@
 {% for round_name in cup.rounds|reverse %}
 <section class="mt-10 grid gap-4" aria-labelledby="round-{{ loop.index }}">
     <h2 id="round-{{ loop.index }}" class="fs-section-title">{{ round_name }}</h2>
-    <div class="grid gap-3 sm:grid-cols-2 xl:grid-cols-3">
+    <div class="fs-match-list grid gap-0 sm:gap-3 sm:grid-cols-2 xl:grid-cols-3">
         {% for game in articles_page.object_list|sort(attribute='date', reverse=true) %}
         {% if game.type == 'game' and game.tournament_stage_label|default('Games')|string == round_name %}{{ match_card(game) }}{% endif %}
         {% endfor %}

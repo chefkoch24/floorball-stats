@@ -120,6 +120,8 @@ a.fs-chip:hover { border-color: var(--rink); color: var(--rink); }
   font-stretch: 90%;
   letter-spacing: 0.02em;
 }
+/* One fixed cell: a tall logo must not stretch the row and spill out of the crest. */
+.fs-crest { grid-template: minmax(0, 1fr) / minmax(0, 1fr); }
 .fs-crest__logo, .fs-crest__initials { grid-area: 1 / 1; }
 .fs-crest__logo { width: 100%; height: 100%; object-fit: contain; background: white; border-radius: 4px; z-index: 1; }
 .fs-crest--lg { width: 64px; height: 64px; font-size: 22px; }
@@ -520,3 +522,79 @@ th.fs-abbr { text-decoration-thickness: 1px; }
   color: var(--ink);
   font: 500 13px/1.4 var(--font-body);
 }
+
+/* Game list (league days, cup rounds). The day's heading already names the date. On phones
+   the cards of one group join into one bordered list with dividers, so more games fit a screen. */
+.fs-match-list--by-day .fs-match__date { display: none; }
+.fs-match-list:not(.fs-match-list--by-day) .fs-match__group::before { content: " · "; }
+@media (width < 40rem) {
+  .fs-match-list {
+    overflow: hidden;
+    border: 1px solid var(--line);
+    border-radius: var(--radius-md);
+    background: var(--surface-raised);
+  }
+  /* One compact row per game: kickoff or result status (and the group) on the left,
+     both teams in the middle, the score on the right. */
+  .fs-match-list > .fs-match {
+    grid-template-columns: 4.75rem minmax(0, 1fr) auto;
+    gap: 4px var(--space-3);
+    padding: 8px var(--space-3);
+    border: 0;
+    border-radius: 0;
+  }
+  .fs-match-list .fs-match__meta {
+    grid-column: 1;
+    grid-row: 1 / span 2;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 2px;
+    font-size: 11px;
+  }
+  .fs-match-list .fs-match__meta .fs-status {
+    padding: 0;
+    background: none;
+    font-size: 11px;
+    line-height: 1.25;
+    letter-spacing: 0.03em;
+    white-space: normal;
+  }
+  .fs-match-list .fs-match__teams > *,
+  .fs-match-list .fs-match__scores > * { grid-row: auto; }
+  .fs-match-list .fs-match__teams > * { grid-column: 2; }
+  .fs-match-list .fs-match__scores > * { grid-column: 3; }
+  .fs-match-list .fs-match__teams > :nth-child(1),
+  .fs-match-list .fs-match__scores > :nth-child(1) { grid-row: 1; }
+  .fs-match-list .fs-match__teams > :nth-child(2),
+  .fs-match-list .fs-match__scores > :nth-child(2) { grid-row: 2; }
+  .fs-match-list .fs-match__venue { grid-row: 3; grid-column: 2 / -1; }
+  .fs-match-list > .fs-match + .fs-match { border-top: 1px solid var(--line); }
+  .fs-match-list > a.fs-match:hover { background: var(--surface-sunken); }
+  .fs-match-list .fs-crest { width: 24px; height: 24px; font-size: 9px; }
+}
+
+/* Fixture row: one game of a team's schedule, seen from that team. Date, opponent, result. */
+.fs-fixtures { display: grid; margin: 0; padding: 0; list-style: none; }
+.fs-fixtures > li + li { border-top: 1px solid var(--line); }
+.fs-fixture {
+  display: grid;
+  grid-template-columns: 3.25rem minmax(0, 1fr) auto;
+  gap: var(--space-3);
+  align-items: center;
+  padding: 10px var(--space-2);
+  border-radius: var(--radius-sm);
+  color: var(--ink);
+  text-decoration: none;
+}
+a.fs-fixture:hover { background: var(--surface-sunken); }
+.fs-fixture__date { display: grid; color: var(--ink-muted); font: 500 12px/1.25 var(--font-body); }
+.fs-fixture__date b { color: var(--ink); font: 600 13px/1.25 var(--font-display); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.fs-fixture__opp { display: flex; flex-wrap: wrap; align-items: center; gap: 2px var(--space-2); min-width: 0; }
+.fs-fixture__ha { flex: none; width: 1.5rem; color: var(--ink-muted); font: 600 12px/1 var(--font-body); }
+.fs-fixture__opp .fs-team { flex: 1 1 0; }
+.fs-fixture__note { flex-basis: 100%; padding-left: calc(1.5rem + var(--space-2)); color: var(--ink-muted); font: 400 12px/1.3 var(--font-body); }
+.fs-fixture__result { display: inline-flex; align-items: center; justify-content: flex-end; gap: var(--space-2); white-space: nowrap; }
+.fs-fixture__score { font: 700 15px/1.2 var(--font-display); font-variant-numeric: tabular-nums; }
+.fs-fixture__score .result-extra { margin-left: 2px; }
+.fs-fixture__time { color: var(--ink-muted); font: 600 13px/1.3 var(--font-body); text-align: right; white-space: normal; }

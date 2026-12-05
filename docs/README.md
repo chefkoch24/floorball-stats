@@ -26,6 +26,7 @@ Also at the repo root: [`README.md`](../README.md) (how to run the pipelines, se
 | Feature | Status | Backlog |
 |---|---|---|
 | [Team map](features/team-map.md) | shipped | Done |
+| [Mobile layout](features/mobile-layout.md) | partly shipped | Open (P2) |
 | [Club logos](features/club-logos/plan.md) ([rights research](features/club-logos/rights-research.md), [inventory](features/club-logos/inventory.md)) | partly shipped | Open |
 | [Game report sharing](features/game-report-sharing.md) | mostly shipped | Open (P2) |
 | [SEO](features/seo.md) | mostly shipped | Open (P1) |
