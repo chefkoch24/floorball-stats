@@ -302,4 +302,44 @@
   }
   .table-search-status,
   .table-search-empty { margin: 0; color: var(--ink-muted); font-size: 13px; }
+
+  /* Phones: a panel inside a panel (generated pages such as the WFC hub) keeps less padding,
+     and a team cell with a flag does not wrap the flag above the name. */
+  @media (width < 48rem) {
+    .panel .panel { padding: var(--space-3); }
+    .panel .section-grid { gap: var(--space-3); }
+  }
+  .data-table td:has(> img:first-child) { white-space: nowrap; }
+  /* Preflight gives images max-width: 100%, which counts as zero width when the table sizes its columns. */
+  .data-table td > img { max-width: none; }
+
+  /* Phones: tables keep tighter cells so more columns fit without scrolling. */
+  @media (width < 40rem) {
+    .data-table th,
+    .data-table td { padding: 8px 10px; }
+    .data-table abbr { text-decoration: none; }
+  }
+
+  /* Phones: a game event is one compact block. Minute, team and score share the first line,
+     scorer and assist follow below. */
+  @media (width < 40rem) {
+    .event-timeline { gap: var(--space-2); }
+    .event-timeline__marker { top: 10px; }
+    .event-timeline__content:not(.event-timeline__content--break) {
+      display: grid;
+      grid-template-columns: 2.75rem minmax(0, 1fr) auto;
+      align-items: baseline;
+      column-gap: 10px;
+      padding: 8px 10px;
+    }
+    .event-timeline__content:not(.event-timeline__content--break) .event-timeline__meta { display: contents; }
+    .event-timeline__content:not(.event-timeline__content--break) .event-timeline__minute { grid-column: 1; grid-row: 1; }
+    .event-timeline__content:not(.event-timeline__content--break) .event-timeline__score { grid-column: 3; grid-row: 1; }
+    .event-timeline__content:not(.event-timeline__content--break) > :not(.event-timeline__meta) { grid-column: 2; justify-self: start; }
+    .event-timeline__content:not(.event-timeline__content--break) .event-timeline__team { grid-row: 1; font-size: 12px; }
+    .event-timeline__content:not(.event-timeline__content--break) .event-timeline__headline { margin: 0; }
+    .event-timeline__content:not(.event-timeline__content--break) .event-timeline__assist { margin: 0; font-size: 13px; }
+    .event-timeline__content:not(.event-timeline__content--break) > .event-timeline__tag,
+    .event-timeline__content:not(.event-timeline__content--break) > .fs-status { margin-top: 4px; }
+  }
 }

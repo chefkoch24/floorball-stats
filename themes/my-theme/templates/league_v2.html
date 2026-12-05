@@ -45,7 +45,7 @@
 {%- set away_place = place_of.get(game.away_team) if scheduled else none -%}
 <a class="fs-match" href="{{ SITEURL }}/{{ game.url }}">
     <div class="fs-match__meta">
-        <span>{{ game.date.strftime('%a %d %b') }}</span>
+        <span class="fs-match__date">{{ game.date.strftime('%a %d %b') }}</span>
         {% if scheduled %}
         <span class="fs-status">{{ game|fmt_kickoff('TBD') }}</span>
         {% if home_place and away_place and home_place <= top_game_places and away_place <= top_game_places %}<span class="fs-status fs-status--top" title="Both teams are in the top {{ top_game_places }} of the table">Top game</span>{% endif %}
@@ -124,8 +124,10 @@
 </header>
 
 {% set watch_path = category.slug|league_watch_path %}
-{% if watch_path %}<p><a href="{{ CONNECT_URL }}/{{ watch_path }}">Where to watch {{ competition|e }} →</a></p>{% endif %}
-<p><a href="{{ CONNECT_URL }}/floorball-lexicon/powerplay/">Powerplay explained</a> · <a href="{{ CONNECT_URL }}/floorball-lexicon/boxplay/">Boxplay explained</a></p>
+<div class="mb-8 grid gap-1">
+{% if watch_path %}<p class="m-0"><a href="{{ CONNECT_URL }}/{{ watch_path }}">Where to watch {{ competition|e }} →</a></p>{% endif %}
+<p class="m-0"><a href="{{ CONNECT_URL }}/floorball-lexicon/powerplay/">Powerplay explained</a> · <a href="{{ CONNECT_URL }}/floorball-lexicon/boxplay/">Boxplay explained</a></p>
+</div>
 
 {% if played_desc or upcoming %}
 <section class="mb-10 grid gap-3" aria-labelledby="matchday-title">
@@ -351,7 +353,7 @@
         {% for day in group_games | groupby('date') | sort(attribute='grouper', reverse=(group_name == 'results')) %}
         <div class="grid gap-2">
             <h3 class="fs-label m-0">{{ day.grouper.strftime('%A %d %B %Y') }}</h3>
-            <div class="grid gap-3 sm:grid-cols-2 xl:grid-cols-3">
+            <div class="fs-match-list fs-match-list--by-day grid gap-0 sm:gap-3 sm:grid-cols-2 xl:grid-cols-3">
                 {% for game in day.list|sort(attribute='start_time') %}{{ match_card(game) }}{% endfor %}
             </div>
         </div>

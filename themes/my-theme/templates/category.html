@@ -198,13 +198,13 @@
         <table class="data-table">
             <thead>
             <tr>
-                <th>Rank</th>
+                <th><abbr title="Rank">#</abbr></th>
                 <th>Player</th>
-                <th>Team</th>
-                <th>Goals</th>
-                <th>Assists</th>
-                <th>Points</th>
-                <th>PIM</th>
+                <th class="hidden sm:table-cell">Team</th>
+                <th><abbr title="Goals">G</abbr></th>
+                <th><abbr title="Assists">A</abbr></th>
+                <th><abbr title="Points">PTS</abbr></th>
+                <th><abbr title="Penalty minutes">PIM</abbr></th>
             </tr>
             </thead>
             <tbody>
@@ -217,11 +217,11 @@
                     data-team-name="{{ cols[3]|lower|e }}"
                 >
                     <td>{{ cols[0] }}</td>
-                    <td><a href="{{ SITEURL }}/{{ cols[1] }}.html">{{ cols[2] }}</a></td>
-                    <td>{{ cols[3] }}</td>
+                    <td><a href="{{ SITEURL }}/{{ cols[1] }}.html">{{ cols[2] }}</a><span class="block text-xs text-ink-muted sm:hidden">{{ cols[3] }}</span></td>
+                    <td class="hidden sm:table-cell">{{ cols[3] }}</td>
                     <td>{{ cols[5] }}</td>
                     <td>{{ cols[6] }}</td>
-                    <td>{{ cols[7] }}</td>
+                    <td><b>{{ cols[7] }}</b></td>
                     <td>{{ cols[8] }}</td>
                 </tr>
                 {% endif %}
@@ -337,13 +337,13 @@
         <table class="data-table">
             <thead>
             <tr>
-                <th>Rank</th>
+                <th><abbr title="Rank">#</abbr></th>
                 <th>Player</th>
-                <th>Team</th>
-                <th>Goals</th>
-                <th>Assists</th>
-                <th>Points</th>
-                <th>Penalty Minutes (PIM)</th>
+                <th class="hidden sm:table-cell">Team</th>
+                <th><abbr title="Goals">G</abbr></th>
+                <th><abbr title="Assists">A</abbr></th>
+                <th><abbr title="Points">PTS</abbr></th>
+                <th><abbr title="Penalty minutes">PIM</abbr></th>
             </tr>
             </thead>
             <tbody>
@@ -352,11 +352,11 @@
                 {% if cols|length >= 9 %}
                 <tr>
                     <td>{{ cols[0] }}</td>
-                    <td><a href="{{ SITEURL }}/{{ cols[1] }}.html">{{ cols[2] }}</a></td>
-                    <td>{{ cols[3] }}</td>
+                    <td><a href="{{ SITEURL }}/{{ cols[1] }}.html">{{ cols[2] }}</a><span class="block text-xs text-ink-muted sm:hidden">{{ cols[3] }}</span></td>
+                    <td class="hidden sm:table-cell">{{ cols[3] }}</td>
                     <td>{{ cols[5] }}</td>
                     <td>{{ cols[6] }}</td>
-                    <td>{{ cols[7] }}</td>
+                    <td><b>{{ cols[7] }}</b></td>
                     <td>{{ cols[8] }}</td>
                 </tr>
                 {% endif %}

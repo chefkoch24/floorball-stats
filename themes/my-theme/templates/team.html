@@ -1,4 +1,15 @@
 {% from 'team_crest.html' import crest with context %}
+{% macro fixture_date(game) -%}
+<span class="fs-fixture__date">{% if game.date %}<span>{{ game.date.strftime('%a') }}</span><b>{{ game.date.day }} {{ game.date.strftime('%b') }}</b>{% else %}<b>–</b>{% endif %}</span>
+{%- endmacro %}
+
+{% macro fixture_opponent(opponent, is_home, note='') -%}
+<span class="fs-fixture__opp">
+    <span class="fs-fixture__ha"><span aria-hidden="true">{{ 'vs' if is_home else '@' }}</span><span class="sr-only">{{ 'Home game against' if is_home else 'Away game at' }}</span></span>
+    <span class="fs-team">{{ crest(opponent, article.category.slug, 'sm') }}<span>{{ opponent }}</span></span>
+    {% if note %}<span class="fs-fixture__note">{{ note }}</span>{% endif %}
+</span>
+{%- endmacro %}
 {% set team_name = article.team|default(article.title) %}
 {% set gd = article.goal_difference|default(0)|int %}
 {% import "insights.html" as insights with context %}
@@ -64,6 +75,13 @@
     {% endif %}
 </header>
 
+{# Jump links: the schedule sits at the end of a long page, phones reach it in one tap. #}
+<nav class="-mx-4 mb-6 flex gap-2 overflow-x-auto px-4 pb-1" aria-label="On this page">
+    {% if articles %}<a class="fs-chip shrink-0" href="#games">Games</a>{% endif %}
+    {% if article.cup_games %}<a class="fs-chip shrink-0" href="#cup">Cup</a>{% endif %}
+    {% if article.roster %}<a class="fs-chip shrink-0" href="#roster">Players</a>{% endif %}
+</nav>
+
 {% if article.power or article.duos or article.clutch_players %}
 <div class="mb-8 grid gap-4 lg:grid-cols-3 lg:items-start">
     {{ insights.team_power(article.power, category_url_override) }}
@@ -108,7 +126,7 @@
 </section>
 
 {% if article.roster %}
-<section class="panel" id="roster">
+<section class="panel scroll-mt-24" id="roster">
     <h2 class="panel-title">Players</h2>
     <p class="m-0 mb-3 text-sm text-ink-muted">{{ article.roster|length }} players with stats this {{ 'playoff run' if 'playoff' in article.category.shortname else 'season' }}, sorted by points.</p>
     <div class="table-wrapper">
@@ -349,153 +367,104 @@
 {% endif %}
 {% endfor %}
 {% if article.cup_games %}
-<section class="panel" id="cup">
+<section class="panel scroll-mt-24" id="cup">
     <h2 class="panel-title">{{ article.cup_games[0].competition or 'Cup' }}</h2>
     <p class="text-ink-muted">Cup games are not part of the table, the team figures, the calendar or the form on this page.</p>
-    <div class="table-wrapper">
-        <table class="data-table">
-            <thead>
-            <tr>
-                <th>Date</th>
-                <th>Round</th>
-                <th>Opponent</th>
-                <th>Result</th>
-                <th>Report</th>
-            </tr>
-            </thead>
-            <tbody>
-            {% for game in article.cup_games %}
-            <tr>
-                <td>{{ game.date.strftime('%Y-%m-%d') if game.date else '–' }}</td>
-                <td>{{ game.round or '–' }}{% if game.group %} · {{ game.group }}{% endif %}</td>
-                <td>{{ 'vs' if game.home else '@' }} {{ game.opponent }}</td>
-                <td>
-                    {% if game.scheduled %}
-                    {{ game|fmt_kickoff('TBD') }}
-                    {% else %}
-                    <span class="result-pill result-pill--{{ 'win' if game.outcome == 'W' else ('loss' if game.outcome == 'L' else 'draw') }}">{{ game.outcome }}</span>
-                    {{ game.goals_for }} : {{ game.goals_against }}{% if game.decision %} <span class="result-extra">{{ game.decision }}</span>{% endif %}
-                    {% endif %}
-                </td>
-                <td><a href="{{ SITEURL }}/{{ game.url }}">Details</a></td>
-            </tr>
-            {% endfor %}
-            </tbody>
-        </table>
-    </div>
+    <ul class="fs-fixtures">
+        {% for game in article.cup_games %}
+        {% set round_note = (game.round or '') ~ (' · ' ~ game.group if game.group else '') %}
+        <li><a class="fs-fixture" href="{{ SITEURL }}/{{ game.url }}">
+            {{ fixture_date(game) }}
+            {{ fixture_opponent(game.opponent, game.home, round_note) }}
+            <span class="fs-fixture__result">
+                {% if game.scheduled %}
+                <span class="fs-fixture__time">{{ game|fmt_kickoff('TBD') }}</span>
+                {% else %}
+                <span class="fs-fixture__score">{{ game.goals_for }}:{{ game.goals_against }}{% if game.decision %} <span class="result-extra">{{ game.decision }}</span>{% endif %}</span>
+                <span class="result-pill result-pill--{{ 'win' if game.outcome == 'W' else ('loss' if game.outcome == 'L' else 'draw') }}">{{ game.outcome }}</span>
+                {% endif %}
+            </span>
+        </a></li>
+        {% endfor %}
+    </ul>
 </section>
 {% endif %}
 
 {% if ns.game_count > 0 or ns.upcoming_count > 0 %}
-<section class="panel">
-    <div class="games-tabs">
-        {% if ns.game_count > 0 %}
-        <button type="button" class="games-tab is-active" data-games-tab="previous">Previous Games</button>
-        {% endif %}
-        {% if ns.upcoming_count > 0 %}
-        <button type="button" class="games-tab{% if ns.game_count == 0 %} is-active{% endif %}" data-games-tab="upcoming">Upcoming Games</button>
-        {% endif %}
+<section class="panel scroll-mt-24" id="games">
+    <div class="flex flex-wrap items-center justify-between gap-3 mb-4">
+        <h2 class="panel-title m-0">Games</h2>
+        <div class="games-tabs m-0">
+            {% if ns.game_count > 0 %}
+            <button type="button" class="games-tab is-active" data-games-tab="previous">Results</button>
+            {% endif %}
+            {% if ns.upcoming_count > 0 %}
+            <button type="button" class="games-tab{% if ns.game_count == 0 %} is-active{% endif %}" data-games-tab="upcoming">Upcoming</button>
+            {% endif %}
+        </div>
     </div>
 
     {% if ns.game_count > 0 %}
     <div class="games-tab-panel is-active" data-games-panel="previous">
-        <h2 class="panel-title">Previous Games</h2>
-        <div class="table-wrapper">
-            <table class="data-table">
-                <thead>
-                <tr>
-                    <th>Date</th>
-                    <th>Form</th>
-                    <th>Game</th>
-                    <th>Result</th>
-                    <th>Report</th>
-                </tr>
-                </thead>
-                <tbody>
-                {% for game in articles %}
-                {% set game_season = game.categories[0].shortname if game.categories else '' %}
-                {% set game_state = game.game_state|default('played')|string|lower %}
-                {% if (game.type == 'game' or game|string_in_category_path('game')) and game_season == current_season and game_state != 'scheduled' and (game.home_team == article.team or game.away_team == article.team) %}
-                {% set is_home = game.home_team == article.team %}
-                {% set home_goals = game.home_goals|default(0)|int %}
-                {% set away_goals = game.away_goals|default(0)|int %}
-                {% set home_ot_goals = game.home_goals_in_overtime|default(0)|int %}
-                {% set away_ot_goals = game.away_goals_in_overtime|default(0)|int %}
-                {% set home_ps_goals = game.home_goals_in_penalty_shootout|default(0)|int %}
-                {% set away_ps_goals = game.away_goals_in_penalty_shootout|default(0)|int %}
-                {% set result_string = game.result_string|default('')|string %}
-                {% set status = game.ingame_status|default('')|string %}
-                {% set ended_ps = (home_ps_goals + away_ps_goals) > 0 or 'n.P.' in result_string or 'penalty' in status %}
-                {% set ended_ot = (not ended_ps) and ((home_ot_goals + away_ot_goals) > 0 or 'n.V.' in result_string or status == 'extratime' or status == 'overtime') %}
-                {% set is_draw = home_goals == away_goals %}
-                {% set team_goals = home_goals if is_home else away_goals %}
-                {% set opp_goals = away_goals if is_home else home_goals %}
-                {% set is_team_win = team_goals > opp_goals %}
-                <tr>
-                    <td>{{ game.date.strftime('%Y-%m-%d') if game.date else '–' }}</td>
-                    <td>
-                        {% if is_draw %}
-                        <span class="result-pill result-pill--draw">D</span>
-                        {% elif ended_ot or ended_ps %}
-                        <span class="result-pill {% if is_team_win %}result-pill--ot-win{% else %}result-pill--ot-loss{% endif %}">{% if is_team_win %}W{% else %}L{% endif %}</span>
-                        {% elif is_team_win %}
-                        <span class="result-pill result-pill--win">W</span>
-                        {% else %}
-                        <span class="result-pill result-pill--loss">L</span>
-                        {% endif %}
-                    </td>
-                    <td>
-                        <span class="{% if not is_draw and home_goals > away_goals %}game-team-winner{% endif %}">{{ game.home_team }}</span>
-                        vs
-                        <span class="{% if not is_draw and away_goals > home_goals %}game-team-winner{% endif %}">{{ game.away_team }}</span>
-                    </td>
-                    <td>
-                        {{ game.home_goals|default('–') }} : {{ game.away_goals|default('–') }}
-                        {% if ended_ps %}
-                        <span class="result-extra">PS</span>
-                        {% elif ended_ot %}
-                        <span class="result-extra">OT</span>
-                        {% endif %}
-                    </td>
-                    <td><a href="{{ SITEURL }}/{{ game.url }}">Details</a></td>
-                </tr>
-                {% endif %}
-                {% endfor %}
-                </tbody>
-            </table>
-        </div>
+        <ul class="fs-fixtures">
+            {% for game in articles %}
+            {% set game_season = game.categories[0].shortname if game.categories else '' %}
+            {% set game_state = game.game_state|default('played')|string|lower %}
+            {% if (game.type == 'game' or game|string_in_category_path('game')) and game_season == current_season and game_state != 'scheduled' and (game.home_team == article.team or game.away_team == article.team) %}
+            {% set is_home = game.home_team == article.team %}
+            {% set home_goals = game.home_goals|default(0)|int %}
+            {% set away_goals = game.away_goals|default(0)|int %}
+            {% set home_ot_goals = game.home_goals_in_overtime|default(0)|int %}
+            {% set away_ot_goals = game.away_goals_in_overtime|default(0)|int %}
+            {% set home_ps_goals = game.home_goals_in_penalty_shootout|default(0)|int %}
+            {% set away_ps_goals = game.away_goals_in_penalty_shootout|default(0)|int %}
+            {% set result_string = game.result_string|default('')|string %}
+            {% set status = game.ingame_status|default('')|string %}
+            {% set ended_ps = (home_ps_goals + away_ps_goals) > 0 or 'n.P.' in result_string or 'penalty' in status %}
+            {% set ended_ot = (not ended_ps) and ((home_ot_goals + away_ot_goals) > 0 or 'n.V.' in result_string or status == 'extratime' or status == 'overtime') %}
+            {% set is_draw = home_goals == away_goals %}
+            {% set team_goals = home_goals if is_home else away_goals %}
+            {% set opp_goals = away_goals if is_home else home_goals %}
+            {% set is_team_win = team_goals > opp_goals %}
+            <li><a class="fs-fixture" href="{{ SITEURL }}/{{ game.url }}">
+                {{ fixture_date(game) }}
+                {{ fixture_opponent(game.away_team if is_home else game.home_team, is_home) }}
+                <span class="fs-fixture__result">
+                    <span class="fs-fixture__score">{{ team_goals }}:{{ opp_goals }}{% if ended_ps %} <span class="result-extra">PS</span>{% elif ended_ot %} <span class="result-extra">OT</span>{% endif %}</span>
+                    {% if is_draw %}
+                    <span class="result-pill result-pill--draw">D</span>
+                    {% elif ended_ot or ended_ps %}
+                    <span class="result-pill {% if is_team_win %}result-pill--ot-win{% else %}result-pill--ot-loss{% endif %}">{% if is_team_win %}W{% else %}L{% endif %}</span>
+                    {% elif is_team_win %}
+                    <span class="result-pill result-pill--win">W</span>
+                    {% else %}
+                    <span class="result-pill result-pill--loss">L</span>
+                    {% endif %}
+                </span>
+            </a></li>
+            {% endif %}
+            {% endfor %}
+        </ul>
     </div>
     {% endif %}
 
     {% if ns.upcoming_count > 0 %}
     <div class="games-tab-panel{% if ns.game_count == 0 %} is-active{% endif %}" data-games-panel="upcoming">
-        <h2 class="panel-title">Upcoming Games</h2>
-        <div class="table-wrapper">
-        <table class="data-table">
-            <thead>
-            <tr>
-                <th>Date</th>
-                <th>Game</th>
-                <th>Face-off</th>
-                <th>Report</th>
-            </tr>
-            </thead>
-            <tbody>
-            {% for game in articles %}
+        <ul class="fs-fixtures">
+            {# articles run newest first; the next game belongs on top. #}
+            {% for game in articles|reverse %}
             {% set game_season = game.categories[0].shortname if game.categories else '' %}
             {% set game_state = game.game_state|default('played')|string|lower %}
             {% if (game.type == 'game' or game|string_in_category_path('game')) and game_season == current_season and game_state == 'scheduled' and (game.home_team == article.team or game.away_team == article.team) %}
-            <tr>
-                <td>{{ game.date.strftime('%Y-%m-%d') if game.date else '–' }}</td>
-                <td>{{ game.home_team }} vs {{ game.away_team }}</td>
-                <td>{{ game|fmt_kickoff('TBD') }}</td>
-                <td><a href="{{ SITEURL }}/{{ game.url }}">Details</a></td>
-            </tr>
+            {% set is_home = game.home_team == article.team %}
+            <li><a class="fs-fixture" href="{{ SITEURL }}/{{ game.url }}">
+                {{ fixture_date(game) }}
+                {{ fixture_opponent(game.away_team if is_home else game.home_team, is_home, game.venue|default('')) }}
+                <span class="fs-fixture__result"><span class="fs-fixture__time">{{ game|fmt_kickoff('TBD') }}</span></span>
+            </a></li>
             {% endif %}
             {% endfor %}
-            </tbody>
-        </table>
-    </div>
+        </ul>
     </div>
     {% endif %}
 </section>

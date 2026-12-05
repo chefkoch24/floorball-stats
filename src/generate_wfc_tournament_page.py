@@ -58,6 +58,7 @@ class GameRow:
     home_ps_goals: str
     away_ps_goals: str
     season: str = "wfc-2024"
+    game_state: str = ""
 
 
 def _parse_metadata(path: Path) -> dict[str, str]:
@@ -120,6 +121,7 @@ def _load_game_rows(directory: Path, *, group_key: str, round_key: str, season: 
                 home_ps_goals=meta.get("home_penalty_shootout_goals", "0"),
                 away_ps_goals=meta.get("away_penalty_shootout_goals", "0"),
                 season=season,
+                game_state=meta.get("game_state", ""),
             )
         )
     return rows
@@ -139,21 +141,6 @@ def _to_int_optional(value: str) -> int | None:
         return None
 
 
-def _result_cell_html(game: GameRow) -> str:
-    result_string = game.result_string or ""
-    status = (game.ingame_status or "").strip().lower()
-    home_ot_goals = _to_int(game.home_ot_goals)
-    away_ot_goals = _to_int(game.away_ot_goals)
-    home_ps_goals = _to_int(game.home_ps_goals)
-    away_ps_goals = _to_int(game.away_ps_goals)
-    ended_ps = (home_ps_goals + away_ps_goals) > 0 or ("n.P." in result_string) or ("penalty" in status)
-    ended_ot = (
-        (not ended_ps)
-        and ((home_ot_goals + away_ot_goals) > 0 or ("n.V." in result_string) or (status in {"extratime", "overtime"}) or ("OT" in result_string))
-    )
-    extra = "<span class=\"result-extra\">PS</span>" if ended_ps else "<span class=\"result-extra\">OT</span>" if ended_ot else ""
-    return f"<td class=\"wfc-result-col\"><span class=\"wfc-scoreline\">{html.escape(game.home_goals)} : {html.escape(game.away_goals)}</span>{extra}</td>"
-
 
 def _scheduled_team_rows(teams: list[TeamRow], regular_games: list[GameRow]) -> list[TeamRow]:
     """Before the first result the pipeline writes no team pages; list each group's teams from the schedule."""
@@ -172,13 +159,14 @@ def _scheduled_team_rows(teams: list[TeamRow], regular_games: list[GameRow]) -> 
     return teams + ordered
 
 
-def _flag_html(team: str, season: str) -> str:
+def _flag_html(team: str, season: str, *, margin: bool = True) -> str:
     flag = national_flag(team, f"{season}-regular-season")
     if not flag:
         return ""
+    spacing = "margin-right:6px;" if margin else "flex:none;"
     return (
         f'<img src="/{html.escape(flag)}" alt="" width="20" height="13" loading="lazy" '
-        'style="display:inline-block;vertical-align:-2px;margin-right:6px;border-radius:2px;'
+        f'style="display:inline-block;vertical-align:-2px;{spacing}border-radius:2px;'
         'box-shadow:0 0 0 1px rgba(0,0,0,.08)">'
     )
 
@@ -214,29 +202,70 @@ def _empty_team_row_html(rank: int) -> str:
     )
 
 
-def _game_row_html(game: GameRow, *, include_group: bool) -> str:
-    group_cell = f"<td>{html.escape(game.group or '–')}</td>" if include_group else ""
+
+def _decision(game: GameRow) -> str:
+    """'PS' or 'OT' when the game went past regulation, else ''."""
+    result_string = game.result_string or ""
+    status = (game.ingame_status or "").strip().lower()
+    if (_to_int(game.home_ps_goals) + _to_int(game.away_ps_goals)) > 0 or "n.P." in result_string or "penalty" in status:
+        return "PS"
+    if (
+        (_to_int(game.home_ot_goals) + _to_int(game.away_ot_goals)) > 0
+        or "n.V." in result_string
+        or status in {"extratime", "overtime"}
+        or "OT" in result_string
+    ):
+        return "OT"
+    return ""
+
+
+def _game_card_html(game: GameRow, *, label: str = "") -> str:
+    """One game as the theme's match card (.fs-match), the same card the league pages use."""
     home_goals = _to_int_optional(game.home_goals)
     away_goals = _to_int_optional(game.away_goals)
-    is_draw = (home_goals is not None) and (away_goals is not None) and (home_goals == away_goals)
-    home_winner = (home_goals is not None) and (away_goals is not None) and (home_goals > away_goals)
-    away_winner = (home_goals is not None) and (away_goals is not None) and (away_goals > home_goals)
-    home_class = "game-team-winner" if (not is_draw and home_winner) else ""
-    away_class = "game-team-winner" if (not is_draw and away_winner) else ""
-    home_team_html = f"<span class=\"{home_class}\">{html.escape(game.home_team)}</span>" if home_class else html.escape(game.home_team)
-    away_team_html = f"<span class=\"{away_class}\">{html.escape(game.away_team)}</span>" if away_class else html.escape(game.away_team)
-    home_team_html = _flag_html(game.home_team, game.season) + home_team_html
-    away_team_html = _flag_html(game.away_team, game.season) + away_team_html
+    # A scheduled game carries 0:0 in the feed; only its game_state tells it apart.
+    played = game.game_state.strip().lower() != "scheduled" and home_goals is not None and away_goals is not None
+    home_loser = played and home_goals < away_goals
+    away_loser = played and away_goals < home_goals
+    try:
+        day_text = date.fromisoformat(game.date[:10]).strftime("%a %d %b")
+    except ValueError:
+        day_text = game.date or "–"
+    left = html.escape(day_text)
+    left = f'<span class="fs-match__date">{left}</span>'
+    if label:
+        left += f'<span class="fs-match__group">{html.escape(label)}</span>'
+    if played:
+        extra = _decision(game)
+        status = f'<span class="fs-status fs-status--final">Final{" · " + extra if extra else ""}</span>'
+    else:
+        status = f'<span class="fs-status">{html.escape(_kickoff_text(game) or "TBD")}</span>'
+
+    def team(name: str, loser: bool) -> str:
+        css = ' class="fs-match__loser"' if loser else ""
+        return (
+            f'<span{css}><span class="fs-team">{_flag_html(name, game.season, margin=False)}'
+            f"<span>{html.escape(name)}</span></span></span>"
+        )
+
+    def score(value: int | None, loser: bool) -> str:
+        css = ' class="fs-match__loser"' if (loser or not played) else ""
+        return f"<span{css}>{value if played else '–'}</span>"
+
     return (
-        "<tr>"
-        f"<td>{html.escape(game.date)}</td>"
-        f"<td>{html.escape(_kickoff_text(game))}</td>"
-        f"{group_cell}"
-        f"<td class=\"wfc-game-col\">{home_team_html} vs {away_team_html}</td>"
-        f"{_result_cell_html(game)}"
-        f"<td><a href=\"/{html.escape(game.slug)}.html\">Details</a></td>"
-        "</tr>"
+        f'<a class="fs-match" href="/{html.escape(game.slug)}.html">'
+        f'<div class="fs-match__meta"><span>{left}</span>{status}</div>'
+        f'<div class="fs-match__teams">{team(game.home_team, home_loser)}{team(game.away_team, away_loser)}</div>'
+        f'<div class="fs-match__scores">{score(home_goals, home_loser)}{score(away_goals, away_loser)}</div>'
+        "</a>"
     )
+
+
+def _day_heading(value: str) -> str:
+    try:
+        return date.fromisoformat(value[:10]).strftime("%A %d %B %Y")
+    except ValueError:
+        return value or "Date to be announced"
 
 
 def _normalized_time_value(value: str) -> str:
@@ -299,12 +328,22 @@ def _build_page_content(
         parts.append('</article>')
     parts.append('</section>')
 
-    parts.append('<details class="panel">')
+    # Group stage games as match cards, one block per day (the league pages' game list).
+    parts.append('<details class="panel" open>')
     parts.append('  <summary class="panel-title" style="cursor: pointer;">Group Stage Games</summary>')
-    parts.append('  <div class="table-wrapper"><table class="data-table"><thead><tr><th>Date</th><th>Time</th><th>Group</th><th>Game</th><th class="wfc-result-col">Result</th><th>Report</th></tr></thead><tbody>')
+    parts.append('  <div class="grid gap-6">')
+    games_by_day: dict[str, list[GameRow]] = {}
     for game in sorted(regular_games, key=_game_sort_key):
-        parts.append(_game_row_html(game, include_group=True))
-    parts.append('  </tbody></table></div>')
+        games_by_day.setdefault(game.date[:10], []).append(game)
+    for day, day_games in games_by_day.items():
+        parts.append('  <div class="grid gap-2">')
+        parts.append(f'    <h3 class="fs-label m-0">{html.escape(_day_heading(day))}</h3>')
+        parts.append('    <div class="fs-match-list fs-match-list--by-day grid gap-0 sm:gap-3 sm:grid-cols-2 xl:grid-cols-3">')
+        for game in day_games:
+            parts.append(_game_card_html(game, label=game.group))
+        parts.append('    </div>')
+        parts.append('  </div>')
+    parts.append('  </div>')
     parts.append('</details>')
 
     # Group elimination games by round label, ordered by earliest game date
@@ -322,12 +361,18 @@ def _build_page_content(
 
     parts.append('<section class="panel">')
     parts.append('  <h2 class="panel-title">Elimination</h2>')
-    parts.append('  <div class="table-wrapper"><table class="data-table"><thead><tr><th>Date</th><th>Time</th><th>Game</th><th class="wfc-result-col">Result</th><th>Report</th></tr></thead><tbody>')
+    if not sorted_rounds:
+        parts.append('  <p class="text-ink-muted">The elimination games are listed here once the group stage is over.</p>')
+    parts.append('  <div class="grid gap-6">')
     for round_name in sorted_rounds:
-        parts.append(f'<tr class="round-header-row"><td colspan="5">{html.escape(round_name)}</td></tr>')
+        parts.append('  <div class="grid gap-2">')
+        parts.append(f'    <h3 class="fs-label m-0">{html.escape(round_name)}</h3>')
+        parts.append('    <div class="fs-match-list grid gap-0 sm:gap-3 sm:grid-cols-2 xl:grid-cols-3">')
         for game in sorted(games_by_round[round_name], key=_game_sort_key):
-            parts.append(_game_row_html(game, include_group=False))
-    parts.append('  </tbody></table></div>')
+            parts.append(_game_card_html(game))
+        parts.append('    </div>')
+        parts.append('  </div>')
+    parts.append('  </div>')
     parts.append('</section>')
     return "\n".join(parts)
 
