@@ -451,7 +451,8 @@
     {% if ns.upcoming_count > 0 %}
     <div class="games-tab-panel{% if ns.game_count == 0 %} is-active{% endif %}" data-games-panel="upcoming">
         <ul class="fs-fixtures">
-            {% for game in articles %}
+            {# articles run newest first; the next game belongs on top. #}
+            {% for game in articles|reverse %}
             {% set game_season = game.categories[0].shortname if game.categories else '' %}
             {% set game_state = game.game_state|default('played')|string|lower %}
             {% if (game.type == 'game' or game|string_in_category_path('game')) and game_season == current_season and game_state == 'scheduled' and (game.home_team == article.team or game.away_team == article.team) %}

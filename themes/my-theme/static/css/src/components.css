@@ -227,7 +227,7 @@ a.fs-team:hover span:last-child { color: var(--rink); }
   color: var(--ink);
   text-decoration: none;
 }
-a.fs-match:hover { border-color: var(--rink); }
+a.fs-match:hover { border-color: var(--rink); text-decoration: none; }
 .fs-match__meta {
   grid-column: 1 / -1;
   display: flex;
@@ -587,7 +587,7 @@ th.fs-abbr { text-decoration-thickness: 1px; }
   color: var(--ink);
   text-decoration: none;
 }
-a.fs-fixture:hover { background: var(--surface-sunken); }
+a.fs-fixture:hover { background: var(--surface-sunken); text-decoration: none; }
 .fs-fixture__date { display: grid; color: var(--ink-muted); font: 500 12px/1.25 var(--font-body); }
 .fs-fixture__date b { color: var(--ink); font: 600 13px/1.25 var(--font-display); font-variant-numeric: tabular-nums; white-space: nowrap; }
 .fs-fixture__opp { display: flex; flex-wrap: wrap; align-items: center; gap: 2px var(--space-2); min-width: 0; }
