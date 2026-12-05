@@ -42,6 +42,8 @@ PLUGINS = [
     'connect_site',
     # connect-feed.json: games, power rankings and top scorers for the main site's home page
     'connect_feed',
+    # related links between league, team, game and player pages (after rosters)
+    'related_links',
     # canonical identities, robots and indexable sitemap entries
     'seo',
     # llms.txt: link map of the site for AI assistants and AI search (pages only, no data export)

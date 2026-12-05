@@ -1,0 +1,28 @@
+{# "Related" block: links to the pages next to this one (plugins/related_links.py).
+   `groups` is a list of {title, links: [{label, url, meta, versus}]}; renders nothing when empty. #}
+{% import "versus_link.html" as versus with context %}
+{% macro block(groups) %}
+{% if groups %}
+<section class="panel mt-10" aria-labelledby="related-title">
+    <h2 class="panel-title" id="related-title">Related</h2>
+    <div class="grid gap-5">
+        {% for group in groups %}
+        <div class="grid gap-2">
+            <h3 class="fs-label m-0">{{ group.title }}</h3>
+            <ul class="m-0 flex list-none flex-wrap gap-2 p-0">
+                {% for link in group.links %}
+                <li class="flex flex-wrap items-center gap-1">
+                    <a class="fs-chip" href="{{ SITEURL }}/{{ link.url }}">{{ link.label }}{% if link.meta %} <span class="text-ink-muted">· {{ link.meta }}</span>{% endif %}</a>
+                    {% if link.versus %}
+                    {% set versus_href = versus.href(link.versus.category|league_context, link.versus.a, link.versus.b)|trim %}
+                    {% if versus_href %}<a class="text-sm" href="{{ versus_href }}" title="{{ link.versus.a }} vs {{ link.versus.b }}: head to head">H2H</a>{% endif %}
+                    {% endif %}
+                </li>
+                {% endfor %}
+            </ul>
+        </div>
+        {% endfor %}
+    </div>
+</section>
+{% endif %}
+{% endmacro %}

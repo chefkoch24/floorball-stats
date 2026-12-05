@@ -115,5 +115,7 @@
         {{ article.content }}
     </div>
 {% endif %}
+{% from "related.html" import block as related_block with context %}
+{{ related_block(article.related_links|default([])) }}
 
 {% endblock content %}
