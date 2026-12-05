@@ -151,6 +151,7 @@
                 ('travel', 'Travel', travel and travel.rows),
                 ('players', 'Players', player_stats.article and player_rows),
                 ('special-teams', 'Special teams', league_insights.special_teams is defined),
+                ('team-ratings', 'Off/Def ratings', league_insights.team_ratings is defined),
                 ('power-ranking', 'Power ranking', league_insights.power is defined and league_insights.power.rows),
                 ('table-history', 'Table history', league_insights.table_history is defined),
                 ('head-to-head', 'Head to head', league_insights.matrix is defined),
@@ -303,6 +304,8 @@
 {% endif %}
 
 {{ insights.league_special_teams(league_insights.special_teams) }}
+
+{{ insights.league_team_ratings(league_insights.team_ratings) }}
 
 {{ insights.power_ranking(league_insights.power, category.slug) }}
 

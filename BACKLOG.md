@@ -48,7 +48,6 @@ Not yet planned. Move an idea into **Open** (with a concept doc if it is bigger 
 - Add short summaries via LLMs to each game
 - Add Highlight videos
 - Integrate Player Stats
-- Integrate Offense and Defense Ratings for all teams
 - More advanced H2H in particular for upcoming games
 - Auth and premium access: parked outline in [`docs/features/auth-premium-access.md`](docs/features/auth-premium-access.md)
 - Home/away split as a social format: partly built, see [`docs/features/home-away-social.md`](docs/features/home-away-social.md) (phases not verified against the code)
@@ -91,6 +90,7 @@ Not yet planned. Move an idea into **Open** (with a concept doc if it is bigger 
 - [x] "How our stats work" page with all definitions (Elo, projections, clutch, game-changing goals, duos, table history), linked from every new section
 - [x] Crowd analysis (idea from liveticker.floorba11.stream): `/crowds.html` compares the leagues for the newest season (average, median, total, highest, gap between best and smallest home average, share of the top 3 teams) and shows weekday, face-off time and regular season vs. playoffs per league. No comparison with previous seasons (women's leagues have no 25/26 games)
 - [x] Special teams view per league: scatter (powerplay goals per opportunity vs. penalty kills without a goal against) plus table with PP, PP %, BP, BP %, shorthanded goals, SH goals against, PP minutes
+- [x] Offense and defense ratings: goals for and against per game against an average opponent, from a Poisson goal model (Maher) per league season with two prior games per team, shootout goals left out (`src/team_ratings.py`, `tests/test_team_ratings.py`); league pages show a scatter and table (Off, Def, Net with ranks), team pages two KPIs, explained on the stats page (`#team-ratings`)
 - [x] Player page: powerplay and shorthanded goals as KPIs, game log (result, own goals/assists/points per game) with filter by league/cup and season
 - [x] Search for Players in the player list
 

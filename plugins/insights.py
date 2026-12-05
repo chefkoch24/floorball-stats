@@ -45,6 +45,7 @@ from src import game_flow as gf  # noqa: E402
 from src import stakes as st  # noqa: E402
 from src.competitions import is_cup_phase  # noqa: E402
 from src import team_trends as tt  # noqa: E402
+from src import team_ratings as tr  # noqa: E402
 from src import national_team_history as nth  # noqa: E402
 
 CONFIG_DIR = ROOT / "config" / "leagues"
@@ -184,6 +185,7 @@ def collect(generator) -> None:
     _attach_table_history(games_by_category, teams_by_category, settings["JINJA_FILTERS"]["crest_index"], league_context)
     _attach_trends(generator, articles, games_by_category, teams_by_category, player_slugs, league_context)
     _attach_special_teams(teams_by_category, league_context)
+    _attach_team_ratings(games_by_category, teams_by_category, league_context)
     generator.context["CROWD_ANALYSIS"] = _crowd_analysis(games_by_category, settings)
     generator.context["LEAGUE_INSIGHTS"] = dict(league_context)
     # Parameters and limits for the "How our stats work" page, so it always matches the code.
@@ -202,6 +204,7 @@ def collect(generator) -> None:
         "share_min_points": SHARE_MIN_POINTS,
         "crowd_min_games": CROWD_MIN_GAMES,
         "crowd_bucket_min_games": cs.MIN_GAMES_PER_BUCKET,
+        "team_ratings": tr.model_parameters(),
     }
 
 
@@ -285,6 +288,37 @@ def _attach_special_teams(teams_by_category, league_context) -> None:
         table = sp.league_table(specials)
         if table:
             league_context[category]["special_teams"] = table
+
+
+def _attach_team_ratings(games_by_category, teams_by_category, league_context) -> None:
+    """``LEAGUE_INSIGHTS[category]["team_ratings"]`` and ``team_ratings`` on its team pages.
+
+    Offense and defense ratings per league season phase (src/team_ratings.py), from the played
+    games without shootout goals. Cups and national-team tournaments are left out.
+    """
+    for category, game_articles in games_by_category.items():
+        if not CATEGORY_PATTERN.match(category):
+            continue
+        games = []
+        for article in game_articles:
+            home, away = _meta(article, "home_team"), _meta(article, "away_team")
+            if _meta(article, "game_state") != "played" or not home or not away:
+                continue
+            games.append(tr.Game(
+                home=home,
+                away=away,
+                home_goals=(_int(article, "home_goals") or 0) - (_int(article, "home_goals_in_penalty_shootout") or 0),
+                away_goals=(_int(article, "away_goals") or 0) - (_int(article, "away_goals_in_penalty_shootout") or 0),
+            ))
+        team_articles = {(_meta(article, "team") or _meta(article, "title")): article for article in teams_by_category.get(category, [])}
+        ratings = tr.league_ratings(games, {team: article.url for team, article in team_articles.items()})
+        if not ratings:
+            continue
+        league_context[category]["team_ratings"] = ratings
+        for row in ratings["rows"]:
+            article = team_articles.get(row["team"])
+            if article is not None:
+                article.team_ratings = {**row, "teams": ratings["teams"], "average": ratings["average"]}
 
 
 def _crowd_analysis(games_by_category, settings) -> dict[str, list[dict]]:
