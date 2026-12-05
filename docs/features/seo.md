@@ -1,6 +1,6 @@
 # SEO Improvement Plan
 
-> **Status:** mostly shipped; the tracking list below is outdated (`robots.txt`, sitemap, Open Graph, JSON-LD, `llms.txt` exist). Still open: league overview text, related links, server-rendered homepage games · Backlog: [P1](../../BACKLOG.md#open) · Operations: [Google reindexing](../operations/google-reindexing.md)
+> **Status:** mostly shipped; the tracking list below is outdated (`robots.txt`, sitemap, Open Graph, JSON-LD, `llms.txt` exist). Still open: league overview text, server-rendered homepage games (related links shipped 2026-12-05) · Backlog: [P1](../../BACKLOG.md#open) · Operations: [Google reindexing](../operations/google-reindexing.md)
 
 ## Scope
 
@@ -415,6 +415,6 @@ Suggested tracking buckets:
 ### Expansion
 
 - [ ] archive hubs
-- [ ] related entity links
+- [x] related entity links
 - [ ] comparison / head-to-head pages
 - [ ] player pages if data becomes available

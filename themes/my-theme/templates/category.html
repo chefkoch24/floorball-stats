@@ -551,5 +551,7 @@
 </script>
 {% endif %}
 {% endif %}
+{% from "related.html" import block as related_block with context %}
+{{ related_block((RELATED_LINKS|default({})).get(category.slug, [])) }}
 {% endif %}
 {% endblock content %}

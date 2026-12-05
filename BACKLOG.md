@@ -19,7 +19,6 @@ Reach work that Claude can do alone. Details: [SEO plan](docs/features/seo.md). 
 - [ ] SEO, visible text on league pages: `league_v2.html` shows an H1 and tables only, no overview paragraph. Add a short factual text per league (teams, season, champion or leader, number of games) so league queries have something to match · M
 - [ ] Drill database to about 100 drills (main site, top search queries: "floorball drills/exercises/training"): more drills rewritten from public coaching material (mobilesport.ch first), kids drills, category pages with intro text (passing, shooting, warm-up, kids, 1 vs 1). 63 drills drawn so far (35, then 28 more from mobilesport.ch, a Czech thesis and Floorball Deutschland on 2026-11-14), see Done; next sources: the IFF manuals (Felix downloads them by hand, the archive blocks bots), innebandy.se, the remaining mobilesport.ch single exercises; Felix reviews the ones drawn from videos · M per batch of 10 · [concept](docs/features/drill-diagrams.md)
 - [ ] Notion clean-up: "Double Shot", "1vs1 into 2vs1", "Championship Ball" and "1 vs 1, 2vs2, 3 vs 2" carry the picture of "1 vs 1 from Middleline". The site shows the diagrams instead; fix or remove the pictures in Notion · S
-- [ ] SEO, related links between entities: no "related" blocks exist on team, league, game or player pages. Link league ↔ cup ↔ women's/men's league, team ↔ rivals/head-to-head, player ↔ team · M
 
 ### P2: next
 
@@ -126,3 +125,4 @@ Not yet planned. Move an idea into **Open** (with a concept doc if it is bigger 
 - [x] Improve SEO ([concept](docs/features/seo.md))
 - [x] Technical reindexing preparation: canonical sitemaps, player alias redirects, lexicon links, competition titles, factual game HTML, product markup, build checks and a Google Search Console submission guide ([`docs/operations/google-reindexing.md`](docs/operations/google-reindexing.md))
 - [x] `llms.txt` at the site root (`plugins/llms_txt.py`): link map for AI assistants and AI search, current-season leagues first, teams and older seasons as optional; pages only, no data export
+- [x] Related links between entities (`plugins/related_links.py`, `related.html`, `tests/test_related_links.py`): league pages link other seasons and the women's/men's league; team pages the teams around them in the table (with H2H link) and the club in other seasons, phases, divisions and the Champions Cup; game pages earlier meetings and other games of the day; player pages the team's top scorers, the team, league and player stats page
