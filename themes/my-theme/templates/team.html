@@ -123,7 +123,15 @@
     <article class="kpi"><p class="kpi-label">Goal Diff/Game</p><p class="kpi-value">{{ article.goal_difference_per_game|default('–') }}</p></article>
     <article class="kpi"><p class="kpi-label">Powerplay %</p><p class="kpi-value">{{ article.powerplay_efficiency|default('–') }}</p></article>
     <article class="kpi"><p class="kpi-label">Boxplay %</p><p class="kpi-value">{{ article.boxplay_efficiency|default('–') }}</p></article>
+    {% if article.team_ratings %}
+    {% set rt = article.team_ratings %}
+    <article class="kpi"><p class="kpi-label">Offense rating · #{{ rt.offense_rank }} of {{ rt.teams }}</p><p class="kpi-value">{{ '%.2f'|format(rt.offense) }}</p></article>
+    <article class="kpi"><p class="kpi-label">Defense rating · #{{ rt.defense_rank }} of {{ rt.teams }}</p><p class="kpi-value">{{ '%.2f'|format(rt.defense) }}</p></article>
+    {% endif %}
 </section>
+{% if article.team_ratings %}
+<p class="m-0 mb-6 text-sm text-ink-muted">Ratings: goals for and against per game against an average opponent (league average {{ '%.2f'|format(article.team_ratings.average) }}); a lower defense rating is better. {{ insights.explain('team-ratings') }}</p>
+{% endif %}
 
 {% if article.roster %}
 <section class="panel scroll-mt-24" id="roster">

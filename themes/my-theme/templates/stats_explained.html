@@ -46,6 +46,7 @@
             <a class="fs-chip" href="#crowds">Crowds</a>
             <a class="fs-chip" href="#penalties">Penalties</a>
             <a class="fs-chip" href="#special-teams">Special teams</a>
+            <a class="fs-chip" href="#team-ratings">Offense and defense ratings</a>
             <a class="fs-chip" href="#game-log">Game log</a>
             <a class="fs-chip" href="#data">Data</a>
         </nav>
@@ -281,6 +282,17 @@
             <li><strong>SH:</strong> goals scored by a team while it was a man down.</li>
         </ul>
         <p>In the chart, teams further right have the better powerplay and teams higher up the better penalty kill; the cross marks the league average. A powerplay goal ends the opponent's minor penalty, so only one goal counts per minor penalty. Player pages and game timelines use the same rules to mark powerplay (PP) and shorthanded (SH) goals from the penalties and goals in the game events.</p>
+    </section>
+
+    <section id="team-ratings" class="grid gap-4 scroll-mt-24" aria-labelledby="team-ratings-title">
+        <h2 id="team-ratings-title" class="fs-section-title">Offense and defense ratings</h2>
+        <p>Goals per game flatter a team that has met the weak defenses of a league. The ratings take the schedule out: every team gets an attack and a defense strength, fitted to all played games of the league season with a Poisson goal model (Maher, 1982). The expected goals of the home team are the league's average home goals times its attack times the opponent's defense, and the same for the away team.</p>
+        <ul class="m-0 grid gap-1 pl-5">
+            <li><strong>Off:</strong> goals per game the team would score against an average defense on neutral ice. Higher is better.</li>
+            <li><strong>Def:</strong> goals per game it would concede against an average offense. Lower is better.</li>
+            <li><strong>Net:</strong> offense minus defense, the expected goal difference against an average team.</li>
+        </ul>
+        <p>Every team starts with {{ (m.team_ratings|default({})).prior_games|default(2)|int }} average games, so a few early results do not swing a rating far. A league needs {{ (m.team_ratings|default({})).min_games|default(10) }} played games and a team {{ (m.team_ratings|default({})).min_team_games|default(3) }} before ratings are shown. Shootout goals are left out; overtime goals count. In the chart, teams further right score more and teams higher up concede less; the cross marks the league average.</p>
     </section>
 
     <section id="game-log" class="grid gap-4 scroll-mt-24" aria-labelledby="game-log-title">
