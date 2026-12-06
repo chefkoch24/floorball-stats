@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Samuel Zemančík
 Category: players
 Slug: player-61bfa1e8fa68cd74

@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Linda Hrnčířová
 Category: players
 Slug: player-1a13bcf9af37c4eb
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 1
-rank: 193
+rank: 195
 season: czw-26-27

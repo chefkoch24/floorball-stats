@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Teppo Salo
 Category: players
 Slug: player-c33da4eab9a033c7

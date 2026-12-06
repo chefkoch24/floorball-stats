@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Everts Miezis
 Category: players
 Slug: player-552d5f1aca5c3510

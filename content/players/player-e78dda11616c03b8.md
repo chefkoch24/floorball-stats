@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Johannes Probst
 Category: players
 Slug: player-e78dda11616c03b8

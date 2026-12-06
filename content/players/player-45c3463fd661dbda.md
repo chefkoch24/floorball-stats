@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Mária Pánová
 Category: players
 Slug: player-45c3463fd661dbda

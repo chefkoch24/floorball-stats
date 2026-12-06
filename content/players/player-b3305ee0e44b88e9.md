@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Tereza Adamišová
 Category: players
 Slug: player-b3305ee0e44b88e9
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 0
-rank: 292
+rank: 293
 season: czw-26-27

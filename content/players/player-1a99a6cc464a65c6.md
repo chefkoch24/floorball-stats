@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Roberts Brants
 Category: players
 Slug: player-1a99a6cc464a65c6

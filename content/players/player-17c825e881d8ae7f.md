@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Miika Latvala
 Category: players
 Slug: player-17c825e881d8ae7f

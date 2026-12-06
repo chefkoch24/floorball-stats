@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Sintija Bāliņa
 Category: players
 Slug: player-d7ffa0ced3462001
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 0
-rank: 81
+rank: 85
 season: lvw-26-27

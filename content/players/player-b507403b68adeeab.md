@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Kateřina Stoklásková
 Category: players
 Slug: player-b507403b68adeeab
@@ -11,12 +11,12 @@ season_count: 1
 current_season: czw-26-27
 current_season_is_tournament: no
 previous_season: n.a.
-current_games: 16
+current_games: 17
 current_goals: 5
 current_assists: 2
 current_points: 7
 current_pim: 4
-regular_games: 11
+regular_games: 12
 regular_goals: 3
 regular_assists: 2
 regular_points: 5
@@ -36,18 +36,18 @@ previous_goals: 0
 previous_assists: 0
 previous_points: 0
 previous_pim: 0
-career_games: 11
+career_games: 12
 career_goals: 3
 career_assists: 2
 career_points: 5
 career_pim: 2
-history_rows_csv: czw-26-27|regular-season|Czech Republic Women|FBC Intevo Třinec|11|3|2|5|2||czw-26-27|cup|Czech Republic Women|FBC Intevo Třinec|5|2|0|2|2
+history_rows_csv: czw-26-27|regular-season|Czech Republic Women|FBC Intevo Třinec|12|3|2|5|2||czw-26-27|cup|Czech Republic Women|FBC Intevo Třinec|5|2|0|2|2
 assists: 2
-games: 11
+games: 12
 goals: 3
 penalties: 1
 phase: regular-season
 pim: 2
 points: 5
-rank: 88
+rank: 91
 season: czw-26-27

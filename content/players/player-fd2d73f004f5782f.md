@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Adam Draslar
 Category: players
 Slug: player-fd2d73f004f5782f

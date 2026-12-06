@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Zuzana Cihelková
 Category: players
 Slug: player-4bb2f9aa912b4dd1
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 0
-rank: 306
+rank: 307
 season: czw-26-27

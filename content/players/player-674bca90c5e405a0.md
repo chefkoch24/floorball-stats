@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Egert Unga
 Category: players
 Slug: player-674bca90c5e405a0

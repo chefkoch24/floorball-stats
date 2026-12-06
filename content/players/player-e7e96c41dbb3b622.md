@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Eliška Držíková
 Category: players
 Slug: player-e7e96c41dbb3b622
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 0
-rank: 235
+rank: 236
 season: czw-26-27

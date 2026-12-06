@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Eric Grunder
 Category: players
 Slug: player-b262feead13da5df

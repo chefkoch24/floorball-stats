@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Viktorie Slezáková
 Category: players
 Slug: player-7c66c8439dfc2d4d
@@ -49,5 +49,5 @@ penalties: 1
 phase: regular-season
 pim: 2
 points: 5
-rank: 93
+rank: 95
 season: czw-26-27

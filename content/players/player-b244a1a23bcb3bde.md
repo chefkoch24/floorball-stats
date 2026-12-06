@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Dorota Iwanuszek
 Category: players
 Slug: player-b244a1a23bcb3bde
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 0
-rank: 233
+rank: 234
 season: czw-26-27

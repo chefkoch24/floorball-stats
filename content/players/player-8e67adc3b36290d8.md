@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Hendrik Saß
 Category: players
 Slug: player-8e67adc3b36290d8

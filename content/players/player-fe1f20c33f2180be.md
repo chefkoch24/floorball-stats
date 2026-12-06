@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Ferdinand Reichenberger
 Category: players
 Slug: player-fe1f20c33f2180be

@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Johana Hacklová
 Category: players
 Slug: player-fbf30549d853a9d4
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 4
-rank: 103
+rank: 107
 season: czw-26-27

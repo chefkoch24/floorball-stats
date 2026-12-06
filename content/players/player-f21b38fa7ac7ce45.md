@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Flora Riis
 Category: players
 Slug: player-f21b38fa7ac7ce45

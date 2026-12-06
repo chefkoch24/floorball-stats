@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Matteo Nico Steiner
 Category: players
 Slug: player-bade319ae37e9491

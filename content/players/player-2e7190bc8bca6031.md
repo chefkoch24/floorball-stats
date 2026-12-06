@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Matej Potoček
 Category: players
 Slug: player-2e7190bc8bca6031

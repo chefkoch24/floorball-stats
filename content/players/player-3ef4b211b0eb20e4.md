@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Markus Holenstein
 Category: players
 Slug: player-3ef4b211b0eb20e4

@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Julius Tuominen
 Category: players
 Slug: player-8e7cec1dc425292a

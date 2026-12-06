@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Anni Huovinen
 Category: players
 Slug: player-76c4f9d5548e32ee

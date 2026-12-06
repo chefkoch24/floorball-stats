@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Svea André
 Category: players
 Slug: player-8a657e36ee2dd9ff

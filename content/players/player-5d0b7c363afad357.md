@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Jūlija Eglīte
 Category: players
 Slug: player-5d0b7c363afad357
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 0
-rank: 58
+rank: 61
 season: lvw-26-27

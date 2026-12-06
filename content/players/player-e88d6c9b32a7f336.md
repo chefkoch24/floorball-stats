@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Natália Galčíková
 Category: players
 Slug: player-e88d6c9b32a7f336

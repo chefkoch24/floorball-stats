@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Alex Eklund
 Category: players
 Slug: player-87e333c21af112da

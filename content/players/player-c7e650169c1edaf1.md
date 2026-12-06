@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Simon Steiner
 Category: players
 Slug: player-c7e650169c1edaf1

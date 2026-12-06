@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Mathis Benndorf
 Category: players
 Slug: player-8f52123cc693bfe6

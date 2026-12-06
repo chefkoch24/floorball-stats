@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Anna Stará
 Category: players
 Slug: player-ed0f73609fde6528
@@ -49,5 +49,5 @@ penalties: 1
 phase: regular-season
 pim: 2
 points: 6
-rank: 65
+rank: 68
 season: czw-26-27

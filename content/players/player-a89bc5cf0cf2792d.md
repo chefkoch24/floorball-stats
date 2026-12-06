@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Tore Kvint
 Category: players
 Slug: player-a89bc5cf0cf2792d

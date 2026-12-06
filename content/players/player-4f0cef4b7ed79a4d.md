@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Thea Löfborg
 Category: players
 Slug: player-4f0cef4b7ed79a4d

@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Michaela Cendelínová
 Category: players
 Slug: player-8d79bd71c9f6a8d6
@@ -11,12 +11,12 @@ season_count: 1
 current_season: czw-26-27
 current_season_is_tournament: no
 previous_season: n.a.
-current_games: 15
+current_games: 16
 current_goals: 3
 current_assists: 6
 current_points: 9
 current_pim: 4
-regular_games: 11
+regular_games: 12
 regular_goals: 1
 regular_assists: 4
 regular_points: 5
@@ -36,18 +36,18 @@ previous_goals: 0
 previous_assists: 0
 previous_points: 0
 previous_pim: 0
-career_games: 11
+career_games: 12
 career_goals: 1
 career_assists: 4
 career_points: 5
 career_pim: 4
-history_rows_csv: czw-26-27|regular-season|Czech Republic Women|GMS Florbal Chomutov|11|1|4|5|4||czw-26-27|cup|Czech Republic Women|GMS Florbal Chomutov|4|2|2|4|0
+history_rows_csv: czw-26-27|regular-season|Czech Republic Women|GMS Florbal Chomutov|12|1|4|5|4||czw-26-27|cup|Czech Republic Women|GMS Florbal Chomutov|4|2|2|4|0
 assists: 4
-games: 11
+games: 12
 goals: 1
 penalties: 2
 phase: regular-season
 pim: 4
 points: 5
-rank: 97
+rank: 99
 season: czw-26-27

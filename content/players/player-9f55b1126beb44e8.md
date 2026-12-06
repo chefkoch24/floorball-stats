@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Patrik Sebek
 Category: players
 Slug: player-9f55b1126beb44e8

@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Sakari Kataja-Rahko
 Category: players
 Slug: player-d9acaa7a53369e75

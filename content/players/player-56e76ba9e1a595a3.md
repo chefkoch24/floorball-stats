@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Niklas Ohlström
 Category: players
 Slug: player-56e76ba9e1a595a3

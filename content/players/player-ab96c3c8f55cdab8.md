@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Barbora Vávrová
 Category: players
 Slug: player-ab96c3c8f55cdab8
@@ -49,5 +49,5 @@ penalties: 1
 phase: regular-season
 pim: 2
 points: 6
-rank: 71
+rank: 74
 season: czw-26-27

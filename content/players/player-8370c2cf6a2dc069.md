@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Lukáš Kubíček
 Category: players
 Slug: player-8370c2cf6a2dc069

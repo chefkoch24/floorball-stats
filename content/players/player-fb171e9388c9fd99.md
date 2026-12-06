@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Eemeli Naava
 Category: players
 Slug: player-fb171e9388c9fd99

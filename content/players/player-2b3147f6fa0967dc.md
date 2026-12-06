@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Veera Kurikkala
 Category: players
 Slug: player-2b3147f6fa0967dc

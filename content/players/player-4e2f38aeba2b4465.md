@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Filip Larsson
 Category: players
 Slug: player-4e2f38aeba2b4465

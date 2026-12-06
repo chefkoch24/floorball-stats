@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Marta Reke
 Category: players
 Slug: player-fccbe5435fb958a0
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 2
-rank: 37
+rank: 39
 season: lvw-26-27

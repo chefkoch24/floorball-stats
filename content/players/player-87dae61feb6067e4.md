@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Jana Arnold
 Category: players
 Slug: player-87dae61feb6067e4

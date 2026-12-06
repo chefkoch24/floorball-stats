@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Lucas Nyman
 Category: players
 Slug: player-3f90bb79a89a25c2

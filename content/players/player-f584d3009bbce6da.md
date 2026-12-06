@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Daniela Křížová
 Category: players
 Slug: player-f584d3009bbce6da
@@ -49,5 +49,5 @@ penalties: 2
 phase: regular-season
 pim: 4
 points: 3
-rank: 119
+rank: 122
 season: czw-26-27

@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Denisa Kotzurová
 Category: players
 Slug: player-e33c9aa8a3f798e3
@@ -49,5 +49,5 @@ penalties: 1
 phase: regular-season
 pim: 2
 points: 15
-rank: 14
+rank: 15
 season: czw-26-27

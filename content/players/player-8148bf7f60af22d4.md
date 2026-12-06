@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Pavol Masár
 Category: players
 Slug: player-8148bf7f60af22d4

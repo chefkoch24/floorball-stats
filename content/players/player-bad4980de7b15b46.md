@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Anna Vodhánělová
 Category: players
 Slug: player-bad4980de7b15b46
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 1
-rank: 184
+rank: 186
 season: czw-26-27

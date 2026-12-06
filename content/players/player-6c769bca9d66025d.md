@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Valerie Skalická
 Category: players
 Slug: player-6c769bca9d66025d
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 6
-rank: 68
+rank: 72
 season: czw-26-27

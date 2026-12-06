@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Lucie Ema Navrátilová
 Category: players
 Slug: player-be12152283ad9ea4
@@ -49,5 +49,5 @@ penalties: 1
 phase: regular-season
 pim: 2
 points: 1
-rank: 175
+rank: 178
 season: czw-26-27

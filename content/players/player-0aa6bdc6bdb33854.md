@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Michelle Stieger
 Category: players
 Slug: player-0aa6bdc6bdb33854

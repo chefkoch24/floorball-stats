@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Kay Erik Kunath
 Category: players
 Slug: player-4fa1c3e1b620d514

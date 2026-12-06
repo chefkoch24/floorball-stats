@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Naništa Jakub
 Category: players
 Slug: player-0fff4ae8475c2d55

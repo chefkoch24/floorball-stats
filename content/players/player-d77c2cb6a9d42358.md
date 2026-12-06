@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Gustav Lindberg
 Category: players
 Slug: player-d77c2cb6a9d42358

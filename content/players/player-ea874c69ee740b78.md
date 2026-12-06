@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Adam Tůma
 Category: players
 Slug: player-ea874c69ee740b78

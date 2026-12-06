@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Markéta Žbánková
 Category: players
 Slug: player-33e98e51ecd8ebd8
@@ -49,5 +49,5 @@ penalties: 1
 phase: regular-season
 pim: 2
 points: 7
-rank: 60
+rank: 62
 season: czw-26-27

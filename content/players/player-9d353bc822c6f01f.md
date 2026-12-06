@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Klavs Jansons
 Category: players
 Slug: player-9d353bc822c6f01f

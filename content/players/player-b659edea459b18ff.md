@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Konstantin Kahlmann
 Category: players
 Slug: player-b659edea459b18ff

@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Joel Müller
 Category: players
 Slug: player-33d9be85deb60107

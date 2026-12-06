@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Loreta Vaļģe
 Category: players
 Slug: player-25eaec77dd5bc64a
@@ -49,5 +49,5 @@ penalties: 1
 phase: regular-season
 pim: 2
 points: 0
-rank: 65
+rank: 69
 season: lvw-26-27

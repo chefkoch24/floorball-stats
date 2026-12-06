@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Julia Croneld
 Category: players
 Slug: player-fd782a09a81ecb98

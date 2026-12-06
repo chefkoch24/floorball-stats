@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Anton Stirkkinen
 Category: players
 Slug: player-5f6ab400a19af43c

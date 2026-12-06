@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Josef Šedivý
 Category: players
 Slug: player-e6eff340e1507f22

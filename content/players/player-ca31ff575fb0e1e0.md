@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Lukas Thieme
 Category: players
 Slug: player-ca31ff575fb0e1e0

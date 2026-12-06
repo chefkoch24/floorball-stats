@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Ruben Schaaf
 Category: players
 Slug: player-b247d26f47fe77ca

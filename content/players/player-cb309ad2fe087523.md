@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Bára Matějková
 Category: players
 Slug: player-cb309ad2fe087523
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 2
-rank: 143
+rank: 147
 season: czw-26-27

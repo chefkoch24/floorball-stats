@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Karolína Janatková
 Category: players
 Slug: player-1335efd7943e83cc
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 5
-rank: 87
+rank: 90
 season: czw-26-27

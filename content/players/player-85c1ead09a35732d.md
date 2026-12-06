@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Patrik Schoultze
 Category: players
 Slug: player-85c1ead09a35732d

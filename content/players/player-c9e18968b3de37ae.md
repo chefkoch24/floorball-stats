@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Nikola Laure
 Category: players
 Slug: player-c9e18968b3de37ae
@@ -49,5 +49,5 @@ penalties: 4
 phase: regular-season
 pim: 8
 points: 10
-rank: 8
+rank: 9
 season: lvw-26-27

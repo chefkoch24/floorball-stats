@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Emma Palkén
 Category: players
 Slug: player-dc391d0f901945fc

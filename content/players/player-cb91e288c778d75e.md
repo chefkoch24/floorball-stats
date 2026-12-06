@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Laura Sommer
 Category: players
 Slug: player-cb91e288c778d75e

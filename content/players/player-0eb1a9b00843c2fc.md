@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Barbora Vorbsová
 Category: players
 Slug: player-0eb1a9b00843c2fc
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 0
-rank: 225
+rank: 226
 season: czw-26-27

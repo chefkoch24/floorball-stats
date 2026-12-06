@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Hanna-Loore Nõges
 Category: players
 Slug: player-ca29c2741dd1da98
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 0
-rank: 54
+rank: 57
 season: lvw-26-27

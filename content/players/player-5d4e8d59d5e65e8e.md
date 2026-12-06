@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Ralfs Kliests
 Category: players
 Slug: player-5d4e8d59d5e65e8e

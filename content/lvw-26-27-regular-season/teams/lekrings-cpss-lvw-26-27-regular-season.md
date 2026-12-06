@@ -1,4 +1,4 @@
-Date: 2026-12-03
+Date: 2026-12-05
 Title: Lekrings/CPSS
 Category: lvw-26-27-regular-season, teams
 Slug: lekrings-cpss-lvw-26-27-regular-season-lvw-26-27-regular-season

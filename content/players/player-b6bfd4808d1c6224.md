@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Thyra Harald
 Category: players
 Slug: player-b6bfd4808d1c6224

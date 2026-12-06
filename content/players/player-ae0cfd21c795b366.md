@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Veronika Šmídková
 Category: players
 Slug: player-ae0cfd21c795b366
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 2
-rank: 160
+rank: 162
 season: czw-26-27

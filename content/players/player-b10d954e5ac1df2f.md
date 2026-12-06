@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Oskar Petersson
 Category: players
 Slug: player-b10d954e5ac1df2f

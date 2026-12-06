@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Eliška Planková
 Category: players
 Slug: player-fe0ef863a065317c
@@ -49,5 +49,5 @@ penalties: 1
 phase: regular-season
 pim: 2
 points: 21
-rank: 4
+rank: 7
 season: czw-26-27

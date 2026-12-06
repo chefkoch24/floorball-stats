@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Marco Eyer
 Category: players
 Slug: player-b96c2dadfb3a17fc

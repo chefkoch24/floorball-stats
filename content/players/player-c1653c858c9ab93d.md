@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Petro Rautio
 Category: players
 Slug: player-c1653c858c9ab93d

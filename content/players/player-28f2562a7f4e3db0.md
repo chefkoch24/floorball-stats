@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Erik Freund
 Category: players
 Slug: player-28f2562a7f4e3db0

@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Noel Knüsel
 Category: players
 Slug: player-1fa8689fe89ba9f1

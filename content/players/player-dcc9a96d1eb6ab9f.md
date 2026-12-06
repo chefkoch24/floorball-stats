@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Simon Johansson
 Category: players
 Slug: player-dcc9a96d1eb6ab9f

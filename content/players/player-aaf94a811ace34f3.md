@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Linda Schanz
 Category: players
 Slug: player-aaf94a811ace34f3

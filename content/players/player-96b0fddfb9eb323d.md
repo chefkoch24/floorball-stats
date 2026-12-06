@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Matevz Kohne
 Category: players
 Slug: player-96b0fddfb9eb323d

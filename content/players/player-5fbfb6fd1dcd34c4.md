@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Michael Haenle
 Category: players
 Slug: player-5fbfb6fd1dcd34c4

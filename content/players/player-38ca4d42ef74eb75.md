@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Ilmari Saarinen
 Category: players
 Slug: player-38ca4d42ef74eb75

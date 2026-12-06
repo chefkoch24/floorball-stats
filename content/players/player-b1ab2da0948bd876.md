@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Johan Samuelsson
 Category: players
 Slug: player-b1ab2da0948bd876

@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Atte Raappana
 Category: players
 Slug: player-eb63c4547d57c5cc

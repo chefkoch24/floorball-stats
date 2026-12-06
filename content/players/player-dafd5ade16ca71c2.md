@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Pavlina Soukupova
 Category: players
 Slug: player-dafd5ade16ca71c2

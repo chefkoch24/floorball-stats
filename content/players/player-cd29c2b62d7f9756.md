@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Veronika Rybičková C
 Category: players
 Slug: player-cd29c2b62d7f9756
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 0
-rank: 300
+rank: 301
 season: czw-26-27

@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Michal Sladek
 Category: players
 Slug: player-9ef8d2e60a472e76

@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Alžběta Hánová
 Category: players
 Slug: player-f0f19c1a3af09f04
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 0
-rank: 208
+rank: 210
 season: czw-26-27

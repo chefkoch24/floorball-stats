@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Julius Laurenz Teichert
 Category: players
 Slug: player-adfad6ac837a7c99

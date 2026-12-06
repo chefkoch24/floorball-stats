@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Matyáš Krebner C
 Category: players
 Slug: player-11bff248765bd7c4

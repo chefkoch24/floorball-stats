@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Nuutti Savela
 Category: players
 Slug: player-fbc3bb5f2d8da345

@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Veselovský Martin
 Category: players
 Slug: player-e83ca389fcd92114

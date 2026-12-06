@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Lea Kern
 Category: players
 Slug: player-ecfcba3be9c4d95a

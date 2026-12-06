@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Mathias Einamann
 Category: players
 Slug: player-cd6a14f9b53dd84c

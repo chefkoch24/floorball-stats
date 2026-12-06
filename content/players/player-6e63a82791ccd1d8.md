@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Dominik Janda
 Category: players
 Slug: player-6e63a82791ccd1d8

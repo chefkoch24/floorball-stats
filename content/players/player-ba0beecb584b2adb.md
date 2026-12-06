@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Anna Nilsson
 Category: players
 Slug: player-ba0beecb584b2adb

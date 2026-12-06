@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Tomáš Chroust
 Category: players
 Slug: player-d8ee4c8afce1568a

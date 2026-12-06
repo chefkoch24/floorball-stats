@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Jakob Bohls
 Category: players
 Slug: player-6676addfba9e3a8f

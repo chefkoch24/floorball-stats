@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Gvido Grjunbergs
 Category: players
 Slug: player-eb0fa418eee381d0

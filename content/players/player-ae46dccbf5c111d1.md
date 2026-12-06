@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Michaela Voráčková
 Category: players
 Slug: player-ae46dccbf5c111d1
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 3
-rank: 126
+rank: 130
 season: czw-26-27

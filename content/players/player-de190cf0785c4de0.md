@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Shirin Hartmann
 Category: players
 Slug: player-de190cf0785c4de0

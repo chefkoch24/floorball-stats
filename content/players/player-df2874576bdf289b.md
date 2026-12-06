@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Vladimír Trčka
 Category: players
 Slug: player-df2874576bdf289b

@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Dmitrii Rogatykh
 Category: players
 Slug: player-a35a8cc6db4227ff

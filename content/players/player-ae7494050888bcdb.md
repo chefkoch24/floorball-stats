@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Felix Ifwer
 Category: players
 Slug: player-ae7494050888bcdb

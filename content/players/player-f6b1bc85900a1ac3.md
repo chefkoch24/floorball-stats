@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Kaššák Adam
 Category: players
 Slug: player-f6b1bc85900a1ac3

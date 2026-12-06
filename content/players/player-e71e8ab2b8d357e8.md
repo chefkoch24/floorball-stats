@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Emma Zimmermann
 Category: players
 Slug: player-e71e8ab2b8d357e8

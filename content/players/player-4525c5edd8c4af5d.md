@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Wilma Lundin
 Category: players
 Slug: player-4525c5edd8c4af5d

@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Oona Hirsimäki
 Category: players
 Slug: player-141db34fc903ce9a

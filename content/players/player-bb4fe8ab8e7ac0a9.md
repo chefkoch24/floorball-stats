@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Jakub Šimák
 Category: players
 Slug: player-bb4fe8ab8e7ac0a9

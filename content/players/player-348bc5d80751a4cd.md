@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Isa-Marie Carsbo
 Category: players
 Slug: player-348bc5d80751a4cd

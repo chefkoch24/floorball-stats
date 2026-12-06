@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Vivien Mészárosová
 Category: players
 Slug: player-5e1293e51bc6a67e

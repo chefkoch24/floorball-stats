@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Šárka Zhébalová
 Category: players
 Slug: player-473422a8dbdb753b
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 11
-rank: 25
+rank: 29
 season: czw-26-27

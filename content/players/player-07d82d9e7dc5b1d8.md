@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Jakub Gruber
 Category: players
 Slug: player-07d82d9e7dc5b1d8

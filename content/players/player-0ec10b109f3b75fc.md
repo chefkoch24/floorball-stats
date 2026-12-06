@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Olli-Akseli Laine
 Category: players
 Slug: player-0ec10b109f3b75fc

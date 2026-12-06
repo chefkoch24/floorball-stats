@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Alžběta Řeháková
 Category: players
 Slug: player-366891bccbcf6e48
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 0
-rank: 209
+rank: 211
 season: czw-26-27

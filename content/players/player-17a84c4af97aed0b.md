@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Gabriel Bonifacio
 Category: players
 Slug: player-17a84c4af97aed0b

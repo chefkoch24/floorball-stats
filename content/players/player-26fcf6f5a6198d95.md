@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Rihards Mertens
 Category: players
 Slug: player-26fcf6f5a6198d95

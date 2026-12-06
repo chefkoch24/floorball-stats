@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Regnārs Zukuls
 Category: players
 Slug: player-5546e6bb0d63f89f

@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Nico Hoffmann
 Category: players
 Slug: player-a05acb77092c9df4

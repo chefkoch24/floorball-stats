@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Lari Kujansivu
 Category: players
 Slug: player-62e65cca720a32df

@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Jakub Kolstrunk C
 Category: players
 Slug: player-23681bfb011fab8e

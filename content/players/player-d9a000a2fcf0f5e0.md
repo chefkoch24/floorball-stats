@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Elton Jihde
 Category: players
 Slug: player-d9a000a2fcf0f5e0

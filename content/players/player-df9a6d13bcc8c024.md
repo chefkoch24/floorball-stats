@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Monika Chromá
 Category: players
 Slug: player-df9a6d13bcc8c024
@@ -49,5 +49,5 @@ penalties: 1
 phase: regular-season
 pim: 2
 points: 1
-rank: 197
+rank: 199
 season: czw-26-27

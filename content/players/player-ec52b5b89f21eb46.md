@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Matyáš Šindler
 Category: players
 Slug: player-ec52b5b89f21eb46

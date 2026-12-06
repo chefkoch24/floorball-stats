@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Karolina Bartonkova
 Category: players
 Slug: player-4c242c695b12aade
@@ -11,15 +11,15 @@ season_count: 1
 current_season: czw-26-27
 current_season_is_tournament: no
 previous_season: n.a.
-current_games: 12
-current_goals: 1
-current_assists: 6
-current_points: 7
+current_games: 13
+current_goals: 2
+current_assists: 7
+current_points: 9
 current_pim: 0
-regular_games: 11
-regular_goals: 1
-regular_assists: 5
-regular_points: 6
+regular_games: 12
+regular_goals: 2
+regular_assists: 6
+regular_points: 8
 regular_pim: 0
 playoff_games: 0
 playoff_goals: 0
@@ -36,18 +36,18 @@ previous_goals: 0
 previous_assists: 0
 previous_points: 0
 previous_pim: 0
-career_games: 12
-career_goals: 1
-career_assists: 6
-career_points: 7
+career_games: 13
+career_goals: 2
+career_assists: 7
+career_points: 9
 career_pim: 0
-history_rows_csv: czw-26-27|regular-season|Czech Republic Women|GC System Bulldogs Brno|11|1|5|6|0||czw-26-27|cup|Czech Republic Women|GC System Bulldogs Brno|1|0|1|1|0||ccw-26-27|tournament|IFF Champions Cup Women|GC System Bulldogs Brno|1|0|1|1|0
-assists: 5
-games: 11
-goals: 1
+history_rows_csv: czw-26-27|regular-season|Czech Republic Women|GC System Bulldogs Brno|12|2|6|8|0||czw-26-27|cup|Czech Republic Women|GC System Bulldogs Brno|1|0|1|1|0||ccw-26-27|tournament|IFF Champions Cup Women|GC System Bulldogs Brno|1|0|1|1|0
+assists: 6
+games: 12
+goals: 2
 penalties: 0
 phase: regular-season
 pim: 0
-points: 6
-rank: 78
+points: 8
+rank: 54
 season: czw-26-27

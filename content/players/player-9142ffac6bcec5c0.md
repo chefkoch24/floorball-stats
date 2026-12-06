@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Loreta Nemiro
 Category: players
 Slug: player-9142ffac6bcec5c0
@@ -49,5 +49,5 @@ penalties: 4
 phase: regular-season
 pim: 8
 points: 18
-rank: 4
+rank: 5
 season: lvw-26-27

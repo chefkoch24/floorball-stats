@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Katerina Seemannova
 Category: players
 Slug: player-7b7448c581df8c2b
@@ -11,12 +11,12 @@ season_count: 1
 current_season: czw-26-27
 current_season_is_tournament: no
 previous_season: n.a.
-current_games: 8
+current_games: 9
 current_goals: 2
 current_assists: 4
 current_points: 6
 current_pim: 0
-regular_games: 8
+regular_games: 9
 regular_goals: 2
 regular_assists: 4
 regular_points: 6
@@ -36,18 +36,18 @@ previous_goals: 0
 previous_assists: 0
 previous_points: 0
 previous_pim: 0
-career_games: 9
+career_games: 10
 career_goals: 2
 career_assists: 5
 career_points: 7
 career_pim: 0
-history_rows_csv: czw-26-27|regular-season|Czech Republic Women|Tatran Střešovice|8|2|4|6|0||ccw-26-27|tournament|IFF Champions Cup Women|Tatran Střešovice|1|0|1|1|0
+history_rows_csv: czw-26-27|regular-season|Czech Republic Women|Tatran Střešovice|9|2|4|6|0||ccw-26-27|tournament|IFF Champions Cup Women|Tatran Střešovice|1|0|1|1|0
 assists: 4
-games: 8
+games: 9
 goals: 2
 penalties: 0
 phase: regular-season
 pim: 0
 points: 6
-rank: 74
+rank: 77
 season: czw-26-27

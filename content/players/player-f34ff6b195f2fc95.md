@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Noël Greber
 Category: players
 Slug: player-f34ff6b195f2fc95

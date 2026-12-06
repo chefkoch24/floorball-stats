@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Lukáš Pobořil C
 Category: players
 Slug: player-41fdf6cd60d8faee

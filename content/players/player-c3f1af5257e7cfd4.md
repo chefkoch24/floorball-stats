@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Ben Bötschi
 Category: players
 Slug: player-c3f1af5257e7cfd4

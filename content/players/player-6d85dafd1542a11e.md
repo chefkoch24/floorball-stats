@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Jana Pokorná
 Category: players
 Slug: player-6d85dafd1542a11e
@@ -49,5 +49,5 @@ penalties: 2
 phase: regular-season
 pim: 4
 points: 1
-rank: 170
+rank: 173
 season: czw-26-27

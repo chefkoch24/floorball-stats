@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Angelica Prytz
 Category: players
 Slug: player-6411839ada140cbf

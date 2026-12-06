@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Silja Collin
 Category: players
 Slug: player-300ae6a42e06d48d

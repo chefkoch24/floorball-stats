@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Elīna Dīce
 Category: players
 Slug: player-d44158df6fa45a91
@@ -11,15 +11,15 @@ season_count: 1
 current_season: lvw-26-27
 current_season_is_tournament: no
 previous_season: n.a.
-current_games: 5
-current_goals: 9
-current_assists: 7
-current_points: 16
+current_games: 6
+current_goals: 11
+current_assists: 9
+current_points: 20
 current_pim: 2
-regular_games: 5
-regular_goals: 9
-regular_assists: 7
-regular_points: 16
+regular_games: 6
+regular_goals: 11
+regular_assists: 9
+regular_points: 20
 regular_pim: 2
 playoff_games: 0
 playoff_goals: 0
@@ -36,18 +36,18 @@ previous_goals: 0
 previous_assists: 0
 previous_points: 0
 previous_pim: 0
-career_games: 5
-career_goals: 9
-career_assists: 7
-career_points: 16
+career_games: 6
+career_goals: 11
+career_assists: 9
+career_points: 20
 career_pim: 2
-history_rows_csv: lvw-26-27|regular-season|Latvia Women|NND/RJTC|5|9|7|16|2
-assists: 7
-games: 5
-goals: 9
+history_rows_csv: lvw-26-27|regular-season|Latvia Women|NND/RJTC|6|11|9|20|2
+assists: 9
+games: 6
+goals: 11
 penalties: 1
 phase: regular-season
 pim: 2
-points: 16
-rank: 5
+points: 20
+rank: 4
 season: lvw-26-27

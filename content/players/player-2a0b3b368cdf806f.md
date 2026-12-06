@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Fadri Burkhart
 Category: players
 Slug: player-2a0b3b368cdf806f

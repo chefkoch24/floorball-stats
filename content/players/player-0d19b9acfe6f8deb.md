@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Matěj Jambor
 Category: players
 Slug: player-0d19b9acfe6f8deb

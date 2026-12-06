@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Sabina Šnajberková
 Category: players
 Slug: player-afced24f08fb5f33
@@ -49,5 +49,5 @@ penalties: 1
 phase: regular-season
 pim: 2
 points: 3
-rank: 131
+rank: 137
 season: czw-26-27

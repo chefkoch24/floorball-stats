@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Karolína Sovadinová
 Category: players
 Slug: player-043b32daffaf426a
@@ -11,16 +11,16 @@ season_count: 1
 current_season: czw-26-27
 current_season_is_tournament: no
 previous_season: n.a.
-current_games: 13
-current_goals: 4
+current_games: 14
+current_goals: 5
 current_assists: 1
-current_points: 5
-current_pim: 6
-regular_games: 8
-regular_goals: 2
+current_points: 6
+current_pim: 8
+regular_games: 9
+regular_goals: 3
 regular_assists: 1
-regular_points: 3
-regular_pim: 6
+regular_points: 4
+regular_pim: 8
 playoff_games: 0
 playoff_goals: 0
 playoff_assists: 0
@@ -36,18 +36,18 @@ previous_goals: 0
 previous_assists: 0
 previous_points: 0
 previous_pim: 0
-career_games: 8
-career_goals: 2
+career_games: 9
+career_goals: 3
 career_assists: 1
-career_points: 3
-career_pim: 6
-history_rows_csv: czw-26-27|regular-season|Czech Republic Women|FBC Intevo Třinec|8|2|1|3|6||czw-26-27|cup|Czech Republic Women|FBC Intevo Třinec|5|2|0|2|0
+career_points: 4
+career_pim: 8
+history_rows_csv: czw-26-27|regular-season|Czech Republic Women|FBC Intevo Třinec|9|3|1|4|8||czw-26-27|cup|Czech Republic Women|FBC Intevo Třinec|5|2|0|2|0
 assists: 1
-games: 8
-goals: 2
-penalties: 3
+games: 9
+goals: 3
+penalties: 4
 phase: regular-season
-pim: 6
-points: 3
-rank: 121
+pim: 8
+points: 4
+rank: 103
 season: czw-26-27

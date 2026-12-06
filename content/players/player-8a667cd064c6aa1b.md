@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Raphael Hosennen
 Category: players
 Slug: player-8a667cd064c6aa1b

@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Andreas Egegård
 Category: players
 Slug: player-b725ab2eb700c6f0

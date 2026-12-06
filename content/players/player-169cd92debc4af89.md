@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Sophia Ryttergaard
 Category: players
 Slug: player-169cd92debc4af89

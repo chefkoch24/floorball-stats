@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Elena Böttrich
 Category: players
 Slug: player-324c8b93253ebcb7

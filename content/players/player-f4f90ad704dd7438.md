@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Tomáš Bulejčík
 Category: players
 Slug: player-f4f90ad704dd7438

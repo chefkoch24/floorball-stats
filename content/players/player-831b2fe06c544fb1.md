@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Kamenský František
 Category: players
 Slug: player-831b2fe06c544fb1

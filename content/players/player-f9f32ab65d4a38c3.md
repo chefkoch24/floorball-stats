@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Eemil Laube
 Category: players
 Slug: player-f9f32ab65d4a38c3

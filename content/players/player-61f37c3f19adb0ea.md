@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Sander Fauskanger
 Category: players
 Slug: player-61f37c3f19adb0ea

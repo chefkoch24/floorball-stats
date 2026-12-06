@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Noga Matej
 Category: players
 Slug: player-494f11a9de0d9c27

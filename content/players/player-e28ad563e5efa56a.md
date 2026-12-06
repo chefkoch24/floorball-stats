@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Pawat Thaidit
 Category: players
 Slug: player-e28ad563e5efa56a

@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Alice Jirásková
 Category: players
 Slug: player-cede8024f7bbabb1
@@ -49,5 +49,5 @@ penalties: 1
 phase: regular-season
 pim: 2
 points: 11
-rank: 28
+rank: 31
 season: czw-26-27

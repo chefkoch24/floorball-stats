@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Jesperi Kainulainen
 Category: players
 Slug: player-1800ab48fa8b34c3

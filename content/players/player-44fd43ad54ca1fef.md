@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Antti Suomela
 Category: players
 Slug: player-44fd43ad54ca1fef

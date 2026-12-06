@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Leonie Christen
 Category: players
 Slug: player-5c8e3b07656cda26

@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Jannis Feldmann
 Category: players
 Slug: player-b314c3c90d0f16c9

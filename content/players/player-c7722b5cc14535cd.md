@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Insa Fahrenholz
 Category: players
 Slug: player-c7722b5cc14535cd

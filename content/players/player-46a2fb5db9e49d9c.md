@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Linda Fuchsová C
 Category: players
 Slug: player-46a2fb5db9e49d9c

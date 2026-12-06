@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Jakub Hromada
 Category: players
 Slug: player-77dc95773d12fba8

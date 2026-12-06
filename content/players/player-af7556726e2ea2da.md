@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Kristýna Pospíšilová
 Category: players
 Slug: player-af7556726e2ea2da
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 2
-rank: 163
+rank: 165
 season: czw-26-27

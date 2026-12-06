@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Julian Klados
 Category: players
 Slug: player-366b8fcded50bf2c

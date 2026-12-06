@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Barbora Čechová
 Category: players
 Slug: player-42a670c6edb0106e
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 0
-rank: 226
+rank: 227
 season: czw-26-27

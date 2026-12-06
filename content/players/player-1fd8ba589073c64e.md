@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Barbora Bartoňová
 Category: players
 Slug: player-1fd8ba589073c64e
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 0
-rank: 220
+rank: 221
 season: czw-26-27

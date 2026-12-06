@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Maurice Aebersold
 Category: players
 Slug: player-e88febe3badc9267

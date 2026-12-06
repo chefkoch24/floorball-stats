@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Ričards Čudnovs
 Category: players
 Slug: player-7c3d644ef6765bf3

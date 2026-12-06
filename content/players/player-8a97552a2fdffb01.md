@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Simon Laubscher
 Category: players
 Slug: player-8a97552a2fdffb01

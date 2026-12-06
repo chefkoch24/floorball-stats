@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Košinár Filip
 Category: players
 Slug: player-a72de803bd0301b3

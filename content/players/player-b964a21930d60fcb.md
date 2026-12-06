@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Anna Včelná
 Category: players
 Slug: player-b964a21930d60fcb
@@ -11,16 +11,16 @@ season_count: 1
 current_season: czw-26-27
 current_season_is_tournament: no
 previous_season: n.a.
-current_games: 13
-current_goals: 8
+current_games: 14
+current_goals: 9
 current_assists: 3
-current_points: 11
-current_pim: 4
-regular_games: 10
-regular_goals: 4
+current_points: 12
+current_pim: 6
+regular_games: 11
+regular_goals: 5
 regular_assists: 0
-regular_points: 4
-regular_pim: 4
+regular_points: 5
+regular_pim: 6
 playoff_games: 0
 playoff_goals: 0
 playoff_assists: 0
@@ -36,18 +36,18 @@ previous_goals: 0
 previous_assists: 0
 previous_points: 0
 previous_pim: 0
-career_games: 10
-career_goals: 4
+career_games: 11
+career_goals: 5
 career_assists: 0
-career_points: 4
-career_pim: 4
-history_rows_csv: czw-26-27|regular-season|Czech Republic Women|FBC ČPP MPL STAVEBNINY OSTRAVA|10|4|0|4|4||czw-26-27|cup|Czech Republic Women|FBC ČPP MPL STAVEBNINY OSTRAVA|3|4|3|7|0
+career_points: 5
+career_pim: 6
+history_rows_csv: czw-26-27|regular-season|Czech Republic Women|FBC ČPP MPL STAVEBNINY OSTRAVA|11|5|0|5|6||czw-26-27|cup|Czech Republic Women|FBC ČPP MPL STAVEBNINY OSTRAVA|3|4|3|7|0
 assists: 0
-games: 10
-goals: 4
-penalties: 2
+games: 11
+goals: 5
+penalties: 3
 phase: regular-season
-pim: 4
-points: 4
-rank: 99
+pim: 6
+points: 5
+rank: 83
 season: czw-26-27

@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Klāvs Vītols
 Category: players
 Slug: player-e04fa098d1fc81c2

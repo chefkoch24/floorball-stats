@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Adam Adamov
 Category: players
 Slug: player-30aa5ca2e305cffb

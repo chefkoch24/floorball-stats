@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Noah Dätwyler
 Category: players
 Slug: player-2e17e6badd2ff2b7

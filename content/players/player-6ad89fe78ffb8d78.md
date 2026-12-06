@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Sina Bothe
 Category: players
 Slug: player-6ad89fe78ffb8d78

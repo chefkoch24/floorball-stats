@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Dominika Schiffelova
 Category: players
 Slug: player-0f50c1afd08beb87

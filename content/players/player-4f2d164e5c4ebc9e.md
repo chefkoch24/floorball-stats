@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Kamila Verčimáková
 Category: players
 Slug: player-4f2d164e5c4ebc9e
@@ -11,12 +11,12 @@ season_count: 1
 current_season: czw-26-27
 current_season_is_tournament: no
 previous_season: n.a.
-current_games: 16
+current_games: 17
 current_goals: 3
 current_assists: 6
 current_points: 9
 current_pim: 0
-regular_games: 11
+regular_games: 12
 regular_goals: 3
 regular_assists: 3
 regular_points: 6
@@ -36,18 +36,18 @@ previous_goals: 0
 previous_assists: 0
 previous_points: 0
 previous_pim: 0
-career_games: 11
+career_games: 12
 career_goals: 3
 career_assists: 3
 career_points: 6
 career_pim: 0
-history_rows_csv: czw-26-27|regular-season|Czech Republic Women|GMS Florbal Chomutov|11|3|3|6|0||czw-26-27|cup|Czech Republic Women|GMS Florbal Chomutov|5|0|3|3|0
+history_rows_csv: czw-26-27|regular-season|Czech Republic Women|GMS Florbal Chomutov|12|3|3|6|0||czw-26-27|cup|Czech Republic Women|GMS Florbal Chomutov|5|0|3|3|0
 assists: 3
-games: 11
+games: 12
 goals: 3
 penalties: 0
 phase: regular-season
 pim: 0
 points: 6
-rank: 69
+rank: 73
 season: czw-26-27

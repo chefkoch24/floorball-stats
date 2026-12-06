@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Michal Fišera
 Category: players
 Slug: player-58c4abb11bb03b6e

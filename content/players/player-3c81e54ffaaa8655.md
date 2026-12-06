@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Samuel Olexa
 Category: players
 Slug: player-3c81e54ffaaa8655

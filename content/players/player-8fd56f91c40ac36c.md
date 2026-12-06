@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Regnārs Kreičmanis
 Category: players
 Slug: player-8fd56f91c40ac36c

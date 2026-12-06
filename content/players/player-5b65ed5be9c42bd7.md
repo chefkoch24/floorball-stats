@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Jakub Buršík
 Category: players
 Slug: player-5b65ed5be9c42bd7

@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Veronika Straková
 Category: players
 Slug: player-7d3bb9a4472a519e
@@ -49,5 +49,5 @@ penalties: 2
 phase: regular-season
 pim: 4
 points: 5
-rank: 92
+rank: 94
 season: czw-26-27

@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Eva Nečasová
 Category: players
 Slug: player-115e7ce7fd23a796
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 2
-rank: 144
+rank: 148
 season: czw-26-27

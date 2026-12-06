@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Viktória Kukučová
 Category: players
 Slug: player-e2dcd2fe810ddacb

@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Kristýna Halousková
 Category: players
 Slug: player-ee94c4d9f8032d8f
@@ -49,5 +49,5 @@ penalties: 1
 phase: regular-season
 pim: 2
 points: 10
-rank: 32
+rank: 36
 season: czw-26-27

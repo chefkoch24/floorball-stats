@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Michal Šajbidor
 Category: players
 Slug: player-469fc9b9e5b98d7c

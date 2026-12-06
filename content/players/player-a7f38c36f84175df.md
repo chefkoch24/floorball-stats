@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Nikola Pieczonková
 Category: players
 Slug: player-a7f38c36f84175df
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 28
-rank: 1
+rank: 2
 season: czw-26-27

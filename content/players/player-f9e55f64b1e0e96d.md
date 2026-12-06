@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Michaela Žikavská
 Category: players
 Slug: player-f9e55f64b1e0e96d
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 8
-rank: 43
+rank: 49
 season: czw-26-27

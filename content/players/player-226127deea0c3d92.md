@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Rūdolfs Dilbergs
 Category: players
 Slug: player-226127deea0c3d92

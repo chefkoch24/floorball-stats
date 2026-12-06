@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Lucie Švajcrová
 Category: players
 Slug: player-ebb1290a2f2458a6
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 2
-rank: 152
+rank: 155
 season: czw-26-27

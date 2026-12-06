@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Beatrise Pavāre
 Category: players
 Slug: player-927e7e61a53abc22
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 1
-rank: 38
+rank: 40
 season: lvw-26-27

@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Stanislav Belko
 Category: players
 Slug: player-812bc6cc2cd15b74

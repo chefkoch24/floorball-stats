@@ -1,4 +1,4 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Title: Radim Křenek
 Category: players
 Slug: player-a42e15a6e1ee6bb1
