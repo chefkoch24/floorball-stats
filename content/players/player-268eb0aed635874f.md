@@ -1,4 +1,4 @@
-Date: 2026-12-06
+Date: 2026-12-07
 Title: Andreas Pernhall
 Category: players
 Slug: player-268eb0aed635874f

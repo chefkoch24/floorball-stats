@@ -1,4 +1,4 @@
-Date: 2026-12-06
+Date: 2026-12-07
 Title: Oskari Kauppila
 Category: players
 Slug: player-7e9f2dfcb97b391c

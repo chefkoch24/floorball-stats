@@ -1,4 +1,4 @@
-Date: 2026-12-06
+Date: 2026-12-07
 Title: Nea Pirttilä
 Category: players
 Slug: player-d7ef5badca504544

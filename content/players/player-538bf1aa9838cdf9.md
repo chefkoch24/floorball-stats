@@ -1,4 +1,4 @@
-Date: 2026-12-06
+Date: 2026-12-07
 Title: Nejc Peklaj
 Category: players
 Slug: player-538bf1aa9838cdf9
@@ -7,10 +7,10 @@ player: Nejc Peklaj
 player_uid: player-538bf1aa9838cdf9
 team: FBC ČPP Bystroň Group OSTRAVA
 league: Czech Republic
-season_count: 2
+season_count: 3
 current_season: cz-25-26
 current_season_is_tournament: no
-previous_season: wfc-2024
+previous_season: wfc-2026
 current_games: 26
 current_goals: 6
 current_assists: 1
@@ -31,17 +31,17 @@ cup_goals: 0
 cup_assists: 0
 cup_points: 0
 cup_pim: 0
-previous_games: 5
+previous_games: 2
 previous_goals: 3
-previous_assists: 4
-previous_points: 7
-previous_pim: 2
-career_games: 31
-career_goals: 9
-career_assists: 5
-career_points: 14
+previous_assists: 2
+previous_points: 5
+previous_pim: 0
+career_games: 33
+career_goals: 12
+career_assists: 7
+career_points: 19
 career_pim: 2
-history_rows_csv: cz-25-26|playoffs|Czech Republic|FBC ČPP Bystroň Group OSTRAVA|2|0|0|0|0||cz-25-26|regular-season|Czech Republic|FBC ČPP Bystroň Group OSTRAVA|24|6|1|7|0||wfc-2024|tournament|IFF WFC|Slovenia|5|3|4|7|2
+history_rows_csv: cz-25-26|playoffs|Czech Republic|FBC ČPP Bystroň Group OSTRAVA|2|0|0|0|0||cz-25-26|regular-season|Czech Republic|FBC ČPP Bystroň Group OSTRAVA|24|6|1|7|0||wfc-2026|tournament|IFF WFC|Slovenia|2|3|2|5|0||wfc-2024|tournament|IFF WFC|Slovenia|5|3|4|7|2
 assists: 0
 games: 2
 goals: 0

@@ -1,4 +1,4 @@
-Date: 2026-12-06
+Date: 2026-12-07
 Title: Oliver Klčo
 Category: players
 Slug: player-582eae25a05ec1e7

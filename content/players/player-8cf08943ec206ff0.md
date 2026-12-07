@@ -1,4 +1,4 @@
-Date: 2026-12-06
+Date: 2026-12-07
 Title: Andris Briedis
 Category: players
 Slug: player-8cf08943ec206ff0

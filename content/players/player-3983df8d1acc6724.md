@@ -1,4 +1,4 @@
-Date: 2026-12-06
+Date: 2026-12-07
 Title: Ričards Eglītis
 Category: players
 Slug: player-3983df8d1acc6724

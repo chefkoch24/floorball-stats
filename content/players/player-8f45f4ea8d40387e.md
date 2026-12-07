@@ -1,4 +1,4 @@
-Date: 2026-12-06
+Date: 2026-12-07
 Title: Anna Marttala
 Category: players
 Slug: player-8f45f4ea8d40387e

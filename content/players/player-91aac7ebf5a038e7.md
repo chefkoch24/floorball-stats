@@ -1,4 +1,4 @@
-Date: 2026-12-06
+Date: 2026-12-07
 Title: Matúš Gajdoš
 Category: players
 Slug: player-91aac7ebf5a038e7
@@ -7,7 +7,7 @@ player: Matúš Gajdoš
 player_uid: player-91aac7ebf5a038e7
 team: HDT.cz Florbal Vary Bohemians
 league: Czech Republic
-season_count: 3
+season_count: 4
 current_season: cz-26-27
 current_season_is_tournament: no
 previous_season: cz-25-26
@@ -36,12 +36,12 @@ previous_goals: 31
 previous_assists: 26
 previous_points: 57
 previous_pim: 6
-career_games: 53
-career_goals: 40
+career_games: 54
+career_goals: 41
 career_assists: 39
-career_points: 79
+career_points: 80
 career_pim: 10
-history_rows_csv: cz-26-27|regular-season|Czech Republic|HDT.cz Florbal Vary Bohemians|10|5|9|14|0||cz-25-26|playoffs|Czech Republic|HDT.cz Florbal Vary Bohemians|10|4|4|8|2||cz-25-26|regular-season|Czech Republic|HDT.cz Florbal Vary Bohemians|26|27|22|49|4||wfc-2024|tournament|IFF WFC|Slovakia|7|4|4|8|4
+history_rows_csv: cz-26-27|regular-season|Czech Republic|HDT.cz Florbal Vary Bohemians|10|5|9|14|0||cz-25-26|playoffs|Czech Republic|HDT.cz Florbal Vary Bohemians|10|4|4|8|2||cz-25-26|regular-season|Czech Republic|HDT.cz Florbal Vary Bohemians|26|27|22|49|4||wfc-2026|tournament|IFF WFC|Slovakia|1|1|0|1|0||wfc-2024|tournament|IFF WFC|Slovakia|7|4|4|8|4
 assists: 9
 games: 10
 goals: 5

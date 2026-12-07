@@ -1,4 +1,4 @@
-Date: 2026-12-06
+Date: 2026-12-07
 Title: Lukas Eldholm
 Category: players
 Slug: player-8c75f9a50bd7b390
@@ -7,10 +7,10 @@ player: Lukas Eldholm
 player_uid: player-8c75f9a50bd7b390
 team: Linköping IBK
 league: Sweden
-season_count: 2
+season_count: 3
 current_season: se-25-26
 current_season_is_tournament: no
-previous_season: wfc-2024
+previous_season: wfc-2026
 current_games: 36
 current_goals: 14
 current_assists: 7
@@ -31,17 +31,17 @@ cup_goals: 0
 cup_assists: 0
 cup_points: 0
 cup_pim: 0
-previous_games: 6
-previous_goals: 8
-previous_assists: 3
-previous_points: 11
-previous_pim: 2
-career_games: 42
-career_goals: 22
+previous_games: 1
+previous_goals: 1
+previous_assists: 0
+previous_points: 1
+previous_pim: 0
+career_games: 43
+career_goals: 23
 career_assists: 10
-career_points: 32
+career_points: 33
 career_pim: 8
-history_rows_csv: se-25-26|playoffs|Sweden|Linköping IBK|11|5|1|6|2||se-25-26|regular-season|Sweden|Linköping IBK|25|9|6|15|4||wfc-2024|tournament|IFF WFC|Denmark|6|8|3|11|2
+history_rows_csv: se-25-26|playoffs|Sweden|Linköping IBK|11|5|1|6|2||se-25-26|regular-season|Sweden|Linköping IBK|25|9|6|15|4||wfc-2026|tournament|IFF WFC|Denmark|1|1|0|1|0||wfc-2024|tournament|IFF WFC|Denmark|6|8|3|11|2
 assists: 1
 games: 11
 goals: 5

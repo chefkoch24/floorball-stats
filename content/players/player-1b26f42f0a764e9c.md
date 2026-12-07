@@ -1,4 +1,4 @@
-Date: 2026-12-06
+Date: 2026-12-07
 Title: Zgierska Nel Anna
 Category: players
 Slug: player-1b26f42f0a764e9c

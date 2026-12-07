@@ -1,4 +1,4 @@
-Date: 2026-12-06
+Date: 2026-12-07
 Title: Larinja Speck
 Category: players
 Slug: player-b516708ba831dba5

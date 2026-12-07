@@ -1,4 +1,4 @@
-Date: 2026-12-06
+Date: 2026-12-07
 Title: Juho Riihimäki
 Category: players
 Slug: player-c5f7ca73683497cb

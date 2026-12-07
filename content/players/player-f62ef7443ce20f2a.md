@@ -1,4 +1,4 @@
-Date: 2026-12-06
+Date: 2026-12-07
 Title: Kārlis Pupils
 Category: players
 Slug: player-f62ef7443ce20f2a

@@ -1,4 +1,4 @@
-Date: 2026-12-06
+Date: 2026-12-07
 Title: Markéta Vrlíková
 Category: players
 Slug: player-35bd1df3b07181b4
@@ -11,12 +11,12 @@ season_count: 1
 current_season: czw-26-27
 current_season_is_tournament: no
 previous_season: n.a.
-current_games: 12
+current_games: 13
 current_goals: 5
 current_assists: 2
 current_points: 7
 current_pim: 2
-regular_games: 11
+regular_games: 12
 regular_goals: 4
 regular_assists: 2
 regular_points: 6
@@ -36,18 +36,18 @@ previous_goals: 0
 previous_assists: 0
 previous_points: 0
 previous_pim: 0
-career_games: 11
+career_games: 12
 career_goals: 4
 career_assists: 2
 career_points: 6
 career_pim: 2
-history_rows_csv: czw-26-27|regular-season|Czech Republic Women|Prague Tigers Nehvizdy|11|4|2|6|2||czw-26-27|cup|Czech Republic Women|Prague Tigers Nehvizdy|1|1|0|1|0
+history_rows_csv: czw-26-27|regular-season|Czech Republic Women|Prague Tigers Nehvizdy|12|4|2|6|2||czw-26-27|cup|Czech Republic Women|Prague Tigers Nehvizdy|1|1|0|1|0
 assists: 2
-games: 11
+games: 12
 goals: 4
 penalties: 1
 phase: regular-season
 pim: 2
 points: 6
-rank: 71
+rank: 75
 season: czw-26-27

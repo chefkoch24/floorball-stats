@@ -1,4 +1,4 @@
-Date: 2026-12-06
+Date: 2026-12-07
 Title: Ričards Riekstiņš
 Category: players
 Slug: player-4bba36dc7083ba2b

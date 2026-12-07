@@ -1,4 +1,4 @@
-Date: 2026-12-06
+Date: 2026-12-07
 Title: Tomas Nushart
 Category: players
 Slug: player-70a514f01aaae9f6

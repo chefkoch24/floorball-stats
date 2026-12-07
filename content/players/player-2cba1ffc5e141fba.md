@@ -1,4 +1,4 @@
-Date: 2026-12-06
+Date: 2026-12-07
 Title: Anton Weyrauch
 Category: players
 Slug: player-2cba1ffc5e141fba

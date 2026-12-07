@@ -1,4 +1,4 @@
-Date: 2026-12-06
+Date: 2026-12-07
 Title: Toms Gredzens
 Category: players
 Slug: player-ee167bf6a5b45b08

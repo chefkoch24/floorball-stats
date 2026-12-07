@@ -1,4 +1,4 @@
-Date: 2026-12-06
+Date: 2026-12-07
 Title: Saana Kurvinen
 Category: players
 Slug: player-a74f9e98575a2ca7

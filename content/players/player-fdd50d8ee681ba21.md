@@ -1,4 +1,4 @@
-Date: 2026-12-06
+Date: 2026-12-07
 Title: Anežka Macháčková
 Category: players
 Slug: player-fdd50d8ee681ba21
@@ -49,5 +49,5 @@ penalties: 1
 phase: regular-season
 pim: 2
 points: 2
-rank: 145
+rank: 149
 season: czw-26-27

@@ -1,4 +1,4 @@
-Date: 2026-12-06
+Date: 2026-12-07
 Title: Jonáš Bagín
 Category: players
 Slug: player-0c97e1b6ac0b0c50

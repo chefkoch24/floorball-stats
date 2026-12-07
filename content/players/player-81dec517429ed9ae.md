@@ -1,4 +1,4 @@
-Date: 2026-12-06
+Date: 2026-12-07
 Title: Štěpán Novák
 Category: players
 Slug: player-81dec517429ed9ae

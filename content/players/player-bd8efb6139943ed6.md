@@ -1,4 +1,4 @@
-Date: 2026-12-06
+Date: 2026-12-07
 Title: Matěj Horák
 Category: players
 Slug: player-bd8efb6139943ed6

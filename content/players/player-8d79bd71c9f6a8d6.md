@@ -1,4 +1,4 @@
-Date: 2026-12-06
+Date: 2026-12-07
 Title: Michaela Cendelínová
 Category: players
 Slug: player-8d79bd71c9f6a8d6
@@ -49,5 +49,5 @@ penalties: 2
 phase: regular-season
 pim: 4
 points: 5
-rank: 99
+rank: 100
 season: czw-26-27

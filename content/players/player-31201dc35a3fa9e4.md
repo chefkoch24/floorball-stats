@@ -1,4 +1,4 @@
-Date: 2026-12-06
+Date: 2026-12-07
 Title: Kristiāns Melkus
 Category: players
 Slug: player-31201dc35a3fa9e4

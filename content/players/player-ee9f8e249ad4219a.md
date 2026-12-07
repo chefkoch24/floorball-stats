@@ -1,4 +1,4 @@
-Date: 2026-12-06
+Date: 2026-12-07
 Title: Joachim Terjesen
 Category: players
 Slug: player-ee9f8e249ad4219a

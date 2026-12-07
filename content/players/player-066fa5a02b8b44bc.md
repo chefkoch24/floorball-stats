@@ -1,4 +1,4 @@
-Date: 2026-12-06
+Date: 2026-12-07
 Title: Monika Šolleová
 Category: players
 Slug: player-066fa5a02b8b44bc
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 1
-rank: 200
+rank: 201
 season: czw-26-27

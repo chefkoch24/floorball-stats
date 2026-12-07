@@ -1,4 +1,4 @@
-Date: 2026-12-06
+Date: 2026-12-07
 Title: David Johannesson
 Category: players
 Slug: player-a5f9f87e5f1f1fb0

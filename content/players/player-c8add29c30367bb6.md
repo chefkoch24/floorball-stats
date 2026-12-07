@@ -1,4 +1,4 @@
-Date: 2026-12-06
+Date: 2026-12-07
 Title: Ebba Linde
 Category: players
 Slug: player-c8add29c30367bb6

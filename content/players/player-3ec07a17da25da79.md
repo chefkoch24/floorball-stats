@@ -1,4 +1,4 @@
-Date: 2026-12-06
+Date: 2026-12-07
 Title: Daniēls Venšavs
 Category: players
 Slug: player-3ec07a17da25da79

@@ -1,4 +1,4 @@
-Date: 2026-12-06
+Date: 2026-12-07
 Title: Slezáková Bronislava
 Category: players
 Slug: player-3aae7ae5493a7245

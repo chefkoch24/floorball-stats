@@ -1,4 +1,4 @@
-Date: 2026-12-06
+Date: 2026-12-07
 Title: Jiří Procházka
 Category: players
 Slug: player-a0ecbf8765fc0d79

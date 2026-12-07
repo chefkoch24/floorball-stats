@@ -1,4 +1,4 @@
-Date: 2026-12-06
+Date: 2026-12-07
 Title: Kamila Verčimáková
 Category: players
 Slug: player-4f2d164e5c4ebc9e
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 6
-rank: 73
+rank: 77
 season: czw-26-27

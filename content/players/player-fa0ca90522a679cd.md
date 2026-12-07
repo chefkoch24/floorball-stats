@@ -1,4 +1,4 @@
-Date: 2026-12-06
+Date: 2026-12-07
 Title: Krišs Treimanis
 Category: players
 Slug: player-fa0ca90522a679cd

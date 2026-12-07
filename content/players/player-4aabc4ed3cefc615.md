@@ -1,4 +1,4 @@
-Date: 2026-12-06
+Date: 2026-12-07
 Title: Jesper Schmidt
 Category: players
 Slug: player-4aabc4ed3cefc615
@@ -7,14 +7,14 @@ player: Jesper Schmidt
 player_uid: player-4aabc4ed3cefc615
 team: Denmark
 league: IFF WFC
-season_count: 1
-current_season: wfc-2024
+season_count: 2
+current_season: wfc-2026
 current_season_is_tournament: yes
-previous_season: n.a.
+previous_season: wfc-2024
 current_games: 1
-current_goals: 0
+current_goals: 1
 current_assists: 0
-current_points: 0
+current_points: 1
 current_pim: 0
 regular_games: 0
 regular_goals: 0
@@ -31,23 +31,23 @@ cup_goals: 0
 cup_assists: 0
 cup_points: 0
 cup_pim: 0
-previous_games: 0
+previous_games: 1
 previous_goals: 0
 previous_assists: 0
 previous_points: 0
 previous_pim: 0
-career_games: 1
-career_goals: 0
+career_games: 2
+career_goals: 1
 career_assists: 0
-career_points: 0
+career_points: 1
 career_pim: 0
-history_rows_csv: wfc-2024|tournament|IFF WFC|Denmark|1|0|0|0|0
+history_rows_csv: wfc-2026|tournament|IFF WFC|Denmark|1|1|0|1|0||wfc-2024|tournament|IFF WFC|Denmark|1|0|0|0|0
 assists: 0
 games: 1
-goals: 0
+goals: 1
 penalties: 0
 phase: regular-season
 pim: 0
-points: 0
-rank: 241
-season: wfc-2024
+points: 1
+rank: 71
+season: wfc-2026

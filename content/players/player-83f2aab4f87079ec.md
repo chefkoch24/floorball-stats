@@ -1,4 +1,4 @@
-Date: 2026-12-06
+Date: 2026-12-07
 Title: Tomáš Jurica
 Category: players
 Slug: player-83f2aab4f87079ec

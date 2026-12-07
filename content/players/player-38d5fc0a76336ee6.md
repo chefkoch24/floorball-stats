@@ -1,4 +1,4 @@
-Date: 2026-12-06
+Date: 2026-12-07
 Title: Martin Wallberg
 Category: players
 Slug: player-38d5fc0a76336ee6

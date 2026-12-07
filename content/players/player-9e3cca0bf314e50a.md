@@ -1,4 +1,4 @@
-Date: 2026-12-06
+Date: 2026-12-07
 Title: Lena Lorenz
 Category: players
 Slug: player-9e3cca0bf314e50a

@@ -1,4 +1,4 @@
-Date: 2026-12-06
+Date: 2026-12-07
 Title: Karlis Stukans
 Category: players
 Slug: player-ac888a6686f804ed
@@ -7,10 +7,10 @@ player: Karlis Stukans
 player_uid: player-ac888a6686f804ed
 team: Nokian KrP
 league: Finland
-season_count: 2
+season_count: 3
 current_season: fi-25-26
 current_season_is_tournament: no
-previous_season: wfc-2024
+previous_season: wfc-2026
 current_games: 1
 current_goals: 0
 current_assists: 1
@@ -31,17 +31,17 @@ cup_goals: 0
 cup_assists: 0
 cup_points: 0
 cup_pim: 0
-previous_games: 7
-previous_goals: 4
-previous_assists: 2
-previous_points: 6
+previous_games: 1
+previous_goals: 0
+previous_assists: 0
+previous_points: 0
 previous_pim: 2
-career_games: 8
+career_games: 9
 career_goals: 4
 career_assists: 3
 career_points: 7
-career_pim: 2
-history_rows_csv: fi-25-26|regular-season|Finland|Nokian KrP|1|0|1|1|0||wfc-2024|tournament|IFF WFC|Latvia|7|4|2|6|2
+career_pim: 4
+history_rows_csv: fi-25-26|regular-season|Finland|Nokian KrP|1|0|1|1|0||wfc-2026|tournament|IFF WFC|Latvia|1|0|0|0|2||wfc-2024|tournament|IFF WFC|Latvia|7|4|2|6|2
 assists: 1
 games: 1
 goals: 0

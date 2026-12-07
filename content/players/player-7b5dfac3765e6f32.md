@@ -1,4 +1,4 @@
-Date: 2026-12-06
+Date: 2026-12-07
 Title: Jānis Ragovskis
 Category: players
 Slug: player-7b5dfac3765e6f32
@@ -7,7 +7,7 @@ player: Jānis Ragovskis
 player_uid: player-7b5dfac3765e6f32
 team: FK Talsi/TNSS/Krauzers
 league: Latvia
-season_count: 3
+season_count: 4
 current_season: lv-26-27
 current_season_is_tournament: no
 previous_season: lv-25-26
@@ -36,12 +36,12 @@ previous_goals: 46
 previous_assists: 28
 previous_points: 74
 previous_pim: 6
-career_games: 58
+career_games: 60
 career_goals: 62
-career_assists: 36
-career_points: 98
-career_pim: 10
-history_rows_csv: lv-26-27|regular-season|Latvia|FK Talsi/TNSS/Krauzers|12|14|6|20|4||lv-25-26|playoffs|Latvia|Talsu NSS/Krauzers|12|5|5|10|2||lv-25-26|regular-season|Latvia|Talsu NSS/Krauzers|27|41|23|64|4||wfc-2024|tournament|IFF WFC|Latvia|7|2|2|4|0
+career_assists: 38
+career_points: 100
+career_pim: 12
+history_rows_csv: lv-26-27|regular-season|Latvia|FK Talsi/TNSS/Krauzers|12|14|6|20|4||lv-25-26|playoffs|Latvia|Talsu NSS/Krauzers|12|5|5|10|2||lv-25-26|regular-season|Latvia|Talsu NSS/Krauzers|27|41|23|64|4||wfc-2026|tournament|IFF WFC|Latvia|2|0|2|2|2||wfc-2024|tournament|IFF WFC|Latvia|7|2|2|4|0
 assists: 6
 games: 12
 goals: 14

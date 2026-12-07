@@ -1,4 +1,4 @@
-Date: 2026-12-06
+Date: 2026-12-07
 Title: Leon Schweiger
 Category: players
 Slug: player-f252c2eb281c7eba
@@ -7,7 +7,7 @@ player: Leon Schweiger
 player_uid: player-f252c2eb281c7eba
 team: Berlin Rockets
 league: Germany
-season_count: 3
+season_count: 4
 current_season: 26-27
 current_season_is_tournament: no
 previous_season: 25-26
@@ -36,12 +36,12 @@ previous_goals: 8
 previous_assists: 6
 previous_points: 14
 previous_pim: 6
-career_games: 23
-career_goals: 17
+career_games: 25
+career_goals: 19
 career_assists: 11
-career_points: 28
-career_pim: 10
-history_rows_csv: 26-27|regular-season|Germany|Berlin Rockets|8|8|4|12|4||26-27|cup|Germany|Berlin Rockets|1|3|0|3|0||25-26|regular-season|Germany|Berlin Rockets|9|8|6|14|6||wfc-2024|tournament|IFF WFC|Estonia|6|1|1|2|0
+career_points: 30
+career_pim: 12
+history_rows_csv: 26-27|regular-season|Germany|Berlin Rockets|8|8|4|12|4||26-27|cup|Germany|Berlin Rockets|1|3|0|3|0||25-26|regular-season|Germany|Berlin Rockets|9|8|6|14|6||wfc-2026|tournament|IFF WFC|Estonia|2|2|0|2|2||wfc-2024|tournament|IFF WFC|Estonia|6|1|1|2|0
 assists: 4
 games: 8
 goals: 8

@@ -1,4 +1,4 @@
-Date: 2026-12-06
+Date: 2026-12-07
 Title: Emma Hedlund
 Category: players
 Slug: player-42c2c218d60cedd9

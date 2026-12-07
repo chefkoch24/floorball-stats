@@ -1,4 +1,4 @@
-Date: 2026-12-06
+Date: 2026-12-07
 Title: Noah Siegenthaler
 Category: players
 Slug: player-59db572fcd61b843
@@ -7,7 +7,7 @@ player: Noah Siegenthaler
 player_uid: player-59db572fcd61b843
 team: SV Wiler-Ersigen
 league: Switzerland
-season_count: 3
+season_count: 4
 current_season: ch-26-27
 current_season_is_tournament: no
 previous_season: ch-25-26
@@ -36,12 +36,12 @@ previous_goals: 8
 previous_assists: 14
 previous_points: 22
 previous_pim: 4
-career_games: 45
+career_games: 47
 career_goals: 11
-career_assists: 21
-career_points: 32
-career_pim: 4
-history_rows_csv: ch-26-27|regular-season|Switzerland|SV Wiler-Ersigen|8|0|6|6|0||ch-26-27|cup|Switzerland|SV Wiler-Ersigen|2|1|1|2|2||ch-25-26|playoffs|Switzerland|SV Wiler-Ersigen|10|1|4|5|0||ch-25-26|regular-season|Switzerland|SV Wiler-Ersigen|21|7|10|17|4||wfc-2024|tournament|IFF WFC|Switzerland|6|3|1|4|0
+career_assists: 22
+career_points: 33
+career_pim: 6
+history_rows_csv: ch-26-27|regular-season|Switzerland|SV Wiler-Ersigen|8|0|6|6|0||ch-26-27|cup|Switzerland|SV Wiler-Ersigen|2|1|1|2|2||ch-25-26|playoffs|Switzerland|SV Wiler-Ersigen|10|1|4|5|0||ch-25-26|regular-season|Switzerland|SV Wiler-Ersigen|21|7|10|17|4||wfc-2026|tournament|IFF WFC|Switzerland|2|0|1|1|2||wfc-2024|tournament|IFF WFC|Switzerland|6|3|1|4|0
 assists: 6
 games: 8
 goals: 0

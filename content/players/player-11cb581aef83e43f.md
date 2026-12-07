@@ -1,4 +1,4 @@
-Date: 2026-12-06
+Date: 2026-12-07
 Title: Frederik Kobberup
 Category: players
 Slug: player-11cb581aef83e43f
@@ -7,14 +7,14 @@ player: Frederik Kobberup
 player_uid: player-11cb581aef83e43f
 team: Denmark
 league: IFF WFC
-season_count: 1
-current_season: wfc-2024
+season_count: 2
+current_season: wfc-2026
 current_season_is_tournament: yes
-previous_season: n.a.
-current_games: 6
-current_goals: 1
-current_assists: 4
-current_points: 5
+previous_season: wfc-2024
+current_games: 1
+current_goals: 0
+current_assists: 2
+current_points: 2
 current_pim: 0
 regular_games: 0
 regular_goals: 0
@@ -31,23 +31,23 @@ cup_goals: 0
 cup_assists: 0
 cup_points: 0
 cup_pim: 0
-previous_games: 0
-previous_goals: 0
-previous_assists: 0
-previous_points: 0
+previous_games: 6
+previous_goals: 1
+previous_assists: 4
+previous_points: 5
 previous_pim: 0
-career_games: 6
+career_games: 7
 career_goals: 1
-career_assists: 4
-career_points: 5
+career_assists: 6
+career_points: 7
 career_pim: 0
-history_rows_csv: wfc-2024|tournament|IFF WFC|Denmark|6|1|4|5|0
+history_rows_csv: wfc-2026|tournament|IFF WFC|Denmark|1|0|2|2|0||wfc-2024|tournament|IFF WFC|Denmark|6|1|4|5|0
 assists: 2
-games: 3
-goals: 1
+games: 1
+goals: 0
 penalties: 0
-phase: playoffs
+phase: regular-season
 pim: 0
-points: 3
-rank: 62
-season: wfc-2024
+points: 2
+rank: 58
+season: wfc-2026

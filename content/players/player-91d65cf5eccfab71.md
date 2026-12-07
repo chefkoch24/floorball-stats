@@ -1,4 +1,4 @@
-Date: 2026-12-06
+Date: 2026-12-07
 Title: Bára Lysková
 Category: players
 Slug: player-91d65cf5eccfab71
@@ -49,5 +49,5 @@ penalties: 1
 phase: regular-season
 pim: 2
 points: 2
-rank: 163
+rank: 165
 season: czw-26-27

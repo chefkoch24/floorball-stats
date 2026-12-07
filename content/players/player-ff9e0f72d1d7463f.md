@@ -1,4 +1,4 @@
-Date: 2026-12-06
+Date: 2026-12-07
 Title: Ondrej Nemecek
 Category: players
 Slug: player-ff9e0f72d1d7463f
@@ -7,7 +7,7 @@ player: Ondrej Nemecek
 player_uid: player-ff9e0f72d1d7463f
 team: Tatran Střešovice
 league: Czech Republic
-season_count: 3
+season_count: 4
 current_season: cz-26-27
 current_season_is_tournament: no
 previous_season: se-25-26
@@ -36,12 +36,12 @@ previous_goals: 12
 previous_assists: 16
 previous_points: 28
 previous_pim: 6
-career_games: 52
-career_goals: 27
+career_games: 53
+career_goals: 28
 career_assists: 28
-career_points: 55
+career_points: 56
 career_pim: 16
-history_rows_csv: cz-26-27|regular-season|Czech Republic|Tatran Střešovice|11|9|9|18|4||cc-26-27|tournament|IFF Champions Cup|Tatran Střešovice|2|1|2|3|0||se-25-26|playoffs|Sweden|Storvreta IBK|7|0|5|5|2||se-25-26|regular-season|Sweden|Storvreta IBK|26|12|11|23|4||wfc-2024|tournament|IFF WFC|Czechia|6|5|1|6|6
+history_rows_csv: cz-26-27|regular-season|Czech Republic|Tatran Střešovice|11|9|9|18|4||cc-26-27|tournament|IFF Champions Cup|Tatran Střešovice|2|1|2|3|0||se-25-26|playoffs|Sweden|Storvreta IBK|7|0|5|5|2||se-25-26|regular-season|Sweden|Storvreta IBK|26|12|11|23|4||wfc-2026|tournament|IFF WFC|Czechia|1|1|0|1|0||wfc-2024|tournament|IFF WFC|Czechia|6|5|1|6|6
 assists: 9
 games: 11
 goals: 9

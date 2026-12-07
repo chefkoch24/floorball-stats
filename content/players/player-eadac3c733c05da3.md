@@ -1,4 +1,4 @@
-Date: 2026-12-06
+Date: 2026-12-07
 Title: Matej Martoňák
 Category: players
 Slug: player-eadac3c733c05da3

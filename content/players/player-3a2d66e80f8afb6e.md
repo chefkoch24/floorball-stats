@@ -1,4 +1,4 @@
-Date: 2026-12-06
+Date: 2026-12-07
 Title: Liina Jälkö
 Category: players
 Slug: player-3a2d66e80f8afb6e

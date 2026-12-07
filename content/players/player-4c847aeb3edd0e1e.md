@@ -1,4 +1,4 @@
-Date: 2026-12-06
+Date: 2026-12-07
 Title: Vendula Štolbová
 Category: players
 Slug: player-4c847aeb3edd0e1e
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 3
-rank: 133
+rank: 134
 season: czw-26-27

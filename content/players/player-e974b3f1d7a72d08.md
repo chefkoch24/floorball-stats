@@ -1,4 +1,4 @@
-Date: 2026-12-06
+Date: 2026-12-07
 Title: Henna Piironen
 Category: players
 Slug: player-e974b3f1d7a72d08

@@ -1,4 +1,4 @@
-Date: 2026-12-06
+Date: 2026-12-07
 Title: Daniels Janis Anis
 Category: players
 Slug: player-00e93da6ee97d2d3
@@ -7,7 +7,7 @@ player: Daniels Janis Anis
 player_uid: player-00e93da6ee97d2d3
 team: UHC Uster
 league: Switzerland
-season_count: 2
+season_count: 3
 current_season: ch-26-27
 current_season_is_tournament: no
 previous_season: ch-25-26
@@ -36,12 +36,12 @@ previous_goals: 28
 previous_assists: 9
 previous_points: 37
 previous_pim: 12
-career_games: 34
-career_goals: 43
+career_games: 35
+career_goals: 46
 career_assists: 12
-career_points: 55
+career_points: 58
 career_pim: 22
-history_rows_csv: ch-26-27|regular-season|Switzerland|UHC Uster|10|15|3|18|10||ch-26-27|cup|Switzerland|UHC Uster|3|6|0|6|0||ch-25-26|playoffs|Switzerland|UHC Uster|4|5|2|7|0||ch-25-26|regular-season|Switzerland|UHC Uster|20|23|7|30|12
+history_rows_csv: ch-26-27|regular-season|Switzerland|UHC Uster|10|15|3|18|10||ch-26-27|cup|Switzerland|UHC Uster|3|6|0|6|0||ch-25-26|playoffs|Switzerland|UHC Uster|4|5|2|7|0||ch-25-26|regular-season|Switzerland|UHC Uster|20|23|7|30|12||wfc-2026|tournament|IFF WFC|Latvia|1|3|0|3|0
 assists: 3
 games: 10
 goals: 15

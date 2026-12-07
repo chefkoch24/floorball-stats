@@ -1,4 +1,4 @@
-Date: 2026-12-06
+Date: 2026-12-07
 Title: Paavo Hakala
 Category: players
 Slug: player-55404c859d01deaf

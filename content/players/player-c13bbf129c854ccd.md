@@ -1,4 +1,4 @@
-Date: 2026-12-06
+Date: 2026-12-07
 Title: Jakub Klobučník
 Category: players
 Slug: player-c13bbf129c854ccd

@@ -1,4 +1,4 @@
-Date: 2026-12-06
+Date: 2026-12-07
 Title: Lauri Alkki
 Category: players
 Slug: player-93d53ea4da9cd66e

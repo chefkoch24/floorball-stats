@@ -1,4 +1,4 @@
-Date: 2026-12-06
+Date: 2026-12-07
 Title: Leander Wittig
 Category: players
 Slug: player-0c38435a98edd4b8

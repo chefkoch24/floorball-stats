@@ -1,4 +1,4 @@
-Date: 2026-12-06
+Date: 2026-12-07
 Title: Lisa Andersson
 Category: players
 Slug: player-e5ca4b0aff5bc86d

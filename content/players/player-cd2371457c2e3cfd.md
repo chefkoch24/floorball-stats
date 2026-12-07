@@ -1,4 +1,4 @@
-Date: 2026-12-06
+Date: 2026-12-07
 Title: Nino Bühler
 Category: players
 Slug: player-cd2371457c2e3cfd

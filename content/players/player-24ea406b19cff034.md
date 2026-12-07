@@ -1,4 +1,4 @@
-Date: 2026-12-06
+Date: 2026-12-07
 Title: Jan Zaugg
 Category: players
 Slug: player-24ea406b19cff034
@@ -7,7 +7,7 @@ player: Jan Zaugg
 player_uid: player-24ea406b19cff034
 team: Floorball Köniz Bern
 league: Switzerland
-season_count: 3
+season_count: 4
 current_season: ch-26-27
 current_season_is_tournament: no
 previous_season: ch-25-26
@@ -36,12 +36,12 @@ previous_goals: 31
 previous_assists: 10
 previous_points: 41
 previous_pim: 4
-career_games: 43
-career_goals: 52
-career_assists: 17
-career_points: 69
+career_games: 44
+career_goals: 53
+career_assists: 18
+career_points: 71
 career_pim: 12
-history_rows_csv: ch-26-27|regular-season|Switzerland|Floorball Köniz Bern|10|15|5|20|2||ch-26-27|cup|Switzerland|Floorball Köniz Bern|3|3|4|7|2||ch-25-26|playoffs|Switzerland|Floorball Köniz Bern|6|4|4|8|2||ch-25-26|regular-season|Switzerland|Floorball Köniz Bern|21|27|6|33|2||wfc-2024|tournament|IFF WFC|Switzerland|6|6|2|8|6
+history_rows_csv: ch-26-27|regular-season|Switzerland|Floorball Köniz Bern|10|15|5|20|2||ch-26-27|cup|Switzerland|Floorball Köniz Bern|3|3|4|7|2||ch-25-26|playoffs|Switzerland|Floorball Köniz Bern|6|4|4|8|2||ch-25-26|regular-season|Switzerland|Floorball Köniz Bern|21|27|6|33|2||wfc-2026|tournament|IFF WFC|Switzerland|1|1|1|2|0||wfc-2024|tournament|IFF WFC|Switzerland|6|6|2|8|6
 assists: 5
 games: 10
 goals: 15

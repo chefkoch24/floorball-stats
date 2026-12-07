@@ -1,4 +1,4 @@
-Date: 2026-12-06
+Date: 2026-12-07
 Title: Pēteris Trekše
 Category: players
 Slug: player-76f21fee6e39a6f3
@@ -7,7 +7,7 @@ player: Pēteris Trekše
 player_uid: player-76f21fee6e39a6f3
 team: SV Wiler-Ersigen
 league: Switzerland
-season_count: 3
+season_count: 4
 current_season: ch-26-27
 current_season_is_tournament: no
 previous_season: fi-25-26
@@ -36,12 +36,12 @@ previous_goals: 11
 previous_assists: 17
 previous_points: 28
 previous_pim: 8
-career_games: 38
-career_goals: 23
-career_assists: 25
-career_points: 48
+career_games: 40
+career_goals: 27
+career_assists: 27
+career_points: 54
 career_pim: 10
-history_rows_csv: ch-26-27|regular-season|Switzerland|SV Wiler-Ersigen|9|10|6|16|0||ch-26-27|cup|Switzerland|SV Wiler-Ersigen|3|3|1|4|0||fi-25-26|regular-season|Finland|Classic|22|11|17|28|8||wfc-2024|tournament|IFF WFC|Latvia|7|2|2|4|2
+history_rows_csv: ch-26-27|regular-season|Switzerland|SV Wiler-Ersigen|9|10|6|16|0||ch-26-27|cup|Switzerland|SV Wiler-Ersigen|3|3|1|4|0||fi-25-26|regular-season|Finland|Classic|22|11|17|28|8||wfc-2026|tournament|IFF WFC|Latvia|2|4|2|6|0||wfc-2024|tournament|IFF WFC|Latvia|7|2|2|4|2
 assists: 6
 games: 9
 goals: 10

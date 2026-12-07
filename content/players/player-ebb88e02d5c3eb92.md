@@ -1,4 +1,4 @@
-Date: 2026-12-06
+Date: 2026-12-07
 Title: Luka Podobnik
 Category: players
 Slug: player-ebb88e02d5c3eb92
@@ -7,15 +7,15 @@ player: Luka Podobnik
 player_uid: player-ebb88e02d5c3eb92
 team: Slovenia
 league: IFF WFC
-season_count: 1
-current_season: wfc-2024
+season_count: 2
+current_season: wfc-2026
 current_season_is_tournament: yes
-previous_season: n.a.
-current_games: 5
-current_goals: 1
-current_assists: 0
-current_points: 1
-current_pim: 0
+previous_season: wfc-2024
+current_games: 1
+current_goals: 0
+current_assists: 3
+current_points: 3
+current_pim: 2
 regular_games: 0
 regular_goals: 0
 regular_assists: 0
@@ -31,23 +31,23 @@ cup_goals: 0
 cup_assists: 0
 cup_points: 0
 cup_pim: 0
-previous_games: 0
-previous_goals: 0
+previous_games: 5
+previous_goals: 1
 previous_assists: 0
-previous_points: 0
+previous_points: 1
 previous_pim: 0
-career_games: 5
+career_games: 6
 career_goals: 1
-career_assists: 0
-career_points: 1
-career_pim: 0
-history_rows_csv: wfc-2024|tournament|IFF WFC|Slovenia|5|1|0|1|0
-assists: 0
-games: 2
-goals: 1
-penalties: 0
-phase: playoffs
-pim: 0
-points: 1
-rank: 147
-season: wfc-2024
+career_assists: 3
+career_points: 4
+career_pim: 2
+history_rows_csv: wfc-2026|tournament|IFF WFC|Slovenia|1|0|3|3|2||wfc-2024|tournament|IFF WFC|Slovenia|5|1|0|1|0
+assists: 3
+games: 1
+goals: 0
+penalties: 1
+phase: regular-season
+pim: 2
+points: 3
+rank: 31
+season: wfc-2026

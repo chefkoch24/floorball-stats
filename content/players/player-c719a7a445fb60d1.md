@@ -1,4 +1,4 @@
-Date: 2026-12-06
+Date: 2026-12-07
 Title: David Kryl
 Category: players
 Slug: player-c719a7a445fb60d1

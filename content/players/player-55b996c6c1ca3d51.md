@@ -1,4 +1,4 @@
-Date: 2026-12-06
+Date: 2026-12-07
 Title: Nicola Bischofberger
 Category: players
 Slug: player-55b996c6c1ca3d51

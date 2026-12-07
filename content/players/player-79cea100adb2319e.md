@@ -1,4 +1,4 @@
-Date: 2026-12-06
+Date: 2026-12-07
 Title: Petra Aallonen
 Category: players
 Slug: player-79cea100adb2319e

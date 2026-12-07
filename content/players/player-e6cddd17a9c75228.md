@@ -1,4 +1,4 @@
-Date: 2026-12-06
+Date: 2026-12-07
 Title: Pinja Koivumäki
 Category: players
 Slug: player-e6cddd17a9c75228

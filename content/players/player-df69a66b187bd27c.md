@@ -1,4 +1,4 @@
-Date: 2026-12-06
+Date: 2026-12-07
 Title: Michaela Kubeckova
 Category: players
 Slug: player-df69a66b187bd27c

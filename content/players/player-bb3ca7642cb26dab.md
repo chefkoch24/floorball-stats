@@ -1,0 +1,53 @@
+Date: 2026-12-07
+Title: Aleksi Rannikko
+Category: players
+Slug: player-bb3ca7642cb26dab
+type: player
+player: Aleksi Rannikko
+player_uid: player-bb3ca7642cb26dab
+team: Canada
+league: IFF WFC
+season_count: 1
+current_season: wfc-2026
+current_season_is_tournament: yes
+previous_season: n.a.
+current_games: 1
+current_goals: 2
+current_assists: 0
+current_points: 2
+current_pim: 0
+regular_games: 0
+regular_goals: 0
+regular_assists: 0
+regular_points: 0
+regular_pim: 0
+playoff_games: 0
+playoff_goals: 0
+playoff_assists: 0
+playoff_points: 0
+playoff_pim: 0
+cup_games: 0
+cup_goals: 0
+cup_assists: 0
+cup_points: 0
+cup_pim: 0
+previous_games: 0
+previous_goals: 0
+previous_assists: 0
+previous_points: 0
+previous_pim: 0
+career_games: 1
+career_goals: 2
+career_assists: 0
+career_points: 2
+career_pim: 0
+history_rows_csv: wfc-2026|tournament|IFF WFC|Canada|1|2|0|2|0
+assists: 0
+games: 1
+goals: 2
+penalties: 0
+phase: regular-season
+pim: 0
+points: 2
+rank: 33
+season: wfc-2026

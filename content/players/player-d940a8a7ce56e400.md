@@ -1,4 +1,4 @@
-Date: 2026-12-06
+Date: 2026-12-07
 Title: Teemu Lakso
 Category: players
 Slug: player-d940a8a7ce56e400

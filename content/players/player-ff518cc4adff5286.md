@@ -1,4 +1,4 @@
-Date: 2026-12-06
+Date: 2026-12-07
 Title: Török Gréti
 Category: players
 Slug: player-ff518cc4adff5286

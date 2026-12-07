@@ -1,4 +1,4 @@
-Date: 2026-12-06
+Date: 2026-12-07
 Title: Kevin Haglund
 Category: players
 Slug: player-01b45400b195ffed
@@ -7,7 +7,7 @@ player: Kevin Haglund
 player_uid: player-01b45400b195ffed
 team: FBC Kalmarsund
 league: Sweden
-season_count: 3
+season_count: 4
 current_season: se-26-27
 current_season_is_tournament: no
 previous_season: se-25-26
@@ -36,12 +36,12 @@ previous_goals: 19
 previous_assists: 14
 previous_points: 33
 previous_pim: 22
-career_games: 40
+career_games: 41
 career_goals: 26
-career_assists: 17
-career_points: 43
+career_assists: 18
+career_points: 44
 career_pim: 32
-history_rows_csv: se-26-27|regular-season|Sweden|FBC Kalmarsund|7|6|2|8|6||se-26-27|cup|Sweden|FBC Kalmarsund|2|4|1|5|6||se-25-26|playoffs|Sweden|FBC Kalmarsund|4|2|2|4|8||se-25-26|regular-season|Sweden|FBC Kalmarsund|23|17|12|29|14||wfc-2024|tournament|IFF WFC|Sweden|6|1|1|2|4
+history_rows_csv: se-26-27|regular-season|Sweden|FBC Kalmarsund|7|6|2|8|6||se-26-27|cup|Sweden|FBC Kalmarsund|2|4|1|5|6||se-25-26|playoffs|Sweden|FBC Kalmarsund|4|2|2|4|8||se-25-26|regular-season|Sweden|FBC Kalmarsund|23|17|12|29|14||wfc-2026|tournament|IFF WFC|Sweden|1|0|1|1|0||wfc-2024|tournament|IFF WFC|Sweden|6|1|1|2|4
 assists: 2
 games: 7
 goals: 6

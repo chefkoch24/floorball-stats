@@ -1,4 +1,4 @@
-Date: 2026-12-06
+Date: 2026-12-07
 Title: Nikola Hermannova
 Category: players
 Slug: player-accd3ff27df77cb5
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 4
-rank: 111
+rank: 116
 season: czw-26-27

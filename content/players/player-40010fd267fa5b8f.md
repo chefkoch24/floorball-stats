@@ -1,4 +1,4 @@
-Date: 2026-12-06
+Date: 2026-12-07
 Title: Eemeli Salin
 Category: players
 Slug: player-40010fd267fa5b8f
@@ -7,7 +7,7 @@ player: Eemeli Salin
 player_uid: player-40010fd267fa5b8f
 team: Classic
 league: Finland
-season_count: 3
+season_count: 4
 current_season: fi-26-27
 current_season_is_tournament: no
 previous_season: fi-25-26
@@ -36,12 +36,12 @@ previous_goals: 30
 previous_assists: 19
 previous_points: 49
 previous_pim: 2
-career_games: 39
-career_goals: 50
+career_games: 40
+career_goals: 51
 career_assists: 31
-career_points: 81
+career_points: 82
 career_pim: 2
-history_rows_csv: fi-26-27|regular-season|Finland|Classic|11|18|10|28|0||fi-25-26|regular-season|Finland|Classic|22|30|19|49|2||wfc-2024|tournament|IFF WFC|Finland|6|2|2|4|0
+history_rows_csv: fi-26-27|regular-season|Finland|Classic|11|18|10|28|0||fi-25-26|regular-season|Finland|Classic|22|30|19|49|2||wfc-2026|tournament|IFF WFC|Finland|1|1|0|1|0||wfc-2024|tournament|IFF WFC|Finland|6|2|2|4|0
 assists: 10
 games: 11
 goals: 18

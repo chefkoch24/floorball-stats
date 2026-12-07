@@ -1,4 +1,4 @@
-Date: 2026-12-06
+Date: 2026-12-07
 Title: Samuli Leppäniemi
 Category: players
 Slug: player-ff4c0be735a18845

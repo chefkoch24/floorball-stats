@@ -1,4 +1,4 @@
-Date: 2026-12-06
+Date: 2026-12-07
 Title: Veronika Králová
 Category: players
 Slug: player-5ef9d34ec1e53e4c
@@ -11,12 +11,12 @@ season_count: 1
 current_season: czw-26-27
 current_season_is_tournament: no
 previous_season: n.a.
-current_games: 31
+current_games: 33
 current_goals: 4
 current_assists: 2
 current_points: 6
 current_pim: 6
-regular_games: 22
+regular_games: 24
 regular_goals: 2
 regular_assists: 2
 regular_points: 4
@@ -36,18 +36,18 @@ previous_goals: 0
 previous_assists: 0
 previous_points: 0
 previous_pim: 0
-career_games: 22
+career_games: 24
 career_goals: 2
 career_assists: 2
 career_points: 4
 career_pim: 4
-history_rows_csv: czw-26-27|regular-season|Czech Republic Women|K1 Florbal Brno Židenice|22|2|2|4|4||czw-26-27|cup|Czech Republic Women|K1 Florbal Brno Židenice|9|2|0|2|2
+history_rows_csv: czw-26-27|regular-season|Czech Republic Women|K1 Florbal Brno Židenice|24|2|2|4|4||czw-26-27|cup|Czech Republic Women|K1 Florbal Brno Židenice|9|2|0|2|2
 assists: 2
-games: 22
+games: 24
 goals: 2
 penalties: 2
 phase: regular-season
 pim: 4
 points: 4
-rank: 112
+rank: 117
 season: czw-26-27

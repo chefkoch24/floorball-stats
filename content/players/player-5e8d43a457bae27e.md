@@ -1,4 +1,4 @@
-Date: 2026-12-06
+Date: 2026-12-07
 Title: Adriana Hýsková
 Category: players
 Slug: player-5e8d43a457bae27e
@@ -49,5 +49,5 @@ penalties: 2
 phase: regular-season
 pim: 4
 points: 8
-rank: 50
+rank: 52
 season: czw-26-27

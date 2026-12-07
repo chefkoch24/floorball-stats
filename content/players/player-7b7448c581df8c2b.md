@@ -1,4 +1,4 @@
-Date: 2026-12-06
+Date: 2026-12-07
 Title: Katerina Seemannova
 Category: players
 Slug: player-7b7448c581df8c2b
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 6
-rank: 77
+rank: 82
 season: czw-26-27

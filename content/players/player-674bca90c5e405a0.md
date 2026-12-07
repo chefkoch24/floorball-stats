@@ -1,4 +1,4 @@
-Date: 2026-12-06
+Date: 2026-12-07
 Title: Egert Unga
 Category: players
 Slug: player-674bca90c5e405a0
@@ -7,15 +7,15 @@ player: Egert Unga
 player_uid: player-674bca90c5e405a0
 team: Estonia
 league: IFF WFC
-season_count: 1
-current_season: wfc-2024
+season_count: 2
+current_season: wfc-2026
 current_season_is_tournament: yes
-previous_season: n.a.
-current_games: 6
-current_goals: 2
+previous_season: wfc-2024
+current_games: 1
+current_goals: 1
 current_assists: 1
-current_points: 3
-current_pim: 2
+current_points: 2
+current_pim: 0
 regular_games: 0
 regular_goals: 0
 regular_assists: 0
@@ -31,23 +31,23 @@ cup_goals: 0
 cup_assists: 0
 cup_points: 0
 cup_pim: 0
-previous_games: 0
-previous_goals: 0
-previous_assists: 0
-previous_points: 0
-previous_pim: 0
-career_games: 6
-career_goals: 2
-career_assists: 1
-career_points: 3
+previous_games: 6
+previous_goals: 2
+previous_assists: 1
+previous_points: 3
+previous_pim: 2
+career_games: 7
+career_goals: 3
+career_assists: 2
+career_points: 5
 career_pim: 2
-history_rows_csv: wfc-2024|tournament|IFF WFC|Estonia|6|2|1|3|2
+history_rows_csv: wfc-2026|tournament|IFF WFC|Estonia|1|1|1|2|0||wfc-2024|tournament|IFF WFC|Estonia|6|2|1|3|2
 assists: 1
-games: 3
+games: 1
 goals: 1
 penalties: 0
-phase: playoffs
+phase: regular-season
 pim: 0
 points: 2
-rank: 89
-season: wfc-2024
+rank: 43
+season: wfc-2026

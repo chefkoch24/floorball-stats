@@ -1,4 +1,4 @@
-Date: 2026-12-06
+Date: 2026-12-07
 Title: Alexander Rinefalk
 Category: players
 Slug: player-b907d047eb53da1b
@@ -7,10 +7,10 @@ player: Alexander Rinefalk
 player_uid: player-b907d047eb53da1b
 team: Unihockey Basel Regio
 league: Switzerland
-season_count: 2
+season_count: 3
 current_season: ch-25-26
 current_season_is_tournament: no
-previous_season: wfc-2024
+previous_season: wfc-2026
 current_games: 19
 current_goals: 9
 current_assists: 6
@@ -31,17 +31,17 @@ cup_goals: 0
 cup_assists: 0
 cup_points: 0
 cup_pim: 0
-previous_games: 5
-previous_goals: 1
-previous_assists: 6
-previous_points: 7
+previous_games: 1
+previous_goals: 0
+previous_assists: 3
+previous_points: 3
 previous_pim: 0
-career_games: 24
+career_games: 25
 career_goals: 10
-career_assists: 12
-career_points: 22
+career_assists: 15
+career_points: 25
 career_pim: 0
-history_rows_csv: ch-25-26|regular-season|Switzerland|Unihockey Basel Regio|19|9|6|15|0||wfc-2024|tournament|IFF WFC|Thailand|5|1|6|7|0
+history_rows_csv: ch-25-26|regular-season|Switzerland|Unihockey Basel Regio|19|9|6|15|0||wfc-2026|tournament|IFF WFC|Thailand|1|0|3|3|0||wfc-2024|tournament|IFF WFC|Thailand|5|1|6|7|0
 assists: 6
 games: 19
 goals: 9

@@ -1,4 +1,4 @@
-Date: 2026-12-06
+Date: 2026-12-07
 Title: Greta Hentschel
 Category: players
 Slug: player-a7eeb7033c18d3f6

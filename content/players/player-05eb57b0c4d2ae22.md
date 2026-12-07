@@ -1,4 +1,4 @@
-Date: 2026-12-06
+Date: 2026-12-07
 Title: Henriks Šķēle
 Category: players
 Slug: player-05eb57b0c4d2ae22

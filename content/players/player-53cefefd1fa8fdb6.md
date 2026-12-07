@@ -1,4 +1,4 @@
-Date: 2026-12-06
+Date: 2026-12-07
 Title: Kateřina Radostová
 Category: players
 Slug: player-53cefefd1fa8fdb6
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 9
-rank: 44
+rank: 45
 season: czw-26-27

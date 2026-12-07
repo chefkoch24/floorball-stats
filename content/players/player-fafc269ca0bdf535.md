@@ -1,4 +1,4 @@
-Date: 2026-12-06
+Date: 2026-12-07
 Title: Linards Putniņš
 Category: players
 Slug: player-fafc269ca0bdf535

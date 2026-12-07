@@ -1,4 +1,4 @@
-Date: 2026-12-06
+Date: 2026-12-07
 Title: Arttu Pylväläinen
 Category: players
 Slug: player-97b30daea1cd8df6

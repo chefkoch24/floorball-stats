@@ -1,4 +1,4 @@
-Date: 2026-12-06
+Date: 2026-12-07
 Title: Emīlija Salaciete
 Category: players
 Slug: player-40d1ad549f1d5e65

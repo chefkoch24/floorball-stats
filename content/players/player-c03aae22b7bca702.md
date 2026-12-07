@@ -1,4 +1,4 @@
-Date: 2026-12-06
+Date: 2026-12-07
 Title: Eva Stará
 Category: players
 Slug: player-c03aae22b7bca702
@@ -49,5 +49,5 @@ penalties: 2
 phase: regular-season
 pim: 4
 points: 3
-rank: 124
+rank: 127
 season: czw-26-27

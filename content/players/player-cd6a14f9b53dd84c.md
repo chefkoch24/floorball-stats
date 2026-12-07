@@ -1,4 +1,4 @@
-Date: 2026-12-06
+Date: 2026-12-07
 Title: Mathias Einamann
 Category: players
 Slug: player-cd6a14f9b53dd84c
@@ -7,13 +7,13 @@ player: Mathias Einamann
 player_uid: player-cd6a14f9b53dd84c
 team: Estonia
 league: IFF WFC
-season_count: 1
-current_season: wfc-2024
+season_count: 2
+current_season: wfc-2026
 current_season_is_tournament: yes
-previous_season: n.a.
-current_games: 6
-current_goals: 2
-current_assists: 3
+previous_season: wfc-2024
+current_games: 2
+current_goals: 5
+current_assists: 0
 current_points: 5
 current_pim: 0
 regular_games: 0
@@ -31,23 +31,23 @@ cup_goals: 0
 cup_assists: 0
 cup_points: 0
 cup_pim: 0
-previous_games: 0
-previous_goals: 0
-previous_assists: 0
-previous_points: 0
+previous_games: 6
+previous_goals: 2
+previous_assists: 3
+previous_points: 5
 previous_pim: 0
-career_games: 6
-career_goals: 2
+career_games: 8
+career_goals: 7
 career_assists: 3
-career_points: 5
+career_points: 10
 career_pim: 0
-history_rows_csv: wfc-2024|tournament|IFF WFC|Estonia|6|2|3|5|0
-assists: 2
-games: 3
-goals: 1
+history_rows_csv: wfc-2026|tournament|IFF WFC|Estonia|2|5|0|5|0||wfc-2024|tournament|IFF WFC|Estonia|6|2|3|5|0
+assists: 0
+games: 2
+goals: 5
 penalties: 0
-phase: playoffs
+phase: regular-season
 pim: 0
-points: 3
-rank: 68
-season: wfc-2024
+points: 5
+rank: 9
+season: wfc-2026

@@ -1,4 +1,4 @@
-Date: 2026-12-06
+Date: 2026-12-07
 Title: Treneris Agris Grandovskis
 Category: players
 Slug: player-f2e5589ac874bd81

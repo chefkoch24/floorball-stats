@@ -1,4 +1,4 @@
-Date: 2026-12-06
+Date: 2026-12-07
 Title: Patrik Kutlák
 Category: players
 Slug: player-fa5fcf0edc6fe78c

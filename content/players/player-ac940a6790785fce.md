@@ -1,4 +1,4 @@
-Date: 2026-12-06
+Date: 2026-12-07
 Title: Molly Wickström
 Category: players
 Slug: player-ac940a6790785fce

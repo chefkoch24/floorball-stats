@@ -1,4 +1,4 @@
-Date: 2026-12-06
+Date: 2026-12-07
 Title: Kamil Navrátil
 Category: players
 Slug: player-a9e9bbb8939ed236

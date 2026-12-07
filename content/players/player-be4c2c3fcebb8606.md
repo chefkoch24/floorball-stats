@@ -1,4 +1,4 @@
-Date: 2026-12-06
+Date: 2026-12-07
 Title: Viggo Nielsen
 Category: players
 Slug: player-be4c2c3fcebb8606

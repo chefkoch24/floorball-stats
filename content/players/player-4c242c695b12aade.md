@@ -1,4 +1,4 @@
-Date: 2026-12-06
+Date: 2026-12-07
 Title: Karolina Bartonkova
 Category: players
 Slug: player-4c242c695b12aade
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 8
-rank: 54
+rank: 56
 season: czw-26-27

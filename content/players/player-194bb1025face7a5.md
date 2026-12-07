@@ -1,4 +1,4 @@
-Date: 2026-12-06
+Date: 2026-12-07
 Title: Ondřej Štefek
 Category: players
 Slug: player-194bb1025face7a5

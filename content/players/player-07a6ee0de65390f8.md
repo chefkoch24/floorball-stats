@@ -1,4 +1,4 @@
-Date: 2026-12-06
+Date: 2026-12-07
 Title: Melvin Alm Mendoza
 Category: players
 Slug: player-07a6ee0de65390f8
@@ -7,15 +7,15 @@ player: Melvin Alm Mendoza
 player_uid: player-07a6ee0de65390f8
 team: Philippines
 league: IFF WFC
-season_count: 1
-current_season: wfc-2024
+season_count: 2
+current_season: wfc-2026
 current_season_is_tournament: yes
-previous_season: n.a.
-current_games: 3
-current_goals: 3
+previous_season: wfc-2024
+current_games: 1
+current_goals: 2
 current_assists: 0
-current_points: 3
-current_pim: 2
+current_points: 2
+current_pim: 0
 regular_games: 0
 regular_goals: 0
 regular_assists: 0
@@ -31,23 +31,23 @@ cup_goals: 0
 cup_assists: 0
 cup_points: 0
 cup_pim: 0
-previous_games: 0
-previous_goals: 0
+previous_games: 3
+previous_goals: 3
 previous_assists: 0
-previous_points: 0
-previous_pim: 0
-career_games: 3
-career_goals: 3
+previous_points: 3
+previous_pim: 2
+career_games: 4
+career_goals: 5
 career_assists: 0
-career_points: 3
+career_points: 5
 career_pim: 2
-history_rows_csv: wfc-2024|tournament|IFF WFC|Philippines|3|3|0|3|2
+history_rows_csv: wfc-2026|tournament|IFF WFC|Philippines|1|2|0|2|0||wfc-2024|tournament|IFF WFC|Philippines|3|3|0|3|2
 assists: 0
-games: 2
+games: 1
 goals: 2
 penalties: 0
-phase: playoffs
+phase: regular-season
 pim: 0
 points: 2
-rank: 82
-season: wfc-2024
+rank: 39
+season: wfc-2026

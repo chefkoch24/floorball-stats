@@ -1,4 +1,4 @@
-Date: 2026-12-06
+Date: 2026-12-07
 Title: Alpo Laitila
 Category: players
 Slug: player-c7641789b0efc1c6
@@ -7,7 +7,7 @@ player: Alpo Laitila
 player_uid: player-c7641789b0efc1c6
 team: SPV
 league: Finland
-season_count: 3
+season_count: 4
 current_season: fi-26-27
 current_season_is_tournament: no
 previous_season: fi-25-26
@@ -36,12 +36,12 @@ previous_goals: 15
 previous_assists: 20
 previous_points: 35
 previous_pim: 0
-career_games: 37
+career_games: 38
 career_goals: 29
-career_assists: 30
-career_points: 59
+career_assists: 31
+career_points: 60
 career_pim: 2
-history_rows_csv: fi-26-27|regular-season|Finland|SPV|12|14|10|24|0||fi-26-27|cup|Finland|SPV|1|1|0|1|0||fi-25-26|regular-season|Finland|Classic|19|15|20|35|0||wfc-2024|tournament|IFF WFC|Finland|6|0|0|0|2
+history_rows_csv: fi-26-27|regular-season|Finland|SPV|12|14|10|24|0||fi-26-27|cup|Finland|SPV|1|1|0|1|0||fi-25-26|regular-season|Finland|Classic|19|15|20|35|0||wfc-2026|tournament|IFF WFC|Finland|1|0|1|1|0||wfc-2024|tournament|IFF WFC|Finland|6|0|0|0|2
 assists: 10
 games: 12
 goals: 14

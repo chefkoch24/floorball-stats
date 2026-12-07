@@ -1,4 +1,4 @@
-Date: 2026-12-06
+Date: 2026-12-07
 Title: Janis Lauber
 Category: players
 Slug: player-22d3cde5e55e22f0
@@ -7,7 +7,7 @@ player: Janis Lauber
 player_uid: player-22d3cde5e55e22f0
 team: Tigers Langnau
 league: Switzerland
-season_count: 3
+season_count: 4
 current_season: ch-26-27
 current_season_is_tournament: no
 previous_season: ch-25-26
@@ -36,12 +36,12 @@ previous_goals: 17
 previous_assists: 21
 previous_points: 38
 previous_pim: 6
-career_games: 41
-career_goals: 24
+career_games: 42
+career_goals: 25
 career_assists: 35
-career_points: 59
+career_points: 60
 career_pim: 8
-history_rows_csv: ch-26-27|regular-season|Switzerland|Tigers Langnau|9|6|13|19|2||ch-26-27|cup|Switzerland|Tigers Langnau|2|1|1|2|0||ch-25-26|playoffs|Switzerland|Tigers Langnau|4|3|2|5|2||ch-25-26|regular-season|Switzerland|Tigers Langnau|22|14|19|33|4||wfc-2024|tournament|IFF WFC|Switzerland|6|1|1|2|0
+history_rows_csv: ch-26-27|regular-season|Switzerland|Tigers Langnau|9|6|13|19|2||ch-26-27|cup|Switzerland|Tigers Langnau|2|1|1|2|0||ch-25-26|playoffs|Switzerland|Tigers Langnau|4|3|2|5|2||ch-25-26|regular-season|Switzerland|Tigers Langnau|22|14|19|33|4||wfc-2026|tournament|IFF WFC|Switzerland|1|1|0|1|0||wfc-2024|tournament|IFF WFC|Switzerland|6|1|1|2|0
 assists: 13
 games: 9
 goals: 6

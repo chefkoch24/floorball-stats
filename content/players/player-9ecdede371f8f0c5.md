@@ -1,4 +1,4 @@
-Date: 2026-12-06
+Date: 2026-12-07
 Title: Ellen Westberg
 Category: players
 Slug: player-9ecdede371f8f0c5

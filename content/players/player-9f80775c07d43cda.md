@@ -1,4 +1,4 @@
-Date: 2026-12-06
+Date: 2026-12-07
 Title: Ondrej Martanovič
 Category: players
 Slug: player-9f80775c07d43cda

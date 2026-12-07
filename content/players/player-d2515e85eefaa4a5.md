@@ -1,4 +1,4 @@
-Date: 2026-12-06
+Date: 2026-12-07
 Title: Klára Horčičková
 Category: players
 Slug: player-d2515e85eefaa4a5
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 11
-rank: 33
+rank: 35
 season: czw-26-27

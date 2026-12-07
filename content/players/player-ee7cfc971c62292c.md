@@ -1,4 +1,4 @@
-Date: 2026-12-06
+Date: 2026-12-07
 Title: Vanessa Grönblom
 Category: players
 Slug: player-ee7cfc971c62292c

@@ -1,4 +1,4 @@
-Date: 2026-12-06
+Date: 2026-12-07
 Title: Simona Pilíková
 Category: players
 Slug: player-ec8422bb2a27adca
@@ -49,5 +49,5 @@ penalties: 1
 phase: regular-season
 pim: 2
 points: 7
-rank: 60
+rank: 65
 season: czw-26-27

@@ -1,4 +1,4 @@
-Date: 2026-12-06
+Date: 2026-12-07
 Title: Barbora Soušková
 Category: players
 Slug: player-ea349c09ea965c62
@@ -49,5 +49,5 @@ penalties: 1
 phase: regular-season
 pim: 2
 points: 1
-rank: 172
+rank: 174
 season: czw-26-27

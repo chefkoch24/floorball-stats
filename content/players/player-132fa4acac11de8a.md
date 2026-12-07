@@ -1,4 +1,4 @@
-Date: 2026-12-06
+Date: 2026-12-07
 Title: Ondrejička Adam Martin
 Category: players
 Slug: player-132fa4acac11de8a

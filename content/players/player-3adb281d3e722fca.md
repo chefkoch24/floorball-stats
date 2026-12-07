@@ -1,4 +1,4 @@
-Date: 2026-12-06
+Date: 2026-12-07
 Title: Emīls Censonis
 Category: players
 Slug: player-3adb281d3e722fca

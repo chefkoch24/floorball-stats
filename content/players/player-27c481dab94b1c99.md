@@ -1,4 +1,4 @@
-Date: 2026-12-06
+Date: 2026-12-07
 Title: Daniel Kalentun
 Category: players
 Slug: player-27c481dab94b1c99

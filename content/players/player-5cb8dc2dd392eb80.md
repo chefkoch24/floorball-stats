@@ -1,4 +1,4 @@
-Date: 2026-12-06
+Date: 2026-12-07
 Title: Loris Hofmann
 Category: players
 Slug: player-5cb8dc2dd392eb80

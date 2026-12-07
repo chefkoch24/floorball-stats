@@ -1,4 +1,4 @@
-Date: 2026-12-06
+Date: 2026-12-07
 Title: Anton Åkerlund
 Category: players
 Slug: player-dc74e08db76b0105

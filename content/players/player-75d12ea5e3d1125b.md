@@ -1,4 +1,4 @@
-Date: 2026-12-06
+Date: 2026-12-07
 Title: Adam Delong
 Category: players
 Slug: player-75d12ea5e3d1125b
@@ -7,7 +7,7 @@ player: Adam Delong
 player_uid: player-75d12ea5e3d1125b
 team: AMIX Florbal MB
 league: Czech Republic
-season_count: 3
+season_count: 4
 current_season: cz-26-27
 current_season_is_tournament: no
 previous_season: cz-25-26
@@ -36,12 +36,12 @@ previous_goals: 67
 previous_assists: 44
 previous_points: 111
 previous_pim: 2
-career_games: 56
-career_goals: 83
-career_assists: 66
-career_points: 149
+career_games: 57
+career_goals: 86
+career_assists: 68
+career_points: 154
 career_pim: 8
-history_rows_csv: cz-26-27|regular-season|Czech Republic|AMIX Florbal MB|15|15|17|32|6||cc-26-27|tournament|IFF Champions Cup|AMIX Florbal MB|2|1|3|4|0||cz-25-26|playoffs|Czech Republic|Předvýběr.CZ Florbal MB|8|9|6|15|0||cz-25-26|regular-season|Czech Republic|Předvýběr.CZ Florbal MB|25|58|38|96|2||wfc-2024|tournament|IFF WFC|Czechia|6|0|2|2|0
+history_rows_csv: cz-26-27|regular-season|Czech Republic|AMIX Florbal MB|15|15|17|32|6||cc-26-27|tournament|IFF Champions Cup|AMIX Florbal MB|2|1|3|4|0||cz-25-26|playoffs|Czech Republic|Předvýběr.CZ Florbal MB|8|9|6|15|0||cz-25-26|regular-season|Czech Republic|Předvýběr.CZ Florbal MB|25|58|38|96|2||wfc-2026|tournament|IFF WFC|Czechia|1|3|2|5|0||wfc-2024|tournament|IFF WFC|Czechia|6|0|2|2|0
 assists: 17
 games: 15
 goals: 15

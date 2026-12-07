@@ -1,4 +1,4 @@
-Date: 2026-12-06
+Date: 2026-12-07
 Title: Dan Hartmann
 Category: players
 Slug: player-5bc855d4ac27c3b3

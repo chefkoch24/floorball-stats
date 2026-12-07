@@ -1,4 +1,4 @@
-Date: 2026-12-06
+Date: 2026-12-07
 Title: Monika Flajzarová
 Category: players
 Slug: player-8a1d45548fe07bc0
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 1
-rank: 181
+rank: 184
 season: czw-26-27

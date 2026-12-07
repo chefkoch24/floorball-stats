@@ -1,4 +1,4 @@
-Date: 2026-12-06
+Date: 2026-12-07
 Title: Barbora Chudobová
 Category: players
 Slug: player-5a7c9b679e088fbc
@@ -11,12 +11,12 @@ season_count: 1
 current_season: czw-26-27
 current_season_is_tournament: no
 previous_season: n.a.
-current_games: 11
+current_games: 12
 current_goals: 1
 current_assists: 2
 current_points: 3
 current_pim: 2
-regular_games: 5
+regular_games: 6
 regular_goals: 0
 regular_assists: 0
 regular_points: 0
@@ -36,18 +36,18 @@ previous_goals: 0
 previous_assists: 0
 previous_points: 0
 previous_pim: 0
-career_games: 5
+career_games: 6
 career_goals: 0
 career_assists: 0
 career_points: 0
 career_pim: 0
-history_rows_csv: czw-26-27|regular-season|Czech Republic Women|Prague Tigers Nehvizdy|5|0|0|0|0||czw-26-27|cup|Czech Republic Women|Prague Tigers Nehvizdy|6|1|2|3|2
+history_rows_csv: czw-26-27|regular-season|Czech Republic Women|Prague Tigers Nehvizdy|6|0|0|0|0||czw-26-27|cup|Czech Republic Women|Prague Tigers Nehvizdy|6|1|2|3|2
 assists: 0
-games: 5
+games: 6
 goals: 0
 penalties: 0
 phase: regular-season
 pim: 0
 points: 0
-rank: 222
+rank: 223
 season: czw-26-27

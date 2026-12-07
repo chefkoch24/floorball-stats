@@ -1,4 +1,4 @@
-Date: 2026-12-06
+Date: 2026-12-07
 Title: Olafs Zvīnis
 Category: players
 Slug: player-91054b2f7e78b7bf

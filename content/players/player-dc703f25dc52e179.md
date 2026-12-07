@@ -1,4 +1,4 @@
-Date: 2026-12-06
+Date: 2026-12-07
 Title: Kilian Franzen
 Category: players
 Slug: player-dc703f25dc52e179

@@ -1,4 +1,4 @@
-Date: 2026-12-06
+Date: 2026-12-07
 Title: Tuomas Ojala
 Category: players
 Slug: player-b9c0b87a3e98e128

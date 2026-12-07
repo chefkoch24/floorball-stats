@@ -1,4 +1,4 @@
-Date: 2026-12-06
+Date: 2026-12-07
 Title: Pontus Sölve
 Category: players
 Slug: player-7de8c699a6dd8b13

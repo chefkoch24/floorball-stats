@@ -1,4 +1,4 @@
-Date: 2026-12-06
+Date: 2026-12-07
 Title: Jēkabs Keišs
 Category: players
 Slug: player-9ea63e0ba498cc55
@@ -7,7 +7,7 @@ player: Jēkabs Keišs
 player_uid: player-9ea63e0ba498cc55
 team: Rubene
 league: Latvia
-season_count: 3
+season_count: 4
 current_season: lv-26-27
 current_season_is_tournament: no
 previous_season: lv-25-26
@@ -36,12 +36,12 @@ previous_goals: 28
 previous_assists: 28
 previous_points: 56
 previous_pim: 24
-career_games: 57
-career_goals: 37
+career_games: 58
+career_goals: 38
 career_assists: 39
-career_points: 76
+career_points: 77
 career_pim: 26
-history_rows_csv: lv-26-27|regular-season|Latvia|Rubene|11|8|10|18|2||lv-25-26|playoffs|Latvia|Rubene|12|8|5|13|6||lv-25-26|regular-season|Latvia|Rubene|27|20|23|43|18||wfc-2024|tournament|IFF WFC|Latvia|7|1|1|2|0
+history_rows_csv: lv-26-27|regular-season|Latvia|Rubene|11|8|10|18|2||lv-25-26|playoffs|Latvia|Rubene|12|8|5|13|6||lv-25-26|regular-season|Latvia|Rubene|27|20|23|43|18||wfc-2026|tournament|IFF WFC|Latvia|1|1|0|1|0||wfc-2024|tournament|IFF WFC|Latvia|7|1|1|2|0
 assists: 10
 games: 11
 goals: 8

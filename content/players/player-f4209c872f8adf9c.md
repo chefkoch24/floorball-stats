@@ -1,4 +1,4 @@
-Date: 2026-12-06
+Date: 2026-12-07
 Title: Dominik Turek
 Category: players
 Slug: player-f4209c872f8adf9c

@@ -1,4 +1,4 @@
-Date: 2026-12-06
+Date: 2026-12-07
 Title: Annalena Josi
 Category: players
 Slug: player-ea4c258d895ea537

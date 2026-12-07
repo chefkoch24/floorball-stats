@@ -1,4 +1,4 @@
-Date: 2026-12-06
+Date: 2026-12-07
 Title: Karina Girs
 Category: players
 Slug: player-632bf4c0a063e9b4

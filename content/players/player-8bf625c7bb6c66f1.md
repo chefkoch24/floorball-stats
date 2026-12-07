@@ -1,4 +1,4 @@
-Date: 2026-12-06
+Date: 2026-12-07
 Title: Valtteri Viitakoski
 Category: players
 Slug: player-8bf625c7bb6c66f1
@@ -7,7 +7,7 @@ player: Valtteri Viitakoski
 player_uid: player-8bf625c7bb6c66f1
 team: Nokian KrP
 league: Finland
-season_count: 3
+season_count: 4
 current_season: fi-26-27
 current_season_is_tournament: no
 previous_season: fi-25-26
@@ -36,12 +36,12 @@ previous_goals: 11
 previous_assists: 13
 previous_points: 24
 previous_pim: 0
-career_games: 33
+career_games: 34
 career_goals: 29
-career_assists: 28
-career_points: 57
+career_assists: 32
+career_points: 61
 career_pim: 2
-history_rows_csv: fi-26-27|regular-season|Finland|Nokian KrP|9|13|11|24|0||cc-26-27|tournament|IFF Champions Cup|Nokian KrP|2|1|0|1|2||fi-25-26|regular-season|Finland|Nokian KrP|17|11|13|24|0||wfc-2024|tournament|IFF WFC|Canada|5|4|4|8|0
+history_rows_csv: fi-26-27|regular-season|Finland|Nokian KrP|9|13|11|24|0||cc-26-27|tournament|IFF Champions Cup|Nokian KrP|2|1|0|1|2||fi-25-26|regular-season|Finland|Nokian KrP|17|11|13|24|0||wfc-2026|tournament|IFF WFC|Canada|1|0|4|4|0||wfc-2024|tournament|IFF WFC|Canada|5|4|4|8|0
 assists: 11
 games: 9
 goals: 13

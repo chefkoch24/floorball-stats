@@ -1,4 +1,4 @@
-Date: 2026-12-06
+Date: 2026-12-07
 Title: Joona Kuronen
 Category: players
 Slug: player-b87fd1f182a1609d

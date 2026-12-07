@@ -1,4 +1,4 @@
-Date: 2026-12-06
+Date: 2026-12-07
 Title: Dessie Johansson/Karlsson
 Category: players
 Slug: player-04ac03d0fb3aa81e

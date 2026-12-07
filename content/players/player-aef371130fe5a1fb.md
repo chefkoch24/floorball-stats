@@ -1,4 +1,4 @@
-Date: 2026-12-06
+Date: 2026-12-07
 Title: Valérie Veverková
 Category: players
 Slug: player-aef371130fe5a1fb
@@ -49,5 +49,5 @@ penalties: 2
 phase: regular-season
 pim: 4
 points: 3
-rank: 121
+rank: 124
 season: czw-26-27

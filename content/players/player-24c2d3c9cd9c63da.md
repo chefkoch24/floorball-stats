@@ -1,4 +1,4 @@
-Date: 2026-12-06
+Date: 2026-12-07
 Title: Luca Holenstein
 Category: players
 Slug: player-24c2d3c9cd9c63da

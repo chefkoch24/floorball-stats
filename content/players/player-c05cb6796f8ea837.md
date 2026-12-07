@@ -1,4 +1,4 @@
-Date: 2026-12-06
+Date: 2026-12-07
 Title: Alexandra Vítková
 Category: players
 Slug: player-c05cb6796f8ea837
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 4
-rank: 114
+rank: 119
 season: czw-26-27

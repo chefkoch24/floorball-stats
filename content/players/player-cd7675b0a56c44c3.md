@@ -1,4 +1,4 @@
-Date: 2026-12-06
+Date: 2026-12-07
 Title: Wille Jäderlund
 Category: players
 Slug: player-cd7675b0a56c44c3

@@ -1,4 +1,4 @@
-Date: 2026-12-06
+Date: 2026-12-07
 Title: Edijs Šenbergs
 Category: players
 Slug: player-d0c836aec8761db2

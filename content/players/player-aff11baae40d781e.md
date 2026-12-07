@@ -1,4 +1,4 @@
-Date: 2026-12-06
+Date: 2026-12-07
 Title: Malte Lundmark
 Category: players
 Slug: player-aff11baae40d781e
@@ -7,7 +7,7 @@ player: Malte Lundmark
 player_uid: player-aff11baae40d781e
 team: IBF Falun
 league: Sweden
-season_count: 3
+season_count: 4
 current_season: se-26-27
 current_season_is_tournament: no
 previous_season: se-25-26
@@ -36,12 +36,12 @@ previous_goals: 56
 previous_assists: 38
 previous_points: 94
 previous_pim: 2
-career_games: 52
-career_goals: 77
-career_assists: 49
-career_points: 126
+career_games: 53
+career_goals: 78
+career_assists: 50
+career_points: 128
 career_pim: 6
-history_rows_csv: se-26-27|regular-season|Sweden|IBF Falun|7|11|5|16|2||se-26-27|cup|Sweden|IBF Falun|2|2|4|6|2||cc-26-27|tournament|IFF Champions Cup|IBF Falun|2|1|3|4|0||se-25-26|playoffs|Sweden|IBF Falun|11|18|14|32|2||se-25-26|regular-season|Sweden|IBF Falun|26|38|24|62|0||wfc-2024|tournament|IFF WFC|Sweden|6|9|3|12|2
+history_rows_csv: se-26-27|regular-season|Sweden|IBF Falun|7|11|5|16|2||se-26-27|cup|Sweden|IBF Falun|2|2|4|6|2||cc-26-27|tournament|IFF Champions Cup|IBF Falun|2|1|3|4|0||se-25-26|playoffs|Sweden|IBF Falun|11|18|14|32|2||se-25-26|regular-season|Sweden|IBF Falun|26|38|24|62|0||wfc-2026|tournament|IFF WFC|Sweden|1|1|1|2|0||wfc-2024|tournament|IFF WFC|Sweden|6|9|3|12|2
 assists: 5
 games: 7
 goals: 11

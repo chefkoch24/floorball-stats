@@ -1,4 +1,4 @@
-Date: 2026-12-06
+Date: 2026-12-07
 Title: Simon Johansson
 Category: players
 Slug: player-dcc9a96d1eb6ab9f
@@ -7,10 +7,10 @@ player: Simon Johansson
 player_uid: player-dcc9a96d1eb6ab9f
 team: Nykvarns IBF
 league: Sweden
-season_count: 2
+season_count: 3
 current_season: se-25-26
 current_season_is_tournament: no
-previous_season: wfc-2024
+previous_season: wfc-2026
 current_games: 3
 current_goals: 1
 current_assists: 0
@@ -31,17 +31,17 @@ cup_goals: 0
 cup_assists: 0
 cup_points: 0
 cup_pim: 0
-previous_games: 5
-previous_goals: 6
-previous_assists: 0
-previous_points: 6
-previous_pim: 6
-career_games: 8
-career_goals: 7
-career_assists: 0
-career_points: 7
+previous_games: 2
+previous_goals: 3
+previous_assists: 1
+previous_points: 4
+previous_pim: 0
+career_games: 10
+career_goals: 10
+career_assists: 1
+career_points: 11
 career_pim: 8
-history_rows_csv: se-25-26|regular-season|Sweden|Nykvarns IBF|3|1|0|1|2||wfc-2024|tournament|IFF WFC|Thailand|5|6|0|6|6
+history_rows_csv: se-25-26|regular-season|Sweden|Nykvarns IBF|3|1|0|1|2||wfc-2026|tournament|IFF WFC|Thailand|2|3|1|4|0||wfc-2024|tournament|IFF WFC|Thailand|5|6|0|6|6
 assists: 0
 games: 3
 goals: 1

@@ -1,4 +1,4 @@
-Date: 2026-12-06
+Date: 2026-12-07
 Title: Beatrise Pavāre
 Category: players
 Slug: player-927e7e61a53abc22

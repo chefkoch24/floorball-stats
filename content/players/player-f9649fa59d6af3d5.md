@@ -1,4 +1,4 @@
-Date: 2026-12-06
+Date: 2026-12-07
 Title: Arian Trützschler
 Category: players
 Slug: player-f9649fa59d6af3d5

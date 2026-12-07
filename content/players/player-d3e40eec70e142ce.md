@@ -1,4 +1,4 @@
-Date: 2026-12-06
+Date: 2026-12-07
 Title: Niklas Rutz
 Category: players
 Slug: player-d3e40eec70e142ce

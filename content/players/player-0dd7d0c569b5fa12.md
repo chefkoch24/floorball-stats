@@ -1,4 +1,4 @@
-Date: 2026-12-06
+Date: 2026-12-07
 Title: Otto Kilpi
 Category: players
 Slug: player-0dd7d0c569b5fa12
@@ -7,7 +7,7 @@ player: Otto Kilpi
 player_uid: player-0dd7d0c569b5fa12
 team: Nykvarns IBF
 league: Sweden
-season_count: 2
+season_count: 3
 current_season: se-26-27
 current_season_is_tournament: no
 previous_season: fi-25-26
@@ -36,12 +36,12 @@ previous_goals: 10
 previous_assists: 8
 previous_points: 18
 previous_pim: 6
-career_games: 22
+career_games: 23
 career_goals: 14
-career_assists: 9
-career_points: 23
+career_assists: 10
+career_points: 24
 career_pim: 6
-history_rows_csv: se-26-27|regular-season|Sweden|Nykvarns IBF|7|4|1|5|0||se-26-27|cup|Sweden|Nykvarns IBF|2|0|0|0|2||fi-25-26|regular-season|Finland|Classic|15|10|8|18|6
+history_rows_csv: se-26-27|regular-season|Sweden|Nykvarns IBF|7|4|1|5|0||se-26-27|cup|Sweden|Nykvarns IBF|2|0|0|0|2||fi-25-26|regular-season|Finland|Classic|15|10|8|18|6||wfc-2026|tournament|IFF WFC|Finland|1|0|1|1|0
 assists: 1
 games: 7
 goals: 4

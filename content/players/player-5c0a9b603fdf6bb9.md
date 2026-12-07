@@ -1,4 +1,4 @@
-Date: 2026-12-06
+Date: 2026-12-07
 Title: Daniela Westerlund
 Category: players
 Slug: player-5c0a9b603fdf6bb9

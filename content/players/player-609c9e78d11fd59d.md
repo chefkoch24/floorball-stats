@@ -1,4 +1,4 @@
-Date: 2026-12-06
+Date: 2026-12-07
 Title: Vendula Kasal
 Category: players
 Slug: player-609c9e78d11fd59d
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 0
-rank: 298
+rank: 300
 season: czw-26-27

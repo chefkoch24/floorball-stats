@@ -1,4 +1,4 @@
-Date: 2026-12-06
+Date: 2026-12-07
 Title: Kristi Rickberg
 Category: players
 Slug: player-da6ffeaac9af01f1

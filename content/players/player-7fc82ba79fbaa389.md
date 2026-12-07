@@ -1,4 +1,4 @@
-Date: 2026-12-06
+Date: 2026-12-07
 Title: Thea Ekholt
 Category: players
 Slug: player-7fc82ba79fbaa389

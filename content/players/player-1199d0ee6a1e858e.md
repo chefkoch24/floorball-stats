@@ -1,4 +1,4 @@
-Date: 2026-12-06
+Date: 2026-12-07
 Title: Jakub Krupica
 Category: players
 Slug: player-1199d0ee6a1e858e

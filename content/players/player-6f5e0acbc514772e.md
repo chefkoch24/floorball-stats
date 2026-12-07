@@ -1,4 +1,4 @@
-Date: 2026-12-06
+Date: 2026-12-07
 Title: Noah Bisig
 Category: players
 Slug: player-6f5e0acbc514772e

@@ -1,4 +1,4 @@
-Date: 2026-12-06
+Date: 2026-12-07
 Title: Jonna Lindgren
 Category: players
 Slug: player-ab80c1dcb78450c1

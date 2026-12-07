@@ -1,4 +1,4 @@
-Date: 2026-12-06
+Date: 2026-12-07
 Title: Adam Zubek
 Category: players
 Slug: player-a08e5df446941ef0
@@ -7,7 +7,7 @@ player: Adam Zubek
 player_uid: player-a08e5df446941ef0
 team: Nokian KrP
 league: Finland
-season_count: 3
+season_count: 4
 current_season: fi-26-27
 current_season_is_tournament: no
 previous_season: cz-25-26
@@ -36,12 +36,12 @@ previous_goals: 24
 previous_assists: 26
 previous_points: 50
 previous_pim: 8
-career_games: 44
+career_games: 45
 career_goals: 35
-career_assists: 39
-career_points: 74
+career_assists: 41
+career_points: 76
 career_pim: 14
-history_rows_csv: fi-26-27|regular-season|Finland|Nokian KrP|11|8|11|19|4||cc-26-27|tournament|IFF Champions Cup|Nokian KrP|2|3|1|4|2||cz-25-26|playoffs|Czech Republic|1. SC NATIOS Vítkovice|6|4|3|7|0||cz-25-26|regular-season|Czech Republic|1. SC NATIOS Vítkovice|24|20|23|43|8||wfc-2024|tournament|IFF WFC|Czechia|1|0|1|1|0
+history_rows_csv: fi-26-27|regular-season|Finland|Nokian KrP|11|8|11|19|4||cc-26-27|tournament|IFF Champions Cup|Nokian KrP|2|3|1|4|2||cz-25-26|playoffs|Czech Republic|1. SC NATIOS Vítkovice|6|4|3|7|0||cz-25-26|regular-season|Czech Republic|1. SC NATIOS Vítkovice|24|20|23|43|8||wfc-2026|tournament|IFF WFC|Czechia|1|0|2|2|0||wfc-2024|tournament|IFF WFC|Czechia|1|0|1|1|0
 assists: 11
 games: 11
 goals: 8

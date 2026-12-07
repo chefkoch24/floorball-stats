@@ -1,4 +1,4 @@
-Date: 2026-12-06
+Date: 2026-12-07
 Title: Tobias Ledergerber
 Category: players
 Slug: player-7fde9c6e040a8bd2

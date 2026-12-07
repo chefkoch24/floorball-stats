@@ -1,4 +1,4 @@
-Date: 2026-12-06
+Date: 2026-12-07
 Title: Colin Oustad
 Category: players
 Slug: player-ac1bb462f72a6374
@@ -7,11 +7,11 @@ player: Colin Oustad
 player_uid: player-ac1bb462f72a6374
 team: Norway
 league: IFF WFC
-season_count: 1
-current_season: wfc-2024
+season_count: 2
+current_season: wfc-2026
 current_season_is_tournament: yes
-previous_season: n.a.
-current_games: 6
+previous_season: wfc-2024
+current_games: 1
 current_goals: 0
 current_assists: 0
 current_points: 0
@@ -31,23 +31,23 @@ cup_goals: 0
 cup_assists: 0
 cup_points: 0
 cup_pim: 0
-previous_games: 0
+previous_games: 6
 previous_goals: 0
 previous_assists: 0
 previous_points: 0
-previous_pim: 0
-career_games: 6
+previous_pim: 2
+career_games: 7
 career_goals: 0
 career_assists: 0
 career_points: 0
-career_pim: 2
-history_rows_csv: wfc-2024|tournament|IFF WFC|Norway|6|0|0|0|2
+career_pim: 4
+history_rows_csv: wfc-2026|tournament|IFF WFC|Norway|1|0|0|0|2||wfc-2024|tournament|IFF WFC|Norway|6|0|0|0|2
 assists: 0
-games: 4
+games: 1
 goals: 0
 penalties: 1
-phase: playoffs
+phase: regular-season
 pim: 2
 points: 0
-rank: 227
-season: wfc-2024
+rank: 116
+season: wfc-2026

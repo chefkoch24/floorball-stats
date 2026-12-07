@@ -1,4 +1,4 @@
-Date: 2026-12-06
+Date: 2026-12-07
 Title: Lukáš Slezák
 Category: players
 Slug: player-dd6b3f94cebccf6d

@@ -1,4 +1,4 @@
-Date: 2026-12-06
+Date: 2026-12-07
 Title: Blaz Tomc
 Category: players
 Slug: player-e7f945b53ab58efe
@@ -7,14 +7,14 @@ player: Blaz Tomc
 player_uid: player-e7f945b53ab58efe
 team: Slovenia
 league: IFF WFC
-season_count: 1
-current_season: wfc-2024
+season_count: 2
+current_season: wfc-2026
 current_season_is_tournament: yes
-previous_season: n.a.
-current_games: 5
-current_goals: 6
-current_assists: 1
-current_points: 7
+previous_season: wfc-2024
+current_games: 2
+current_goals: 3
+current_assists: 0
+current_points: 3
 current_pim: 0
 regular_games: 0
 regular_goals: 0
@@ -31,23 +31,23 @@ cup_goals: 0
 cup_assists: 0
 cup_points: 0
 cup_pim: 0
-previous_games: 0
-previous_goals: 0
-previous_assists: 0
-previous_points: 0
+previous_games: 5
+previous_goals: 6
+previous_assists: 1
+previous_points: 7
 previous_pim: 0
-career_games: 5
-career_goals: 6
+career_games: 7
+career_goals: 9
 career_assists: 1
-career_points: 7
+career_points: 10
 career_pim: 0
-history_rows_csv: wfc-2024|tournament|IFF WFC|Slovenia|5|6|1|7|0
-assists: 1
+history_rows_csv: wfc-2026|tournament|IFF WFC|Slovenia|2|3|0|3|0||wfc-2024|tournament|IFF WFC|Slovenia|5|6|1|7|0
+assists: 0
 games: 2
 goals: 3
 penalties: 0
-phase: playoffs
+phase: regular-season
 pim: 0
-points: 4
-rank: 18
-season: wfc-2024
+points: 3
+rank: 19
+season: wfc-2026

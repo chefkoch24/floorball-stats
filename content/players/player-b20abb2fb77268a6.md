@@ -1,4 +1,4 @@
-Date: 2026-12-06
+Date: 2026-12-07
 Title: Anna Bruchackova
 Category: players
 Slug: player-b20abb2fb77268a6
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 31
-rank: 1
+rank: 2
 season: czw-26-27

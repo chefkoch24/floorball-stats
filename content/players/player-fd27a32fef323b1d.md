@@ -1,4 +1,4 @@
-Date: 2026-12-06
+Date: 2026-12-07
 Title: Gustav Hansen
 Category: players
 Slug: player-fd27a32fef323b1d
@@ -7,7 +7,7 @@ player: Gustav Hansen
 player_uid: player-fd27a32fef323b1d
 team: Nykvarns IBF
 league: Sweden
-season_count: 2
+season_count: 3
 current_season: se-26-27
 current_season_is_tournament: no
 previous_season: se-25-26
@@ -36,12 +36,12 @@ previous_goals: 2
 previous_assists: 1
 previous_points: 3
 previous_pim: 0
-career_games: 25
-career_goals: 2
+career_games: 26
+career_goals: 4
 career_assists: 1
-career_points: 3
+career_points: 5
 career_pim: 0
-history_rows_csv: se-26-27|regular-season|Sweden|Nykvarns IBF|2|0|0|0|0||se-26-27|cup|Sweden|Nykvarns IBF|1|0|0|0|0||se-25-26|playoffs|Sweden|Nykvarns IBF|4|1|0|1|0||se-25-26|regular-season|Sweden|Nykvarns IBF|19|1|1|2|0
+history_rows_csv: se-26-27|regular-season|Sweden|Nykvarns IBF|2|0|0|0|0||se-26-27|cup|Sweden|Nykvarns IBF|1|0|0|0|0||se-25-26|playoffs|Sweden|Nykvarns IBF|4|1|0|1|0||se-25-26|regular-season|Sweden|Nykvarns IBF|19|1|1|2|0||wfc-2026|tournament|IFF WFC|Denmark|1|2|0|2|0
 assists: 0
 games: 2
 goals: 0

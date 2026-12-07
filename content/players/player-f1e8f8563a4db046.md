@@ -1,4 +1,4 @@
-Date: 2026-12-06
+Date: 2026-12-07
 Title: Michael Pitek
 Category: players
 Slug: player-f1e8f8563a4db046
