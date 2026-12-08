@@ -1,4 +1,4 @@
-Date: 2026-12-07
+Date: 2026-12-08
 Title: Evelina Petersson
 Category: players
 Slug: player-78d7a8f58529f1ed

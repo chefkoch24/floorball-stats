@@ -1,4 +1,4 @@
-Date: 2026-12-07
+Date: 2026-12-08
 Title: Gavin Staindl
 Category: players
 Slug: player-c72d0b75fd28ad6d

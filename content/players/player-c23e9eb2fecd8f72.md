@@ -1,4 +1,4 @@
-Date: 2026-12-07
+Date: 2026-12-08
 Title: Iida Kuoppala
 Category: players
 Slug: player-c23e9eb2fecd8f72

@@ -1,4 +1,4 @@
-Date: 2026-12-07
+Date: 2026-12-08
 Title: Jonáš Kůra
 Category: players
 Slug: player-77f463ee5aca9263

@@ -1,4 +1,4 @@
-Date: 2026-12-07
+Date: 2026-12-08
 Title: Jesaja Hummel
 Category: players
 Slug: player-71bb40efabdf07d9

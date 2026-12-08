@@ -1,4 +1,4 @@
-Date: 2026-12-07
+Date: 2026-12-08
 Title: Vojtěch Novák
 Category: players
 Slug: player-d88e2b698bd0583b

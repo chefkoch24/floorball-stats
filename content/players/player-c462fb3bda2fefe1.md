@@ -1,4 +1,4 @@
-Date: 2026-12-07
+Date: 2026-12-08
 Title: Thomas Gfeller
 Category: players
 Slug: player-c462fb3bda2fefe1

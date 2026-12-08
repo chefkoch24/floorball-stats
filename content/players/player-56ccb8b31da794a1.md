@@ -1,4 +1,4 @@
-Date: 2026-12-07
+Date: 2026-12-08
 Title: Benedikt Föhr
 Category: players
 Slug: player-56ccb8b31da794a1

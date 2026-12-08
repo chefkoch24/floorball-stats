@@ -1,4 +1,4 @@
-Date: 2026-12-07
+Date: 2026-12-08
 Title: Stella Starkopf
 Category: players
 Slug: player-afb8f5a210255fc2
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 5
-rank: 21
+rank: 20
 season: lvw-26-27

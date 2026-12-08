@@ -1,4 +1,4 @@
-Date: 2026-12-07
+Date: 2026-12-08
 Title: Lucie Aidlpesová
 Category: players
 Slug: player-c95ed77cd719063d

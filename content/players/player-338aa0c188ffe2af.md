@@ -1,4 +1,4 @@
-Date: 2026-12-07
+Date: 2026-12-08
 Title: Justīne Simakova
 Category: players
 Slug: player-338aa0c188ffe2af

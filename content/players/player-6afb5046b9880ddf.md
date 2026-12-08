@@ -1,4 +1,4 @@
-Date: 2026-12-07
+Date: 2026-12-08
 Title: Linus Pettersson
 Category: players
 Slug: player-6afb5046b9880ddf

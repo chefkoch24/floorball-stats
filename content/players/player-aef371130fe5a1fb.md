@@ -1,4 +1,4 @@
-Date: 2026-12-07
+Date: 2026-12-08
 Title: Valérie Veverková
 Category: players
 Slug: player-aef371130fe5a1fb

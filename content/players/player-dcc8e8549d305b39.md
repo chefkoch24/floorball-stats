@@ -1,4 +1,4 @@
-Date: 2026-12-07
+Date: 2026-12-08
 Title: Alexander Galante Carlström
 Category: players
 Slug: player-dcc8e8549d305b39

@@ -1,4 +1,4 @@
-Date: 2026-12-07
+Date: 2026-12-08
 Title: Matúš Gajdošík
 Category: players
 Slug: player-a92ba6c760c4290a

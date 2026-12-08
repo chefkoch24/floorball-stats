@@ -1,4 +1,4 @@
-Date: 2026-12-07
+Date: 2026-12-08
 Title: Tomáš Lalik
 Category: players
 Slug: player-669be9cc281cc2d8

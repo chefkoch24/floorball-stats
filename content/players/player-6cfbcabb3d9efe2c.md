@@ -1,4 +1,4 @@
-Date: 2026-12-07
+Date: 2026-12-08
 Title: Samuel Dávidek
 Category: players
 Slug: player-6cfbcabb3d9efe2c

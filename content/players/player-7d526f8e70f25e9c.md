@@ -1,4 +1,4 @@
-Date: 2026-12-07
+Date: 2026-12-08
 Title: Siiri Kainulainen
 Category: players
 Slug: player-7d526f8e70f25e9c

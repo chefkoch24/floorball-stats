@@ -1,4 +1,4 @@
-Date: 2026-12-07
+Date: 2026-12-08
 Title: Tereza Adamišová
 Category: players
 Slug: player-b3305ee0e44b88e9

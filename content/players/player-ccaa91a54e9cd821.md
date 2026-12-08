@@ -1,4 +1,4 @@
-Date: 2026-12-07
+Date: 2026-12-08
 Title: Lukáš Suk
 Category: players
 Slug: player-ccaa91a54e9cd821

@@ -1,4 +1,4 @@
-Date: 2026-12-07
+Date: 2026-12-08
 Title: Norina Reichlin
 Category: players
 Slug: player-5ee9e17124bb42ea

@@ -1,4 +1,4 @@
-Date: 2026-12-07
+Date: 2026-12-08
 Title: Sofia Krnáčová
 Category: players
 Slug: player-a1e06e2ec162fda4

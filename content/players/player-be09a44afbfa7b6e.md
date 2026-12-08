@@ -1,4 +1,4 @@
-Date: 2026-12-07
+Date: 2026-12-08
 Title: Marek Šmíd
 Category: players
 Slug: player-be09a44afbfa7b6e

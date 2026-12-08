@@ -1,4 +1,4 @@
-Date: 2026-12-07
+Date: 2026-12-08
 Title: Noora Holle
 Category: players
 Slug: player-2556b7ce62653aff

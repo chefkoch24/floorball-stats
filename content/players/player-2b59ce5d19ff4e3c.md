@@ -1,4 +1,4 @@
-Date: 2026-12-07
+Date: 2026-12-08
 Title: Frida Meijer
 Category: players
 Slug: player-2b59ce5d19ff4e3c

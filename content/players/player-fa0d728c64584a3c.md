@@ -1,4 +1,4 @@
-Date: 2026-12-07
+Date: 2026-12-08
 Title: Niko Einiö
 Category: players
 Slug: player-fa0d728c64584a3c

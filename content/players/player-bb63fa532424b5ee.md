@@ -1,4 +1,4 @@
-Date: 2026-12-07
+Date: 2026-12-08
 Title: Talarovič Jakub
 Category: players
 Slug: player-bb63fa532424b5ee

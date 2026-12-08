@@ -1,4 +1,4 @@
-Date: 2026-12-07
+Date: 2026-12-08
 Title: Lynn Eggli
 Category: players
 Slug: player-c91f43e01bb380b8

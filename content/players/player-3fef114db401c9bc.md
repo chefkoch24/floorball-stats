@@ -1,4 +1,4 @@
-Date: 2026-12-07
+Date: 2026-12-08
 Title: Jesperi Lindfors
 Category: players
 Slug: player-3fef114db401c9bc

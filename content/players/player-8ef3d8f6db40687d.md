@@ -1,4 +1,4 @@
-Date: 2026-12-07
+Date: 2026-12-08
 Title: Luukas Salin
 Category: players
 Slug: player-8ef3d8f6db40687d

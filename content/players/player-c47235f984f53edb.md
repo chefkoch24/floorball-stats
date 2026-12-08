@@ -1,4 +1,4 @@
-Date: 2026-12-07
+Date: 2026-12-08
 Title: Emil Nyh
 Category: players
 Slug: player-c47235f984f53edb

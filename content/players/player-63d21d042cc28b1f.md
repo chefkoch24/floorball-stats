@@ -1,4 +1,4 @@
-Date: 2026-12-07
+Date: 2026-12-08
 Title: Ludvig Öberg
 Category: players
 Slug: player-63d21d042cc28b1f

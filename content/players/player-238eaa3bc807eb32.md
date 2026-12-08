@@ -1,4 +1,4 @@
-Date: 2026-12-07
+Date: 2026-12-08
 Title: Kevin Kropf
 Category: players
 Slug: player-238eaa3bc807eb32

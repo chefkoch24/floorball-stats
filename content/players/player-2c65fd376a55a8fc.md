@@ -1,4 +1,4 @@
-Date: 2026-12-07
+Date: 2026-12-08
 Title: Tomáš Máte
 Category: players
 Slug: player-2c65fd376a55a8fc

@@ -1,4 +1,4 @@
-Date: 2026-12-07
+Date: 2026-12-08
 Title: Michal Vico
 Category: players
 Slug: player-6b5985b09a689dcf

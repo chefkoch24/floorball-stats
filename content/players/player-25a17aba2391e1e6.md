@@ -1,4 +1,4 @@
-Date: 2026-12-07
+Date: 2026-12-08
 Title: Ebba Törngren
 Category: players
 Slug: player-25a17aba2391e1e6

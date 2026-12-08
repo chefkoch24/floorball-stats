@@ -1,4 +1,4 @@
-Date: 2026-12-07
+Date: 2026-12-08
 Title: Marek Kadlec
 Category: players
 Slug: player-f90adfba310781f5

@@ -1,4 +1,4 @@
-Date: 2026-12-07
+Date: 2026-12-08
 Title: Miroslav Steiger
 Category: players
 Slug: player-56c96dde29ca0d80

@@ -1,4 +1,4 @@
-Date: 2026-12-07
+Date: 2026-12-08
 Title: Jaakko Rannanjärvi
 Category: players
 Slug: player-233208bede9aff3b

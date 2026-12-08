@@ -1,4 +1,4 @@
-Date: 2026-12-07
+Date: 2026-12-08
 Title: Arvid Lundholm
 Category: players
 Slug: player-6da86751a1c2a92b

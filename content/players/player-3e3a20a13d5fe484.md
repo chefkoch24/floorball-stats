@@ -1,4 +1,4 @@
-Date: 2026-12-07
+Date: 2026-12-08
 Title: Matej Gula
 Category: players
 Slug: player-3e3a20a13d5fe484

@@ -1,4 +1,4 @@
-Date: 2026-12-07
+Date: 2026-12-08
 Title: Maija Taitto
 Category: players
 Slug: player-7cb8b98bc8847b93

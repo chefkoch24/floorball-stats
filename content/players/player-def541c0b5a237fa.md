@@ -1,4 +1,4 @@
-Date: 2026-12-07
+Date: 2026-12-08
 Title: Filip Bystričan
 Category: players
 Slug: player-def541c0b5a237fa

@@ -1,4 +1,4 @@
-Date: 2026-12-07
+Date: 2026-12-08
 Title: Kristaps Kazlovskis
 Category: players
 Slug: player-c01971bec0f9c0dd

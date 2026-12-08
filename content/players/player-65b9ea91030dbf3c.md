@@ -1,4 +1,4 @@
-Date: 2026-12-07
+Date: 2026-12-08
 Title: Pavlikovský Alex
 Category: players
 Slug: player-65b9ea91030dbf3c

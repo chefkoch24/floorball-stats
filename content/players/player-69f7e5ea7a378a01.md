@@ -1,4 +1,4 @@
-Date: 2026-12-07
+Date: 2026-12-08
 Title: Lauris Nazarovs
 Category: players
 Slug: player-69f7e5ea7a378a01

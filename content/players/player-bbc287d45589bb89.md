@@ -1,4 +1,4 @@
-Date: 2026-12-07
+Date: 2026-12-08
 Title: Marcel Petrík
 Category: players
 Slug: player-bbc287d45589bb89

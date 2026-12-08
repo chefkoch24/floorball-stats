@@ -1,4 +1,4 @@
-Date: 2026-12-07
+Date: 2026-12-08
 Title: Miroslav Fořt
 Category: players
 Slug: player-e5e39398cf8be6cf

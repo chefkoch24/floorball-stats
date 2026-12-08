@@ -1,4 +1,4 @@
-Date: 2026-12-07
+Date: 2026-12-08
 Title: Bartoloměj Smolka
 Category: players
 Slug: player-8fd7b3ac629c04d9

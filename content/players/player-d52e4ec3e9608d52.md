@@ -1,4 +1,4 @@
-Date: 2026-12-07
+Date: 2026-12-08
 Title: Svrčková Klára
 Category: players
 Slug: player-d52e4ec3e9608d52

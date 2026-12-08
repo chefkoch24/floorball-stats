@@ -1,4 +1,4 @@
-Date: 2026-12-07
+Date: 2026-12-08
 Title: Viktor Záborský
 Category: players
 Slug: player-5ebb0a7c5b05b12f

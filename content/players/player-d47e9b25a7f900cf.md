@@ -1,4 +1,4 @@
-Date: 2026-12-07
+Date: 2026-12-08
 Title: Viktor Macinský
 Category: players
 Slug: player-d47e9b25a7f900cf

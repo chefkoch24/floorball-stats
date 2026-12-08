@@ -1,4 +1,4 @@
-Date: 2026-12-07
+Date: 2026-12-08
 Title: Julia Turunen
 Category: players
 Slug: player-c6c628920ba420df

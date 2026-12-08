@@ -1,4 +1,4 @@
-Date: 2026-12-07
+Date: 2026-12-08
 Title: Kasper Lundén
 Category: players
 Slug: player-731e1065e3d1eb3c

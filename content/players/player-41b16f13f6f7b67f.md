@@ -1,4 +1,4 @@
-Date: 2026-12-07
+Date: 2026-12-08
 Title: Henrika Maikola
 Category: players
 Slug: player-41b16f13f6f7b67f

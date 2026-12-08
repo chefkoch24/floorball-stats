@@ -1,4 +1,4 @@
-Date: 2026-12-07
+Date: 2026-12-08
 Title: Noemi Anderegg
 Category: players
 Slug: player-44bd4d1a6597f1e2

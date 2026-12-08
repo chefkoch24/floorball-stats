@@ -1,4 +1,4 @@
-Date: 2026-12-07
+Date: 2026-12-08
 Title: Tim Glindemann
 Category: players
 Slug: player-768e896a7e3b1aaf

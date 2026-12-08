@@ -1,4 +1,4 @@
-Date: 2026-12-07
+Date: 2026-12-08
 Title: Kai Finkenwirth
 Category: players
 Slug: player-77ccc4d426eea3e3

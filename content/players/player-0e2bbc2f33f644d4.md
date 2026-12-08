@@ -1,4 +1,4 @@
-Date: 2026-12-07
+Date: 2026-12-08
 Title: Mirjam Wyss
 Category: players
 Slug: player-0e2bbc2f33f644d4

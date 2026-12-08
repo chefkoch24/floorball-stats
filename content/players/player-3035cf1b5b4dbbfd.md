@@ -1,4 +1,4 @@
-Date: 2026-12-07
+Date: 2026-12-08
 Title: Jakub Boško
 Category: players
 Slug: player-3035cf1b5b4dbbfd

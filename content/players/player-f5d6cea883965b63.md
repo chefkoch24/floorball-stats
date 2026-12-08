@@ -1,4 +1,4 @@
-Date: 2026-12-07
+Date: 2026-12-08
 Title: Endijs Ezeriņš
 Category: players
 Slug: player-f5d6cea883965b63

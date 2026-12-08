@@ -1,4 +1,4 @@
-Date: 2026-12-07
+Date: 2026-12-08
 Title: Bohumil Piskáček
 Category: players
 Slug: player-c28baa23b12dbb79

@@ -1,4 +1,4 @@
-Date: 2026-12-07
+Date: 2026-12-08
 Title: Elias Rutz
 Category: players
 Slug: player-11e4904ae0912dfa

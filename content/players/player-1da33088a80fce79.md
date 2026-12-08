@@ -1,4 +1,4 @@
-Date: 2026-12-07
+Date: 2026-12-08
 Title: Wilma Svedlund
 Category: players
 Slug: player-1da33088a80fce79

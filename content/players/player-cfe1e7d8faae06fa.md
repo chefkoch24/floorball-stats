@@ -1,4 +1,4 @@
-Date: 2026-12-07
+Date: 2026-12-08
 Title: Martin Kisugite
 Category: players
 Slug: player-cfe1e7d8faae06fa

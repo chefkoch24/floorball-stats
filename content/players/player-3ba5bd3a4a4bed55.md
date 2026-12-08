@@ -1,4 +1,4 @@
-Date: 2026-12-07
+Date: 2026-12-08
 Title: David Foelix
 Category: players
 Slug: player-3ba5bd3a4a4bed55

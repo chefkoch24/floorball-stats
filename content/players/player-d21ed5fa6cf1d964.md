@@ -1,4 +1,4 @@
-Date: 2026-12-07
+Date: 2026-12-08
 Title: Kristers Orlovs
 Category: players
 Slug: player-d21ed5fa6cf1d964

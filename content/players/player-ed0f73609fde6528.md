@@ -1,4 +1,4 @@
-Date: 2026-12-07
+Date: 2026-12-08
 Title: Anna Stará
 Category: players
 Slug: player-ed0f73609fde6528

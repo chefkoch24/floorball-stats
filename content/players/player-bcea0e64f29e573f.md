@@ -1,4 +1,4 @@
-Date: 2026-12-07
+Date: 2026-12-08
 Title: Vargová Barbora
 Category: players
 Slug: player-bcea0e64f29e573f

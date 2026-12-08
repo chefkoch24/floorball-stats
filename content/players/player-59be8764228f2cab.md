@@ -1,4 +1,4 @@
-Date: 2026-12-07
+Date: 2026-12-08
 Title: Lukas Genhart
 Category: players
 Slug: player-59be8764228f2cab

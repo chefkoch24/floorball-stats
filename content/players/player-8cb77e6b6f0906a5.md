@@ -1,4 +1,4 @@
-Date: 2026-12-07
+Date: 2026-12-08
 Title: Johannes Jens Voigt
 Category: players
 Slug: player-8cb77e6b6f0906a5

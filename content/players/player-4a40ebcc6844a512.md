@@ -1,4 +1,4 @@
-Date: 2026-12-07
+Date: 2026-12-08
 Title: Sebastian Mathis
 Category: players
 Slug: player-4a40ebcc6844a512

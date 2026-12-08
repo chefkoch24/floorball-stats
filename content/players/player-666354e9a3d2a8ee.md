@@ -1,4 +1,4 @@
-Date: 2026-12-07
+Date: 2026-12-08
 Title: Ralfs Ķepītis
 Category: players
 Slug: player-666354e9a3d2a8ee

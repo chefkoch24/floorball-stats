@@ -1,4 +1,4 @@
-Date: 2026-12-07
+Date: 2026-12-08
 Title: Finland Player Stats 26/27 Regular Season
 Category: fi-26-27-regular-season-players
 Slug: fi-26-27-regular-season-players

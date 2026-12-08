@@ -1,4 +1,4 @@
-Date: 2026-12-07
+Date: 2026-12-08
 Title: Martin Haleš
 Category: players
 Slug: player-b5c9fe02333111ce

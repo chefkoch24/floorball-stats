@@ -1,4 +1,4 @@
-Date: 2026-12-07
+Date: 2026-12-08
 Title: Lazor Alex
 Category: players
 Slug: player-a5c4e1bf6e98c6f3

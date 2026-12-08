@@ -1,4 +1,4 @@
-Date: 2026-12-07
+Date: 2026-12-08
 Title: Jakub Renčín
 Category: players
 Slug: player-a6fe9c480192be7c

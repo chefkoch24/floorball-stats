@@ -1,4 +1,4 @@
-Date: 2026-12-07
+Date: 2026-12-08
 Title: Kadre Lahtmets
 Category: players
 Slug: player-6db66bc699a07d7c
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 8
-rank: 11
+rank: 12
 season: lvw-26-27

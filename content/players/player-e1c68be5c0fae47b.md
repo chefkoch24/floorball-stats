@@ -1,4 +1,4 @@
-Date: 2026-12-07
+Date: 2026-12-08
 Title: Björn Hoppe
 Category: players
 Slug: player-e1c68be5c0fae47b

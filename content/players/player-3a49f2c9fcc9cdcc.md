@@ -1,4 +1,4 @@
-Date: 2026-12-07
+Date: 2026-12-08
 Title: Schätzel Marek
 Category: players
 Slug: player-3a49f2c9fcc9cdcc

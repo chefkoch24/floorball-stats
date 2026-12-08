@@ -1,4 +1,4 @@
-Date: 2026-12-07
+Date: 2026-12-08
 Title: Martin Tomek
 Category: players
 Slug: player-ad76b96ca3dba236

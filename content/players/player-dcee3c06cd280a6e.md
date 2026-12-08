@@ -1,4 +1,4 @@
-Date: 2026-12-07
+Date: 2026-12-08
 Title: Svenja Klingner
 Category: players
 Slug: player-dcee3c06cd280a6e

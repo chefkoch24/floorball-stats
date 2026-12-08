@@ -1,4 +1,4 @@
-Date: 2026-12-07
+Date: 2026-12-08
 Title: Elīza Eikena
 Category: players
 Slug: player-2c0903bd8a56eed0

@@ -1,4 +1,4 @@
-Date: 2026-12-07
+Date: 2026-12-08
 Title: Markéta Baťková
 Category: players
 Slug: player-1a514ff571bebbd6

@@ -1,4 +1,4 @@
-Date: 2026-12-07
+Date: 2026-12-08
 Title: Radek Kužel
 Category: players
 Slug: player-2f0832dba93f4c6c

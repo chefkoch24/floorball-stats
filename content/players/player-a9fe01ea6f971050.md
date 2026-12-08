@@ -1,4 +1,4 @@
-Date: 2026-12-07
+Date: 2026-12-08
 Title: Ester Kovaříková
 Category: players
 Slug: player-a9fe01ea6f971050

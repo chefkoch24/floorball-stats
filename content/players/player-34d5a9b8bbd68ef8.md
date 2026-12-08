@@ -1,4 +1,4 @@
-Date: 2026-12-07
+Date: 2026-12-08
 Title: Lukas Jäkel
 Category: players
 Slug: player-34d5a9b8bbd68ef8

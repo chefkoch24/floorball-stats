@@ -1,4 +1,4 @@
-Date: 2026-12-07
+Date: 2026-12-08
 Title: Danute Tinkuse
 Category: players
 Slug: player-08ce9e89039d4d3d
@@ -49,5 +49,5 @@ penalties: 1
 phase: regular-season
 pim: 2
 points: 5
-rank: 19
+rank: 18
 season: lvw-26-27
