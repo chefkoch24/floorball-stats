@@ -6,20 +6,20 @@ type: game
 game_id: 8693
 home_team: Denmark
 away_team: Philippines
-attendance: None
-away_goal_diffs_csv: 
-away_goal_minutes_csv: 
+attendance: 264.0
+away_goal_diffs_csv: 1,0,0,-1
+away_goal_minutes_csv: 15.97,18.98,31.78,33.87
 away_major_penalty_minutes_csv: 
 away_penalty_ends_csv: 
 away_penalty_goals_csv: 
 away_penalty_minutes_csv: 
 competition_name: IFF Men's WFC 2026
-game_events_b64: 
-game_events_count: 0
-game_state: scheduled
-game_status: Scheduled
-home_goal_diffs_csv: 
-home_goal_minutes_csv: 
+game_events_b64: W3sibWludXRlIjoiMDg6MjIiLCJwZXJpb2QiOjEsInRlYW0iOiJEZW5tYXJrIiwic2lkZSI6ImhvbWUiLCJzY29yZSI6IjE6MCIsImV2ZW50X2tpbmQiOiJnb2FsIiwidGl0bGUiOiJIdWdvIEhlc3NlbGFnZXIgTWFsbSIsInRpdGxlX3VpZCI6InBsYXllci1kNmQzNjdjN2U2OWZlZjkyIiwiYXNzaXN0IjoiSmVzcGVyIFJvbGFuZCIsImFzc2lzdF91aWQiOm51bGwsInRhZyI6ImdvYWwifSx7Im1pbnV0ZSI6IjA5OjQ2IiwicGVyaW9kIjoxLCJ0ZWFtIjoiRGVubWFyayIsInNpZGUiOiJob21lIiwic2NvcmUiOiIyOjAiLCJldmVudF9raW5kIjoiZ29hbCIsInRpdGxlIjoiVmlrdG9yIEdhZGUiLCJ0aXRsZV91aWQiOiJwbGF5ZXItNWY5MTNmOWY0MmNkYjU0YSIsImFzc2lzdCI6IkF1Z3VzdCBNYXRoaWFzc2VuIiwiYXNzaXN0X3VpZCI6bnVsbCwidGFnIjoiZ29hbCJ9LHsibWludXRlIjoiMTU6NTgiLCJwZXJpb2QiOjEsInRlYW0iOiJQaGlsaXBwaW5lcyIsInNpZGUiOiJhd2F5Iiwic2NvcmUiOiIyOjEiLCJldmVudF9raW5kIjoiZ29hbCIsInRpdGxlIjoiU2ltb24gU2ljYXQgTGFyYW5vIiwidGl0bGVfdWlkIjoicGxheWVyLTQ0NjhiNGQyMTgyNGE3YmYiLCJhc3Npc3QiOiJWYXJnYSBSb3NlbGxvIiwiYXNzaXN0X3VpZCI6InBsYXllci1lNGVjNDFhNzE5MzQxODg1IiwidGFnIjoiZ29hbCJ9LHsibWludXRlIjoiMTg6NTkiLCJwZXJpb2QiOjEsInRlYW0iOiJQaGlsaXBwaW5lcyIsInNpZGUiOiJhd2F5Iiwic2NvcmUiOiIyOjIiLCJldmVudF9raW5kIjoiZ29hbCIsInRpdGxlIjoiUmV5bW9uIFBvbmNlIFJhcGlyYXAiLCJ0aXRsZV91aWQiOm51bGwsImFzc2lzdCI6IkFsbSBNZW5kb3phIiwiYXNzaXN0X3VpZCI6InBsYXllci1hMWQ3NTdjYTkzMGNiMzA4IiwidGFnIjoiZ29hbCJ9LHsibWludXRlIjoiMjA6MDAiLCJwZXJpb2QiOjEsInRlYW0iOm51bGwsInNpZGUiOiJicmVhayIsInNjb3JlIjpudWxsLCJldmVudF9raW5kIjoiYnJlYWsiLCJ0aXRsZSI6IkVuZCAxc3QgcGVyaW9kIiwiYXNzaXN0IjpudWxsLCJ0YWciOm51bGx9LHsibWludXRlIjoiMDA6MzgiLCJwZXJpb2QiOjIsInRlYW0iOiJEZW5tYXJrIiwic2lkZSI6ImhvbWUiLCJzY29yZSI6IjM6MiIsImV2ZW50X2tpbmQiOiJnb2FsIiwidGl0bGUiOiJMdWthcyBFbGRob2xtIiwidGl0bGVfdWlkIjoicGxheWVyLThjNzVmOWE1MGJkN2IzOTAiLCJhc3Npc3QiOiJNYXJ0aW4gVG9ybmhqZWxtIiwiYXNzaXN0X3VpZCI6InBsYXllci0xOTJmYmUyYTY1MzI0OTY1IiwidGFnIjoiZ29hbCJ9LHsibWludXRlIjoiMTE6NDciLCJwZXJpb2QiOjIsInRlYW0iOiJQaGlsaXBwaW5lcyIsInNpZGUiOiJhd2F5Iiwic2NvcmUiOiIzOjMiLCJldmVudF9raW5kIjoiZ29hbCIsInRpdGxlIjoiUmV5bW9uIFBvbmNlIFJhcGlyYXAiLCJ0aXRsZV91aWQiOm51bGwsImFzc2lzdCI6IkFsbSBNZW5kb3phIiwiYXNzaXN0X3VpZCI6InBsYXllci1hMWQ3NTdjYTkzMGNiMzA4IiwidGFnIjoiZ29hbCJ9LHsibWludXRlIjoiMTM6NTIiLCJwZXJpb2QiOjIsInRlYW0iOiJQaGlsaXBwaW5lcyIsInNpZGUiOiJhd2F5Iiwic2NvcmUiOiIzOjQiLCJldmVudF9raW5kIjoiZ29hbCIsInRpdGxlIjoiTWVsdmluIEFsbSBNZW5kb3phIiwidGl0bGVfdWlkIjoicGxheWVyLTA3YTZlZTBkZTY1MzkwZjgiLCJhc3Npc3QiOiJPaWp2YWxsIEVuYWplIiwiYXNzaXN0X3VpZCI6InBsYXllci0wMTcyMTEzODQ2ZTMyZmM4IiwidGFnIjoiZ29hbCJ9LHsibWludXRlIjoiMTc6MTEiLCJwZXJpb2QiOjIsInRlYW0iOiJEZW5tYXJrIiwic2lkZSI6ImhvbWUiLCJzY29yZSI6IjQ6NCIsImV2ZW50X2tpbmQiOiJnb2FsIiwidGl0bGUiOiJWaWt0b3IgR2FkZSIsInRpdGxlX3VpZCI6InBsYXllci01ZjkxM2Y5ZjQyY2RiNTRhIiwiYXNzaXN0IjoiSHVnbyBIZXNzZWxhZ2VyIE1hbG0iLCJhc3Npc3RfdWlkIjoicGxheWVyLWQ2ZDM2N2M3ZTY5ZmVmOTIiLCJ0YWciOiJnb2FsIn0seyJtaW51dGUiOiI0MDowMCIsInBlcmlvZCI6MiwidGVhbSI6bnVsbCwic2lkZSI6ImJyZWFrIiwic2NvcmUiOm51bGwsImV2ZW50X2tpbmQiOiJicmVhayIsInRpdGxlIjoiRW5kIDJuZCBwZXJpb2QiLCJhc3Npc3QiOm51bGwsInRhZyI6bnVsbH0seyJtaW51dGUiOiIwMTo0MyIsInBlcmlvZCI6MywidGVhbSI6IkRlbm1hcmsiLCJzaWRlIjoiaG9tZSIsInNjb3JlIjoiNTo0IiwiZXZlbnRfa2luZCI6ImdvYWwiLCJ0aXRsZSI6Ikd1c3RhdiBIYW5zZW4iLCJ0aXRsZV91aWQiOiJwbGF5ZXItZmQyN2EzMmZlZjMyM2IxZCIsImFzc2lzdCI6IlZpa3RvciBHYWRlIiwiYXNzaXN0X3VpZCI6InBsYXllci01ZjkxM2Y5ZjQyY2RiNTRhIiwidGFnIjoiZ29hbCJ9LHsibWludXRlIjoiMDU6MDMiLCJwZXJpb2QiOjMsInRlYW0iOiJEZW5tYXJrIiwic2lkZSI6ImhvbWUiLCJzY29yZSI6IjY6NCIsImV2ZW50X2tpbmQiOiJnb2FsIiwidGl0bGUiOiJMdWthcyBFbGRob2xtIiwidGl0bGVfdWlkIjoicGxheWVyLThjNzVmOWE1MGJkN2IzOTAiLCJhc3Npc3QiOiJIdWdvIEhlc3NlbGFnZXIgTWFsbSIsImFzc2lzdF91aWQiOiJwbGF5ZXItZDZkMzY3YzdlNjlmZWY5MiIsInRhZyI6ImdvYWwifSx7Im1pbnV0ZSI6IjE5OjI2IiwicGVyaW9kIjozLCJ0ZWFtIjoiRGVubWFyayIsInNpZGUiOiJob21lIiwic2NvcmUiOiI3OjQiLCJldmVudF9raW5kIjoiZ29hbCIsInRpdGxlIjoiU2ltb24gTGVobmVydCIsInRpdGxlX3VpZCI6InBsYXllci0xMzlmYjYzOTE5NTZhNjlmIiwiYXNzaXN0IjpudWxsLCJhc3Npc3RfdWlkIjpudWxsLCJ0YWciOiJnb2FsIn1d
+game_events_count: 13
+game_state: played
+game_status: Final
+home_goal_diffs_csv: 1,2,1,0,1,2,3
+home_goal_minutes_csv: 8.37,9.77,20.63,37.18,41.72,45.05,59.43
 home_major_penalty_minutes_csv: 
 home_penalty_ends_csv: 
 home_penalty_goals_csv: 
@@ -73,13 +73,13 @@ pregame_h2h_special_away_pk_eff: 0.0
 pregame_h2h_special_away_pp_eff: 0.0
 pregame_h2h_special_home_pk_eff: n.a.
 pregame_h2h_special_home_pp_eff: n.a.
-result_string: None
+result_string: 7-4
 start_time: 07:00
-timeline_away_goals_csv: 0
-timeline_diffs_csv: 0
-timeline_home_goals_csv: 0
+timeline_away_goals_csv: 0,0,0,1,2,2,3,4,4,4,4,4
+timeline_diffs_csv: 0,1,2,1,0,1,0,-1,0,1,2,3
+timeline_home_goals_csv: 0,1,2,2,2,3,3,3,4,5,6,7
 timeline_max_minute: 60.0
-timeline_minutes_csv: 0.0
+timeline_minutes_csv: 0.0,8.37,9.77,15.97,18.98,20.63,31.78,33.87,37.18,41.72,45.05,59.43
 tournament_group: Group D
 tournament_stage_label: Group D
 tournament_stage_type: group-stage
@@ -95,34 +95,34 @@ home_boxplay_third_period: 0
 home_close_game_loss: 0
 home_close_game_overtime: 0
 home_close_game_win: 0
-home_draws: 1
-home_equalizer_goals: 0
-home_equalizer_goals_against: 0
-home_first_goal_of_match: 0
+home_draws: 0
+home_equalizer_goals: 1
+home_equalizer_goals_against: 2
+home_first_goal_of_match: 1
 home_first_goal_of_match_against: 0
-home_games: 0
-home_goal_difference: 0
-home_goals: 0
-home_goals_against: 0
+home_games: 1
+home_goal_difference: 3
+home_goals: 7
+home_goals_against: 4
 home_goals_against_away: 0
-home_goals_against_home: 0
+home_goals_against_home: 4
 home_goals_against_in_boxplay: 0
 home_goals_against_in_powerplay: 0
 home_goals_away: 0
-home_goals_home: 0
+home_goals_home: 7
 home_goals_in_boxplay: 0
-home_goals_in_first_period: 0
-home_goals_in_first_period_against: 0
+home_goals_in_first_period: 2
+home_goals_in_first_period_against: 2
 home_goals_in_overtime: 0
 home_goals_in_overtime_against: 0
 home_goals_in_penalty_shootout: 0
 home_goals_in_penalty_shootout_against: 0
 home_goals_in_powerplay: 0
-home_goals_in_second_period: 0
-home_goals_in_second_period_against: 0
-home_goals_in_third_period: 0
+home_goals_in_second_period: 2
+home_goals_in_second_period_against: 2
+home_goals_in_third_period: 3
 home_goals_in_third_period_against: 0
-home_home_points: 1
+home_home_points: 3
 home_loss_1: 0
 home_losses: 0
 home_over_time_losses: 0
@@ -140,15 +140,16 @@ home_penalty_shootout_wins: 0
 home_penalty_shot_goals: 0
 home_penalty_shot_goals_against: 0
 home_penalty_third_period: 0
-home_points: 1
-home_points_after_55_min: 0
-home_points_after_58_min: 0
-home_points_after_59_min: 0
-home_points_after_first_period: 0
-home_points_after_second_period: 0
-home_points_after_third_period: 0
+home_points: 3
+home_points_after_55_min: 3
+home_points_after_58_min: 3
+home_points_after_59_min: 3
+home_points_after_first_period: 1
+home_points_after_second_period: 1
+home_points_after_third_period: 3
+home_points_against_philippines: 3
 home_points_max_difference_2: 0
-home_points_more_2_difference: 0
+home_points_more_2_difference: 3
 home_powerplay: 0
 home_powerplay_efficiency: n.a.
 home_powerplay_first_period: 0
@@ -156,11 +157,11 @@ home_powerplay_overtime: 0
 home_powerplay_second_period: 0
 home_powerplay_seconds: 0
 home_powerplay_third_period: 0
-home_take_the_lead_goals: 0
-home_take_the_lead_goals_against: 0
+home_take_the_lead_goals: 3
+home_take_the_lead_goals_against: 1
 home_win_1: 0
-home_wins: 0
-away_away_points: 1
+home_wins: 1
+away_away_points: 0
 away_boxplay: 0
 away_boxplay_efficiency: n.a.
 away_boxplay_first_period: 0
@@ -171,36 +172,36 @@ away_boxplay_third_period: 0
 away_close_game_loss: 0
 away_close_game_overtime: 0
 away_close_game_win: 0
-away_draws: 1
-away_equalizer_goals: 0
-away_equalizer_goals_against: 0
+away_draws: 0
+away_equalizer_goals: 2
+away_equalizer_goals_against: 1
 away_first_goal_of_match: 0
-away_first_goal_of_match_against: 0
-away_games: 0
-away_goal_difference: 0
-away_goals: 0
-away_goals_against: 0
-away_goals_against_away: 0
+away_first_goal_of_match_against: 1
+away_games: 1
+away_goal_difference: -3
+away_goals: 4
+away_goals_against: 7
+away_goals_against_away: 7
 away_goals_against_home: 0
 away_goals_against_in_boxplay: 0
 away_goals_against_in_powerplay: 0
-away_goals_away: 0
+away_goals_away: 4
 away_goals_home: 0
 away_goals_in_boxplay: 0
-away_goals_in_first_period: 0
-away_goals_in_first_period_against: 0
+away_goals_in_first_period: 2
+away_goals_in_first_period_against: 2
 away_goals_in_overtime: 0
 away_goals_in_overtime_against: 0
 away_goals_in_penalty_shootout: 0
 away_goals_in_penalty_shootout_against: 0
 away_goals_in_powerplay: 0
-away_goals_in_second_period: 0
-away_goals_in_second_period_against: 0
+away_goals_in_second_period: 2
+away_goals_in_second_period_against: 2
 away_goals_in_third_period: 0
-away_goals_in_third_period_against: 0
+away_goals_in_third_period_against: 3
 away_home_points: 0
 away_loss_1: 0
-away_losses: 0
+away_losses: 1
 away_over_time_losses: 0
 away_over_time_wins: 0
 away_penalties: 0
@@ -216,13 +217,14 @@ away_penalty_shootout_wins: 0
 away_penalty_shot_goals: 0
 away_penalty_shot_goals_against: 0
 away_penalty_third_period: 0
-away_points: 1
+away_points: 0
 away_points_after_55_min: 0
 away_points_after_58_min: 0
 away_points_after_59_min: 0
-away_points_after_first_period: 0
-away_points_after_second_period: 0
+away_points_after_first_period: 1
+away_points_after_second_period: 1
 away_points_after_third_period: 0
+away_points_against_denmark: 0
 away_points_max_difference_2: 0
 away_points_more_2_difference: 0
 away_powerplay: 0
@@ -232,8 +234,8 @@ away_powerplay_overtime: 0
 away_powerplay_second_period: 0
 away_powerplay_seconds: 0
 away_powerplay_third_period: 0
-away_take_the_lead_goals: 0
-away_take_the_lead_goals_against: 0
+away_take_the_lead_goals: 1
+away_take_the_lead_goals_against: 3
 away_win_1: 0
 away_wins: 0
 home_pregame_away_points: 0
@@ -324,7 +326,9 @@ home_pregame_points_after_first_period: 3
 home_pregame_points_after_first_period_per_game: 3.0
 home_pregame_points_after_second_period: 3
 home_pregame_points_after_third_period: 3
+home_pregame_points_against_canada: 3
 home_pregame_points_against_japan: 3
+home_pregame_points_against_philippines: 3
 home_pregame_points_max_difference_2: 0
 home_pregame_points_more_2_difference: 3
 home_pregame_points_per_game: 3.0
@@ -432,6 +436,8 @@ away_pregame_points_after_first_period_per_game: 0.0
 away_pregame_points_after_second_period: 1
 away_pregame_points_after_third_period: 0
 away_pregame_points_against_canada: 0
+away_pregame_points_against_denmark: 0
+away_pregame_points_against_japan: 0
 away_pregame_points_max_difference_2: 0
 away_pregame_points_more_2_difference: 0
 away_pregame_points_per_game: 0.0

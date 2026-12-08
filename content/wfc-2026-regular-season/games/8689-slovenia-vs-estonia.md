@@ -6,20 +6,20 @@ type: game
 game_id: 8689
 home_team: Slovenia
 away_team: Estonia
-attendance: None
-away_goal_diffs_csv: 
-away_goal_minutes_csv: 
+attendance: 1673.0
+away_goal_diffs_csv: 0,-1,0
+away_goal_minutes_csv: 17.27,33.37,59.05
 away_major_penalty_minutes_csv: 
 away_penalty_ends_csv: 
 away_penalty_goals_csv: 
 away_penalty_minutes_csv: 
 competition_name: IFF Men's WFC 2026
-game_events_b64: 
-game_events_count: 0
-game_state: scheduled
-game_status: Scheduled
-home_goal_diffs_csv: 
-home_goal_minutes_csv: 
+game_events_b64: W3sibWludXRlIjoiMTI6MzUiLCJwZXJpb2QiOjEsInRlYW0iOiJTbG92ZW5pYSIsInNpZGUiOiJob21lIiwic2NvcmUiOiIxOjAiLCJldmVudF9raW5kIjoiZ29hbCIsInRpdGxlIjoiRGF2aWQgUGVjbGluIiwidGl0bGVfdWlkIjoicGxheWVyLTI5OTNkNWZhYzFjNzFmMmQiLCJhc3Npc3QiOiJSb2JlcnQgS29zaXIiLCJhc3Npc3RfdWlkIjoicGxheWVyLTNiN2IwOGY1NDVhYzI3YWQiLCJ0YWciOiJnb2FsIn0seyJtaW51dGUiOiIxNzoxNiIsInBlcmlvZCI6MSwidGVhbSI6IkVzdG9uaWEiLCJzaWRlIjoiYXdheSIsInNjb3JlIjoiMToxIiwiZXZlbnRfa2luZCI6ImdvYWwiLCJ0aXRsZSI6Ikxlb24gU2Nod2VpZ2VyIiwidGl0bGVfdWlkIjoicGxheWVyLWYyNTJjMmViMjgxYzdlYmEiLCJhc3Npc3QiOiJSYXNtdXMgUmFuZG9qYSIsImFzc2lzdF91aWQiOiJwbGF5ZXItOWY5YWY1MDg4OGU5ODU5OSIsInRhZyI6ImdvYWwifSx7Im1pbnV0ZSI6IjIwOjAwIiwicGVyaW9kIjoxLCJ0ZWFtIjpudWxsLCJzaWRlIjoiYnJlYWsiLCJzY29yZSI6bnVsbCwiZXZlbnRfa2luZCI6ImJyZWFrIiwidGl0bGUiOiJFbmQgMXN0IHBlcmlvZCIsImFzc2lzdCI6bnVsbCwidGFnIjpudWxsfSx7Im1pbnV0ZSI6IjEzOjIyIiwicGVyaW9kIjoyLCJ0ZWFtIjoiRXN0b25pYSIsInNpZGUiOiJhd2F5Iiwic2NvcmUiOiIxOjIiLCJldmVudF9raW5kIjoiZ29hbCIsInRpdGxlIjoiUm9iaW4gU2F2aSIsInRpdGxlX3VpZCI6bnVsbCwiYXNzaXN0IjoiS2VybW8gVXVlIiwiYXNzaXN0X3VpZCI6InBsYXllci02MzU0MjFkODk2MDIyYTc5IiwidGFnIjoiZ29hbCJ9LHsibWludXRlIjoiMTQ6NDYiLCJwZXJpb2QiOjIsInRlYW0iOiJTbG92ZW5pYSIsInNpZGUiOiJob21lIiwic2NvcmUiOiIyOjIiLCJldmVudF9raW5kIjoiZ29hbCIsInRpdGxlIjoiQmxheiBUb21jIiwidGl0bGVfdWlkIjoicGxheWVyLWU3Zjk0NWI1M2FiNThlZmUiLCJhc3Npc3QiOiJMdWthIFBla2xhaiIsImFzc2lzdF91aWQiOiJwbGF5ZXItZTFiZjY3OWQ1NjYxNWRmOSIsInRhZyI6ImdvYWwifSx7Im1pbnV0ZSI6IjE5OjU5IiwicGVyaW9kIjoyLCJ0ZWFtIjoiU2xvdmVuaWEiLCJzaWRlIjoiaG9tZSIsInNjb3JlIjoiMzoyIiwiZXZlbnRfa2luZCI6ImdvYWwiLCJ0aXRsZSI6IkJsYXogS29obmUiLCJ0aXRsZV91aWQiOiJwbGF5ZXItMzkwYjE4ZjYzM2QyYTFkMCIsImFzc2lzdCI6Ikpha2EgUm91cyIsImFzc2lzdF91aWQiOiJwbGF5ZXItOGE3YWI2YmI5ZjdjM2UwYSIsInRhZyI6ImdvYWwifSx7Im1pbnV0ZSI6IjQwOjAwIiwicGVyaW9kIjoyLCJ0ZWFtIjpudWxsLCJzaWRlIjoiYnJlYWsiLCJzY29yZSI6bnVsbCwiZXZlbnRfa2luZCI6ImJyZWFrIiwidGl0bGUiOiJFbmQgMm5kIHBlcmlvZCIsImFzc2lzdCI6bnVsbCwidGFnIjpudWxsfSx7Im1pbnV0ZSI6IjE5OjAzIiwicGVyaW9kIjozLCJ0ZWFtIjoiRXN0b25pYSIsInNpZGUiOiJhd2F5Iiwic2NvcmUiOiIzOjMiLCJldmVudF9raW5kIjoiZ29hbCIsInRpdGxlIjoiVGFuZWwgS2FzZW51cm0iLCJ0aXRsZV91aWQiOiJwbGF5ZXItMWVjOTg3YmEyZDA4MjI0MiIsImFzc2lzdCI6IkthcmwtRXJpayBLcnV1c21hYSIsImFzc2lzdF91aWQiOm51bGwsInRhZyI6ImdvYWwifSx7Im1pbnV0ZSI6IjE5OjU0IiwicGVyaW9kIjozLCJ0ZWFtIjoiU2xvdmVuaWEiLCJzaWRlIjoiaG9tZSIsInNjb3JlIjoiNDozIiwiZXZlbnRfa2luZCI6ImdvYWwiLCJ0aXRsZSI6IkJsYXogS29obmUiLCJ0aXRsZV91aWQiOiJwbGF5ZXItMzkwYjE4ZjYzM2QyYTFkMCIsImFzc2lzdCI6IkJsYXogVG9tYyIsImFzc2lzdF91aWQiOiJwbGF5ZXItZTdmOTQ1YjUzYWI1OGVmZSIsInRhZyI6ImdvYWwifV0=
+game_events_count: 9
+game_state: played
+game_status: Final
+home_goal_diffs_csv: 1,0,1,1
+home_goal_minutes_csv: 12.58,34.77,39.98,59.9
 home_major_penalty_minutes_csv: 
 home_penalty_ends_csv: 
 home_penalty_goals_csv: 
@@ -73,13 +73,13 @@ pregame_h2h_special_away_pk_eff: 100.0
 pregame_h2h_special_away_pp_eff: 0.0
 pregame_h2h_special_home_pk_eff: 50.0
 pregame_h2h_special_home_pp_eff: 100.0
-result_string: None
+result_string: 4-3
 start_time: 08:00
-timeline_away_goals_csv: 0
-timeline_diffs_csv: 0
-timeline_home_goals_csv: 0
+timeline_away_goals_csv: 0,0,1,2,2,2,3,3
+timeline_diffs_csv: 0,1,0,-1,0,1,0,1
+timeline_home_goals_csv: 0,1,1,1,2,3,3,4
 timeline_max_minute: 60.0
-timeline_minutes_csv: 0.0
+timeline_minutes_csv: 0.0,12.58,17.27,33.37,34.77,39.98,59.05,59.9
 tournament_group: Group C
 tournament_stage_label: Group C
 tournament_stage_type: group-stage
@@ -94,35 +94,35 @@ home_boxplay_seconds: 0
 home_boxplay_third_period: 0
 home_close_game_loss: 0
 home_close_game_overtime: 0
-home_close_game_win: 0
-home_draws: 1
-home_equalizer_goals: 0
-home_equalizer_goals_against: 0
-home_first_goal_of_match: 0
+home_close_game_win: 1
+home_draws: 0
+home_equalizer_goals: 1
+home_equalizer_goals_against: 2
+home_first_goal_of_match: 1
 home_first_goal_of_match_against: 0
-home_games: 0
-home_goal_difference: 0
-home_goals: 0
-home_goals_against: 0
+home_games: 1
+home_goal_difference: 1
+home_goals: 4
+home_goals_against: 3
 home_goals_against_away: 0
-home_goals_against_home: 0
+home_goals_against_home: 3
 home_goals_against_in_boxplay: 0
 home_goals_against_in_powerplay: 0
 home_goals_away: 0
-home_goals_home: 0
+home_goals_home: 4
 home_goals_in_boxplay: 0
-home_goals_in_first_period: 0
-home_goals_in_first_period_against: 0
+home_goals_in_first_period: 1
+home_goals_in_first_period_against: 1
 home_goals_in_overtime: 0
 home_goals_in_overtime_against: 0
 home_goals_in_penalty_shootout: 0
 home_goals_in_penalty_shootout_against: 0
 home_goals_in_powerplay: 0
-home_goals_in_second_period: 0
-home_goals_in_second_period_against: 0
-home_goals_in_third_period: 0
-home_goals_in_third_period_against: 0
-home_home_points: 1
+home_goals_in_second_period: 2
+home_goals_in_second_period_against: 1
+home_goals_in_third_period: 1
+home_goals_in_third_period_against: 1
+home_home_points: 3
 home_loss_1: 0
 home_losses: 0
 home_over_time_losses: 0
@@ -140,14 +140,15 @@ home_penalty_shootout_wins: 0
 home_penalty_shot_goals: 0
 home_penalty_shot_goals_against: 0
 home_penalty_third_period: 0
-home_points: 1
-home_points_after_55_min: 0
-home_points_after_58_min: 0
-home_points_after_59_min: 0
-home_points_after_first_period: 0
-home_points_after_second_period: 0
-home_points_after_third_period: 0
-home_points_max_difference_2: 0
+home_points: 3
+home_points_after_55_min: 3
+home_points_after_58_min: 3
+home_points_after_59_min: 3
+home_points_after_first_period: 1
+home_points_after_second_period: 3
+home_points_after_third_period: 3
+home_points_against_estonia: 3
+home_points_max_difference_2: 3
 home_points_more_2_difference: 0
 home_powerplay: 0
 home_powerplay_efficiency: n.a.
@@ -156,11 +157,11 @@ home_powerplay_overtime: 0
 home_powerplay_second_period: 0
 home_powerplay_seconds: 0
 home_powerplay_third_period: 0
-home_take_the_lead_goals: 0
-home_take_the_lead_goals_against: 0
-home_win_1: 0
-home_wins: 0
-away_away_points: 1
+home_take_the_lead_goals: 3
+home_take_the_lead_goals_against: 1
+home_win_1: 1
+home_wins: 1
+away_away_points: 0
 away_boxplay: 0
 away_boxplay_efficiency: n.a.
 away_boxplay_first_period: 0
@@ -168,39 +169,39 @@ away_boxplay_overtime: 0
 away_boxplay_second_period: 0
 away_boxplay_seconds: 0
 away_boxplay_third_period: 0
-away_close_game_loss: 0
+away_close_game_loss: 1
 away_close_game_overtime: 0
 away_close_game_win: 0
-away_draws: 1
-away_equalizer_goals: 0
-away_equalizer_goals_against: 0
+away_draws: 0
+away_equalizer_goals: 2
+away_equalizer_goals_against: 1
 away_first_goal_of_match: 0
-away_first_goal_of_match_against: 0
-away_games: 0
-away_goal_difference: 0
-away_goals: 0
-away_goals_against: 0
-away_goals_against_away: 0
+away_first_goal_of_match_against: 1
+away_games: 1
+away_goal_difference: -1
+away_goals: 3
+away_goals_against: 4
+away_goals_against_away: 4
 away_goals_against_home: 0
 away_goals_against_in_boxplay: 0
 away_goals_against_in_powerplay: 0
-away_goals_away: 0
+away_goals_away: 3
 away_goals_home: 0
 away_goals_in_boxplay: 0
-away_goals_in_first_period: 0
-away_goals_in_first_period_against: 0
+away_goals_in_first_period: 1
+away_goals_in_first_period_against: 1
 away_goals_in_overtime: 0
 away_goals_in_overtime_against: 0
 away_goals_in_penalty_shootout: 0
 away_goals_in_penalty_shootout_against: 0
 away_goals_in_powerplay: 0
-away_goals_in_second_period: 0
-away_goals_in_second_period_against: 0
-away_goals_in_third_period: 0
-away_goals_in_third_period_against: 0
+away_goals_in_second_period: 1
+away_goals_in_second_period_against: 2
+away_goals_in_third_period: 1
+away_goals_in_third_period_against: 1
 away_home_points: 0
-away_loss_1: 0
-away_losses: 0
+away_loss_1: 1
+away_losses: 1
 away_over_time_losses: 0
 away_over_time_wins: 0
 away_penalties: 0
@@ -216,13 +217,14 @@ away_penalty_shootout_wins: 0
 away_penalty_shot_goals: 0
 away_penalty_shot_goals_against: 0
 away_penalty_third_period: 0
-away_points: 1
+away_points: 0
 away_points_after_55_min: 0
 away_points_after_58_min: 0
 away_points_after_59_min: 0
-away_points_after_first_period: 0
+away_points_after_first_period: 1
 away_points_after_second_period: 0
 away_points_after_third_period: 0
+away_points_against_slovenia: 0
 away_points_max_difference_2: 0
 away_points_more_2_difference: 0
 away_powerplay: 0
@@ -232,8 +234,8 @@ away_powerplay_overtime: 0
 away_powerplay_second_period: 0
 away_powerplay_seconds: 0
 away_powerplay_third_period: 0
-away_take_the_lead_goals: 0
-away_take_the_lead_goals_against: 0
+away_take_the_lead_goals: 1
+away_take_the_lead_goals_against: 3
 away_win_1: 0
 away_wins: 0
 home_pregame_away_points: 3
@@ -324,6 +326,7 @@ home_pregame_points_after_first_period: 6
 home_pregame_points_after_first_period_per_game: 3.0
 home_pregame_points_after_second_period: 6
 home_pregame_points_after_third_period: 6
+home_pregame_points_against_estonia: 3
 home_pregame_points_against_singapore: 3
 home_pregame_points_against_thailand: 3
 home_pregame_points_max_difference_2: 0
@@ -433,6 +436,7 @@ away_pregame_points_after_first_period_per_game: 1.5
 away_pregame_points_after_second_period: 6
 away_pregame_points_after_third_period: 3
 away_pregame_points_against_singapore: 3
+away_pregame_points_against_slovenia: 0
 away_pregame_points_against_thailand: 3
 away_pregame_points_max_difference_2: 0
 away_pregame_points_more_2_difference: 6
