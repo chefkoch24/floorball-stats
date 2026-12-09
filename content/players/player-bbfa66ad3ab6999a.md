@@ -1,4 +1,4 @@
-Date: 2026-12-08
+Date: 2026-12-09
 Title: Samuel Marko Bieleš
 Category: players
 Slug: player-bbfa66ad3ab6999a

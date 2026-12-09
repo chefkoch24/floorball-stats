@@ -1,4 +1,4 @@
-Date: 2026-12-08
+Date: 2026-12-09
 Title: Jonna-Liina Varis
 Category: players
 Slug: player-0a889ba51e05f7de

@@ -1,4 +1,4 @@
-Date: 2026-12-08
+Date: 2026-12-09
 Title: Luukas Jokiaho
 Category: players
 Slug: player-2574cdb99e3d977d

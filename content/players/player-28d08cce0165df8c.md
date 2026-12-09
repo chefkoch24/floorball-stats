@@ -1,4 +1,4 @@
-Date: 2026-12-08
+Date: 2026-12-09
 Title: Markuss Šterns
 Category: players
 Slug: player-28d08cce0165df8c

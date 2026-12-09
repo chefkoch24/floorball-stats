@@ -1,4 +1,4 @@
-Date: 2026-12-08
+Date: 2026-12-09
 Title: Simon Karlsson
 Category: players
 Slug: player-d88b093a4873cc7c

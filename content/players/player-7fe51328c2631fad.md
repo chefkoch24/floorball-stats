@@ -1,4 +1,4 @@
-Date: 2026-12-08
+Date: 2026-12-09
 Title: Fizioterapeits Elīza Astra Vectirāne
 Category: players
 Slug: player-7fe51328c2631fad

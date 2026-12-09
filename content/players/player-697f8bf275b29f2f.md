@@ -1,4 +1,4 @@
-Date: 2026-12-08
+Date: 2026-12-09
 Title: Valdemar Ahlroth
 Category: players
 Slug: player-697f8bf275b29f2f

@@ -1,4 +1,4 @@
-Date: 2026-12-08
+Date: 2026-12-09
 Title: Ida Wallerman
 Category: players
 Slug: player-5d38f80f62f0a30a

@@ -1,4 +1,4 @@
-Date: 2026-12-08
+Date: 2026-12-09
 Title: Michal Koller
 Category: players
 Slug: player-d8f20de5cadc831e

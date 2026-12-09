@@ -1,4 +1,4 @@
-Date: 2026-12-08
+Date: 2026-12-09
 Title: Pavel Zbořil
 Category: players
 Slug: player-809f92fae899ac62
@@ -49,5 +49,5 @@ penalties: 2
 phase: regular-season
 pim: 4
 points: 4
-rank: 162
+rank: 161
 season: cz-26-27

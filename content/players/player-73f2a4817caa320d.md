@@ -1,4 +1,4 @@
-Date: 2026-12-08
+Date: 2026-12-09
 Title: Ted Nivestam
 Category: players
 Slug: player-73f2a4817caa320d

@@ -1,4 +1,4 @@
-Date: 2026-12-08
+Date: 2026-12-09
 Title: Emelie-Sophie Loos
 Category: players
 Slug: player-34b7db75e6f9e767

@@ -1,4 +1,4 @@
-Date: 2026-12-08
+Date: 2026-12-09
 Title: Jēkabs Keišs
 Category: players
 Slug: player-9ea63e0ba498cc55

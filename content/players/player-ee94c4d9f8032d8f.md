@@ -1,4 +1,4 @@
-Date: 2026-12-08
+Date: 2026-12-09
 Title: Kristýna Halousková
 Category: players
 Slug: player-ee94c4d9f8032d8f

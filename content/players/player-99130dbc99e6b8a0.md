@@ -1,4 +1,4 @@
-Date: 2026-12-08
+Date: 2026-12-09
 Title: Leon Riedel
 Category: players
 Slug: player-99130dbc99e6b8a0

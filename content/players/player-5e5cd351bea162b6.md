@@ -1,4 +1,4 @@
-Date: 2026-12-08
+Date: 2026-12-09
 Title: Teodor Beriac
 Category: players
 Slug: player-5e5cd351bea162b6

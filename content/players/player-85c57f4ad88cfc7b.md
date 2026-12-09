@@ -1,4 +1,4 @@
-Date: 2026-12-08
+Date: 2026-12-09
 Title: Livia Svartvadet
 Category: players
 Slug: player-85c57f4ad88cfc7b

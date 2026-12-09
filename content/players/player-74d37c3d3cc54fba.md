@@ -1,4 +1,4 @@
-Date: 2026-12-08
+Date: 2026-12-09
 Title: Michal Valachovič
 Category: players
 Slug: player-74d37c3d3cc54fba

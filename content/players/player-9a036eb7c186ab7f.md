@@ -1,4 +1,4 @@
-Date: 2026-12-08
+Date: 2026-12-09
 Title: Vojtěch Janeček
 Category: players
 Slug: player-9a036eb7c186ab7f

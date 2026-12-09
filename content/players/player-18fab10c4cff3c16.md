@@ -1,4 +1,4 @@
-Date: 2026-12-08
+Date: 2026-12-09
 Title: Ella Kittke
 Category: players
 Slug: player-18fab10c4cff3c16

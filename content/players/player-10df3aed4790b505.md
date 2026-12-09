@@ -1,4 +1,4 @@
-Date: 2026-12-08
+Date: 2026-12-09
 Title: Julia Diesener
 Category: players
 Slug: player-10df3aed4790b505

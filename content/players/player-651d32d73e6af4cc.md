@@ -1,4 +1,4 @@
-Date: 2026-12-08
+Date: 2026-12-09
 Title: Lukáš Fukala
 Category: players
 Slug: player-651d32d73e6af4cc

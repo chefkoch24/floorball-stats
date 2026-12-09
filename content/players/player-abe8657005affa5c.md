@@ -1,4 +1,4 @@
-Date: 2026-12-08
+Date: 2026-12-09
 Title: Adam Zukal
 Category: players
 Slug: player-abe8657005affa5c

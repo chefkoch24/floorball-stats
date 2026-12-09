@@ -1,4 +1,4 @@
-Date: 2026-12-08
+Date: 2026-12-09
 Title: Ondřej Vítovec
 Category: players
 Slug: player-ec3c95cdb0b62117

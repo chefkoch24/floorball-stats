@@ -1,4 +1,4 @@
-Date: 2026-12-08
+Date: 2026-12-09
 Title: Aino Järvinen
 Category: players
 Slug: player-dd224ff939d58b42

@@ -1,4 +1,4 @@
-Date: 2026-12-08
+Date: 2026-12-09
 Title: Matej Václavík
 Category: players
 Slug: player-8b50d2dda453b4f4

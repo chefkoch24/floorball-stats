@@ -1,4 +1,4 @@
-Date: 2026-12-08
+Date: 2026-12-09
 Title: Petr Vávra
 Category: players
 Slug: player-cafd6c66261afdab
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 4
-rank: 164
+rank: 163
 season: cz-26-27

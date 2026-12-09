@@ -1,4 +1,4 @@
-Date: 2026-12-08
+Date: 2026-12-09
 Title: Nico Moser
 Category: players
 Slug: player-39a8b01d3b2631de

@@ -1,4 +1,4 @@
-Date: 2026-12-08
+Date: 2026-12-09
 Title: Tomáš Dlesk
 Category: players
 Slug: player-bbf100dfb1fe2083

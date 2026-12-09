@@ -1,4 +1,4 @@
-Date: 2026-12-08
+Date: 2026-12-09
 Title: Rieger Andreas
 Category: players
 Slug: player-69fb35b6011a05be

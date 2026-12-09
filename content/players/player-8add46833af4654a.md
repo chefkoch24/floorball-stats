@@ -1,4 +1,4 @@
-Date: 2026-12-08
+Date: 2026-12-09
 Title: Kerttu Eko
 Category: players
 Slug: player-8add46833af4654a

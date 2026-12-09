@@ -1,4 +1,4 @@
-Date: 2026-12-08
+Date: 2026-12-09
 Title: Arvis Kārkliņš
 Category: players
 Slug: player-d40ffc259cd4ab71

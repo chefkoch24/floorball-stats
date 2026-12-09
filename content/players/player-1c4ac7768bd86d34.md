@@ -1,4 +1,4 @@
-Date: 2026-12-08
+Date: 2026-12-09
 Title: Jan Chmelař
 Category: players
 Slug: player-1c4ac7768bd86d34
@@ -49,5 +49,5 @@ penalties: 3
 phase: regular-season
 pim: 6
 points: 3
-rank: 179
+rank: 178
 season: cz-26-27

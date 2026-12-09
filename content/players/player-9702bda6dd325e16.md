@@ -1,4 +1,4 @@
-Date: 2026-12-08
+Date: 2026-12-09
 Title: Kristaps Jakāns
 Category: players
 Slug: player-9702bda6dd325e16

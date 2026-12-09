@@ -1,4 +1,4 @@
-Date: 2026-12-08
+Date: 2026-12-09
 Title: Matúš Strieženec
 Category: players
 Slug: player-bec5f1b3453bb7fe

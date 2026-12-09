@@ -1,4 +1,4 @@
-Date: 2026-12-08
+Date: 2026-12-09
 Title: Maurin Biner
 Category: players
 Slug: player-25fd6df2cb35cf17

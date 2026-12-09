@@ -1,4 +1,4 @@
-Date: 2026-12-08
+Date: 2026-12-09
 Title: Beatrice Kangas
 Category: players
 Slug: player-fd83eaeb21d849e9

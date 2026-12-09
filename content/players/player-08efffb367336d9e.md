@@ -1,4 +1,4 @@
-Date: 2026-12-08
+Date: 2026-12-09
 Title: Elias Rensing
 Category: players
 Slug: player-08efffb367336d9e

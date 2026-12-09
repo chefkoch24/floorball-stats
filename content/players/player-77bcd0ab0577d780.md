@@ -1,4 +1,4 @@
-Date: 2026-12-08
+Date: 2026-12-09
 Title: Jakub Veselka
 Category: players
 Slug: player-77bcd0ab0577d780

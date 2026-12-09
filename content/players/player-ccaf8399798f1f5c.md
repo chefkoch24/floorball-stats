@@ -1,4 +1,4 @@
-Date: 2026-12-08
+Date: 2026-12-09
 Title: Paul Denk
 Category: players
 Slug: player-ccaf8399798f1f5c

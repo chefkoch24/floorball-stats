@@ -1,4 +1,4 @@
-Date: 2026-12-08
+Date: 2026-12-09
 Title: Tereza Hlaviznová
 Category: players
 Slug: player-feeebde3f280ed05

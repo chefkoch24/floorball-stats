@@ -1,4 +1,4 @@
-Date: 2026-12-08
+Date: 2026-12-09
 Title: Dārta Derupa
 Category: players
 Slug: player-8d9ad278fec6b108

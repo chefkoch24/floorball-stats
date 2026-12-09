@@ -1,4 +1,4 @@
-Date: 2026-12-08
+Date: 2026-12-09
 Title: Självmål
 Category: players
 Slug: player-dfcc8b57de3313f0

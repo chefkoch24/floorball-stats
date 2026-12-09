@@ -1,4 +1,4 @@
-Date: 2026-12-08
+Date: 2026-12-09
 Title: Gian Thöni
 Category: players
 Slug: player-3bb2b88b29b955cb

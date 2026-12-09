@@ -1,4 +1,4 @@
-Date: 2026-12-08
+Date: 2026-12-09
 Title: Timo Rahkola
 Category: players
 Slug: player-292cddefc51834a0

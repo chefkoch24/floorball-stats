@@ -1,4 +1,4 @@
-Date: 2026-12-08
+Date: 2026-12-09
 Title: Kaja Anderegg
 Category: players
 Slug: player-f078d2efda611ce2

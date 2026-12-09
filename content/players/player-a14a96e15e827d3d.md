@@ -1,4 +1,4 @@
-Date: 2026-12-08
+Date: 2026-12-09
 Title: Naja Ritter
 Category: players
 Slug: player-a14a96e15e827d3d
