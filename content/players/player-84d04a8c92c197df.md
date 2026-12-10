@@ -1,4 +1,4 @@
-Date: 2026-12-09
+Date: 2026-12-10
 Title: Stehlík Erik
 Category: players
 Slug: player-84d04a8c92c197df

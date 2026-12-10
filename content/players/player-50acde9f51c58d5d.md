@@ -1,4 +1,4 @@
-Date: 2026-12-09
+Date: 2026-12-10
 Title: Daniel Gabrielsson
 Category: players
 Slug: player-50acde9f51c58d5d

@@ -1,4 +1,4 @@
-Date: 2026-12-09
+Date: 2026-12-10
 Title: Václav Vavruška C
 Category: players
 Slug: player-d5846217ea7aacf7

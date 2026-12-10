@@ -1,4 +1,4 @@
-Date: 2026-12-09
+Date: 2026-12-10
 Title: Dāvis Auziņš
 Category: players
 Slug: player-53b0ecd8c8d5475f

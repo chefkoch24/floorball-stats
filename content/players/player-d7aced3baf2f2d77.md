@@ -1,4 +1,4 @@
-Date: 2026-12-09
+Date: 2026-12-10
 Title: Rozálie Janošová
 Category: players
 Slug: player-d7aced3baf2f2d77

@@ -1,4 +1,4 @@
-Date: 2026-12-09
+Date: 2026-12-10
 Title: Rasmus Kainulainen
 Category: players
 Slug: player-24eef1cd722ff0b5

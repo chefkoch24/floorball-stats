@@ -1,4 +1,4 @@
-Date: 2026-12-09
+Date: 2026-12-10
 Title: Jakub Varecha
 Category: players
 Slug: player-c4bdc19953c12c81

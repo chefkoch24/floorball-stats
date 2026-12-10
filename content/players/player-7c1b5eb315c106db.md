@@ -1,4 +1,4 @@
-Date: 2026-12-09
+Date: 2026-12-10
 Title: Michal Baláž
 Category: players
 Slug: player-7c1b5eb315c106db

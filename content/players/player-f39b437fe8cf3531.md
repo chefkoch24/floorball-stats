@@ -1,4 +1,4 @@
-Date: 2026-12-09
+Date: 2026-12-10
 Title: Patrik Nessbo
 Category: players
 Slug: player-f39b437fe8cf3531

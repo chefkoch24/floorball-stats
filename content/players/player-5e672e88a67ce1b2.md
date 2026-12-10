@@ -1,4 +1,4 @@
-Date: 2026-12-09
+Date: 2026-12-10
 Title: Jonáš Kreysa
 Category: players
 Slug: player-5e672e88a67ce1b2

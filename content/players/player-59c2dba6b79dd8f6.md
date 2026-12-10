@@ -1,4 +1,4 @@
-Date: 2026-12-09
+Date: 2026-12-10
 Title: Jakub Boček
 Category: players
 Slug: player-59c2dba6b79dd8f6

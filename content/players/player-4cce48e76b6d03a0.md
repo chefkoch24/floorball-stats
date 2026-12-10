@@ -1,4 +1,4 @@
-Date: 2026-12-09
+Date: 2026-12-10
 Title: Niklas Andersen
 Category: players
 Slug: player-4cce48e76b6d03a0

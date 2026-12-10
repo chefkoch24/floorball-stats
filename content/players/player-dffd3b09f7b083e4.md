@@ -1,4 +1,4 @@
-Date: 2026-12-09
+Date: 2026-12-10
 Title: Luka Kuusela
 Category: players
 Slug: player-dffd3b09f7b083e4

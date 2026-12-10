@@ -1,4 +1,4 @@
-Date: 2026-12-09
+Date: 2026-12-10
 Title: Toms Peniķis
 Category: players
 Slug: player-c3da5abd1d9d76a3

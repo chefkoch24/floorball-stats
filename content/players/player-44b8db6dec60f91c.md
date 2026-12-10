@@ -1,4 +1,4 @@
-Date: 2026-12-09
+Date: 2026-12-10
 Title: David Frolík
 Category: players
 Slug: player-44b8db6dec60f91c

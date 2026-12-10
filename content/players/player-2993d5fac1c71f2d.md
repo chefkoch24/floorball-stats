@@ -1,4 +1,4 @@
-Date: 2026-12-09
+Date: 2026-12-10
 Title: David Peclin
 Category: players
 Slug: player-2993d5fac1c71f2d

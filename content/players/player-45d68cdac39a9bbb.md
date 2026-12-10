@@ -1,4 +1,4 @@
-Date: 2026-12-09
+Date: 2026-12-10
 Title: Simon Stransky
 Category: players
 Slug: player-45d68cdac39a9bbb

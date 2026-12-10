@@ -1,4 +1,4 @@
-Date: 2026-12-09
+Date: 2026-12-10
 Title: Rihards Avots
 Category: players
 Slug: player-3e2810f80ea0f87b

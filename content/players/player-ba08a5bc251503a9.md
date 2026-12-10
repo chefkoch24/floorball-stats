@@ -1,4 +1,4 @@
-Date: 2026-12-09
+Date: 2026-12-10
 Title: Kosťantyn Šlosar
 Category: players
 Slug: player-ba08a5bc251503a9

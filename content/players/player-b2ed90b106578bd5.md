@@ -1,4 +1,4 @@
-Date: 2026-12-09
+Date: 2026-12-10
 Title: Pelle Tarenius
 Category: players
 Slug: player-b2ed90b106578bd5

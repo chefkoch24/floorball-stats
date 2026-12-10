@@ -1,4 +1,4 @@
-Date: 2026-12-09
+Date: 2026-12-10
 Title: Christopher Aune Klungervik
 Category: players
 Slug: player-2fba142fc362c8ff

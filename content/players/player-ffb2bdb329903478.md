@@ -1,4 +1,4 @@
-Date: 2026-12-09
+Date: 2026-12-10
 Title: Wilmer Viinamäki
 Category: players
 Slug: player-ffb2bdb329903478

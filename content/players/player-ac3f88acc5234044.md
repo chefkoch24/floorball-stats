@@ -1,4 +1,4 @@
-Date: 2026-12-09
+Date: 2026-12-10
 Title: Streďanská Linda
 Category: players
 Slug: player-ac3f88acc5234044

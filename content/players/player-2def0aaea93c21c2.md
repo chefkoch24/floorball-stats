@@ -1,4 +1,4 @@
-Date: 2026-12-09
+Date: 2026-12-10
 Title: Lucas Hägglund
 Category: players
 Slug: player-2def0aaea93c21c2

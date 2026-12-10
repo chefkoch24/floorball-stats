@@ -1,4 +1,4 @@
-Date: 2026-12-09
+Date: 2026-12-10
 Title: Pirik Jozsef David
 Category: players
 Slug: player-15ba61f22cce10e6

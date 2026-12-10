@@ -1,4 +1,4 @@
-Date: 2026-12-09
+Date: 2026-12-10
 Title: Hugo Jonsson
 Category: players
 Slug: player-cb8644ba7c1544ca

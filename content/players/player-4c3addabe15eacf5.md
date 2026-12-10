@@ -1,4 +1,4 @@
-Date: 2026-12-09
+Date: 2026-12-10
 Title: Lara Wüthrich
 Category: players
 Slug: player-4c3addabe15eacf5

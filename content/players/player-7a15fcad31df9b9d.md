@@ -1,4 +1,4 @@
-Date: 2026-12-09
+Date: 2026-12-10
 Title: Olle Jonsson
 Category: players
 Slug: player-7a15fcad31df9b9d

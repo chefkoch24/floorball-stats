@@ -1,4 +1,4 @@
-Date: 2026-12-09
+Date: 2026-12-10
 Title: Ondřej Kawulok C
 Category: players
 Slug: player-0870ddffb790bc25

@@ -1,4 +1,4 @@
-Date: 2026-12-09
+Date: 2026-12-10
 Title: Laurin Überschlag
 Category: players
 Slug: player-f8f65cdc961f1d38

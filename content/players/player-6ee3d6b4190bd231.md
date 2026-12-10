@@ -1,4 +1,4 @@
-Date: 2026-12-09
+Date: 2026-12-10
 Title: Stefan Hutzli
 Category: players
 Slug: player-6ee3d6b4190bd231

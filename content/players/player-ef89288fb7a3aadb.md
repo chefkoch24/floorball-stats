@@ -1,4 +1,4 @@
-Date: 2026-12-09
+Date: 2026-12-10
 Title: Tereza Zvěřinová
 Category: players
 Slug: player-ef89288fb7a3aadb

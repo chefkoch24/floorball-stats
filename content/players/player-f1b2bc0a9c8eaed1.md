@@ -1,4 +1,4 @@
-Date: 2026-12-09
+Date: 2026-12-10
 Title: Adam Bäck
 Category: players
 Slug: player-f1b2bc0a9c8eaed1
