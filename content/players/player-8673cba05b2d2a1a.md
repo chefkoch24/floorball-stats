@@ -1,4 +1,4 @@
-Date: 2026-12-10
+Date: 2026-12-11
 Title: Veikko Paajanen
 Category: players
 Slug: player-8673cba05b2d2a1a

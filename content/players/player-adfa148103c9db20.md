@@ -1,4 +1,4 @@
-Date: 2026-12-10
+Date: 2026-12-11
 Title: Rihards Meisters
 Category: players
 Slug: player-adfa148103c9db20

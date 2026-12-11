@@ -1,4 +1,4 @@
-Date: 2026-12-10
+Date: 2026-12-11
 Title: Florian Niederberger
 Category: players
 Slug: player-a6ae45b1d9d44ebf

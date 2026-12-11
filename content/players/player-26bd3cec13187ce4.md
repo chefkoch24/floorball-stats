@@ -1,4 +1,4 @@
-Date: 2026-12-10
+Date: 2026-12-11
 Title: Julians Aizupietis
 Category: players
 Slug: player-26bd3cec13187ce4

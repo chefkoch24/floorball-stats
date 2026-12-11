@@ -1,4 +1,4 @@
-Date: 2026-12-10
+Date: 2026-12-11
 Title: Nicole Capatt
 Category: players
 Slug: player-d80e473f30d71fcb

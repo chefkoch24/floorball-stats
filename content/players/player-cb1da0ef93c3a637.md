@@ -1,4 +1,4 @@
-Date: 2026-12-10
+Date: 2026-12-11
 Title: Filip Smutný
 Category: players
 Slug: player-cb1da0ef93c3a637

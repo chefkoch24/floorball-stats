@@ -1,4 +1,4 @@
-Date: 2026-12-10
+Date: 2026-12-11
 Title: Klára Makyčová
 Category: players
 Slug: player-b3d91c5a6864abac

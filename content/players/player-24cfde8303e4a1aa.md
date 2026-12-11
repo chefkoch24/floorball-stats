@@ -1,4 +1,4 @@
-Date: 2026-12-10
+Date: 2026-12-11
 Title: Leonie Schubert
 Category: players
 Slug: player-24cfde8303e4a1aa

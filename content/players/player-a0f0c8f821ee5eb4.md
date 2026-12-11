@@ -1,4 +1,4 @@
-Date: 2026-12-10
+Date: 2026-12-11
 Title: Nicol Fryčová
 Category: players
 Slug: player-a0f0c8f821ee5eb4

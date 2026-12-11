@@ -1,4 +1,4 @@
-Date: 2026-12-10
+Date: 2026-12-11
 Title: Adam Balatka
 Category: players
 Slug: player-899fc2fb6e45017d

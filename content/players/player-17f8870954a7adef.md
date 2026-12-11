@@ -1,4 +1,4 @@
-Date: 2026-12-10
+Date: 2026-12-11
 Title: Emil Nedin
 Category: players
 Slug: player-17f8870954a7adef

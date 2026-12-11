@@ -1,4 +1,4 @@
-Date: 2026-12-10
+Date: 2026-12-11
 Title: Záborský Branislav
 Category: players
 Slug: player-ffdd7b80658ce701

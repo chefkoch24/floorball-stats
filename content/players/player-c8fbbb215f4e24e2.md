@@ -1,4 +1,4 @@
-Date: 2026-12-10
+Date: 2026-12-11
 Title: Martin Gladigau
 Category: players
 Slug: player-c8fbbb215f4e24e2

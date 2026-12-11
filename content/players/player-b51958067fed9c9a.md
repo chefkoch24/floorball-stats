@@ -1,4 +1,4 @@
-Date: 2026-12-10
+Date: 2026-12-11
 Title: Joona Heiskanen
 Category: players
 Slug: player-b51958067fed9c9a

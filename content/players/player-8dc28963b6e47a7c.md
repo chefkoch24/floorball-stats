@@ -1,4 +1,4 @@
-Date: 2026-12-10
+Date: 2026-12-11
 Title: Tomáš Bém
 Category: players
 Slug: player-8dc28963b6e47a7c

@@ -1,4 +1,4 @@
-Date: 2026-12-10
+Date: 2026-12-11
 Title: Niklas Janne Blanke
 Category: players
 Slug: player-9fe481dd06a94e8e

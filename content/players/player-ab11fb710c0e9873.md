@@ -1,4 +1,4 @@
-Date: 2026-12-10
+Date: 2026-12-11
 Title: Roman Beck
 Category: players
 Slug: player-ab11fb710c0e9873

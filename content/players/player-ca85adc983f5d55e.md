@@ -1,4 +1,4 @@
-Date: 2026-12-10
+Date: 2026-12-11
 Title: Marek Vávra C
 Category: players
 Slug: player-ca85adc983f5d55e

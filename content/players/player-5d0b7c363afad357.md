@@ -1,4 +1,4 @@
-Date: 2026-12-10
+Date: 2026-12-11
 Title: Jūlija Eglīte
 Category: players
 Slug: player-5d0b7c363afad357

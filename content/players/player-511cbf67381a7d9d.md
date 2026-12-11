@@ -1,4 +1,4 @@
-Date: 2026-12-10
+Date: 2026-12-11
 Title: Charlotte Michler
 Category: players
 Slug: player-511cbf67381a7d9d

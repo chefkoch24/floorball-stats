@@ -1,4 +1,4 @@
-Date: 2026-12-10
+Date: 2026-12-11
 Title: Adrija Krieviņa
 Category: players
 Slug: player-679da57a19ee554d

@@ -1,4 +1,4 @@
-Date: 2026-12-10
+Date: 2026-12-11
 Title: Juulia Kataja
 Category: players
 Slug: player-5b08afe2932ba95d

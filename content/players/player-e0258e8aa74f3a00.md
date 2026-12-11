@@ -1,4 +1,4 @@
-Date: 2026-12-10
+Date: 2026-12-11
 Title: Ingars Jansons
 Category: players
 Slug: player-e0258e8aa74f3a00

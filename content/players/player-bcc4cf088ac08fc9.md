@@ -1,4 +1,4 @@
-Date: 2026-12-10
+Date: 2026-12-11
 Title: Barbora Mutňanová
 Category: players
 Slug: player-bcc4cf088ac08fc9

@@ -1,4 +1,4 @@
-Date: 2026-12-10
+Date: 2026-12-11
 Title: Joline Briston
 Category: players
 Slug: player-3a610a58d3c6dbef

@@ -1,4 +1,4 @@
-Date: 2026-12-10
+Date: 2026-12-11
 Title: Camill Wagner
 Category: players
 Slug: player-2aa48cff7925ebac

@@ -1,4 +1,4 @@
-Date: 2026-12-10
+Date: 2026-12-11
 Title: Alens Briņķis
 Category: players
 Slug: player-941f5c011c00ee2f

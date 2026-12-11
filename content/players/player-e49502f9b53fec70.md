@@ -1,4 +1,4 @@
-Date: 2026-12-10
+Date: 2026-12-11
 Title: Pascal Rieß
 Category: players
 Slug: player-e49502f9b53fec70

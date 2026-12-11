@@ -1,4 +1,4 @@
-Date: 2026-12-10
+Date: 2026-12-11
 Title: Veronika Bezoušková
 Category: players
 Slug: player-6d41765b6adc891d

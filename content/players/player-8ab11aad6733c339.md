@@ -1,4 +1,4 @@
-Date: 2026-12-10
+Date: 2026-12-11
 Title: Patrik Pacek
 Category: players
 Slug: player-8ab11aad6733c339

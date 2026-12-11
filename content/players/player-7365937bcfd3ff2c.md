@@ -1,4 +1,4 @@
-Date: 2026-12-10
+Date: 2026-12-11
 Title: Niklas Fiemel
 Category: players
 Slug: player-7365937bcfd3ff2c

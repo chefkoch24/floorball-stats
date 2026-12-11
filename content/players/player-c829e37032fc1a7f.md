@@ -1,4 +1,4 @@
-Date: 2026-12-10
+Date: 2026-12-11
 Title: Anton Wikner
 Category: players
 Slug: player-c829e37032fc1a7f

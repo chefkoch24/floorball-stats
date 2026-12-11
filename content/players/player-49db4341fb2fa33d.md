@@ -1,4 +1,4 @@
-Date: 2026-12-10
+Date: 2026-12-11
 Title: Adéla Nicklasová
 Category: players
 Slug: player-49db4341fb2fa33d

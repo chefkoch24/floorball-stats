@@ -1,4 +1,4 @@
-Date: 2026-12-10
+Date: 2026-12-11
 Title: Alfred Pettersson
 Category: players
 Slug: player-cfc2dd02e91b6590

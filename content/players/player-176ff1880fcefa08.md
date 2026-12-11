@@ -1,4 +1,4 @@
-Date: 2026-12-10
+Date: 2026-12-11
 Title: Thierry Horal
 Category: players
 Slug: player-176ff1880fcefa08

@@ -1,4 +1,4 @@
-Date: 2026-12-10
+Date: 2026-12-11
 Title: Jánošík Jakub
 Category: players
 Slug: player-c0616bf7c2661ae0

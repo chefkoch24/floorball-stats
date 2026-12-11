@@ -1,4 +1,4 @@
-Date: 2026-12-10
+Date: 2026-12-11
 Title: Alice Åberg
 Category: players
 Slug: player-c1ab4e1345c12ef0

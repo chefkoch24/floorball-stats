@@ -1,4 +1,4 @@
-Date: 2026-12-10
+Date: 2026-12-11
 Title: Filip Silverhall
 Category: players
 Slug: player-be39276c2be875f8

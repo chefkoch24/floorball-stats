@@ -1,4 +1,4 @@
-Date: 2026-12-10
+Date: 2026-12-11
 Title: Gustav Svensson
 Category: players
 Slug: player-fbd8f616cc5fc1ca

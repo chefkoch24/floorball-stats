@@ -1,4 +1,4 @@
-Date: 2026-12-10
+Date: 2026-12-11
 Title: Isa Grängsjö
 Category: players
 Slug: player-34dff463ddb94598

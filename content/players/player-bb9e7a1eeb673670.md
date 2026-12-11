@@ -1,4 +1,4 @@
-Date: 2026-12-10
+Date: 2026-12-11
 Title: Bruno Beķeris
 Category: players
 Slug: player-bb9e7a1eeb673670

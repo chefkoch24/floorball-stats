@@ -1,4 +1,4 @@
-Date: 2026-12-10
+Date: 2026-12-11
 Title: Elīna Ludriksone
 Category: players
 Slug: player-bfce71ff1acdbac6

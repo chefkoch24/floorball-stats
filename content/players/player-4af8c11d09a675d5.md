@@ -1,4 +1,4 @@
-Date: 2026-12-10
+Date: 2026-12-11
 Title: Friederike Schlotmann
 Category: players
 Slug: player-4af8c11d09a675d5

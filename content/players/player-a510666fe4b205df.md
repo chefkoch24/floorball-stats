@@ -1,4 +1,4 @@
-Date: 2026-12-10
+Date: 2026-12-11
 Title: Jenni Rautanen
 Category: players
 Slug: player-a510666fe4b205df
