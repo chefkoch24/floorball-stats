@@ -1,4 +1,4 @@
-Date: 2026-12-11
+Date: 2026-12-12
 Title: Sedliaková Alexandra
 Category: players
 Slug: player-078a76ff9daa31a6
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 1
-rank: 103
+rank: 104
 season: skw-26-27

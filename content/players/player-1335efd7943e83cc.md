@@ -1,4 +1,4 @@
-Date: 2026-12-11
+Date: 2026-12-12
 Title: Karolína Janatková
 Category: players
 Slug: player-1335efd7943e83cc

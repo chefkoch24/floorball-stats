@@ -1,4 +1,4 @@
-Date: 2026-12-11
+Date: 2026-12-12
 Title: Kristína Toporová
 Category: players
 Slug: player-4d9fb23eeca9a3be
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 0
-rank: 143
+rank: 144
 season: skw-26-27

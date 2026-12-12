@@ -1,4 +1,4 @@
-Date: 2026-12-11
+Date: 2026-12-12
 Title: Rinalds Smilga
 Category: players
 Slug: player-75650feef0c3596e

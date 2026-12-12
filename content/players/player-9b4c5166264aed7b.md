@@ -1,4 +1,4 @@
-Date: 2026-12-11
+Date: 2026-12-12
 Title: Vojtěch Murín C
 Category: players
 Slug: player-9b4c5166264aed7b

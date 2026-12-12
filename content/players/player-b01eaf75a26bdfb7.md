@@ -1,4 +1,4 @@
-Date: 2026-12-11
+Date: 2026-12-12
 Title: Monika Šeboková
 Category: players
 Slug: player-b01eaf75a26bdfb7
@@ -49,5 +49,5 @@ penalties: 2
 phase: regular-season
 pim: 4
 points: 0
-rank: 154
+rank: 155
 season: skw-26-27

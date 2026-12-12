@@ -1,4 +1,4 @@
-Date: 2026-12-11
+Date: 2026-12-12
 Title: Virdzeková Michaela
 Category: players
 Slug: player-9db9ef8c5cd125c5
@@ -49,5 +49,5 @@ penalties: 1
 phase: regular-season
 pim: 2
 points: 4
-rank: 60
+rank: 61
 season: skw-26-27

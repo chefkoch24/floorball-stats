@@ -1,4 +1,4 @@
-Date: 2026-12-11
+Date: 2026-12-12
 Title: Oskar Malmgren
 Category: players
 Slug: player-89184a5f9cbbaaeb

@@ -1,4 +1,4 @@
-Date: 2026-12-11
+Date: 2026-12-12
 Title: Zoja Priečková
 Category: players
 Slug: player-90b1a1bdaa4b9368
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 4
-rank: 56
+rank: 57
 season: skw-26-27

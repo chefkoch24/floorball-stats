@@ -1,4 +1,4 @@
-Date: 2026-12-11
+Date: 2026-12-12
 Title: Valērija Kauliņa
 Category: players
 Slug: player-12bd3ccd7036b8fb
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 2
-rank: 36
+rank: 37
 season: lvw-26-27

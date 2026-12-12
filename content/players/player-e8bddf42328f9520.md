@@ -1,4 +1,4 @@
-Date: 2026-12-11
+Date: 2026-12-12
 Title: Wiktor Åkerstedt
 Category: players
 Slug: player-e8bddf42328f9520

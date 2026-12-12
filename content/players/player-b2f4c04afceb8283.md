@@ -1,4 +1,4 @@
-Date: 2026-12-11
+Date: 2026-12-12
 Title: Artūrs Jurševskis
 Category: players
 Slug: player-b2f4c04afceb8283

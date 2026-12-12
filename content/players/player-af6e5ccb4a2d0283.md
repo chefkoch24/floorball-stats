@@ -1,4 +1,4 @@
-Date: 2026-12-11
+Date: 2026-12-12
 Title: Nina Káčeríkova
 Category: players
 Slug: player-af6e5ccb4a2d0283
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 0
-rank: 160
+rank: 161
 season: skw-26-27

@@ -1,4 +1,4 @@
-Date: 2026-12-11
+Date: 2026-12-12
 Title: Mária Pánová
 Category: players
 Slug: player-45c3463fd661dbda
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 0
-rank: 155
+rank: 156
 season: skw-26-27

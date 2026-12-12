@@ -1,4 +1,4 @@
-Date: 2026-12-11
+Date: 2026-12-12
 Title: Simon Götz
 Category: players
 Slug: player-4c9ad3c8619d6b30

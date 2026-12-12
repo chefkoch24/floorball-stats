@@ -1,4 +1,4 @@
-Date: 2026-12-11
+Date: 2026-12-12
 Title: Hallqvist Johansson
 Category: players
 Slug: player-c56e5e015f44aa4d

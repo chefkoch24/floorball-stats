@@ -1,4 +1,4 @@
-Date: 2026-12-11
+Date: 2026-12-12
 Title: Škarvada Jakub
 Category: players
 Slug: player-f977701007face8c

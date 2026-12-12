@@ -1,4 +1,4 @@
-Date: 2026-12-11
+Date: 2026-12-12
 Title: Martin Sindelar
 Category: players
 Slug: player-27a7a3a7ad942d3c

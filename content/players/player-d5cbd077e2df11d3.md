@@ -1,4 +1,4 @@
-Date: 2026-12-11
+Date: 2026-12-12
 Title: Loic Ammann
 Category: players
 Slug: player-d5cbd077e2df11d3

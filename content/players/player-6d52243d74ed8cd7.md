@@ -1,4 +1,4 @@
-Date: 2026-12-11
+Date: 2026-12-12
 Title: Vanesa Hudecová
 Category: players
 Slug: player-6d52243d74ed8cd7
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 0
-rank: 168
+rank: 169
 season: skw-26-27

@@ -1,4 +1,4 @@
-Date: 2026-12-11
+Date: 2026-12-12
 Title: Onni Ihala
 Category: players
 Slug: player-278f15c0f1bfaa22

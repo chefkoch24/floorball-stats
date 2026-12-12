@@ -1,4 +1,4 @@
-Date: 2026-12-11
+Date: 2026-12-12
 Title: Vera Törnkvist
 Category: players
 Slug: player-cae37433b7ba4112

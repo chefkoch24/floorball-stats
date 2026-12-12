@@ -1,4 +1,4 @@
-Date: 2026-12-11
+Date: 2026-12-12
 Title: Filip Kovářík
 Category: players
 Slug: player-fdb339acd9b1b379

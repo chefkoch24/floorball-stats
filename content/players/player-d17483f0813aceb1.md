@@ -1,4 +1,4 @@
-Date: 2026-12-11
+Date: 2026-12-12
 Title: Viktória Vargová
 Category: players
 Slug: player-d17483f0813aceb1
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 0
-rank: 175
+rank: 176
 season: skw-26-27

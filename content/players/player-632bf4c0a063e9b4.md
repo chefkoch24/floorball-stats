@@ -1,4 +1,4 @@
-Date: 2026-12-11
+Date: 2026-12-12
 Title: Karina Girs
 Category: players
 Slug: player-632bf4c0a063e9b4
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 0
-rank: 62
+rank: 63
 season: lvw-26-27

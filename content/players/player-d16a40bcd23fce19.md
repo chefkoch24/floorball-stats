@@ -1,4 +1,4 @@
-Date: 2026-12-11
+Date: 2026-12-12
 Title: Sasková Laura
 Category: players
 Slug: player-d16a40bcd23fce19
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 2
-rank: 96
+rank: 98
 season: skw-26-27

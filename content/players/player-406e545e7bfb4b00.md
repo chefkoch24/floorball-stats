@@ -1,4 +1,4 @@
-Date: 2026-12-11
+Date: 2026-12-12
 Title: Faktorová Alexandra
 Category: players
 Slug: player-406e545e7bfb4b00
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 11
-rank: 21
+rank: 23
 season: skw-26-27

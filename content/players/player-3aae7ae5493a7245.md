@@ -1,4 +1,4 @@
-Date: 2026-12-11
+Date: 2026-12-12
 Title: Slezáková Bronislava
 Category: players
 Slug: player-3aae7ae5493a7245
@@ -49,5 +49,5 @@ penalties: 4
 phase: regular-season
 pim: 8
 points: 1
-rank: 104
+rank: 105
 season: skw-26-27

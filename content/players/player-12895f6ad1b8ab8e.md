@@ -1,4 +1,4 @@
-Date: 2026-12-11
+Date: 2026-12-12
 Title: Mikulová Hilda
 Category: players
 Slug: player-12895f6ad1b8ab8e
@@ -49,5 +49,5 @@ penalties: 2
 phase: regular-season
 pim: 4
 points: 2
-rank: 93
+rank: 95
 season: skw-26-27

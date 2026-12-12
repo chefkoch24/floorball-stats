@@ -1,4 +1,4 @@
-Date: 2026-12-11
+Date: 2026-12-12
 Title: Stella Starkopf
 Category: players
 Slug: player-afb8f5a210255fc2

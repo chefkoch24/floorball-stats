@@ -1,4 +1,4 @@
-Date: 2026-12-11
+Date: 2026-12-12
 Title: Toms Pētersons
 Category: players
 Slug: player-52db1ba8e7baf3ef

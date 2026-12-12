@@ -1,4 +1,4 @@
-Date: 2026-12-11
+Date: 2026-12-12
 Title: Tomáš Veselý
 Category: players
 Slug: player-b82d72abe189fab2

@@ -1,4 +1,4 @@
-Date: 2026-12-11
+Date: 2026-12-12
 Title: Rainers Miķelsons
 Category: players
 Slug: player-a351974d8aaf34ca

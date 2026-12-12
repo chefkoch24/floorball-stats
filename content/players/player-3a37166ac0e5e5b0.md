@@ -1,4 +1,4 @@
-Date: 2026-12-11
+Date: 2026-12-12
 Title: Kristína Hajasová
 Category: players
 Slug: player-3a37166ac0e5e5b0
@@ -49,5 +49,5 @@ penalties: 1
 phase: regular-season
 pim: 2
 points: 1
-rank: 97
+rank: 99
 season: skw-26-27

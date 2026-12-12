@@ -320,7 +320,7 @@ home_pregame_points_after_first_period: 7
 home_pregame_points_after_first_period_per_game: 2.33
 home_pregame_points_after_second_period: 6
 home_pregame_points_after_third_period: 7
-home_pregame_points_against_lekrings_cpss: 8
+home_pregame_points_against_lekrings_cpss: 11
 home_pregame_points_against_rubene: 6
 home_pregame_points_against_sparta: 3
 home_pregame_points_max_difference_2: 2

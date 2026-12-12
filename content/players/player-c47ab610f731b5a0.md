@@ -1,4 +1,4 @@
-Date: 2026-12-11
+Date: 2026-12-12
 Title: Borovská Alexandra
 Category: players
 Slug: player-c47ab610f731b5a0
@@ -49,5 +49,5 @@ penalties: 1
 phase: regular-season
 pim: 2
 points: 4
-rank: 63
+rank: 64
 season: skw-26-27

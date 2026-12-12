@@ -1,4 +1,4 @@
-Date: 2026-12-11
+Date: 2026-12-12
 Title: Zúberová Mária
 Category: players
 Slug: player-6f6dda25bcf29078
@@ -49,5 +49,5 @@ penalties: 2
 phase: regular-season
 pim: 4
 points: 2
-rank: 92
+rank: 93
 season: skw-26-27

@@ -1,4 +1,4 @@
-Date: 2026-12-11
+Date: 2026-12-12
 Title: Ivana Hrehušová
 Category: players
 Slug: player-48c11ed4a25b112d
@@ -11,15 +11,15 @@ season_count: 1
 current_season: skw-26-27
 current_season_is_tournament: no
 previous_season: n.a.
-current_games: 9
-current_goals: 5
-current_assists: 3
-current_points: 8
+current_games: 10
+current_goals: 7
+current_assists: 5
+current_points: 12
 current_pim: 0
-regular_games: 9
-regular_goals: 5
-regular_assists: 3
-regular_points: 8
+regular_games: 10
+regular_goals: 7
+regular_assists: 5
+regular_points: 12
 regular_pim: 0
 playoff_games: 0
 playoff_goals: 0
@@ -36,18 +36,18 @@ previous_goals: 0
 previous_assists: 0
 previous_points: 0
 previous_pim: 0
-career_games: 9
-career_goals: 5
-career_assists: 3
-career_points: 8
+career_games: 10
+career_goals: 7
+career_assists: 5
+career_points: 12
 career_pim: 0
-history_rows_csv: skw-26-27|regular-season|Slovakia Women|ŠK 98 Pruské|9|5|3|8|0
-assists: 3
-games: 9
-goals: 5
+history_rows_csv: skw-26-27|regular-season|Slovakia Women|ŠK 98 Pruské|10|7|5|12|0
+assists: 5
+games: 10
+goals: 7
 penalties: 0
 phase: regular-season
 pim: 0
-points: 8
-rank: 38
+points: 12
+rank: 17
 season: skw-26-27

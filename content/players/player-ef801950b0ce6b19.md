@@ -1,4 +1,4 @@
-Date: 2026-12-11
+Date: 2026-12-12
 Title: Záteková Sára
 Category: players
 Slug: player-ef801950b0ce6b19
@@ -49,5 +49,5 @@ penalties: 2
 phase: regular-season
 pim: 4
 points: 11
-rank: 23
+rank: 25
 season: skw-26-27

@@ -1,4 +1,4 @@
-Date: 2026-12-11
+Date: 2026-12-12
 Title: Simon Svensson
 Category: players
 Slug: player-f1a5df47f8d36201

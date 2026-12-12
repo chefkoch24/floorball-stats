@@ -326,7 +326,7 @@ home_pregame_points_against_mkss_fbk_kysucke_nove_mesto: 0
 home_pregame_points_against_nts_fk_zs_nemsova: 1
 home_pregame_points_against_oxdog_snipers_bratislava: 6
 home_pregame_points_against_sk_fbk_kometa_spisska_nova_ves: 0
-home_pregame_points_against_sk_florbal_modra: 3
+home_pregame_points_against_sk_florbal_modra: 4
 home_pregame_points_max_difference_2: 4
 home_pregame_points_more_2_difference: 6
 home_pregame_points_per_game: 1.67

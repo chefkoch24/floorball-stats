@@ -1,4 +1,4 @@
-Date: 2026-12-11
+Date: 2026-12-12
 Title: Martin Hempfling
 Category: players
 Slug: player-5ff2bfbd49927f12

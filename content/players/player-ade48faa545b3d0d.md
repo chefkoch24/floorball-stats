@@ -1,4 +1,4 @@
-Date: 2026-12-11
+Date: 2026-12-12
 Title: Emily Zoé Tóthová
 Category: players
 Slug: player-ade48faa545b3d0d
@@ -49,5 +49,5 @@ penalties: 2
 phase: regular-season
 pim: 4
 points: 0
-rank: 135
+rank: 136
 season: skw-26-27

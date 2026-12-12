@@ -1,4 +1,4 @@
-Date: 2026-12-11
+Date: 2026-12-12
 Title: Václav Jurdzin
 Category: players
 Slug: player-6a46c7b521e8a7ce

@@ -1,4 +1,4 @@
-Date: 2026-12-11
+Date: 2026-12-12
 Title: Christian Stucki
 Category: players
 Slug: player-1f8e3cff7f028101

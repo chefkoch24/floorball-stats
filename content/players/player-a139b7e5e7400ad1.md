@@ -1,4 +1,4 @@
-Date: 2026-12-11
+Date: 2026-12-12
 Title: Muzslay Lili
 Category: players
 Slug: player-a139b7e5e7400ad1
@@ -49,5 +49,5 @@ penalties: 2
 phase: regular-season
 pim: 4
 points: 11
-rank: 20
+rank: 22
 season: skw-26-27

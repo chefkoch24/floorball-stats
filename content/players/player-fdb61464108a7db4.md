@@ -1,4 +1,4 @@
-Date: 2026-12-11
+Date: 2026-12-12
 Title: Patrick Hering
 Category: players
 Slug: player-fdb61464108a7db4

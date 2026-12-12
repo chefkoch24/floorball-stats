@@ -439,7 +439,7 @@ away_pregame_points_against_mkss_fbk_kysucke_nove_mesto: 0
 away_pregame_points_against_nts_fk_zs_nemsova: 1
 away_pregame_points_against_oxdog_snipers_bratislava: 6
 away_pregame_points_against_sk_fbk_kometa_spisska_nova_ves: 0
-away_pregame_points_against_sk_florbal_modra: 3
+away_pregame_points_against_sk_florbal_modra: 4
 away_pregame_points_max_difference_2: 4
 away_pregame_points_more_2_difference: 9
 away_pregame_points_per_game: 1.44

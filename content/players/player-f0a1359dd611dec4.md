@@ -1,4 +1,4 @@
-Date: 2026-12-11
+Date: 2026-12-12
 Title: Michaela Kadlecová
 Category: players
 Slug: player-f0a1359dd611dec4
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 3
-rank: 68
+rank: 71
 season: skw-26-27
