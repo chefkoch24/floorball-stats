@@ -1,4 +1,4 @@
-Date: 2026-12-12
+Date: 2026-12-13
 Title: Dārta Derupa
 Category: players
 Slug: player-8d9ad278fec6b108
@@ -49,5 +49,5 @@ penalties: 1
 phase: regular-season
 pim: 2
 points: 1
-rank: 42
+rank: 45
 season: lvw-26-27

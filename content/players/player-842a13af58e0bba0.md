@@ -1,4 +1,4 @@
-Date: 2026-12-12
+Date: 2026-12-13
 Title: Sofia Hambálková
 Category: players
 Slug: player-842a13af58e0bba0
@@ -49,5 +49,5 @@ penalties: 1
 phase: regular-season
 pim: 2
 points: 2
-rank: 86
+rank: 89
 season: skw-26-27

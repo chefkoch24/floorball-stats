@@ -1,4 +1,4 @@
-Date: 2026-12-12
+Date: 2026-12-13
 Title: Fredrik Bäckman
 Category: players
 Slug: player-adce8c7ac1331388

@@ -1,4 +1,4 @@
-Date: 2026-12-12
+Date: 2026-12-13
 Title: Emīlija Salaciete
 Category: players
 Slug: player-40d1ad549f1d5e65
@@ -11,15 +11,15 @@ season_count: 1
 current_season: lvw-26-27
 current_season_is_tournament: no
 previous_season: n.a.
-current_games: 7
-current_goals: 17
+current_games: 8
+current_goals: 18
 current_assists: 8
-current_points: 25
+current_points: 26
 current_pim: 2
-regular_games: 7
-regular_goals: 17
+regular_games: 8
+regular_goals: 18
 regular_assists: 8
-regular_points: 25
+regular_points: 26
 regular_pim: 2
 playoff_games: 0
 playoff_goals: 0
@@ -36,18 +36,18 @@ previous_goals: 0
 previous_assists: 0
 previous_points: 0
 previous_pim: 0
-career_games: 7
-career_goals: 17
+career_games: 8
+career_goals: 18
 career_assists: 8
-career_points: 25
+career_points: 26
 career_pim: 2
-history_rows_csv: lvw-26-27|regular-season|Latvia Women|Rubene|7|17|8|25|2
+history_rows_csv: lvw-26-27|regular-season|Latvia Women|Rubene|8|18|8|26|2
 assists: 8
-games: 7
-goals: 17
+games: 8
+goals: 18
 penalties: 1
 phase: regular-season
 pim: 2
-points: 25
+points: 26
 rank: 2
 season: lvw-26-27

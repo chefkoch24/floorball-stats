@@ -1,4 +1,4 @@
-Date: 2026-12-12
+Date: 2026-12-13
 Title: Adam Filip Hrdlička
 Category: players
 Slug: player-e043cecad7456355

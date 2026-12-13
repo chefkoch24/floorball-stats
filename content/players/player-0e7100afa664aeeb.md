@@ -1,4 +1,4 @@
-Date: 2026-12-12
+Date: 2026-12-13
 Title: Václav VAVRUŠKA
 Category: players
 Slug: player-0e7100afa664aeeb

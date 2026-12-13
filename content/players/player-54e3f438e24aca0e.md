@@ -1,4 +1,4 @@
-Date: 2026-12-12
+Date: 2026-12-13
 Title: Kristýna Bartošová
 Category: players
 Slug: player-54e3f438e24aca0e

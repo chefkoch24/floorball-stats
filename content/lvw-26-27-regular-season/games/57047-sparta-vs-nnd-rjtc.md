@@ -322,7 +322,7 @@ home_pregame_points_after_second_period: 4
 home_pregame_points_after_third_period: 4
 home_pregame_points_against_lekrings_cpss: 5
 home_pregame_points_against_nnd_rjtc: 0
-home_pregame_points_against_rubene: 0
+home_pregame_points_against_rubene: 3
 home_pregame_points_max_difference_2: 2
 home_pregame_points_more_2_difference: 3
 home_pregame_points_per_game: 1.0

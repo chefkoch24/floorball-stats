@@ -1,4 +1,4 @@
-Date: 2026-12-12
+Date: 2026-12-13
 Title: Šponiarová Michaela
 Category: players
 Slug: player-0d5d4bdf2736dc11
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 2
-rank: 89
+rank: 92
 season: skw-26-27

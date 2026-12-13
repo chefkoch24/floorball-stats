@@ -1,4 +1,4 @@
-Date: 2026-12-12
+Date: 2026-12-13
 Title: Sára Kuciaková
 Category: players
 Slug: player-d722adfbe1d951c4
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 3
-rank: 83
+rank: 86
 season: skw-26-27

@@ -1,4 +1,4 @@
-Date: 2026-12-12
+Date: 2026-12-13
 Title: Elīza Eikena
 Category: players
 Slug: player-2c0903bd8a56eed0
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 1
-rank: 44
+rank: 47
 season: lvw-26-27

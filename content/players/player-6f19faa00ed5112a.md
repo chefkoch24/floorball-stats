@@ -1,4 +1,4 @@
-Date: 2026-12-12
+Date: 2026-12-13
 Title: Púčeková Ema
 Category: players
 Slug: player-6f19faa00ed5112a
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 3
-rank: 82
+rank: 85
 season: skw-26-27

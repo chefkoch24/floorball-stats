@@ -1,4 +1,4 @@
-Date: 2026-12-12
+Date: 2026-12-13
 Title: Švecová Anna
 Category: players
 Slug: player-dac1df5f5f87a11e
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 2
-rank: 94
+rank: 97
 season: skw-26-27

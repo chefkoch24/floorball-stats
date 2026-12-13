@@ -1,4 +1,4 @@
-Date: 2026-12-12
+Date: 2026-12-13
 Title: Justīne Simakova
 Category: players
 Slug: player-338aa0c188ffe2af
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 0
-rank: 61
+rank: 62
 season: lvw-26-27

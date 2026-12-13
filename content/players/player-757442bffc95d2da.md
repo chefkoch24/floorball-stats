@@ -1,4 +1,4 @@
-Date: 2026-12-12
+Date: 2026-12-13
 Title: Klinta Mārtiņjēkaba
 Category: players
 Slug: player-757442bffc95d2da
@@ -12,15 +12,15 @@ current_season: lvw-26-27
 current_season_is_tournament: no
 previous_season: n.a.
 current_games: 7
-current_goals: 4
+current_goals: 5
 current_assists: 9
-current_points: 13
-current_pim: 2
+current_points: 14
+current_pim: 4
 regular_games: 7
-regular_goals: 4
+regular_goals: 5
 regular_assists: 9
-regular_points: 13
-regular_pim: 2
+regular_points: 14
+regular_pim: 4
 playoff_games: 0
 playoff_goals: 0
 playoff_assists: 0
@@ -37,17 +37,17 @@ previous_assists: 0
 previous_points: 0
 previous_pim: 0
 career_games: 7
-career_goals: 4
+career_goals: 5
 career_assists: 9
-career_points: 13
-career_pim: 2
-history_rows_csv: lvw-26-27|regular-season|Latvia Women|NND/RJTC|7|4|9|13|2
+career_points: 14
+career_pim: 4
+history_rows_csv: lvw-26-27|regular-season|Latvia Women|NND/RJTC|7|5|9|14|4
 assists: 9
 games: 7
-goals: 4
-penalties: 1
+goals: 5
+penalties: 2
 phase: regular-season
-pim: 2
-points: 13
+pim: 4
+points: 14
 rank: 8
 season: lvw-26-27

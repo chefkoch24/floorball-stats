@@ -1,4 +1,4 @@
-Date: 2026-12-12
+Date: 2026-12-13
 Title: Anni Puumalainen
 Category: players
 Slug: player-ac0d2c4fa972e76e
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 0
-rank: 51
+rank: 53
 season: lvw-26-27

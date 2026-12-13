@@ -1,4 +1,4 @@
-Date: 2026-12-12
+Date: 2026-12-13
 Title: Stella Starkopf
 Category: players
 Slug: player-afb8f5a210255fc2
@@ -11,15 +11,15 @@ season_count: 1
 current_season: lvw-26-27
 current_season_is_tournament: no
 previous_season: n.a.
-current_games: 6
-current_goals: 1
+current_games: 7
+current_goals: 2
 current_assists: 4
-current_points: 5
+current_points: 6
 current_pim: 0
-regular_games: 6
-regular_goals: 1
+regular_games: 7
+regular_goals: 2
 regular_assists: 4
-regular_points: 5
+regular_points: 6
 regular_pim: 0
 playoff_games: 0
 playoff_goals: 0
@@ -36,18 +36,18 @@ previous_goals: 0
 previous_assists: 0
 previous_points: 0
 previous_pim: 0
-career_games: 6
-career_goals: 1
+career_games: 7
+career_goals: 2
 career_assists: 4
-career_points: 5
+career_points: 6
 career_pim: 0
-history_rows_csv: lvw-26-27|regular-season|Latvia Women|Sparta|6|1|4|5|0
+history_rows_csv: lvw-26-27|regular-season|Latvia Women|Sparta|7|2|4|6|0
 assists: 4
-games: 6
-goals: 1
+games: 7
+goals: 2
 penalties: 0
 phase: regular-season
 pim: 0
-points: 5
-rank: 20
+points: 6
+rank: 22
 season: lvw-26-27

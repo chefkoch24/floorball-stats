@@ -1,4 +1,4 @@
-Date: 2026-12-12
+Date: 2026-12-13
 Title: Kristi Rickberg
 Category: players
 Slug: player-da6ffeaac9af01f1
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 7
-rank: 15
+rank: 17
 season: lvw-26-27

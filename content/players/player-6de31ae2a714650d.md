@@ -1,4 +1,4 @@
-Date: 2026-12-12
+Date: 2026-12-13
 Title: Kastler Denis
 Category: players
 Slug: player-6de31ae2a714650d

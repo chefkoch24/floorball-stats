@@ -1,4 +1,4 @@
-Date: 2026-12-12
+Date: 2026-12-13
 Title: Jarábková Barbora
 Category: players
 Slug: player-dfb0bcf00d9d04e5
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 3
-rank: 73
+rank: 74
 season: skw-26-27

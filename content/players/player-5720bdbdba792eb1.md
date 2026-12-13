@@ -1,4 +1,4 @@
-Date: 2026-12-12
+Date: 2026-12-13
 Title: Céline Grimm
 Category: players
 Slug: player-5720bdbdba792eb1

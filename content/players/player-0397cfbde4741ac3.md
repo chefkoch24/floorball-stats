@@ -1,4 +1,4 @@
-Date: 2026-12-12
+Date: 2026-12-13
 Title: Yann Ruh
 Category: players
 Slug: player-0397cfbde4741ac3

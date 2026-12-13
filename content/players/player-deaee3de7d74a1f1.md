@@ -1,4 +1,4 @@
-Date: 2026-12-12
+Date: 2026-12-13
 Title: Škvareninová Emma
 Category: players
 Slug: player-deaee3de7d74a1f1
@@ -49,5 +49,5 @@ penalties: 1
 phase: regular-season
 pim: 2
 points: 9
-rank: 38
+rank: 41
 season: skw-26-27

@@ -1,4 +1,4 @@
-Date: 2026-12-12
+Date: 2026-12-13
 Title: Vanesa Goldčiterová
 Category: players
 Slug: player-4db409f332f17ad1
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 4
-rank: 62
+rank: 65
 season: skw-26-27

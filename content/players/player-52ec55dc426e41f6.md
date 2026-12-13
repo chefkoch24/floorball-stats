@@ -1,4 +1,4 @@
-Date: 2026-12-12
+Date: 2026-12-13
 Title: Maija Justīne Jēkabsone
 Category: players
 Slug: player-52ec55dc426e41f6
@@ -11,12 +11,12 @@ season_count: 1
 current_season: lvw-26-27
 current_season_is_tournament: no
 previous_season: n.a.
-current_games: 7
+current_games: 8
 current_goals: 0
 current_assists: 2
 current_points: 2
 current_pim: 0
-regular_games: 7
+regular_games: 8
 regular_goals: 0
 regular_assists: 2
 regular_points: 2
@@ -36,18 +36,18 @@ previous_goals: 0
 previous_assists: 0
 previous_points: 0
 previous_pim: 0
-career_games: 7
+career_games: 8
 career_goals: 0
 career_assists: 2
 career_points: 2
 career_pim: 0
-history_rows_csv: lvw-26-27|regular-season|Latvia Women|Rubene|7|0|2|2|0
+history_rows_csv: lvw-26-27|regular-season|Latvia Women|Rubene|8|0|2|2|0
 assists: 2
-games: 7
+games: 8
 goals: 0
 penalties: 0
 phase: regular-season
 pim: 0
 points: 2
-rank: 38
+rank: 42
 season: lvw-26-27

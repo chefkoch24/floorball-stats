@@ -1,4 +1,4 @@
-Date: 2026-12-12
+Date: 2026-12-13
 Title: Vargová Barbora
 Category: players
 Slug: player-bcea0e64f29e573f
@@ -11,12 +11,12 @@ season_count: 1
 current_season: skw-26-27
 current_season_is_tournament: no
 previous_season: n.a.
-current_games: 9
+current_games: 10
 current_goals: 5
 current_assists: 1
 current_points: 6
 current_pim: 2
-regular_games: 9
+regular_games: 10
 regular_goals: 5
 regular_assists: 1
 regular_points: 6
@@ -36,18 +36,18 @@ previous_goals: 0
 previous_assists: 0
 previous_points: 0
 previous_pim: 0
-career_games: 9
+career_games: 10
 career_goals: 5
 career_assists: 1
 career_points: 6
 career_pim: 2
-history_rows_csv: skw-26-27|regular-season|Slovakia Women|Oxdog Snipers Bratislava|9|5|1|6|2
+history_rows_csv: skw-26-27|regular-season|Slovakia Women|Oxdog Snipers Bratislava|10|5|1|6|2
 assists: 1
-games: 9
+games: 10
 goals: 5
 penalties: 1
 phase: regular-season
 pim: 2
 points: 6
-rank: 47
+rank: 49
 season: skw-26-27

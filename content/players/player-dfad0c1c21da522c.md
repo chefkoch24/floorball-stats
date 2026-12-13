@@ -1,4 +1,4 @@
-Date: 2026-12-12
+Date: 2026-12-13
 Title: Aaro Haverinen
 Category: players
 Slug: player-dfad0c1c21da522c

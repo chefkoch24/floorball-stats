@@ -1,4 +1,4 @@
-Date: 2026-12-12
+Date: 2026-12-13
 Title: Radim Piškula
 Category: players
 Slug: player-39171dd5d9ffda86

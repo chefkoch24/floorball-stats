@@ -1,4 +1,4 @@
-Date: 2026-12-12
+Date: 2026-12-13
 Title: Marta Lība Zameca
 Category: players
 Slug: player-9ff973ce4334d6d1
@@ -11,15 +11,15 @@ season_count: 1
 current_season: lvw-26-27
 current_season_is_tournament: no
 previous_season: n.a.
-current_games: 5
-current_goals: 0
-current_assists: 2
-current_points: 2
+current_games: 6
+current_goals: 2
+current_assists: 4
+current_points: 6
 current_pim: 0
-regular_games: 5
-regular_goals: 0
-regular_assists: 2
-regular_points: 2
+regular_games: 6
+regular_goals: 2
+regular_assists: 4
+regular_points: 6
 regular_pim: 0
 playoff_games: 0
 playoff_goals: 0
@@ -36,18 +36,18 @@ previous_goals: 0
 previous_assists: 0
 previous_points: 0
 previous_pim: 0
-career_games: 5
-career_goals: 0
-career_assists: 2
-career_points: 2
+career_games: 6
+career_goals: 2
+career_assists: 4
+career_points: 6
 career_pim: 0
-history_rows_csv: lvw-26-27|regular-season|Latvia Women|Rubene|5|0|2|2|0
-assists: 2
-games: 5
-goals: 0
+history_rows_csv: lvw-26-27|regular-season|Latvia Women|Rubene|6|2|4|6|0
+assists: 4
+games: 6
+goals: 2
 penalties: 0
 phase: regular-season
 pim: 0
-points: 2
-rank: 39
+points: 6
+rank: 21
 season: lvw-26-27

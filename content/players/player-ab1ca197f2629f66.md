@@ -1,4 +1,4 @@
-Date: 2026-12-12
+Date: 2026-12-13
 Title: Elīna Ulme
 Category: players
 Slug: player-ab1ca197f2629f66
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 1
-rank: 43
+rank: 46
 season: lvw-26-27

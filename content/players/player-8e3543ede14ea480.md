@@ -1,4 +1,4 @@
-Date: 2026-12-12
+Date: 2026-12-13
 Title: Eva Krtenova
 Category: players
 Slug: player-8e3543ede14ea480

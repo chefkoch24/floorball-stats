@@ -1,4 +1,4 @@
-Date: 2026-12-12
+Date: 2026-12-13
 Title: Frederik Kobberup
 Category: players
 Slug: player-11cb581aef83e43f

@@ -1,4 +1,4 @@
-Date: 2026-12-12
+Date: 2026-12-13
 Title: Terézia Kamenská
 Category: players
 Slug: player-b7c1df5d12fa904f
@@ -49,5 +49,5 @@ penalties: 3
 phase: regular-season
 pim: 6
 points: 2
-rank: 91
+rank: 95
 season: skw-26-27

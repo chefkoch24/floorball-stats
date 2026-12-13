@@ -1,4 +1,4 @@
-Date: 2026-12-12
+Date: 2026-12-13
 Title: Valentová Ela
 Category: players
 Slug: player-12c84bf351664bde
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 17
-rank: 10
+rank: 11
 season: skw-26-27

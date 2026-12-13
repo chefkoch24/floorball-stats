@@ -1,4 +1,4 @@
-Date: 2026-12-12
+Date: 2026-12-13
 Title: Trošková Jana
 Category: players
 Slug: player-71d018e2cfdba87f
@@ -49,5 +49,5 @@ penalties: 3
 phase: regular-season
 pim: 6
 points: 11
-rank: 26
+rank: 28
 season: skw-26-27

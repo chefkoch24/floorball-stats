@@ -1,4 +1,4 @@
-Date: 2026-12-12
+Date: 2026-12-13
 Title: Cédric Söderberg
 Category: players
 Slug: player-61e92abde9ed06ff

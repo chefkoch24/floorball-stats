@@ -1,4 +1,4 @@
-Date: 2026-12-12
+Date: 2026-12-13
 Title: Pintérová Monika
 Category: players
 Slug: player-8a5cd27fac96dcdf
@@ -49,5 +49,5 @@ penalties: 1
 phase: regular-season
 pim: 2
 points: 10
-rank: 28
+rank: 31
 season: skw-26-27

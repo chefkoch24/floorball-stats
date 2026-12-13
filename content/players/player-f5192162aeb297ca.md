@@ -1,4 +1,4 @@
-Date: 2026-12-12
+Date: 2026-12-13
 Title: Zuzana Mrázová
 Category: players
 Slug: player-f5192162aeb297ca
@@ -49,5 +49,5 @@ penalties: 1
 phase: regular-season
 pim: 2
 points: 16
-rank: 12
+rank: 13
 season: skw-26-27

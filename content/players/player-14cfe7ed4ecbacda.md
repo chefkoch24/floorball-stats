@@ -1,4 +1,4 @@
-Date: 2026-12-12
+Date: 2026-12-13
 Title: Patrick Furrer
 Category: players
 Slug: player-14cfe7ed4ecbacda

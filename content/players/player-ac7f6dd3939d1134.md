@@ -1,4 +1,4 @@
-Date: 2026-12-12
+Date: 2026-12-13
 Title: Klára Kamenská
 Category: players
 Slug: player-ac7f6dd3939d1134
@@ -49,5 +49,5 @@ penalties: 1
 phase: regular-season
 pim: 2
 points: 10
-rank: 30
+rank: 32
 season: skw-26-27

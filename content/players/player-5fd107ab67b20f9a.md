@@ -1,4 +1,4 @@
-Date: 2026-12-12
+Date: 2026-12-13
 Title: Dominique Fuchs
 Category: players
 Slug: player-5fd107ab67b20f9a

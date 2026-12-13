@@ -1,4 +1,4 @@
-Date: 2026-12-12
+Date: 2026-12-13
 Title: Treneris Kaspars Reikmanis
 Category: players
 Slug: player-cad16d6ecaf98bc8
@@ -7,10 +7,10 @@ player: Treneris Kaspars Reikmanis
 player_uid: player-cad16d6ecaf98bc8
 team: Rubene
 league: Latvia
-season_count: 2
+season_count: 3
 current_season: lv-26-27
 current_season_is_tournament: no
-previous_season: lv-25-26
+previous_season: lvw-26-27
 current_games: 3
 current_goals: 0
 current_assists: 0
@@ -31,17 +31,17 @@ cup_goals: 0
 cup_assists: 0
 cup_points: 0
 cup_pim: 0
-previous_games: 22
+previous_games: 1
 previous_goals: 0
 previous_assists: 0
 previous_points: 0
 previous_pim: 0
-career_games: 25
+career_games: 26
 career_goals: 0
 career_assists: 0
 career_points: 0
 career_pim: 0
-history_rows_csv: lv-26-27|regular-season|Latvia|Rubene|3|0|0|0|0||lv-25-26|playoffs|Latvia|Rubene|11|0|0|0|0||lv-25-26|regular-season|Latvia|Rubene|11|0|0|0|0
+history_rows_csv: lv-26-27|regular-season|Latvia|Rubene|3|0|0|0|0||lvw-26-27|regular-season|Latvia Women|Rubene|1|0|0|0|0||lv-25-26|playoffs|Latvia|Rubene|11|0|0|0|0||lv-25-26|regular-season|Latvia|Rubene|11|0|0|0|0
 assists: 0
 games: 3
 goals: 0
