@@ -1,4 +1,4 @@
-Date: 2026-12-13
+Date: 2026-12-14
 Title: Török Gréti
 Category: players
 Slug: player-ff518cc4adff5286
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 3
-rank: 73
+rank: 76
 season: skw-26-27

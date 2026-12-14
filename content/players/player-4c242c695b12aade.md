@@ -1,4 +1,4 @@
-Date: 2026-12-13
+Date: 2026-12-14
 Title: Karolina Bartonkova
 Category: players
 Slug: player-4c242c695b12aade

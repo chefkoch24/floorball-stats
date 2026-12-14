@@ -1,4 +1,4 @@
-Date: 2026-12-13
+Date: 2026-12-14
 Title: Stanislav Minář
 Category: players
 Slug: player-2b24ecf5e5a12a05

@@ -1,4 +1,4 @@
-Date: 2026-12-13
+Date: 2026-12-14
 Title: Klara Molin
 Category: players
 Slug: player-8fab8d4f980c0a6e

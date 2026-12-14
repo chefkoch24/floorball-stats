@@ -1,4 +1,4 @@
-Date: 2026-12-13
+Date: 2026-12-14
 Title: Vanessa Hrubčinová
 Category: players
 Slug: player-6d1ec58bc029b8f9
@@ -49,5 +49,5 @@ penalties: 3
 phase: regular-season
 pim: 6
 points: 0
-rank: 171
+rank: 174
 season: skw-26-27

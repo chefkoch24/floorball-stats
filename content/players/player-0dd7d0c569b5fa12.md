@@ -1,4 +1,4 @@
-Date: 2026-12-13
+Date: 2026-12-14
 Title: Otto Kilpi
 Category: players
 Slug: player-0dd7d0c569b5fa12

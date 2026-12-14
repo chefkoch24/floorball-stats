@@ -1,4 +1,4 @@
-Date: 2026-12-13
+Date: 2026-12-14
 Title: Liinu Koivisto
 Category: players
 Slug: player-25b7add86e227b6a

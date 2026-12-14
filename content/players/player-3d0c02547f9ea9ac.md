@@ -1,4 +1,4 @@
-Date: 2026-12-13
+Date: 2026-12-14
 Title: Eliška Gajdošová
 Category: players
 Slug: player-3d0c02547f9ea9ac
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 0
-rank: 133
+rank: 136
 season: skw-26-27

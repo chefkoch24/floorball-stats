@@ -1,4 +1,4 @@
-Date: 2026-12-13
+Date: 2026-12-14
 Title: Claudia Mikešová
 Category: players
 Slug: player-38701d7cedb7dc05
@@ -49,5 +49,5 @@ penalties: 1
 phase: regular-season
 pim: 2
 points: 0
-rank: 127
+rank: 130
 season: skw-26-27

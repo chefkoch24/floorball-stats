@@ -1,4 +1,4 @@
-Date: 2026-12-13
+Date: 2026-12-14
 Title: Marek Owczarzy
 Category: players
 Slug: player-61d6285be93d90ad

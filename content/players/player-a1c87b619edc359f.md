@@ -1,4 +1,4 @@
-Date: 2026-12-13
+Date: 2026-12-14
 Title: Lorenčíková Bianka
 Category: players
 Slug: player-a1c87b619edc359f
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 1
-rank: 113
+rank: 114
 season: skw-26-27

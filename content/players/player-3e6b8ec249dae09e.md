@@ -1,4 +1,4 @@
-Date: 2026-12-13
+Date: 2026-12-14
 Title: Dani Jaaranen
 Category: players
 Slug: player-3e6b8ec249dae09e

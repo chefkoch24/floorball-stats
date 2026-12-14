@@ -1,4 +1,4 @@
-Date: 2026-12-13
+Date: 2026-12-14
 Title: Isa Böcker
 Category: players
 Slug: player-b58eaeb093611f95

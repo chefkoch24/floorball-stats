@@ -1,4 +1,4 @@
-Date: 2026-12-13
+Date: 2026-12-14
 Title: Arvis Kalniņš
 Category: players
 Slug: player-e0ce5570cfefa33b

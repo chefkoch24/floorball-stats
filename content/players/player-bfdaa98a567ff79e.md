@@ -1,4 +1,4 @@
-Date: 2026-12-13
+Date: 2026-12-14
 Title: Natália Lauková
 Category: players
 Slug: player-bfdaa98a567ff79e
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 2
-rank: 88
+rank: 89
 season: skw-26-27

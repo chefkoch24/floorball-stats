@@ -1,4 +1,4 @@
-Date: 2026-12-13
+Date: 2026-12-14
 Title: Renàrs Capars
 Category: players
 Slug: player-4659baba28e885c5

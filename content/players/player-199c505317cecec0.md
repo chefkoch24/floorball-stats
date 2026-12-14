@@ -1,4 +1,4 @@
-Date: 2026-12-13
+Date: 2026-12-14
 Title: Tímea Kožarová
 Category: players
 Slug: player-199c505317cecec0
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 0
-rank: 168
+rank: 171
 season: skw-26-27

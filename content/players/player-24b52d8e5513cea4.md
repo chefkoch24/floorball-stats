@@ -1,4 +1,4 @@
-Date: 2026-12-13
+Date: 2026-12-14
 Title: Martin Pražan
 Category: players
 Slug: player-24b52d8e5513cea4

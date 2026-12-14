@@ -1,4 +1,4 @@
-Date: 2026-12-13
+Date: 2026-12-14
 Title: Točeková Tamara
 Category: players
 Slug: player-b630fe766d4daf7e
@@ -49,5 +49,5 @@ penalties: 1
 phase: regular-season
 pim: 2
 points: 9
-rank: 40
+rank: 41
 season: skw-26-27

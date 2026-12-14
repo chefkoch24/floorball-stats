@@ -1,4 +1,4 @@
-Date: 2026-12-13
+Date: 2026-12-14
 Title: Daniels Janis Anis
 Category: players
 Slug: player-00e93da6ee97d2d3

@@ -1,4 +1,4 @@
-Date: 2026-12-13
+Date: 2026-12-14
 Title: Katariina Väre
 Category: players
 Slug: player-2cd429d4e9edae78

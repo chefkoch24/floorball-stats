@@ -1,4 +1,4 @@
-Date: 2026-12-13
+Date: 2026-12-14
 Title: Emil Thorberg
 Category: players
 Slug: player-7e24265aeec6a567

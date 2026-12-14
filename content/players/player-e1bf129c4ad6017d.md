@@ -1,4 +1,4 @@
-Date: 2026-12-13
+Date: 2026-12-14
 Title: Tomas Novotny
 Category: players
 Slug: player-e1bf129c4ad6017d

@@ -1,4 +1,4 @@
-Date: 2026-12-13
+Date: 2026-12-14
 Title: Richard Hodák
 Category: players
 Slug: player-fdc1c425134f9c99

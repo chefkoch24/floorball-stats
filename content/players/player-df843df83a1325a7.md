@@ -1,4 +1,4 @@
-Date: 2026-12-13
+Date: 2026-12-14
 Title: Max Johansson
 Category: players
 Slug: player-df843df83a1325a7

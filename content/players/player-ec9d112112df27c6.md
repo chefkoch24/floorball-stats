@@ -1,4 +1,4 @@
-Date: 2026-12-13
+Date: 2026-12-14
 Title: Michal Feňo
 Category: players
 Slug: player-ec9d112112df27c6

@@ -1,4 +1,4 @@
-Date: 2026-12-13
+Date: 2026-12-14
 Title: Ivana Hrehušová
 Category: players
 Slug: player-48c11ed4a25b112d
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 12
-rank: 20
+rank: 21
 season: skw-26-27

@@ -1,4 +1,4 @@
-Date: 2026-12-13
+Date: 2026-12-14
 Title: Victor Hansson
 Category: players
 Slug: player-908a9acc7fc5366a

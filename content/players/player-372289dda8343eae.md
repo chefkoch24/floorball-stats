@@ -1,4 +1,4 @@
-Date: 2026-12-13
+Date: 2026-12-14
 Title: Kim Luisa Adam
 Category: players
 Slug: player-372289dda8343eae

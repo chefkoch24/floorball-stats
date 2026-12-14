@@ -1,4 +1,4 @@
-Date: 2026-12-13
+Date: 2026-12-14
 Title: Mareks Stančiks
 Category: players
 Slug: player-d78e196c4b277dfa

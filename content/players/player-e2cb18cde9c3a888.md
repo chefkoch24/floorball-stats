@@ -1,4 +1,4 @@
-Date: 2026-12-13
+Date: 2026-12-14
 Title: Jona Kuhle
 Category: players
 Slug: player-e2cb18cde9c3a888

@@ -1,4 +1,4 @@
-Date: 2026-12-13
+Date: 2026-12-14
 Title: Eliška Eckerová
 Category: players
 Slug: player-8878eca0bdbc40fa
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 0
-rank: 132
+rank: 135
 season: skw-26-27

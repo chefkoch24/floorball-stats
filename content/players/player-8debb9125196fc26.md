@@ -1,4 +1,4 @@
-Date: 2026-12-13
+Date: 2026-12-14
 Title: Agnieszka Timek-dziadkowiec
 Category: players
 Slug: player-8debb9125196fc26
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 0
-rank: 123
+rank: 125
 season: skw-26-27

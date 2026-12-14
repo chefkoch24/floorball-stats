@@ -1,4 +1,4 @@
-Date: 2026-12-13
+Date: 2026-12-14
 Title: Mlíchová Kristína
 Category: players
 Slug: player-cc1e69d83d539a12
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 3
-rank: 84
+rank: 86
 season: skw-26-27

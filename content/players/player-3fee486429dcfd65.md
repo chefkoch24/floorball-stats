@@ -1,4 +1,4 @@
-Date: 2026-12-13
+Date: 2026-12-14
 Title: Nadir Monighetti
 Category: players
 Slug: player-3fee486429dcfd65

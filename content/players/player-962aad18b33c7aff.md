@@ -1,4 +1,4 @@
-Date: 2026-12-13
+Date: 2026-12-14
 Title: Teemu Karppanen
 Category: players
 Slug: player-962aad18b33c7aff

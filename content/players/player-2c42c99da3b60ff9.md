@@ -1,4 +1,4 @@
-Date: 2026-12-13
+Date: 2026-12-14
 Title: Lucie Waloszková
 Category: players
 Slug: player-2c42c99da3b60ff9
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 0
-rank: 151
+rank: 154
 season: skw-26-27

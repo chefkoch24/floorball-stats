@@ -1,4 +1,4 @@
-Date: 2026-12-13
+Date: 2026-12-14
 Title: Lívia Jurkovičová
 Category: players
 Slug: player-c9ecd1b3f3841c25
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 3
-rank: 80
+rank: 81
 season: skw-26-27

@@ -1,4 +1,4 @@
-Date: 2026-12-13
+Date: 2026-12-14
 Title: Amelie Kürschner
 Category: players
 Slug: player-5fcf40495aadad30

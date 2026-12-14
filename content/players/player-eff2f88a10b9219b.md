@@ -1,4 +1,4 @@
-Date: 2026-12-13
+Date: 2026-12-14
 Title: Tomáš Macháček
 Category: players
 Slug: player-eff2f88a10b9219b

@@ -1,4 +1,4 @@
-Date: 2026-12-13
+Date: 2026-12-14
 Title: Aneta Neterderová
 Category: players
 Slug: player-16a88faef69022f0

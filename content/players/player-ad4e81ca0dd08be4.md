@@ -1,4 +1,4 @@
-Date: 2026-12-13
+Date: 2026-12-14
 Title: Dominika Rimovská
 Category: players
 Slug: player-ad4e81ca0dd08be4
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 0
-rank: 130
+rank: 133
 season: skw-26-27

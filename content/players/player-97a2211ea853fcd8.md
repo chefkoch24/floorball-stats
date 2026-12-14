@@ -1,4 +1,4 @@
-Date: 2026-12-13
+Date: 2026-12-14
 Title: Hugo Lindberg
 Category: players
 Slug: player-97a2211ea853fcd8

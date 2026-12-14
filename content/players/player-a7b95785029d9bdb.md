@@ -1,4 +1,4 @@
-Date: 2026-12-13
+Date: 2026-12-14
 Title: Jonathan Blomqvist
 Category: players
 Slug: player-a7b95785029d9bdb

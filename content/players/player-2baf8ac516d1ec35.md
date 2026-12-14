@@ -1,4 +1,4 @@
-Date: 2026-12-13
+Date: 2026-12-14
 Title: Pascal Michel
 Category: players
 Slug: player-2baf8ac516d1ec35

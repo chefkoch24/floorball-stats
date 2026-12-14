@@ -1,4 +1,4 @@
-Date: 2026-12-13
+Date: 2026-12-14
 Title: Toms Bitmanis
 Category: players
 Slug: player-dad23fa16397f551

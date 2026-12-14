@@ -1,4 +1,4 @@
-Date: 2026-12-13
+Date: 2026-12-14
 Title: Šamajová Silvia
 Category: players
 Slug: player-8b2f9e3e951c6ba0
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 16
-rank: 12
+rank: 13
 season: skw-26-27

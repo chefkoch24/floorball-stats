@@ -1,4 +1,4 @@
-Date: 2026-12-13
+Date: 2026-12-14
 Title: Lisa Mumenthaler
 Category: players
 Slug: player-8d160a86c47b45ff

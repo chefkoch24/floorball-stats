@@ -1,4 +1,4 @@
-Date: 2026-12-13
+Date: 2026-12-14
 Title: Dominik Thiel
 Category: players
 Slug: player-3b21f56d836d2ddb

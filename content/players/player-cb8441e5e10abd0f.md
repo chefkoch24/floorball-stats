@@ -1,4 +1,4 @@
-Date: 2026-12-13
+Date: 2026-12-14
 Title: Martin Glončák
 Category: players
 Slug: player-cb8441e5e10abd0f

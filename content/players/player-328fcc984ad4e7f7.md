@@ -1,4 +1,4 @@
-Date: 2026-12-13
+Date: 2026-12-14
 Title: Vanesa Soroková
 Category: players
 Slug: player-328fcc984ad4e7f7
@@ -49,5 +49,5 @@ penalties: 1
 phase: regular-season
 pim: 2
 points: 4
-rank: 66
+rank: 68
 season: skw-26-27

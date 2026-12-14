@@ -1,4 +1,4 @@
-Date: 2026-12-13
+Date: 2026-12-14
 Title: Georg-Martin Gahnz
 Category: players
 Slug: player-eb95b6200ee80ebe

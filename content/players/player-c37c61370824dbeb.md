@@ -1,4 +1,4 @@
-Date: 2026-12-13
+Date: 2026-12-14
 Title: Aatu Koivisto
 Category: players
 Slug: player-c37c61370824dbeb

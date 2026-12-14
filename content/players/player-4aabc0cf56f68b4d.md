@@ -1,4 +1,4 @@
-Date: 2026-12-13
+Date: 2026-12-14
 Title: Kucej Jaroslav
 Category: players
 Slug: player-4aabc0cf56f68b4d

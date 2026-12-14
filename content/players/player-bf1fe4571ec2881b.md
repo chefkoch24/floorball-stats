@@ -1,4 +1,4 @@
-Date: 2026-12-13
+Date: 2026-12-14
 Title: Kristína Kujanová
 Category: players
 Slug: player-bf1fe4571ec2881b
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 0
-rank: 143
+rank: 146
 season: skw-26-27

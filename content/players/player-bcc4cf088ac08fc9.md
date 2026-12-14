@@ -1,4 +1,4 @@
-Date: 2026-12-13
+Date: 2026-12-14
 Title: Barbora Mutňanová
 Category: players
 Slug: player-bcc4cf088ac08fc9
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 0
-rank: 126
+rank: 129
 season: skw-26-27

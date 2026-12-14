@@ -1,4 +1,4 @@
-Date: 2026-12-13
+Date: 2026-12-14
 Title: Jakub Kopecký
 Category: players
 Slug: player-3441ab2d70cbac9b

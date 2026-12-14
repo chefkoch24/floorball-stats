@@ -1,4 +1,4 @@
-Date: 2026-12-13
+Date: 2026-12-14
 Title: Aneta Machulková
 Category: players
 Slug: player-90e3731bf1fc6dc5

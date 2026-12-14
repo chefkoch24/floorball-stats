@@ -1,4 +1,4 @@
-Date: 2026-12-13
+Date: 2026-12-14
 Title: Yevheniya Tsaiber
 Category: players
 Slug: player-389ad7e2e4bcb4a9
@@ -49,5 +49,5 @@ penalties: 1
 phase: regular-season
 pim: 2
 points: 1
-rank: 120
+rank: 121
 season: skw-26-27

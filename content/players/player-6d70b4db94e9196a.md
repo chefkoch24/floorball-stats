@@ -1,4 +1,4 @@
-Date: 2026-12-13
+Date: 2026-12-14
 Title: Viktória Podmajerská
 Category: players
 Slug: player-6d70b4db94e9196a
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 0
-rank: 175
+rank: 178
 season: skw-26-27

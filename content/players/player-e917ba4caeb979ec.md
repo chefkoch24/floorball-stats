@@ -1,4 +1,4 @@
-Date: 2026-12-13
+Date: 2026-12-14
 Title: Tereza Havlová
 Category: players
 Slug: player-e917ba4caeb979ec

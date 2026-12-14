@@ -1,4 +1,4 @@
-Date: 2026-12-13
+Date: 2026-12-14
 Title: Lacko Ján
 Category: players
 Slug: player-cd3d16b77786ca28

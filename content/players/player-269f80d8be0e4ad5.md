@@ -1,4 +1,4 @@
-Date: 2026-12-13
+Date: 2026-12-14
 Title: Viktória Komzalová
 Category: players
 Slug: player-269f80d8be0e4ad5
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 9
-rank: 39
+rank: 40
 season: skw-26-27

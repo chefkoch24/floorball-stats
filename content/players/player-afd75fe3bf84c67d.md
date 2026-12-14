@@ -1,4 +1,4 @@
-Date: 2026-12-13
+Date: 2026-12-14
 Title: Raphael Neidhart
 Category: players
 Slug: player-afd75fe3bf84c67d

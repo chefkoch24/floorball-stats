@@ -1,4 +1,4 @@
-Date: 2026-12-13
+Date: 2026-12-14
 Title: Gian-Luca Flisch
 Category: players
 Slug: player-070edadc52c196ea

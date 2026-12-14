@@ -1,4 +1,4 @@
-Date: 2026-12-13
+Date: 2026-12-14
 Title: Švedová Anna
 Category: players
 Slug: player-6bbaa5cdcd244b3c
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 1
-rank: 122
+rank: 124
 season: skw-26-27

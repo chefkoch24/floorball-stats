@@ -1,4 +1,4 @@
-Date: 2026-12-13
+Date: 2026-12-14
 Title: Saša Lindušková
 Category: players
 Slug: player-c4358bcb41d5c27e
@@ -49,5 +49,5 @@ penalties: 1
 phase: regular-season
 pim: 2
 points: 0
-rank: 164
+rank: 167
 season: skw-26-27

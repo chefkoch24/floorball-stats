@@ -1,4 +1,4 @@
-Date: 2026-12-13
+Date: 2026-12-14
 Title: Levčíková Anna
 Category: players
 Slug: player-8a06b33f309af8a1
@@ -49,5 +49,5 @@ penalties: 1
 phase: regular-season
 pim: 2
 points: 3
-rank: 78
+rank: 80
 season: skw-26-27

@@ -1,4 +1,4 @@
-Date: 2026-12-13
+Date: 2026-12-14
 Title: Viktória Kukučová
 Category: players
 Slug: player-e2dcd2fe810ddacb
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 0
-rank: 174
+rank: 177
 season: skw-26-27

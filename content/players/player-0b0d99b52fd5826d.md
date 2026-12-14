@@ -1,4 +1,4 @@
-Date: 2026-12-13
+Date: 2026-12-14
 Title: Daniel Peterson
 Category: players
 Slug: player-0b0d99b52fd5826d

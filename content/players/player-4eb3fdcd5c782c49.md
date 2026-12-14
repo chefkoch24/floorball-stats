@@ -1,4 +1,4 @@
-Date: 2026-12-13
+Date: 2026-12-14
 Title: Virginia Kunkel
 Category: players
 Slug: player-4eb3fdcd5c782c49

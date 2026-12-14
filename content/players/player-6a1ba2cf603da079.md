@@ -1,4 +1,4 @@
-Date: 2026-12-13
+Date: 2026-12-14
 Title: Simon Kráčmar
 Category: players
 Slug: player-6a1ba2cf603da079

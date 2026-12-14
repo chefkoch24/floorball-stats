@@ -1,4 +1,4 @@
-Date: 2026-12-13
+Date: 2026-12-14
 Title: Janne Makkonen
 Category: players
 Slug: player-c0e0fc72b2666ff2

@@ -1,4 +1,4 @@
-Date: 2026-12-13
+Date: 2026-12-14
 Title: Šebestová Eliška
 Category: players
 Slug: player-2e9eec93e56bddf8
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 1
-rank: 121
+rank: 122
 season: skw-26-27

@@ -1,4 +1,4 @@
-Date: 2026-12-13
+Date: 2026-12-14
 Title: Gustavs Celmiņš
 Category: players
 Slug: player-abc7cfd9724c9551

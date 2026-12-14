@@ -1,4 +1,4 @@
-Date: 2026-12-13
+Date: 2026-12-14
 Title: Lea Králiková
 Category: players
 Slug: player-d99ab2f154ae174e
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 0
-rank: 146
+rank: 149
 season: skw-26-27

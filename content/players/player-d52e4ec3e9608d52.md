@@ -1,4 +1,4 @@
-Date: 2026-12-13
+Date: 2026-12-14
 Title: Svrčková Klára
 Category: players
 Slug: player-d52e4ec3e9608d52
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 4
-rank: 68
+rank: 70
 season: skw-26-27

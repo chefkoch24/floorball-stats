@@ -1,4 +1,4 @@
-Date: 2026-12-13
+Date: 2026-12-14
 Title: Valtteri Viitakoski
 Category: players
 Slug: player-8bf625c7bb6c66f1

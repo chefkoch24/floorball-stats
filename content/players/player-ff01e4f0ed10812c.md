@@ -1,4 +1,4 @@
-Date: 2026-12-13
+Date: 2026-12-14
 Title: Kevin Bergman
 Category: players
 Slug: player-ff01e4f0ed10812c

@@ -1,4 +1,4 @@
-Date: 2026-12-13
+Date: 2026-12-14
 Title: Filip Šubert C
 Category: players
 Slug: player-3b701a19adbb3bc5

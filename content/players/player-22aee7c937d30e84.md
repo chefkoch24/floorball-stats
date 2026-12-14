@@ -1,4 +1,4 @@
-Date: 2026-12-13
+Date: 2026-12-14
 Title: Tizian Nikles
 Category: players
 Slug: player-22aee7c937d30e84

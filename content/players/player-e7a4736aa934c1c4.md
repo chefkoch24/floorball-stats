@@ -1,4 +1,4 @@
-Date: 2026-12-13
+Date: 2026-12-14
 Title: Mikuláš Komárek
 Category: players
 Slug: player-e7a4736aa934c1c4

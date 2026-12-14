@@ -1,4 +1,4 @@
-Date: 2026-12-13
+Date: 2026-12-14
 Title: Elin Lindberg
 Category: players
 Slug: player-caf9a47155703cde
