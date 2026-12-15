@@ -1,4 +1,4 @@
-Date: 2026-12-14
+Date: 2026-12-15
 Title: Oscar Rohlin
 Category: players
 Slug: player-43bb78a0d635c3b8

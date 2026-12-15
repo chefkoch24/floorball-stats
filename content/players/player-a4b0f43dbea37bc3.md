@@ -1,4 +1,4 @@
-Date: 2026-12-14
+Date: 2026-12-15
 Title: Kristián Ctirad Šroll
 Category: players
 Slug: player-a4b0f43dbea37bc3

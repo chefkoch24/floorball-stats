@@ -1,4 +1,4 @@
-Date: 2026-12-14
+Date: 2026-12-15
 Title: Fredrik Jeppsson Escabel
 Category: players
 Slug: player-f10ba33e0a29a21d

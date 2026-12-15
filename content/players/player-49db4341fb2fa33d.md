@@ -1,4 +1,4 @@
-Date: 2026-12-14
+Date: 2026-12-15
 Title: Adéla Nicklasová
 Category: players
 Slug: player-49db4341fb2fa33d
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 0
-rank: 208
+rank: 210
 season: czw-26-27

@@ -1,4 +1,4 @@
-Date: 2026-12-14
+Date: 2026-12-15
 Title: Elīna Ulme
 Category: players
 Slug: player-ab1ca197f2629f66

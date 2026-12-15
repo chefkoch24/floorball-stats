@@ -1,4 +1,4 @@
-Date: 2026-12-14
+Date: 2026-12-15
 Title: Michal Fišera
 Category: players
 Slug: player-58c4abb11bb03b6e
@@ -11,10 +11,10 @@ season_count: 2
 current_season: cz-26-27
 current_season_is_tournament: no
 previous_season: cz-25-26
-current_games: 15
-current_goals: 2
+current_games: 16
+current_goals: 3
 current_assists: 3
-current_points: 5
+current_points: 6
 current_pim: 0
 regular_games: 12
 regular_goals: 1
@@ -26,10 +26,10 @@ playoff_goals: 0
 playoff_assists: 0
 playoff_points: 0
 playoff_pim: 0
-cup_games: 3
-cup_goals: 1
+cup_games: 4
+cup_goals: 2
 cup_assists: 2
-cup_points: 3
+cup_points: 4
 cup_pim: 0
 previous_games: 31
 previous_goals: 0
@@ -41,7 +41,7 @@ career_goals: 1
 career_assists: 4
 career_points: 5
 career_pim: 0
-history_rows_csv: cz-26-27|regular-season|Czech Republic|FBC Liberec|12|1|1|2|0||cz-26-27|cup|Czech Republic|FBC Liberec|3|1|2|3|0||cz-25-26|regular-season|Czech Republic|FBC Liberec|31|0|3|3|0
+history_rows_csv: cz-26-27|regular-season|Czech Republic|FBC Liberec|12|1|1|2|0||cz-26-27|cup|Czech Republic|FBC Liberec|4|2|2|4|0||cz-25-26|regular-season|Czech Republic|FBC Liberec|31|0|3|3|0
 assists: 1
 games: 12
 goals: 1

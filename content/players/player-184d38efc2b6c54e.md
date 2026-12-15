@@ -1,4 +1,4 @@
-Date: 2026-12-14
+Date: 2026-12-15
 Title: Lina Svarfvar
 Category: players
 Slug: player-184d38efc2b6c54e

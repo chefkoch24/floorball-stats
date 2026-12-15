@@ -1,4 +1,4 @@
-Date: 2026-12-14
+Date: 2026-12-15
 Title: Magnus-Ernst Scholz
 Category: players
 Slug: player-f81421005d1dfc3d

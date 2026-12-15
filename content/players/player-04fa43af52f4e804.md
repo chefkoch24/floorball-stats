@@ -1,4 +1,4 @@
-Date: 2026-12-14
+Date: 2026-12-15
 Title: Christopher Dahl
 Category: players
 Slug: player-04fa43af52f4e804

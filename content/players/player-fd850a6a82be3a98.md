@@ -1,4 +1,4 @@
-Date: 2026-12-14
+Date: 2026-12-15
 Title: Petr Koláčný
 Category: players
 Slug: player-fd850a6a82be3a98

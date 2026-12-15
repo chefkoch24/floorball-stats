@@ -1,4 +1,4 @@
-Date: 2026-12-14
+Date: 2026-12-15
 Title: Karolína Sovadinová
 Category: players
 Slug: player-043b32daffaf426a
@@ -11,12 +11,12 @@ season_count: 1
 current_season: czw-26-27
 current_season_is_tournament: no
 previous_season: n.a.
-current_games: 14
+current_games: 15
 current_goals: 5
 current_assists: 1
 current_points: 6
 current_pim: 8
-regular_games: 9
+regular_games: 10
 regular_goals: 3
 regular_assists: 1
 regular_points: 4
@@ -36,18 +36,18 @@ previous_goals: 0
 previous_assists: 0
 previous_points: 0
 previous_pim: 0
-career_games: 9
+career_games: 10
 career_goals: 3
 career_assists: 1
 career_points: 4
 career_pim: 8
-history_rows_csv: czw-26-27|regular-season|Czech Republic Women|FBC Intevo Třinec|9|3|1|4|8||czw-26-27|cup|Czech Republic Women|FBC Intevo Třinec|5|2|0|2|0
+history_rows_csv: czw-26-27|regular-season|Czech Republic Women|FBC Intevo Třinec|10|3|1|4|8||czw-26-27|cup|Czech Republic Women|FBC Intevo Třinec|5|2|0|2|0
 assists: 1
-games: 9
+games: 10
 goals: 3
 penalties: 4
 phase: regular-season
 pim: 8
 points: 4
-rank: 105
+rank: 111
 season: czw-26-27

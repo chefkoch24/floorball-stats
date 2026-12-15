@@ -1,4 +1,4 @@
-Date: 2026-12-14
+Date: 2026-12-15
 Title: Filip Holmer
 Category: players
 Slug: player-1cb536aa53bc4138

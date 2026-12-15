@@ -1,4 +1,4 @@
-Date: 2026-12-14
+Date: 2026-12-15
 Title: Nils Hofferbert
 Category: players
 Slug: player-4ee2edf0e1043cfc

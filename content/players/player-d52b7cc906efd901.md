@@ -1,4 +1,4 @@
-Date: 2026-12-14
+Date: 2026-12-15
 Title: Marek Jurkulak
 Category: players
 Slug: player-d52b7cc906efd901

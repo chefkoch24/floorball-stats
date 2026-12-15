@@ -1,4 +1,4 @@
-Date: 2026-12-14
+Date: 2026-12-15
 Title: Ludvig Wu
 Category: players
 Slug: player-518a710bb417e4ce

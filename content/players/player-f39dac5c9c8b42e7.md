@@ -1,4 +1,4 @@
-Date: 2026-12-14
+Date: 2026-12-15
 Title: Vojta Čapek
 Category: players
 Slug: player-f39dac5c9c8b42e7
@@ -11,7 +11,7 @@ season_count: 2
 current_season: cz-26-27
 current_season_is_tournament: no
 previous_season: cz-25-26
-current_games: 6
+current_games: 7
 current_goals: 1
 current_assists: 1
 current_points: 2
@@ -26,7 +26,7 @@ playoff_goals: 0
 playoff_assists: 0
 playoff_points: 0
 playoff_pim: 0
-cup_games: 1
+cup_games: 2
 cup_goals: 1
 cup_assists: 1
 cup_points: 2
@@ -41,7 +41,7 @@ career_goals: 1
 career_assists: 0
 career_points: 1
 career_pim: 0
-history_rows_csv: cz-26-27|regular-season|Czech Republic|BA SOKOLI Pardubice|5|0|0|0|0||cz-26-27|cup|Czech Republic|BA SOKOLI Pardubice|1|1|1|2|0||cz-25-26|playoffs|Czech Republic|BA SOKOLI Pardubice|3|1|0|1|0||cz-25-26|regular-season|Czech Republic|BA SOKOLI Pardubice|6|0|0|0|0
+history_rows_csv: cz-26-27|regular-season|Czech Republic|BA SOKOLI Pardubice|5|0|0|0|0||cz-26-27|cup|Czech Republic|BA SOKOLI Pardubice|2|1|1|2|0||cz-25-26|playoffs|Czech Republic|BA SOKOLI Pardubice|3|1|0|1|0||cz-25-26|regular-season|Czech Republic|BA SOKOLI Pardubice|6|0|0|0|0
 assists: 0
 games: 5
 goals: 0

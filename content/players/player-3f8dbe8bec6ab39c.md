@@ -1,4 +1,4 @@
-Date: 2026-12-14
+Date: 2026-12-15
 Title: Vlášek Marek
 Category: players
 Slug: player-3f8dbe8bec6ab39c

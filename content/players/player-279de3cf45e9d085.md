@@ -1,4 +1,4 @@
-Date: 2026-12-14
+Date: 2026-12-15
 Title: Monika Blahova
 Category: players
 Slug: player-279de3cf45e9d085
@@ -11,15 +11,15 @@ season_count: 1
 current_season: czw-26-27
 current_season_is_tournament: no
 previous_season: n.a.
-current_games: 13
-current_goals: 7
+current_games: 14
+current_goals: 8
 current_assists: 12
-current_points: 19
+current_points: 20
 current_pim: 0
-regular_games: 12
-regular_goals: 7
+regular_games: 13
+regular_goals: 8
 regular_assists: 12
-regular_points: 19
+regular_points: 20
 regular_pim: 0
 playoff_games: 0
 playoff_goals: 0
@@ -36,18 +36,18 @@ previous_goals: 0
 previous_assists: 0
 previous_points: 0
 previous_pim: 0
-career_games: 13
-career_goals: 8
+career_games: 14
+career_goals: 9
 career_assists: 13
-career_points: 21
+career_points: 22
 career_pim: 0
-history_rows_csv: czw-26-27|regular-season|Czech Republic Women|Tatran Střešovice|12|7|12|19|0||czw-26-27|cup|Czech Republic Women|Tatran Střešovice|1|0|0|0|0||ccw-26-27|tournament|IFF Champions Cup Women|Tatran Střešovice|1|1|1|2|0
+history_rows_csv: czw-26-27|regular-season|Czech Republic Women|Tatran Střešovice|13|8|12|20|0||czw-26-27|cup|Czech Republic Women|Tatran Střešovice|1|0|0|0|0||ccw-26-27|tournament|IFF Champions Cup Women|Tatran Střešovice|1|1|1|2|0
 assists: 12
-games: 12
-goals: 7
+games: 13
+goals: 8
 penalties: 0
 phase: regular-season
 pim: 0
-points: 19
-rank: 11
+points: 20
+rank: 12
 season: czw-26-27

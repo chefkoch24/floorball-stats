@@ -1,4 +1,4 @@
-Date: 2026-12-14
+Date: 2026-12-15
 Title: Teemu Turigin
 Category: players
 Slug: player-1d2d9908eacc0025

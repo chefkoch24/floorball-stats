@@ -1,4 +1,4 @@
-Date: 2026-12-14
+Date: 2026-12-15
 Title: Jakub Boček
 Category: players
 Slug: player-59c2dba6b79dd8f6
@@ -11,10 +11,10 @@ season_count: 2
 current_season: cz-26-27
 current_season_is_tournament: no
 previous_season: cz-25-26
-current_games: 12
-current_goals: 11
+current_games: 13
+current_goals: 13
 current_assists: 10
-current_points: 21
+current_points: 23
 current_pim: 2
 regular_games: 12
 regular_goals: 11
@@ -26,10 +26,10 @@ playoff_goals: 0
 playoff_assists: 0
 playoff_points: 0
 playoff_pim: 0
-cup_games: 0
-cup_goals: 0
+cup_games: 1
+cup_goals: 2
 cup_assists: 0
-cup_points: 0
+cup_points: 2
 cup_pim: 0
 previous_games: 28
 previous_goals: 20
@@ -41,7 +41,7 @@ career_goals: 31
 career_assists: 24
 career_points: 55
 career_pim: 6
-history_rows_csv: cz-26-27|regular-season|Czech Republic|BA SOKOLI Pardubice|12|11|10|21|2||cz-25-26|playoffs|Czech Republic|BA SOKOLI Pardubice|6|5|6|11|0||cz-25-26|regular-season|Czech Republic|BA SOKOLI Pardubice|22|15|8|23|4
+history_rows_csv: cz-26-27|regular-season|Czech Republic|BA SOKOLI Pardubice|12|11|10|21|2||cz-26-27|cup|Czech Republic|BA SOKOLI Pardubice|1|2|0|2|0||cz-25-26|playoffs|Czech Republic|BA SOKOLI Pardubice|6|5|6|11|0||cz-25-26|regular-season|Czech Republic|BA SOKOLI Pardubice|22|15|8|23|4
 assists: 10
 games: 12
 goals: 11

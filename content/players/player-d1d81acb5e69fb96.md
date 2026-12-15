@@ -1,4 +1,4 @@
-Date: 2026-12-14
+Date: 2026-12-15
 Title: Vilgot Kronstrand
 Category: players
 Slug: player-d1d81acb5e69fb96

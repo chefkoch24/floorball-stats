@@ -1,4 +1,4 @@
-Date: 2026-12-14
+Date: 2026-12-15
 Title: Jael Ulrich
 Category: players
 Slug: player-dd1276e82c02e1be

@@ -1,4 +1,4 @@
-Date: 2026-12-14
+Date: 2026-12-15
 Title: Kristýna Bartošová
 Category: players
 Slug: player-54e3f438e24aca0e
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 0
-rank: 266
+rank: 271
 season: czw-26-27

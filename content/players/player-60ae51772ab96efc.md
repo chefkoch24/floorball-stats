@@ -1,4 +1,4 @@
-Date: 2026-12-14
+Date: 2026-12-15
 Title: Karri Vaarala
 Category: players
 Slug: player-60ae51772ab96efc

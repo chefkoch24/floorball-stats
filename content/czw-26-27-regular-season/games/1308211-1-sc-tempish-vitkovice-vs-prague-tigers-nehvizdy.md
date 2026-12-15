@@ -6,19 +6,19 @@ type: game
 game_id: 1308211
 home_team: 1. SC TEMPISH Vítkovice
 away_team: Prague Tigers Nehvizdy
-attendance: None
-away_goal_diffs_csv: 
-away_goal_minutes_csv: 
+attendance: 62.0
+away_goal_diffs_csv: 4
+away_goal_minutes_csv: 44.37
 away_major_penalty_minutes_csv: 
 away_penalty_ends_csv: 
 away_penalty_goals_csv: 
 away_penalty_minutes_csv: 
-game_events_b64: 
-game_events_count: 0
-game_state: scheduled
-game_status: Scheduled
-home_goal_diffs_csv: 
-home_goal_minutes_csv: 
+game_events_b64: W3sibWludXRlIjoiMDY6MzciLCJwZXJpb2QiOjEsInRlYW0iOiIxLiBTQyBURU1QSVNIIFbDrXRrb3ZpY2UiLCJzaWRlIjoiaG9tZSIsInNjb3JlIjoiMTowIiwiZXZlbnRfa2luZCI6ImdvYWwiLCJ0aXRsZSI6IlZlbmR1bGEgQmVyw6Fua292w6EiLCJ0aXRsZV91aWQiOiJwbGF5ZXItZWU4YTM1ZDJlMzg3ODM2ZCIsImFzc2lzdCI6IlZlbmR1bGEgTWFyb3N6b3bDoSIsImFzc2lzdF91aWQiOiJwbGF5ZXItMDVjNjIzNjIyMDFiZjdiMSIsInRhZyI6ImdvYWwifSx7Im1pbnV0ZSI6IjE5OjM1IiwicGVyaW9kIjoxLCJ0ZWFtIjoiMS4gU0MgVEVNUElTSCBWw610a292aWNlIiwic2lkZSI6ImhvbWUiLCJzY29yZSI6IjI6MCIsImV2ZW50X2tpbmQiOiJnb2FsIiwidGl0bGUiOiJNYWphIEhlbG1hbiIsInRpdGxlX3VpZCI6InBsYXllci02MzY1OTllNDQzZWVjYWQwIiwiYXNzaXN0IjoiRGFyaWEgRHJ6eW1hxYJhIiwiYXNzaXN0X3VpZCI6InBsYXllci00YjA3ODdkYzlhMTU5YTdlIiwidGFnIjoiZ29hbCJ9LHsibWludXRlIjoiMjA6MDAiLCJwZXJpb2QiOjEsInRlYW0iOm51bGwsInNpZGUiOiJicmVhayIsInNjb3JlIjpudWxsLCJldmVudF9raW5kIjoiYnJlYWsiLCJ0aXRsZSI6IkVuZCAxc3QgcGVyaW9kIiwiYXNzaXN0IjpudWxsLCJ0YWciOm51bGx9LHsibWludXRlIjoiNDA6MDAiLCJwZXJpb2QiOjIsInRlYW0iOm51bGwsInNpZGUiOiJicmVhayIsInNjb3JlIjpudWxsLCJldmVudF9raW5kIjoiYnJlYWsiLCJ0aXRsZSI6IkVuZCAybmQgcGVyaW9kIiwiYXNzaXN0IjpudWxsLCJ0YWciOm51bGx9LHsibWludXRlIjoiMjg6MjgiLCJwZXJpb2QiOjIsInRlYW0iOiIxLiBTQyBURU1QSVNIIFbDrXRrb3ZpY2UiLCJzaWRlIjoiaG9tZSIsInNjb3JlIjoiMzowIiwiZXZlbnRfa2luZCI6ImdvYWwiLCJ0aXRsZSI6IlZlbmR1bGEgTWFyb3N6b3bDoSIsInRpdGxlX3VpZCI6InBsYXllci0wNWM2MjM2MjIwMWJmN2IxIiwiYXNzaXN0IjoiTGVua2EgxIxlcnZlbsOhIiwiYXNzaXN0X3VpZCI6InBsYXllci04NmE0YTUxNmUzNDE1ZjQ0IiwidGFnIjoiZ29hbCJ9LHsibWludXRlIjoiMjg6NTIiLCJwZXJpb2QiOjIsInRlYW0iOiIxLiBTQyBURU1QSVNIIFbDrXRrb3ZpY2UiLCJzaWRlIjoiaG9tZSIsInNjb3JlIjoiNDowIiwiZXZlbnRfa2luZCI6ImdvYWwiLCJ0aXRsZSI6Ik1hamEgSGVsbWFuIiwidGl0bGVfdWlkIjoicGxheWVyLTYzNjU5OWU0NDNlZWNhZDAiLCJhc3Npc3QiOiJOZWxhIEt1YmFsxI3DrWtvdsOhIiwiYXNzaXN0X3VpZCI6InBsYXllci1jOGJjN2JkMWRkNjE3MWI1IiwidGFnIjoiZ29hbCJ9LHsibWludXRlIjoiMzk6NDEiLCJwZXJpb2QiOjIsInRlYW0iOiIxLiBTQyBURU1QSVNIIFbDrXRrb3ZpY2UiLCJzaWRlIjoiaG9tZSIsInNjb3JlIjoiNTowIiwiZXZlbnRfa2luZCI6ImdvYWwiLCJ0aXRsZSI6Ik1hamEgSGVsbWFuIiwidGl0bGVfdWlkIjoicGxheWVyLTYzNjU5OWU0NDNlZWNhZDAiLCJhc3Npc3QiOiJEYXJpYSBEcnp5bWHFgmEiLCJhc3Npc3RfdWlkIjoicGxheWVyLTRiMDc4N2RjOWExNTlhN2UiLCJ0YWciOiJnb2FsIn0seyJtaW51dGUiOiI0NDoyMiIsInBlcmlvZCI6MywidGVhbSI6IlByYWd1ZSBUaWdlcnMgTmVodml6ZHkiLCJzaWRlIjoiYXdheSIsInNjb3JlIjoiNToxIiwiZXZlbnRfa2luZCI6ImdvYWwiLCJ0aXRsZSI6IlZlcm9uaWthIEJhbGVqb3bDoSIsInRpdGxlX3VpZCI6InBsYXllci04ZWMzN2FhMzY1OGUxMzcyIiwiYXNzaXN0IjoiU2FiaW5hIMWgbmFqYmVya292w6EiLCJhc3Npc3RfdWlkIjoicGxheWVyLWFmY2VkMjRmMDhmYjVmMzMiLCJ0YWciOiJnb2FsIn0seyJtaW51dGUiOiI0NzoyNSIsInBlcmlvZCI6MywidGVhbSI6IjEuIFNDIFRFTVBJU0ggVsOtdGtvdmljZSIsInNpZGUiOiJob21lIiwic2NvcmUiOiI2OjEiLCJldmVudF9raW5kIjoiZ29hbCIsInRpdGxlIjoiVmVyb25pa2EgUnliacSNa292w6EiLCJ0aXRsZV91aWQiOiJwbGF5ZXItYzJkNDk0ODkzMTU0NzFlMSIsImFzc2lzdCI6IlZlbmR1bGEgTWFyb3N6b3bDoSIsImFzc2lzdF91aWQiOiJwbGF5ZXItMDVjNjIzNjIyMDFiZjdiMSIsInRhZyI6ImdvYWwifSx7Im1pbnV0ZSI6IjUyOjEyIiwicGVyaW9kIjozLCJ0ZWFtIjoiMS4gU0MgVEVNUElTSCBWw610a292aWNlIiwic2lkZSI6ImhvbWUiLCJzY29yZSI6Ijc6MSIsImV2ZW50X2tpbmQiOiJnb2FsIiwidGl0bGUiOiJNYWphIEhlbG1hbiIsInRpdGxlX3VpZCI6InBsYXllci02MzY1OTllNDQzZWVjYWQwIiwiYXNzaXN0IjoiRWxpxaFrYSBQbGFua292w6EiLCJhc3Npc3RfdWlkIjoicGxheWVyLWZlMGVmODYzYTA2NTMxN2MiLCJ0YWciOiJnb2FsIn0seyJtaW51dGUiOiI1OToxNCIsInBlcmlvZCI6MywidGVhbSI6IjEuIFNDIFRFTVBJU0ggVsOtdGtvdmljZSIsInNpZGUiOiJob21lIiwic2NvcmUiOiI4OjEiLCJldmVudF9raW5kIjoiZ29hbCIsInRpdGxlIjoiTWFqYSBIZWxtYW4iLCJ0aXRsZV91aWQiOiJwbGF5ZXItNjM2NTk5ZTQ0M2VlY2FkMCIsImFzc2lzdCI6IkRhcmlhIERyenltYcWCYSIsImFzc2lzdF91aWQiOiJwbGF5ZXItNGIwNzg3ZGM5YTE1OWE3ZSIsInRhZyI6ImdvYWwifV0=
+game_events_count: 11
+game_state: played
+game_status: None
+home_goal_diffs_csv: 1,2,3,4,5,5,6,7
+home_goal_minutes_csv: 6.62,19.58,28.47,28.87,39.68,47.42,52.2,59.23
 home_major_penalty_minutes_csv: 
 home_penalty_ends_csv: 
 home_penalty_goals_csv: 
@@ -71,13 +71,13 @@ pregame_h2h_special_away_pk_eff: 100.0
 pregame_h2h_special_away_pp_eff: 0.0
 pregame_h2h_special_home_pk_eff: 100.0
 pregame_h2h_special_home_pp_eff: 75.0
-result_string: None
-start_time: 16:00
-timeline_away_goals_csv: 0
-timeline_diffs_csv: 0
-timeline_home_goals_csv: 0
+result_string: 8:1
+start_time: 06:37
+timeline_away_goals_csv: 0,0,0,0,0,0,1,1,1,1
+timeline_diffs_csv: 0,1,2,3,4,5,4,5,6,7
+timeline_home_goals_csv: 0,1,2,3,4,5,5,6,7,8
 timeline_max_minute: 60.0
-timeline_minutes_csv: 0.0
+timeline_minutes_csv: 0.0,6.62,19.58,28.47,28.87,39.68,44.37,47.42,52.2,59.23
 venue: Kategorie I SC Dubina Ostrava
 venue_address: Horní 287/81 Ostrava
 home_away_points: 0
@@ -91,34 +91,34 @@ home_boxplay_third_period: 0
 home_close_game_loss: 0
 home_close_game_overtime: 0
 home_close_game_win: 0
-home_draws: 1
+home_draws: 0
 home_equalizer_goals: 0
 home_equalizer_goals_against: 0
-home_first_goal_of_match: 0
+home_first_goal_of_match: 1
 home_first_goal_of_match_against: 0
-home_games: 0
-home_goal_difference: 0
-home_goals: 0
-home_goals_against: 0
+home_games: 1
+home_goal_difference: 7
+home_goals: 8
+home_goals_against: 1
 home_goals_against_away: 0
-home_goals_against_home: 0
+home_goals_against_home: 1
 home_goals_against_in_boxplay: 0
 home_goals_against_in_powerplay: 0
 home_goals_away: 0
-home_goals_home: 0
+home_goals_home: 8
 home_goals_in_boxplay: 0
-home_goals_in_first_period: 0
+home_goals_in_first_period: 2
 home_goals_in_first_period_against: 0
 home_goals_in_overtime: 0
 home_goals_in_overtime_against: 0
 home_goals_in_penalty_shootout: 0
 home_goals_in_penalty_shootout_against: 0
 home_goals_in_powerplay: 0
-home_goals_in_second_period: 0
+home_goals_in_second_period: 3
 home_goals_in_second_period_against: 0
-home_goals_in_third_period: 0
-home_goals_in_third_period_against: 0
-home_home_points: 1
+home_goals_in_third_period: 3
+home_goals_in_third_period_against: 1
+home_home_points: 3
 home_loss_1: 0
 home_losses: 0
 home_over_time_losses: 0
@@ -136,15 +136,16 @@ home_penalty_shootout_wins: 0
 home_penalty_shot_goals: 0
 home_penalty_shot_goals_against: 0
 home_penalty_third_period: 0
-home_points: 1
-home_points_after_55_min: 0
-home_points_after_58_min: 0
-home_points_after_59_min: 0
-home_points_after_first_period: 0
-home_points_after_second_period: 0
-home_points_after_third_period: 0
+home_points: 3
+home_points_after_55_min: 3
+home_points_after_58_min: 3
+home_points_after_59_min: 3
+home_points_after_first_period: 3
+home_points_after_second_period: 3
+home_points_after_third_period: 3
+home_points_against_prague_tigers_nehvizdy: 3
 home_points_max_difference_2: 0
-home_points_more_2_difference: 0
+home_points_more_2_difference: 3
 home_powerplay: 0
 home_powerplay_efficiency: n.a.
 home_powerplay_first_period: 0
@@ -152,11 +153,11 @@ home_powerplay_overtime: 0
 home_powerplay_second_period: 0
 home_powerplay_seconds: 0
 home_powerplay_third_period: 0
-home_take_the_lead_goals: 0
+home_take_the_lead_goals: 1
 home_take_the_lead_goals_against: 0
 home_win_1: 0
-home_wins: 0
-away_away_points: 1
+home_wins: 1
+away_away_points: 0
 away_boxplay: 0
 away_boxplay_efficiency: n.a.
 away_boxplay_first_period: 0
@@ -167,36 +168,36 @@ away_boxplay_third_period: 0
 away_close_game_loss: 0
 away_close_game_overtime: 0
 away_close_game_win: 0
-away_draws: 1
+away_draws: 0
 away_equalizer_goals: 0
 away_equalizer_goals_against: 0
 away_first_goal_of_match: 0
-away_first_goal_of_match_against: 0
-away_games: 0
-away_goal_difference: 0
-away_goals: 0
-away_goals_against: 0
-away_goals_against_away: 0
+away_first_goal_of_match_against: 1
+away_games: 1
+away_goal_difference: -7
+away_goals: 1
+away_goals_against: 8
+away_goals_against_away: 8
 away_goals_against_home: 0
 away_goals_against_in_boxplay: 0
 away_goals_against_in_powerplay: 0
-away_goals_away: 0
+away_goals_away: 1
 away_goals_home: 0
 away_goals_in_boxplay: 0
 away_goals_in_first_period: 0
-away_goals_in_first_period_against: 0
+away_goals_in_first_period_against: 2
 away_goals_in_overtime: 0
 away_goals_in_overtime_against: 0
 away_goals_in_penalty_shootout: 0
 away_goals_in_penalty_shootout_against: 0
 away_goals_in_powerplay: 0
 away_goals_in_second_period: 0
-away_goals_in_second_period_against: 0
-away_goals_in_third_period: 0
-away_goals_in_third_period_against: 0
+away_goals_in_second_period_against: 3
+away_goals_in_third_period: 1
+away_goals_in_third_period_against: 3
 away_home_points: 0
 away_loss_1: 0
-away_losses: 0
+away_losses: 1
 away_over_time_losses: 0
 away_over_time_wins: 0
 away_penalties: 0
@@ -212,13 +213,14 @@ away_penalty_shootout_wins: 0
 away_penalty_shot_goals: 0
 away_penalty_shot_goals_against: 0
 away_penalty_third_period: 0
-away_points: 1
+away_points: 0
 away_points_after_55_min: 0
 away_points_after_58_min: 0
 away_points_after_59_min: 0
 away_points_after_first_period: 0
 away_points_after_second_period: 0
 away_points_after_third_period: 0
+away_points_against_1_sc_tempish_vitkovice: 0
 away_points_max_difference_2: 0
 away_points_more_2_difference: 0
 away_powerplay: 0
@@ -229,7 +231,7 @@ away_powerplay_second_period: 0
 away_powerplay_seconds: 0
 away_powerplay_third_period: 0
 away_take_the_lead_goals: 0
-away_take_the_lead_goals_against: 0
+away_take_the_lead_goals_against: 1
 away_win_1: 0
 away_wins: 0
 home_pregame_away_points: 16
@@ -329,7 +331,7 @@ home_pregame_points_against_fbs_olomouc: 3
 home_pregame_points_against_gc_system_bulldogs_brno: 0
 home_pregame_points_against_gms_florbal_chomutov: 6
 home_pregame_points_against_k1_florbal_brno_zidenice: 3
-home_pregame_points_against_prague_tigers_nehvizdy: 3
+home_pregame_points_against_prague_tigers_nehvizdy: 6
 home_pregame_points_against_tatran_stresovice: 3
 home_pregame_points_max_difference_2: 1
 home_pregame_points_more_2_difference: 30

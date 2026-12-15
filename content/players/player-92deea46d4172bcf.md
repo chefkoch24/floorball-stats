@@ -1,4 +1,4 @@
-Date: 2026-12-14
+Date: 2026-12-15
 Title: Filip Schönbeck
 Category: players
 Slug: player-92deea46d4172bcf

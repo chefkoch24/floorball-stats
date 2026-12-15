@@ -1,4 +1,4 @@
-Date: 2026-12-14
+Date: 2026-12-15
 Title: Jan Bajtek
 Category: players
 Slug: player-4b1fd4f97b45fd36

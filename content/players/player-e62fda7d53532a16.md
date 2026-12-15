@@ -1,4 +1,4 @@
-Date: 2026-12-14
+Date: 2026-12-15
 Title: Michal Bačišin
 Category: players
 Slug: player-e62fda7d53532a16

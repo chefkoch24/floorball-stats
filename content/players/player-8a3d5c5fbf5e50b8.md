@@ -1,4 +1,4 @@
-Date: 2026-12-14
+Date: 2026-12-15
 Title: Gustavs Silins
 Category: players
 Slug: player-8a3d5c5fbf5e50b8

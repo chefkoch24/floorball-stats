@@ -1,4 +1,4 @@
-Date: 2026-12-14
+Date: 2026-12-15
 Title: Jakub Šimák
 Category: players
 Slug: player-bb4fe8ab8e7ac0a9
@@ -11,7 +11,7 @@ season_count: 2
 current_season: cz-26-27
 current_season_is_tournament: no
 previous_season: cz-25-26
-current_games: 14
+current_games: 15
 current_goals: 0
 current_assists: 4
 current_points: 4
@@ -26,7 +26,7 @@ playoff_goals: 0
 playoff_assists: 0
 playoff_points: 0
 playoff_pim: 0
-cup_games: 1
+cup_games: 2
 cup_goals: 0
 cup_assists: 3
 cup_points: 3
@@ -41,7 +41,7 @@ career_goals: 1
 career_assists: 1
 career_points: 2
 career_pim: 4
-history_rows_csv: cz-26-27|regular-season|Czech Republic|BA SOKOLI Pardubice|13|0|1|1|2||cz-26-27|cup|Czech Republic|BA SOKOLI Pardubice|1|0|3|3|0||cz-25-26|playoffs|Czech Republic|BA SOKOLI Pardubice|6|0|0|0|0||cz-25-26|regular-season|Czech Republic|BA SOKOLI Pardubice|26|1|0|1|2
+history_rows_csv: cz-26-27|regular-season|Czech Republic|BA SOKOLI Pardubice|13|0|1|1|2||cz-26-27|cup|Czech Republic|BA SOKOLI Pardubice|2|0|3|3|0||cz-25-26|playoffs|Czech Republic|BA SOKOLI Pardubice|6|0|0|0|0||cz-25-26|regular-season|Czech Republic|BA SOKOLI Pardubice|26|1|0|1|2
 assists: 1
 games: 13
 goals: 0

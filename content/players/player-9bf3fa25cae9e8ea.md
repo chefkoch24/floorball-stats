@@ -1,4 +1,4 @@
-Date: 2026-12-14
+Date: 2026-12-15
 Title: Oscar Magnusson
 Category: players
 Slug: player-9bf3fa25cae9e8ea

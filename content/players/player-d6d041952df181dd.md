@@ -1,4 +1,4 @@
-Date: 2026-12-14
+Date: 2026-12-15
 Title: Anna Sládková
 Category: players
 Slug: player-d6d041952df181dd
@@ -11,16 +11,16 @@ season_count: 1
 current_season: czw-26-27
 current_season_is_tournament: no
 previous_season: n.a.
-current_games: 9
+current_games: 10
 current_goals: 3
 current_assists: 2
 current_points: 5
-current_pim: 8
-regular_games: 9
+current_pim: 10
+regular_games: 10
 regular_goals: 3
 regular_assists: 2
 regular_points: 5
-regular_pim: 8
+regular_pim: 10
 playoff_games: 0
 playoff_goals: 0
 playoff_assists: 0
@@ -36,18 +36,18 @@ previous_goals: 0
 previous_assists: 0
 previous_points: 0
 previous_pim: 0
-career_games: 9
+career_games: 10
 career_goals: 3
 career_assists: 2
 career_points: 5
-career_pim: 8
-history_rows_csv: czw-26-27|regular-season|Czech Republic Women|GC System Bulldogs Brno|9|3|2|5|8
+career_pim: 10
+history_rows_csv: czw-26-27|regular-season|Czech Republic Women|GC System Bulldogs Brno|10|3|2|5|10
 assists: 2
-games: 9
+games: 10
 goals: 3
-penalties: 4
+penalties: 5
 phase: regular-season
-pim: 8
+pim: 10
 points: 5
-rank: 92
+rank: 95
 season: czw-26-27

@@ -1,4 +1,4 @@
-Date: 2026-12-14
+Date: 2026-12-15
 Title: Edvards Katkovskis
 Category: players
 Slug: player-32774aa3b8ea01ed

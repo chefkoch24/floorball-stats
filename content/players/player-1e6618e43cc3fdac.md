@@ -1,4 +1,4 @@
-Date: 2026-12-14
+Date: 2026-12-15
 Title: Iiro Jurvainen
 Category: players
 Slug: player-1e6618e43cc3fdac

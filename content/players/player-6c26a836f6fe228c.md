@@ -1,4 +1,4 @@
-Date: 2026-12-14
+Date: 2026-12-15
 Title: Veronika Kopecka
 Category: players
 Slug: player-6c26a836f6fe228c

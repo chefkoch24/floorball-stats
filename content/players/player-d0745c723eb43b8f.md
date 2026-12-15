@@ -1,4 +1,4 @@
-Date: 2026-12-14
+Date: 2026-12-15
 Title: Emil Wiklund
 Category: players
 Slug: player-d0745c723eb43b8f

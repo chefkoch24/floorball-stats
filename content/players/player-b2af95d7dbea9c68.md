@@ -1,4 +1,4 @@
-Date: 2026-12-14
+Date: 2026-12-15
 Title: Zuzana Žampachová
 Category: players
 Slug: player-b2af95d7dbea9c68
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 5
-rank: 98
+rank: 103
 season: czw-26-27

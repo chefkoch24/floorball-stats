@@ -1,4 +1,4 @@
-Date: 2026-12-14
+Date: 2026-12-15
 Title: Florian Böttcher
 Category: players
 Slug: player-f03597bb32bbeaab

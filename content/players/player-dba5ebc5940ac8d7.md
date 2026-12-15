@@ -1,4 +1,4 @@
-Date: 2026-12-14
+Date: 2026-12-15
 Title: Patrik Vykoupil
 Category: players
 Slug: player-dba5ebc5940ac8d7

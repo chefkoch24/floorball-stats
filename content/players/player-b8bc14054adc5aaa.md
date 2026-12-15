@@ -1,4 +1,4 @@
-Date: 2026-12-14
+Date: 2026-12-15
 Title: Otto Rylander
 Category: players
 Slug: player-b8bc14054adc5aaa

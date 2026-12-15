@@ -1,4 +1,4 @@
-Date: 2026-12-14
+Date: 2026-12-15
 Title: Seraina Fitzi
 Category: players
 Slug: player-e89ed34cc2956b5a

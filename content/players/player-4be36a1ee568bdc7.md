@@ -1,4 +1,4 @@
-Date: 2026-12-14
+Date: 2026-12-15
 Title: Boran Jäger
 Category: players
 Slug: player-4be36a1ee568bdc7

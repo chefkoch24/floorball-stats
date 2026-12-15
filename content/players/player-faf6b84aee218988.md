@@ -1,4 +1,4 @@
-Date: 2026-12-14
+Date: 2026-12-15
 Title: Robert Perl
 Category: players
 Slug: player-faf6b84aee218988

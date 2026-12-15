@@ -1,4 +1,4 @@
-Date: 2026-12-14
+Date: 2026-12-15
 Title: Eliška Planková
 Category: players
 Slug: player-fe0ef863a065317c
@@ -11,15 +11,15 @@ season_count: 1
 current_season: czw-26-27
 current_season_is_tournament: no
 previous_season: n.a.
-current_games: 11
+current_games: 12
 current_goals: 12
-current_assists: 10
-current_points: 22
+current_assists: 11
+current_points: 23
 current_pim: 2
-regular_games: 10
+regular_games: 11
 regular_goals: 11
-regular_assists: 10
-regular_points: 21
+regular_assists: 11
+regular_points: 22
 regular_pim: 2
 playoff_games: 0
 playoff_goals: 0
@@ -36,18 +36,18 @@ previous_goals: 0
 previous_assists: 0
 previous_points: 0
 previous_pim: 0
-career_games: 10
+career_games: 11
 career_goals: 11
-career_assists: 10
-career_points: 21
+career_assists: 11
+career_points: 22
 career_pim: 2
-history_rows_csv: czw-26-27|regular-season|Czech Republic Women|1. SC TEMPISH Vítkovice|10|11|10|21|2||czw-26-27|cup|Czech Republic Women|1. SC TEMPISH Vítkovice|1|1|0|1|0
-assists: 10
-games: 10
+history_rows_csv: czw-26-27|regular-season|Czech Republic Women|1. SC TEMPISH Vítkovice|11|11|11|22|2||czw-26-27|cup|Czech Republic Women|1. SC TEMPISH Vítkovice|1|1|0|1|0
+assists: 11
+games: 11
 goals: 11
 penalties: 1
 phase: regular-season
 pim: 2
-points: 21
-rank: 7
+points: 22
+rank: 9
 season: czw-26-27

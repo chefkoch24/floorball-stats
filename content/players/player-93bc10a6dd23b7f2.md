@@ -1,4 +1,4 @@
-Date: 2026-12-14
+Date: 2026-12-15
 Title: Šuška Jakub
 Category: players
 Slug: player-93bc10a6dd23b7f2

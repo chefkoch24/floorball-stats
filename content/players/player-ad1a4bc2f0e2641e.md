@@ -1,4 +1,4 @@
-Date: 2026-12-14
+Date: 2026-12-15
 Title: Kristýna Dvořáková
 Category: players
 Slug: player-ad1a4bc2f0e2641e
@@ -49,5 +49,5 @@ penalties: 2
 phase: regular-season
 pim: 4
 points: 6
-rank: 85
+rank: 91
 season: czw-26-27

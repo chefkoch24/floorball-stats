@@ -1,4 +1,4 @@
-Date: 2026-12-14
+Date: 2026-12-15
 Title: Jáchym Frontz
 Category: players
 Slug: player-ad06fad3fa7c8955
@@ -11,7 +11,7 @@ season_count: 1
 current_season: cz-26-27
 current_season_is_tournament: no
 previous_season: n.a.
-current_games: 7
+current_games: 8
 current_goals: 0
 current_assists: 0
 current_points: 0
@@ -26,7 +26,7 @@ playoff_goals: 0
 playoff_assists: 0
 playoff_points: 0
 playoff_pim: 0
-cup_games: 1
+cup_games: 2
 cup_goals: 0
 cup_assists: 0
 cup_points: 0
@@ -41,7 +41,7 @@ career_goals: 0
 career_assists: 0
 career_points: 0
 career_pim: 0
-history_rows_csv: cz-26-27|regular-season|Czech Republic|FBC Liberec|6|0|0|0|0||cz-26-27|cup|Czech Republic|FBC Liberec|1|0|0|0|2
+history_rows_csv: cz-26-27|regular-season|Czech Republic|FBC Liberec|6|0|0|0|0||cz-26-27|cup|Czech Republic|FBC Liberec|2|0|0|0|2
 assists: 0
 games: 6
 goals: 0

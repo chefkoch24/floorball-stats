@@ -1,4 +1,4 @@
-Date: 2026-12-14
+Date: 2026-12-15
 Title: Jan Kratochvil
 Category: players
 Slug: player-1f81ef60eb9aefb0

@@ -1,4 +1,4 @@
-Date: 2026-12-14
+Date: 2026-12-15
 Title: Frederik Hans
 Category: players
 Slug: player-f5fb13b2b823e9b5

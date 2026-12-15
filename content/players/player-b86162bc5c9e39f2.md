@@ -1,4 +1,4 @@
-Date: 2026-12-14
+Date: 2026-12-15
 Title: Gian Luca Schiessl
 Category: players
 Slug: player-b86162bc5c9e39f2

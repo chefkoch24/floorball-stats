@@ -1,4 +1,4 @@
-Date: 2026-12-14
+Date: 2026-12-15
 Title: Reinis Kirilko
 Category: players
 Slug: player-363cf4d61eda5b76

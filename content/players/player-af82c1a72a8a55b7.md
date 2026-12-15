@@ -1,4 +1,4 @@
-Date: 2026-12-14
+Date: 2026-12-15
 Title: Eduards Sokolovs
 Category: players
 Slug: player-af82c1a72a8a55b7

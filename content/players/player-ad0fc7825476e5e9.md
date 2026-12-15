@@ -1,4 +1,4 @@
-Date: 2026-12-14
+Date: 2026-12-15
 Title: Barbora Zamazal Husková
 Category: players
 Slug: player-ad0fc7825476e5e9
@@ -11,15 +11,15 @@ season_count: 1
 current_season: czw-26-27
 current_season_is_tournament: no
 previous_season: n.a.
-current_games: 12
-current_goals: 10
-current_assists: 15
-current_points: 25
+current_games: 13
+current_goals: 11
+current_assists: 17
+current_points: 28
 current_pim: 0
-regular_games: 12
-regular_goals: 10
-regular_assists: 15
-regular_points: 25
+regular_games: 13
+regular_goals: 11
+regular_assists: 17
+regular_points: 28
 regular_pim: 0
 playoff_games: 0
 playoff_goals: 0
@@ -36,18 +36,18 @@ previous_goals: 0
 previous_assists: 0
 previous_points: 0
 previous_pim: 0
-career_games: 12
-career_goals: 10
-career_assists: 15
-career_points: 25
+career_games: 13
+career_goals: 11
+career_assists: 17
+career_points: 28
 career_pim: 0
-history_rows_csv: czw-26-27|regular-season|Czech Republic Women|Tatran Střešovice|12|10|15|25|0
-assists: 15
-games: 12
-goals: 10
+history_rows_csv: czw-26-27|regular-season|Czech Republic Women|Tatran Střešovice|13|11|17|28|0
+assists: 17
+games: 13
+goals: 11
 penalties: 0
 phase: regular-season
 pim: 0
-points: 25
+points: 28
 rank: 3
 season: czw-26-27

@@ -1,4 +1,4 @@
-Date: 2026-12-14
+Date: 2026-12-15
 Title: Niko Tervo
 Category: players
 Slug: player-6ca3ea017f794fc0

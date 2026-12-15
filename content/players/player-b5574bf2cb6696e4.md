@@ -1,4 +1,4 @@
-Date: 2026-12-14
+Date: 2026-12-15
 Title: Karolína Priknerová
 Category: players
 Slug: player-b5574bf2cb6696e4
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 0
-rank: 255
+rank: 260
 season: czw-26-27

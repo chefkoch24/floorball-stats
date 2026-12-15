@@ -1,4 +1,4 @@
-Date: 2026-12-14
+Date: 2026-12-15
 Title: Adam Delong
 Category: players
 Slug: player-75d12ea5e3d1125b

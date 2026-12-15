@@ -1,4 +1,4 @@
-Date: 2026-12-14
+Date: 2026-12-15
 Title: Paulikovič Patrik
 Category: players
 Slug: player-a59bd98f033ea889

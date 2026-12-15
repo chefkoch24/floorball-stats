@@ -1,4 +1,4 @@
-Date: 2026-12-14
+Date: 2026-12-15
 Title: Max Antonsson
 Category: players
 Slug: player-86cd87af7f83c68a

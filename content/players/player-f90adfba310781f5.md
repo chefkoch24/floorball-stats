@@ -1,4 +1,4 @@
-Date: 2026-12-14
+Date: 2026-12-15
 Title: Marek Kadlec
 Category: players
 Slug: player-f90adfba310781f5
@@ -11,7 +11,7 @@ season_count: 2
 current_season: cz-26-27
 current_season_is_tournament: no
 previous_season: cz-25-26
-current_games: 19
+current_games: 20
 current_goals: 8
 current_assists: 15
 current_points: 23
@@ -26,7 +26,7 @@ playoff_goals: 0
 playoff_assists: 0
 playoff_points: 0
 playoff_pim: 0
-cup_games: 5
+cup_games: 6
 cup_goals: 3
 cup_assists: 6
 cup_points: 9
@@ -41,7 +41,7 @@ career_goals: 10
 career_assists: 9
 career_points: 19
 career_pim: 10
-history_rows_csv: cz-26-27|regular-season|Czech Republic|Florbal Ústí|14|5|9|14|6||cz-26-27|cup|Czech Republic|Florbal Ústí|5|3|6|9|2||cz-25-26|regular-season|Czech Republic|Florbal Ústí|21|5|0|5|4
+history_rows_csv: cz-26-27|regular-season|Czech Republic|Florbal Ústí|14|5|9|14|6||cz-26-27|cup|Czech Republic|Florbal Ústí|6|3|6|9|2||cz-25-26|regular-season|Czech Republic|Florbal Ústí|21|5|0|5|4
 assists: 9
 games: 14
 goals: 5

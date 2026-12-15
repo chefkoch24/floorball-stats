@@ -1,4 +1,4 @@
-Date: 2026-12-14
+Date: 2026-12-15
 Title: Krišs Jēcis
 Category: players
 Slug: player-13bca5848f53eb58

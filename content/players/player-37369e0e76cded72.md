@@ -1,4 +1,4 @@
-Date: 2026-12-14
+Date: 2026-12-15
 Title: Kjell Borg
 Category: players
 Slug: player-37369e0e76cded72

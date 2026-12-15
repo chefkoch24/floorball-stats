@@ -1,4 +1,4 @@
-Date: 2026-12-14
+Date: 2026-12-15
 Title: Markéta Prontekerová
 Category: players
 Slug: player-5d73c7be1f0e03bb
@@ -11,12 +11,12 @@ season_count: 1
 current_season: czw-26-27
 current_season_is_tournament: no
 previous_season: n.a.
-current_games: 11
+current_games: 12
 current_goals: 4
 current_assists: 6
 current_points: 10
 current_pim: 4
-regular_games: 11
+regular_games: 12
 regular_goals: 4
 regular_assists: 6
 regular_points: 10
@@ -36,18 +36,18 @@ previous_goals: 0
 previous_assists: 0
 previous_points: 0
 previous_pim: 0
-career_games: 11
+career_games: 12
 career_goals: 4
 career_assists: 6
 career_points: 10
 career_pim: 4
-history_rows_csv: czw-26-27|regular-season|Czech Republic Women|FAT PIPE FLORBAL CHODOV|11|4|6|10|4
+history_rows_csv: czw-26-27|regular-season|Czech Republic Women|FAT PIPE FLORBAL CHODOV|12|4|6|10|4
 assists: 6
-games: 11
+games: 12
 goals: 4
 penalties: 2
 phase: regular-season
 pim: 4
 points: 10
-rank: 40
+rank: 44
 season: czw-26-27

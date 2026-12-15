@@ -1,4 +1,4 @@
-Date: 2026-12-14
+Date: 2026-12-15
 Title: Frederic Thiele
 Category: players
 Slug: player-c11c09b8cffb140f

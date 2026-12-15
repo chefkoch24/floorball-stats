@@ -1,4 +1,4 @@
-Date: 2026-12-14
+Date: 2026-12-15
 Title: Raphael Heinzelmann
 Category: players
 Slug: player-8c86e97687ccfb49

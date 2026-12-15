@@ -1,4 +1,4 @@
-Date: 2026-12-14
+Date: 2026-12-15
 Title: Tomas Nyström
 Category: players
 Slug: player-a28913405dddd17c

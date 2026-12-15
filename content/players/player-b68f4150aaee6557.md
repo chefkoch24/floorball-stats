@@ -1,4 +1,4 @@
-Date: 2026-12-14
+Date: 2026-12-15
 Title: Michaela Žáková
 Category: players
 Slug: player-b68f4150aaee6557
@@ -11,15 +11,15 @@ season_count: 1
 current_season: czw-26-27
 current_season_is_tournament: no
 previous_season: n.a.
-current_games: 13
-current_goals: 13
-current_assists: 10
-current_points: 23
+current_games: 14
+current_goals: 14
+current_assists: 12
+current_points: 26
 current_pim: 0
-regular_games: 12
-regular_goals: 11
-regular_assists: 10
-regular_points: 21
+regular_games: 13
+regular_goals: 12
+regular_assists: 12
+regular_points: 24
 regular_pim: 0
 playoff_games: 0
 playoff_goals: 0
@@ -36,18 +36,18 @@ previous_goals: 0
 previous_assists: 0
 previous_points: 0
 previous_pim: 0
-career_games: 12
-career_goals: 11
-career_assists: 10
-career_points: 21
+career_games: 13
+career_goals: 12
+career_assists: 12
+career_points: 24
 career_pim: 0
-history_rows_csv: czw-26-27|regular-season|Czech Republic Women|GC System Bulldogs Brno|12|11|10|21|0||czw-26-27|cup|Czech Republic Women|GC System Bulldogs Brno|1|2|0|2|0
-assists: 10
-games: 12
-goals: 11
+history_rows_csv: czw-26-27|regular-season|Czech Republic Women|GC System Bulldogs Brno|13|12|12|24|0||czw-26-27|cup|Czech Republic Women|GC System Bulldogs Brno|1|2|0|2|0
+assists: 12
+games: 13
+goals: 12
 penalties: 0
 phase: regular-season
 pim: 0
-points: 21
-rank: 8
+points: 24
+rank: 7
 season: czw-26-27

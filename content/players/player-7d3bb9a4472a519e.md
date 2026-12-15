@@ -1,4 +1,4 @@
-Date: 2026-12-14
+Date: 2026-12-15
 Title: Veronika Straková
 Category: players
 Slug: player-7d3bb9a4472a519e
@@ -11,16 +11,16 @@ season_count: 1
 current_season: czw-26-27
 current_season_is_tournament: no
 previous_season: n.a.
-current_games: 16
+current_games: 17
 current_goals: 4
 current_assists: 6
 current_points: 10
-current_pim: 4
-regular_games: 11
+current_pim: 8
+regular_games: 12
 regular_goals: 3
 regular_assists: 2
 regular_points: 5
-regular_pim: 4
+regular_pim: 8
 playoff_games: 0
 playoff_goals: 0
 playoff_assists: 0
@@ -36,18 +36,18 @@ previous_goals: 0
 previous_assists: 0
 previous_points: 0
 previous_pim: 0
-career_games: 11
+career_games: 12
 career_goals: 3
 career_assists: 2
 career_points: 5
-career_pim: 4
-history_rows_csv: czw-26-27|regular-season|Czech Republic Women|K1 Florbal Brno Židenice|11|3|2|5|4||czw-26-27|cup|Czech Republic Women|K1 Florbal Brno Židenice|5|1|4|5|0
+career_pim: 8
+history_rows_csv: czw-26-27|regular-season|Czech Republic Women|K1 Florbal Brno Židenice|12|3|2|5|8||czw-26-27|cup|Czech Republic Women|K1 Florbal Brno Židenice|5|1|4|5|0
 assists: 2
-games: 11
+games: 12
 goals: 3
-penalties: 2
+penalties: 4
 phase: regular-season
-pim: 4
+pim: 8
 points: 5
-rank: 96
+rank: 101
 season: czw-26-27

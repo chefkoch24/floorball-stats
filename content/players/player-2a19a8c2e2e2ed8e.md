@@ -1,4 +1,4 @@
-Date: 2026-12-14
+Date: 2026-12-15
 Title: Franz Dietrich
 Category: players
 Slug: player-2a19a8c2e2e2ed8e

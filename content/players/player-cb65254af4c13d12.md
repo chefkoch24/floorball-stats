@@ -1,4 +1,4 @@
-Date: 2026-12-14
+Date: 2026-12-15
 Title: Kamila Posoldová
 Category: players
 Slug: player-cb65254af4c13d12
@@ -11,12 +11,12 @@ season_count: 1
 current_season: czw-26-27
 current_season_is_tournament: no
 previous_season: n.a.
-current_games: 17
+current_games: 18
 current_goals: 5
 current_assists: 2
 current_points: 7
 current_pim: 2
-regular_games: 12
+regular_games: 13
 regular_goals: 4
 regular_assists: 1
 regular_points: 5
@@ -36,18 +36,18 @@ previous_goals: 0
 previous_assists: 0
 previous_points: 0
 previous_pim: 0
-career_games: 12
+career_games: 13
 career_goals: 4
 career_assists: 1
 career_points: 5
 career_pim: 2
-history_rows_csv: czw-26-27|regular-season|Czech Republic Women|FBC Intevo Třinec|12|4|1|5|2||czw-26-27|cup|Czech Republic Women|FBC Intevo Třinec|5|1|1|2|0
+history_rows_csv: czw-26-27|regular-season|Czech Republic Women|FBC Intevo Třinec|13|4|1|5|2||czw-26-27|cup|Czech Republic Women|FBC Intevo Třinec|5|1|1|2|0
 assists: 1
-games: 12
+games: 13
 goals: 4
 penalties: 1
 phase: regular-season
 pim: 2
 points: 5
-rank: 89
+rank: 94
 season: czw-26-27

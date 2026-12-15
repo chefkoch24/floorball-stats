@@ -1,4 +1,4 @@
-Date: 2026-12-14
+Date: 2026-12-15
 Title: Vojtěch Janeček
 Category: players
 Slug: player-9a036eb7c186ab7f
@@ -11,10 +11,10 @@ season_count: 2
 current_season: cz-26-27
 current_season_is_tournament: no
 previous_season: cz-25-26
-current_games: 14
-current_goals: 4
-current_assists: 4
-current_points: 8
+current_games: 15
+current_goals: 6
+current_assists: 5
+current_points: 11
 current_pim: 2
 regular_games: 12
 regular_goals: 3
@@ -26,10 +26,10 @@ playoff_goals: 0
 playoff_assists: 0
 playoff_points: 0
 playoff_pim: 0
-cup_games: 2
-cup_goals: 1
-cup_assists: 2
-cup_points: 3
+cup_games: 3
+cup_goals: 3
+cup_assists: 3
+cup_points: 6
 cup_pim: 0
 previous_games: 31
 previous_goals: 10
@@ -41,7 +41,7 @@ career_goals: 13
 career_assists: 13
 career_points: 26
 career_pim: 16
-history_rows_csv: cz-26-27|regular-season|Czech Republic|FBC Liberec|12|3|2|5|2||cz-26-27|cup|Czech Republic|FBC Liberec|2|1|2|3|0||cz-25-26|regular-season|Czech Republic|FBC Liberec|31|10|11|21|14
+history_rows_csv: cz-26-27|regular-season|Czech Republic|FBC Liberec|12|3|2|5|2||cz-26-27|cup|Czech Republic|FBC Liberec|3|3|3|6|0||cz-25-26|regular-season|Czech Republic|FBC Liberec|31|10|11|21|14
 assists: 2
 games: 12
 goals: 3

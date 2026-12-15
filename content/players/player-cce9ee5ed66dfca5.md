@@ -1,4 +1,4 @@
-Date: 2026-12-14
+Date: 2026-12-15
 Title: Jannik Nitsche
 Category: players
 Slug: player-cce9ee5ed66dfca5

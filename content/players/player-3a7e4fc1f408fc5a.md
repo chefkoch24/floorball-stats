@@ -1,4 +1,4 @@
-Date: 2026-12-14
+Date: 2026-12-15
 Title: Eva Ragačová
 Category: players
 Slug: player-3a7e4fc1f408fc5a
@@ -11,12 +11,12 @@ season_count: 1
 current_season: czw-26-27
 current_season_is_tournament: no
 previous_season: n.a.
-current_games: 11
+current_games: 12
 current_goals: 5
 current_assists: 2
 current_points: 7
 current_pim: 0
-regular_games: 8
+regular_games: 9
 regular_goals: 4
 regular_assists: 0
 regular_points: 4
@@ -36,18 +36,18 @@ previous_goals: 0
 previous_assists: 0
 previous_points: 0
 previous_pim: 0
-career_games: 8
+career_games: 9
 career_goals: 4
 career_assists: 0
 career_points: 4
 career_pim: 0
-history_rows_csv: czw-26-27|regular-season|Czech Republic Women|FbŠ Bohemians|8|4|0|4|0||czw-26-27|cup|Czech Republic Women|FbŠ Bohemians|3|1|2|3|0
+history_rows_csv: czw-26-27|regular-season|Czech Republic Women|FbŠ Bohemians|9|4|0|4|0||czw-26-27|cup|Czech Republic Women|FbŠ Bohemians|3|1|2|3|0
 assists: 0
-games: 8
+games: 9
 goals: 4
 penalties: 0
 phase: regular-season
 pim: 0
 points: 4
-rank: 102
+rank: 107
 season: czw-26-27

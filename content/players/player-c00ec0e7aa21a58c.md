@@ -1,4 +1,4 @@
-Date: 2026-12-14
+Date: 2026-12-15
 Title: Jonas Wernthaler
 Category: players
 Slug: player-c00ec0e7aa21a58c
