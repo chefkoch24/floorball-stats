@@ -1,4 +1,4 @@
-Date: 2026-12-15
+Date: 2026-12-16
 Title: Zigmārs Pudenko
 Category: players
 Slug: player-93ebe59b646be6e7
@@ -11,12 +11,12 @@ season_count: 1
 current_season: lv-26-27
 current_season_is_tournament: no
 previous_season: n.a.
-current_games: 8
+current_games: 9
 current_goals: 2
 current_assists: 1
 current_points: 3
 current_pim: 2
-regular_games: 8
+regular_games: 9
 regular_goals: 2
 regular_assists: 1
 regular_points: 3
@@ -36,18 +36,18 @@ previous_goals: 0
 previous_assists: 0
 previous_points: 0
 previous_pim: 0
-career_games: 8
+career_games: 9
 career_goals: 2
 career_assists: 1
 career_points: 3
 career_pim: 2
-history_rows_csv: lv-26-27|regular-season|Latvia|Lielvārde/Unihoc|8|2|1|3|2
+history_rows_csv: lv-26-27|regular-season|Latvia|Lielvārde/Unihoc|9|2|1|3|2
 assists: 1
-games: 8
+games: 9
 goals: 2
 penalties: 1
 phase: regular-season
 pim: 2
 points: 3
-rank: 113
+rank: 115
 season: lv-26-27

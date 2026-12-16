@@ -1,4 +1,4 @@
-Date: 2026-12-15
+Date: 2026-12-16
 Title: Dario Kälin
 Category: players
 Slug: player-da1660f24a7460aa

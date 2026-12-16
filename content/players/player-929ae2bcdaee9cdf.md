@@ -1,4 +1,4 @@
-Date: 2026-12-15
+Date: 2026-12-16
 Title: Marek Koščo
 Category: players
 Slug: player-929ae2bcdaee9cdf

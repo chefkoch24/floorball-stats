@@ -1,4 +1,4 @@
-Date: 2026-12-15
+Date: 2026-12-16
 Title: David Slončík
 Category: players
 Slug: player-29633d67ed94beaa

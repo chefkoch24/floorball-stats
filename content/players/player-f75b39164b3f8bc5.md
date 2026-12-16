@@ -1,4 +1,4 @@
-Date: 2026-12-15
+Date: 2026-12-16
 Title: Pārstāvis Laura Viļumsone
 Category: players
 Slug: player-f75b39164b3f8bc5
@@ -11,12 +11,12 @@ season_count: 2
 current_season: lv-26-27
 current_season_is_tournament: no
 previous_season: lv-25-26
-current_games: 10
+current_games: 11
 current_goals: 0
 current_assists: 0
 current_points: 0
 current_pim: 0
-regular_games: 10
+regular_games: 11
 regular_goals: 0
 regular_assists: 0
 regular_points: 0
@@ -36,18 +36,18 @@ previous_goals: 0
 previous_assists: 0
 previous_points: 0
 previous_pim: 0
-career_games: 38
+career_games: 39
 career_goals: 0
 career_assists: 0
 career_points: 0
 career_pim: 0
-history_rows_csv: lv-26-27|regular-season|Latvia|Lielvārde/Unihoc|10|0|0|0|0||lv-25-26|playoffs|Latvia|Lielvārde/Unihoc|2|0|0|0|0||lv-25-26|regular-season|Latvia|Lielvārde/Unihoc|26|0|0|0|0
+history_rows_csv: lv-26-27|regular-season|Latvia|Lielvārde/Unihoc|11|0|0|0|0||lv-25-26|playoffs|Latvia|Lielvārde/Unihoc|2|0|0|0|0||lv-25-26|regular-season|Latvia|Lielvārde/Unihoc|26|0|0|0|0
 assists: 0
-games: 10
+games: 11
 goals: 0
 penalties: 0
 phase: regular-season
 pim: 0
 points: 0
-rank: 216
+rank: 217
 season: lv-26-27

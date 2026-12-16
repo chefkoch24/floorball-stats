@@ -1,4 +1,4 @@
-Date: 2026-12-15
+Date: 2026-12-16
 Title: Rolands Kovaļevskis
 Category: players
 Slug: player-ff3f54f374b9c4b9
@@ -11,15 +11,15 @@ season_count: 3
 current_season: lv-26-27
 current_season_is_tournament: no
 previous_season: lv-25-26
-current_games: 10
+current_games: 11
 current_goals: 17
-current_assists: 9
-current_points: 26
+current_assists: 10
+current_points: 27
 current_pim: 0
-regular_games: 10
+regular_games: 11
 regular_goals: 17
-regular_assists: 9
-regular_points: 26
+regular_assists: 10
+regular_points: 27
 regular_pim: 0
 playoff_games: 0
 playoff_goals: 0
@@ -36,18 +36,18 @@ previous_goals: 36
 previous_assists: 18
 previous_points: 54
 previous_pim: 0
-career_games: 42
+career_games: 43
 career_goals: 55
-career_assists: 32
-career_points: 87
+career_assists: 33
+career_points: 88
 career_pim: 2
-history_rows_csv: lv-26-27|regular-season|Latvia|Masters Ulbroka/LU|10|17|9|26|0||lv-25-26|playoffs|Latvia|Masters Ulbroka/LU|6|5|6|11|0||lv-25-26|regular-season|Latvia|Masters Ulbroka/LU|19|31|12|43|0||wfc-2024|tournament|IFF WFC|Latvia|7|2|5|7|2
-assists: 9
-games: 10
+history_rows_csv: lv-26-27|regular-season|Latvia|Masters Ulbroka/LU|11|17|10|27|0||lv-25-26|playoffs|Latvia|Masters Ulbroka/LU|6|5|6|11|0||lv-25-26|regular-season|Latvia|Masters Ulbroka/LU|19|31|12|43|0||wfc-2024|tournament|IFF WFC|Latvia|7|2|5|7|2
+assists: 10
+games: 11
 goals: 17
 penalties: 0
 phase: regular-season
 pim: 0
-points: 26
+points: 27
 rank: 2
 season: lv-26-27

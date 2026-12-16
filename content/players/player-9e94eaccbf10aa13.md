@@ -1,4 +1,4 @@
-Date: 2026-12-15
+Date: 2026-12-16
 Title: Annika Sormunen
 Category: players
 Slug: player-9e94eaccbf10aa13

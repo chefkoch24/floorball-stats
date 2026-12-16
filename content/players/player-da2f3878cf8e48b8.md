@@ -1,4 +1,4 @@
-Date: 2026-12-15
+Date: 2026-12-16
 Title: Ellen Gunnarsson
 Category: players
 Slug: player-da2f3878cf8e48b8

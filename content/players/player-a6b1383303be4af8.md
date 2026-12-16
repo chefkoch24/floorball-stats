@@ -1,4 +1,4 @@
-Date: 2026-12-15
+Date: 2026-12-16
 Title: Jannes Wolff
 Category: players
 Slug: player-a6b1383303be4af8

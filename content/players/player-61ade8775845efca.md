@@ -1,4 +1,4 @@
-Date: 2026-12-15
+Date: 2026-12-16
 Title: Valters Kasjaņenko
 Category: players
 Slug: player-61ade8775845efca
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 0
-rank: 252
+rank: 253
 season: lv-26-27

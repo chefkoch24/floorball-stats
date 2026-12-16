@@ -1,4 +1,4 @@
-Date: 2026-12-15
+Date: 2026-12-16
 Title: Ludvig Stegius
 Category: players
 Slug: player-8c5bc1e7b68a262d

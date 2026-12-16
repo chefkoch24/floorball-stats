@@ -1,4 +1,4 @@
-Date: 2026-12-15
+Date: 2026-12-16
 Title: Daniel Chatrný C
 Category: players
 Slug: player-2c9fa0e70c59f976
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 0
-rank: 273
+rank: 274
 season: cz-26-27

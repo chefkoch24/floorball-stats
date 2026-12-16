@@ -1,4 +1,4 @@
-Date: 2026-12-15
+Date: 2026-12-16
 Title: Georgs Māziņš
 Category: players
 Slug: player-a5dc4ad2c4a386de

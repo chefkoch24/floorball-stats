@@ -1,4 +1,4 @@
-Date: 2026-12-15
+Date: 2026-12-16
 Title: Adam Kuchař
 Category: players
 Slug: player-0fb38c275bbf1b3c
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 0
-rank: 267
+rank: 268
 season: cz-26-27

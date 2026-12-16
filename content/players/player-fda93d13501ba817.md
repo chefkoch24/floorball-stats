@@ -1,4 +1,4 @@
-Date: 2026-12-15
+Date: 2026-12-16
 Title: Michal Blažek
 Category: players
 Slug: player-fda93d13501ba817

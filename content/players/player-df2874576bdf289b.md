@@ -1,4 +1,4 @@
-Date: 2026-12-15
+Date: 2026-12-16
 Title: Vladimír Trčka
 Category: players
 Slug: player-df2874576bdf289b
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 12
-rank: 69
+rank: 71
 season: cz-26-27

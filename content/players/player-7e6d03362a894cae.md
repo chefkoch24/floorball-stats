@@ -1,4 +1,4 @@
-Date: 2026-12-15
+Date: 2026-12-16
 Title: John Callenryd De la Pena
 Category: players
 Slug: player-7e6d03362a894cae

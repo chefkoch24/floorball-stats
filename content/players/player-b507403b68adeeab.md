@@ -1,4 +1,4 @@
-Date: 2026-12-15
+Date: 2026-12-16
 Title: Kateřina Stoklásková
 Category: players
 Slug: player-b507403b68adeeab

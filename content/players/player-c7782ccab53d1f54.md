@@ -1,4 +1,4 @@
-Date: 2026-12-15
+Date: 2026-12-16
 Title: Aida Koskinen
 Category: players
 Slug: player-c7782ccab53d1f54

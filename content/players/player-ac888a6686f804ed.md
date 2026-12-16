@@ -1,4 +1,4 @@
-Date: 2026-12-15
+Date: 2026-12-16
 Title: Karlis Stukans
 Category: players
 Slug: player-ac888a6686f804ed

@@ -1,4 +1,4 @@
-Date: 2026-12-15
+Date: 2026-12-16
 Title: Ludwig Persson
 Category: players
 Slug: player-ab2c57c0bca69eb6

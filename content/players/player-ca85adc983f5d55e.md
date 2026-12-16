@@ -1,4 +1,4 @@
-Date: 2026-12-15
+Date: 2026-12-16
 Title: Marek Vávra C
 Category: players
 Slug: player-ca85adc983f5d55e
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 0
-rank: 316
+rank: 317
 season: cz-26-27

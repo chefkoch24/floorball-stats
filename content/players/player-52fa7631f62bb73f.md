@@ -1,4 +1,4 @@
-Date: 2026-12-15
+Date: 2026-12-16
 Title: Miroslav Řehák
 Category: players
 Slug: player-52fa7631f62bb73f

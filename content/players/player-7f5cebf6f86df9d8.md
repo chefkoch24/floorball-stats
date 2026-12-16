@@ -1,4 +1,4 @@
-Date: 2026-12-15
+Date: 2026-12-16
 Title: Joana Rietdorf
 Category: players
 Slug: player-7f5cebf6f86df9d8

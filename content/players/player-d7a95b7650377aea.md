@@ -1,4 +1,4 @@
-Date: 2026-12-15
+Date: 2026-12-16
 Title: Maliar Dávid
 Category: players
 Slug: player-d7a95b7650377aea

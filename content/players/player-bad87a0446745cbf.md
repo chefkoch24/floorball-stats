@@ -1,4 +1,4 @@
-Date: 2026-12-15
+Date: 2026-12-16
 Title: Matěj Klímek
 Category: players
 Slug: player-bad87a0446745cbf
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 0
-rank: 331
+rank: 332
 season: cz-26-27

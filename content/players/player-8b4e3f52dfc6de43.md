@@ -1,4 +1,4 @@
-Date: 2026-12-15
+Date: 2026-12-16
 Title: Szombath Oliver
 Category: players
 Slug: player-8b4e3f52dfc6de43

@@ -1,4 +1,4 @@
-Date: 2026-12-15
+Date: 2026-12-16
 Title: Lukáš Bauer
 Category: players
 Slug: player-b85fd0b063e39fc2
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 0
-rank: 308
+rank: 309
 season: cz-26-27

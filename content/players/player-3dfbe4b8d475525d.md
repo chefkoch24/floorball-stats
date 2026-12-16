@@ -1,4 +1,4 @@
-Date: 2026-12-15
+Date: 2026-12-16
 Title: Anrijs Strazdiņš
 Category: players
 Slug: player-3dfbe4b8d475525d
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 0
-rank: 171
+rank: 173
 season: lv-26-27

@@ -1,4 +1,4 @@
-Date: 2026-12-15
+Date: 2026-12-16
 Title: Maxmilián Munduch
 Category: players
 Slug: player-49e62aff5125a9f8

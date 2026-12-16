@@ -1,4 +1,4 @@
-Date: 2026-12-15
+Date: 2026-12-16
 Title: Marek Matejčík
 Category: players
 Slug: player-15f776e5c961dfd8

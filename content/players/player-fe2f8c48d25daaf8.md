@@ -1,4 +1,4 @@
-Date: 2026-12-15
+Date: 2026-12-16
 Title: Matej Havlas
 Category: players
 Slug: player-fe2f8c48d25daaf8

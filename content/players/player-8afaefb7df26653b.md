@@ -1,4 +1,4 @@
-Date: 2026-12-15
+Date: 2026-12-16
 Title: Šimon Ruber
 Category: players
 Slug: player-8afaefb7df26653b
@@ -49,5 +49,5 @@ penalties: 4
 phase: regular-season
 pim: 8
 points: 9
-rank: 90
+rank: 91
 season: cz-26-27

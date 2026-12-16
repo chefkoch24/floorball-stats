@@ -1,4 +1,4 @@
-Date: 2026-12-15
+Date: 2026-12-16
 Title: Albin Jakobsson
 Category: players
 Slug: player-dacbed8e72a6fe75

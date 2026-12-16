@@ -1,4 +1,4 @@
-Date: 2026-12-15
+Date: 2026-12-16
 Title: Valters Priede
 Category: players
 Slug: player-ef9cf018b2914f3a
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 4
-rank: 94
+rank: 96
 season: lv-26-27

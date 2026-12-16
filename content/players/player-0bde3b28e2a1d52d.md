@@ -1,4 +1,4 @@
-Date: 2026-12-15
+Date: 2026-12-16
 Title: Klinta Rovīte
 Category: players
 Slug: player-0bde3b28e2a1d52d

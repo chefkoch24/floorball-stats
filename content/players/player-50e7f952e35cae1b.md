@@ -1,4 +1,4 @@
-Date: 2026-12-15
+Date: 2026-12-16
 Title: Daniel Ludvík
 Category: players
 Slug: player-50e7f952e35cae1b

@@ -1,4 +1,4 @@
-Date: 2026-12-15
+Date: 2026-12-16
 Title: Jakub Faksa
 Category: players
 Slug: player-c784e8e878adbb27
@@ -49,5 +49,5 @@ penalties: 3
 phase: regular-season
 pim: 6
 points: 23
-rank: 15
+rank: 17
 season: cz-26-27

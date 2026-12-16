@@ -1,4 +1,4 @@
-Date: 2026-12-15
+Date: 2026-12-16
 Title: Jan Bajtek
 Category: players
 Slug: player-4b1fd4f97b45fd36
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 0
-rank: 290
+rank: 291
 season: cz-26-27

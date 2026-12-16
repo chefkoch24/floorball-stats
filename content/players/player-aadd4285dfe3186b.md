@@ -1,4 +1,4 @@
-Date: 2026-12-15
+Date: 2026-12-16
 Title: Eemil Ukkonen
 Category: players
 Slug: player-aadd4285dfe3186b

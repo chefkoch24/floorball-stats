@@ -1,4 +1,4 @@
-Date: 2026-12-15
+Date: 2026-12-16
 Title: Dominik Vinárek
 Category: players
 Slug: player-cda05be4437502a3

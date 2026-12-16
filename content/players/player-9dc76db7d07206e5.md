@@ -1,4 +1,4 @@
-Date: 2026-12-15
+Date: 2026-12-16
 Title: Jakub Gálet
 Category: players
 Slug: player-9dc76db7d07206e5

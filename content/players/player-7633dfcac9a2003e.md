@@ -1,4 +1,4 @@
-Date: 2026-12-15
+Date: 2026-12-16
 Title: Vincent Kaufmann
 Category: players
 Slug: player-7633dfcac9a2003e

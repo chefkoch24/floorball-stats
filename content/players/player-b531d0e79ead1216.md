@@ -1,4 +1,4 @@
-Date: 2026-12-15
+Date: 2026-12-16
 Title: Gusts Jurēvics
 Category: players
 Slug: player-b531d0e79ead1216
@@ -49,5 +49,5 @@ penalties: 1
 phase: regular-season
 pim: 2
 points: 4
-rank: 92
+rank: 93
 season: lv-26-27

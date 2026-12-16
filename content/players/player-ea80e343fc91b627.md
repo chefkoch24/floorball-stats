@@ -1,4 +1,4 @@
-Date: 2026-12-15
+Date: 2026-12-16
 Title: Katharina Meyer
 Category: players
 Slug: player-ea80e343fc91b627

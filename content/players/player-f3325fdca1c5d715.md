@@ -1,4 +1,4 @@
-Date: 2026-12-15
+Date: 2026-12-16
 Title: Arvis Kreicbergs
 Category: players
 Slug: player-f3325fdca1c5d715

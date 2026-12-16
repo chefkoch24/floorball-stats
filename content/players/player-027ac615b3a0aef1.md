@@ -1,4 +1,4 @@
-Date: 2026-12-15
+Date: 2026-12-16
 Title: Eduards Meisters
 Category: players
 Slug: player-027ac615b3a0aef1
@@ -49,5 +49,5 @@ penalties: 1
 phase: regular-season
 pim: 2
 points: 7
-rank: 58
+rank: 63
 season: lv-26-27

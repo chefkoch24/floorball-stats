@@ -1,4 +1,4 @@
-Date: 2026-12-15
+Date: 2026-12-16
 Title: Josef Sedláček
 Category: players
 Slug: player-c1bed112085f9eaa
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 4
-rank: 155
+rank: 156
 season: cz-26-27

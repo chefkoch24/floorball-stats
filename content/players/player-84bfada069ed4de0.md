@@ -1,4 +1,4 @@
-Date: 2026-12-15
+Date: 2026-12-16
 Title: Neea Isomäki
 Category: players
 Slug: player-84bfada069ed4de0

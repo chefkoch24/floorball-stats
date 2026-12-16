@@ -1,4 +1,4 @@
-Date: 2026-12-15
+Date: 2026-12-16
 Title: Māris Parts
 Category: players
 Slug: player-5a0aaeea399db386
@@ -49,5 +49,5 @@ penalties: 2
 phase: regular-season
 pim: 4
 points: 7
-rank: 60
+rank: 66
 season: lv-26-27

@@ -1,4 +1,4 @@
-Date: 2026-12-15
+Date: 2026-12-16
 Title: Zuzana Štípková
 Category: players
 Slug: player-ad7e8de710394aa0

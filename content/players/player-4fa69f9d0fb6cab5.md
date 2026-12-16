@@ -1,4 +1,4 @@
-Date: 2026-12-15
+Date: 2026-12-16
 Title: Deny Känzig
 Category: players
 Slug: player-4fa69f9d0fb6cab5

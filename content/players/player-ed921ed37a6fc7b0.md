@@ -1,4 +1,4 @@
-Date: 2026-12-15
+Date: 2026-12-16
 Title: Adam Vágner
 Category: players
 Slug: player-ed921ed37a6fc7b0
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 5
-rank: 143
+rank: 144
 season: cz-26-27

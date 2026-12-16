@@ -1,4 +1,4 @@
-Date: 2026-12-15
+Date: 2026-12-16
 Title: Martin Svatoň
 Category: players
 Slug: player-ed2f2a9283a807b4
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 15
-rank: 35
+rank: 37
 season: cz-26-27

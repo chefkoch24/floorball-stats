@@ -1,4 +1,4 @@
-Date: 2026-12-15
+Date: 2026-12-16
 Title: Paul Dall
 Category: players
 Slug: player-b53dcb70dd06408e

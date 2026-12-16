@@ -1,4 +1,4 @@
-Date: 2026-12-15
+Date: 2026-12-16
 Title: Pavlina Bacova
 Category: players
 Slug: player-fc75b1fd0a0a2b67

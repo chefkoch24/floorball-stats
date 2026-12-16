@@ -1,4 +1,4 @@
-Date: 2026-12-15
+Date: 2026-12-16
 Title: Pavel Zeman
 Category: players
 Slug: player-f0dea78e3a2c53d0
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 4
-rank: 162
+rank: 163
 season: cz-26-27

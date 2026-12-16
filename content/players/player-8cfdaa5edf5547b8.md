@@ -1,4 +1,4 @@
-Date: 2026-12-15
+Date: 2026-12-16
 Title: Tino von Pritzbuer
 Category: players
 Slug: player-8cfdaa5edf5547b8

@@ -1,4 +1,4 @@
-Date: 2026-12-15
+Date: 2026-12-16
 Title: Lauris Nazarovs
 Category: players
 Slug: player-69f7e5ea7a378a01
@@ -11,16 +11,16 @@ season_count: 2
 current_season: lv-26-27
 current_season_is_tournament: no
 previous_season: lv-25-26
-current_games: 13
-current_goals: 1
+current_games: 14
+current_goals: 3
 current_assists: 7
-current_points: 8
-current_pim: 18
-regular_games: 13
-regular_goals: 1
+current_points: 10
+current_pim: 20
+regular_games: 14
+regular_goals: 3
 regular_assists: 7
-regular_points: 8
-regular_pim: 18
+regular_points: 10
+regular_pim: 20
 playoff_games: 0
 playoff_goals: 0
 playoff_assists: 0
@@ -36,18 +36,18 @@ previous_goals: 2
 previous_assists: 3
 previous_points: 5
 previous_pim: 10
-career_games: 36
-career_goals: 3
+career_games: 37
+career_goals: 5
 career_assists: 10
-career_points: 13
-career_pim: 28
-history_rows_csv: lv-26-27|regular-season|Latvia|Masters Ulbroka/LU|13|1|7|8|18||lv-25-26|playoffs|Latvia|Masters Ulbroka/LU|3|0|0|0|0||lv-25-26|regular-season|Latvia|Masters Ulbroka/LU|20|2|3|5|10
+career_points: 15
+career_pim: 30
+history_rows_csv: lv-26-27|regular-season|Latvia|Masters Ulbroka/LU|14|3|7|10|20||lv-25-26|playoffs|Latvia|Masters Ulbroka/LU|3|0|0|0|0||lv-25-26|regular-season|Latvia|Masters Ulbroka/LU|20|2|3|5|10
 assists: 7
-games: 13
-goals: 1
-penalties: 9
+games: 14
+goals: 3
+penalties: 10
 phase: regular-season
-pim: 18
-points: 8
-rank: 54
+pim: 20
+points: 10
+rank: 42
 season: lv-26-27

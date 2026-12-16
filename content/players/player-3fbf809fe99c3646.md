@@ -1,4 +1,4 @@
-Date: 2026-12-15
+Date: 2026-12-16
 Title: Ričards Butans
 Category: players
 Slug: player-3fbf809fe99c3646

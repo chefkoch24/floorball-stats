@@ -1,4 +1,4 @@
-Date: 2026-12-15
+Date: 2026-12-16
 Title: Juuli Aspbäck
 Category: players
 Slug: player-60c6eea4356d3a35

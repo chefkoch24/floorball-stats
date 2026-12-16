@@ -1,4 +1,4 @@
-Date: 2026-12-15
+Date: 2026-12-16
 Title: Iisakki Kuoppala
 Category: players
 Slug: player-1db04afdd0ea6aa0

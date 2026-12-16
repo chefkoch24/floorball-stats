@@ -1,4 +1,4 @@
-Date: 2026-12-15
+Date: 2026-12-16
 Title: Kristers Leksis
 Category: players
 Slug: player-0645aae42e93ab83
@@ -11,15 +11,15 @@ season_count: 2
 current_season: lv-26-27
 current_season_is_tournament: no
 previous_season: lv-25-26
-current_games: 13
-current_goals: 9
+current_games: 14
+current_goals: 10
 current_assists: 4
-current_points: 13
+current_points: 14
 current_pim: 8
-regular_games: 13
-regular_goals: 9
+regular_games: 14
+regular_goals: 10
 regular_assists: 4
-regular_points: 13
+regular_points: 14
 regular_pim: 8
 playoff_games: 0
 playoff_goals: 0
@@ -36,18 +36,18 @@ previous_goals: 15
 previous_assists: 6
 previous_points: 21
 previous_pim: 8
-career_games: 45
-career_goals: 24
+career_games: 46
+career_goals: 25
 career_assists: 10
-career_points: 34
+career_points: 35
 career_pim: 16
-history_rows_csv: lv-26-27|regular-season|Latvia|Masters Ulbroka/LU|13|9|4|13|8||lv-25-26|playoffs|Latvia|Masters Ulbroka/LU|10|4|1|5|4||lv-25-26|regular-season|Latvia|Masters Ulbroka/LU|22|11|5|16|4
+history_rows_csv: lv-26-27|regular-season|Latvia|Masters Ulbroka/LU|14|10|4|14|8||lv-25-26|playoffs|Latvia|Masters Ulbroka/LU|10|4|1|5|4||lv-25-26|regular-season|Latvia|Masters Ulbroka/LU|22|11|5|16|4
 assists: 4
-games: 13
-goals: 9
+games: 14
+goals: 10
 penalties: 4
 phase: regular-season
 pim: 8
-points: 13
-rank: 22
+points: 14
+rank: 20
 season: lv-26-27

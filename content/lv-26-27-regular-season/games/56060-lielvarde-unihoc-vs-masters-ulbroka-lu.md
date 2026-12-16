@@ -440,7 +440,7 @@ away_pregame_points_against_fk_kursi: 3
 away_pregame_points_against_fk_talsi_tnss_krauzers: 0
 away_pregame_points_against_kekava_rb_b: 2
 away_pregame_points_against_lekrings: 6
-away_pregame_points_against_lielvarde_unihoc: 3
+away_pregame_points_against_lielvarde_unihoc: 6
 away_pregame_points_against_rubene: 0
 away_pregame_points_max_difference_2: 0
 away_pregame_points_more_2_difference: 14

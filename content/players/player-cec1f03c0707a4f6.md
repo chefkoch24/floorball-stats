@@ -1,4 +1,4 @@
-Date: 2026-12-15
+Date: 2026-12-16
 Title: Tomáš Sýkora
 Category: players
 Slug: player-cec1f03c0707a4f6

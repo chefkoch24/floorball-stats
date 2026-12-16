@@ -1,4 +1,4 @@
-Date: 2026-12-15
+Date: 2026-12-16
 Title: Own Goal
 Category: players
 Slug: player-984e28c0d17fbaae

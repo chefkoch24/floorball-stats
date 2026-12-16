@@ -1,4 +1,4 @@
-Date: 2026-12-15
+Date: 2026-12-16
 Title: Karolína Raszková
 Category: players
 Slug: player-d0abfab56941c0d4

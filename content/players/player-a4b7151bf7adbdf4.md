@@ -1,4 +1,4 @@
-Date: 2026-12-15
+Date: 2026-12-16
 Title: Nikolass Burbo
 Category: players
 Slug: player-a4b7151bf7adbdf4
@@ -11,15 +11,15 @@ season_count: 2
 current_season: lv-26-27
 current_season_is_tournament: no
 previous_season: lv-25-26
-current_games: 9
-current_goals: 0
+current_games: 10
+current_goals: 1
 current_assists: 1
-current_points: 1
+current_points: 2
 current_pim: 2
-regular_games: 9
-regular_goals: 0
+regular_games: 10
+regular_goals: 1
 regular_assists: 1
-regular_points: 1
+regular_points: 2
 regular_pim: 2
 playoff_games: 0
 playoff_goals: 0
@@ -36,18 +36,18 @@ previous_goals: 4
 previous_assists: 2
 previous_points: 6
 previous_pim: 4
-career_games: 38
-career_goals: 4
+career_games: 39
+career_goals: 5
 career_assists: 3
-career_points: 7
+career_points: 8
 career_pim: 6
-history_rows_csv: lv-26-27|regular-season|Latvia|Masters Ulbroka/LU|9|0|1|1|2||lv-25-26|playoffs|Latvia|Masters Ulbroka/LU|10|1|1|2|2||lv-25-26|regular-season|Latvia|Masters Ulbroka/LU|19|3|1|4|2
+history_rows_csv: lv-26-27|regular-season|Latvia|Masters Ulbroka/LU|10|1|1|2|2||lv-25-26|playoffs|Latvia|Masters Ulbroka/LU|10|1|1|2|2||lv-25-26|regular-season|Latvia|Masters Ulbroka/LU|19|3|1|4|2
 assists: 1
-games: 9
-goals: 0
+games: 10
+goals: 1
 penalties: 1
 phase: regular-season
 pim: 2
-points: 1
-rank: 164
+points: 2
+rank: 136
 season: lv-26-27

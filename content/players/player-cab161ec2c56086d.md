@@ -1,4 +1,4 @@
-Date: 2026-12-15
+Date: 2026-12-16
 Title: Emīls Jančevskis
 Category: players
 Slug: player-cab161ec2c56086d
@@ -11,12 +11,12 @@ season_count: 2
 current_season: lv-26-27
 current_season_is_tournament: no
 previous_season: lv-25-26
-current_games: 13
+current_games: 14
 current_goals: 4
 current_assists: 7
 current_points: 11
 current_pim: 14
-regular_games: 13
+regular_games: 14
 regular_goals: 4
 regular_assists: 7
 regular_points: 11
@@ -36,14 +36,14 @@ previous_goals: 10
 previous_assists: 21
 previous_points: 31
 previous_pim: 12
-career_games: 50
+career_games: 51
 career_goals: 14
 career_assists: 28
 career_points: 42
 career_pim: 26
-history_rows_csv: lv-26-27|regular-season|Latvia|Masters Ulbroka/LU|13|4|7|11|14||lv-25-26|playoffs|Latvia|Masters Ulbroka/LU|10|2|2|4|2||lv-25-26|regular-season|Latvia|Masters Ulbroka/LU|27|8|19|27|10
+history_rows_csv: lv-26-27|regular-season|Latvia|Masters Ulbroka/LU|14|4|7|11|14||lv-25-26|playoffs|Latvia|Masters Ulbroka/LU|10|2|2|4|2||lv-25-26|regular-season|Latvia|Masters Ulbroka/LU|27|8|19|27|10
 assists: 7
-games: 13
+games: 14
 goals: 4
 penalties: 7
 phase: regular-season

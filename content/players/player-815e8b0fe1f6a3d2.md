@@ -1,4 +1,4 @@
-Date: 2026-12-15
+Date: 2026-12-16
 Title: Paskal Kammer
 Category: players
 Slug: player-815e8b0fe1f6a3d2

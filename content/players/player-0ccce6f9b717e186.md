@@ -1,4 +1,4 @@
-Date: 2026-12-15
+Date: 2026-12-16
 Title: Sandis Lēvalds
 Category: players
 Slug: player-0ccce6f9b717e186

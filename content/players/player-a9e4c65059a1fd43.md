@@ -1,4 +1,4 @@
-Date: 2026-12-15
+Date: 2026-12-16
 Title: Ondřej Martinec
 Category: players
 Slug: player-a9e4c65059a1fd43

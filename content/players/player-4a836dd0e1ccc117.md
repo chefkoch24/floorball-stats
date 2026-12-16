@@ -1,4 +1,4 @@
-Date: 2026-12-15
+Date: 2026-12-16
 Title: Lukáš Täuber
 Category: players
 Slug: player-4a836dd0e1ccc117
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 0
-rank: 310
+rank: 311
 season: cz-26-27

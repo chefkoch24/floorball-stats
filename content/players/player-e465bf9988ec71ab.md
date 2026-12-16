@@ -1,4 +1,4 @@
-Date: 2026-12-15
+Date: 2026-12-16
 Title: Veeti Nieminen
 Category: players
 Slug: player-e465bf9988ec71ab

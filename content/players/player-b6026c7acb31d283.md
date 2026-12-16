@@ -1,4 +1,4 @@
-Date: 2026-12-15
+Date: 2026-12-16
 Title: Roberts Trofimenko
 Category: players
 Slug: player-b6026c7acb31d283
@@ -11,16 +11,16 @@ season_count: 2
 current_season: lv-26-27
 current_season_is_tournament: no
 previous_season: lv-25-26
-current_games: 7
+current_games: 8
 current_goals: 2
-current_assists: 1
-current_points: 3
-current_pim: 2
-regular_games: 7
+current_assists: 3
+current_points: 5
+current_pim: 6
+regular_games: 8
 regular_goals: 2
-regular_assists: 1
-regular_points: 3
-regular_pim: 2
+regular_assists: 3
+regular_points: 5
+regular_pim: 6
 playoff_games: 0
 playoff_goals: 0
 playoff_assists: 0
@@ -36,18 +36,18 @@ previous_goals: 30
 previous_assists: 14
 previous_points: 44
 previous_pim: 14
-career_games: 38
+career_games: 39
 career_goals: 32
-career_assists: 15
-career_points: 47
-career_pim: 16
-history_rows_csv: lv-26-27|regular-season|Latvia|Masters Ulbroka/LU|7|2|1|3|2||lv-25-26|playoffs|Latvia|Masters Ulbroka/LU|8|10|4|14|2||lv-25-26|regular-season|Latvia|Masters Ulbroka/LU|23|20|10|30|12
-assists: 1
-games: 7
+career_assists: 17
+career_points: 49
+career_pim: 20
+history_rows_csv: lv-26-27|regular-season|Latvia|Masters Ulbroka/LU|8|2|3|5|6||lv-25-26|playoffs|Latvia|Masters Ulbroka/LU|8|10|4|14|2||lv-25-26|regular-season|Latvia|Masters Ulbroka/LU|23|20|10|30|12
+assists: 3
+games: 8
 goals: 2
-penalties: 1
+penalties: 3
 phase: regular-season
-pim: 2
-points: 3
-rank: 111
+pim: 6
+points: 5
+rank: 90
 season: lv-26-27

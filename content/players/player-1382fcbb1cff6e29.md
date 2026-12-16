@@ -1,4 +1,4 @@
-Date: 2026-12-15
+Date: 2026-12-16
 Title: Everts Janušauskis
 Category: players
 Slug: player-1382fcbb1cff6e29

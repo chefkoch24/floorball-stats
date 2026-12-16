@@ -1,4 +1,4 @@
-Date: 2026-12-15
+Date: 2026-12-16
 Title: Toms Zanders
 Category: players
 Slug: player-fcead834aa372c77
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 3
-rank: 118
+rank: 120
 season: lv-26-27

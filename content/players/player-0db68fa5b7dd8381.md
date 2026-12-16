@@ -1,4 +1,4 @@
-Date: 2026-12-15
+Date: 2026-12-16
 Title: Tjorven Dethlefsen
 Category: players
 Slug: player-0db68fa5b7dd8381

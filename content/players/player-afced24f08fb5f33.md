@@ -1,4 +1,4 @@
-Date: 2026-12-15
+Date: 2026-12-16
 Title: Sabina Šnajberková
 Category: players
 Slug: player-afced24f08fb5f33

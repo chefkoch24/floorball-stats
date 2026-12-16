@@ -1,4 +1,4 @@
-Date: 2026-12-15
+Date: 2026-12-16
 Title: Matúš Fiam
 Category: players
 Slug: player-b73907eea3eca76f
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 9
-rank: 87
+rank: 88
 season: cz-26-27

@@ -1,4 +1,4 @@
-Date: 2026-12-15
+Date: 2026-12-16
 Title: Lukáš Trojáček C
 Category: players
 Slug: player-bee8afcc74b96a72

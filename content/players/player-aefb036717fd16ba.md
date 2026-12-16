@@ -1,4 +1,4 @@
-Date: 2026-12-15
+Date: 2026-12-16
 Title: Filip Forman C
 Category: players
 Slug: player-aefb036717fd16ba
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 0
-rank: 282
+rank: 283
 season: cz-26-27

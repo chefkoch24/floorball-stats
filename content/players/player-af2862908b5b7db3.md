@@ -1,4 +1,4 @@
-Date: 2026-12-15
+Date: 2026-12-16
 Title: Morics Krumins
 Category: players
 Slug: player-af2862908b5b7db3

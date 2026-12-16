@@ -1,4 +1,4 @@
-Date: 2026-12-15
+Date: 2026-12-16
 Title: Viola Värränkivi
 Category: players
 Slug: player-21cf6439cc5fd757

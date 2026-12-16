@@ -1,4 +1,4 @@
-Date: 2026-12-15
+Date: 2026-12-16
 Title: Blanka Gajdošová
 Category: players
 Slug: player-76767eea02060bfb

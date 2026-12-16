@@ -1,4 +1,4 @@
-Date: 2026-12-15
+Date: 2026-12-16
 Title: Minna Lantz
 Category: players
 Slug: player-4adaef7279beacf8

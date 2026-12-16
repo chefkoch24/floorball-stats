@@ -1,4 +1,4 @@
-Date: 2026-12-15
+Date: 2026-12-16
 Title: Ella Zetterstedt
 Category: players
 Slug: player-6c55fb7a28703bca

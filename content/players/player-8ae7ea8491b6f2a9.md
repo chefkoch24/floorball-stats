@@ -1,4 +1,4 @@
-Date: 2026-12-15
+Date: 2026-12-16
 Title: Michaela Stankušová
 Category: players
 Slug: player-8ae7ea8491b6f2a9

@@ -1,4 +1,4 @@
-Date: 2026-12-15
+Date: 2026-12-16
 Title: Šimon Stano
 Category: players
 Slug: player-bdba96e6b448da0c

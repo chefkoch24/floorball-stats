@@ -1,4 +1,4 @@
-Date: 2026-12-15
+Date: 2026-12-16
 Title: Kristers Tīsiņš
 Category: players
 Slug: player-6cd197afb505af91
@@ -11,15 +11,15 @@ season_count: 1
 current_season: lv-26-27
 current_season_is_tournament: no
 previous_season: n.a.
-current_games: 10
+current_games: 11
 current_goals: 0
-current_assists: 3
-current_points: 3
+current_assists: 4
+current_points: 4
 current_pim: 6
-regular_games: 10
+regular_games: 11
 regular_goals: 0
-regular_assists: 3
-regular_points: 3
+regular_assists: 4
+regular_points: 4
 regular_pim: 6
 playoff_games: 0
 playoff_goals: 0
@@ -36,18 +36,18 @@ previous_goals: 0
 previous_assists: 0
 previous_points: 0
 previous_pim: 0
-career_games: 10
+career_games: 11
 career_goals: 0
-career_assists: 3
-career_points: 3
+career_assists: 4
+career_points: 4
 career_pim: 6
-history_rows_csv: lv-26-27|regular-season|Latvia|Masters Ulbroka/LU|10|0|3|3|6
-assists: 3
-games: 10
+history_rows_csv: lv-26-27|regular-season|Latvia|Masters Ulbroka/LU|11|0|4|4|6
+assists: 4
+games: 11
 goals: 0
 penalties: 3
 phase: regular-season
 pim: 6
-points: 3
-rank: 119
+points: 4
+rank: 101
 season: lv-26-27

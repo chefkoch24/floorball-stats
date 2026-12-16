@@ -1,4 +1,4 @@
-Date: 2026-12-15
+Date: 2026-12-16
 Title: Inka Lippojoki
 Category: players
 Slug: player-690484f56ce1fd0a

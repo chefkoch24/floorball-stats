@@ -1,4 +1,4 @@
-Date: 2026-12-15
+Date: 2026-12-16
 Title: Pavel Semenov
 Category: players
 Slug: player-aa9c5034ae5e058d
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 6
-rank: 64
+rank: 69
 season: lv-26-27

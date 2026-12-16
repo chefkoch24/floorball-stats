@@ -1,4 +1,4 @@
-Date: 2026-12-15
+Date: 2026-12-16
 Title: Micha Strohl
 Category: players
 Slug: player-d3dc29e69cec4fe8

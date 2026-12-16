@@ -1,4 +1,4 @@
-Date: 2026-12-15
+Date: 2026-12-16
 Title: Krišs Jančuks
 Category: players
 Slug: player-cea68d65dd716771
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 1
-rank: 145
+rank: 146
 season: lv-26-27

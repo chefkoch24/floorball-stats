@@ -1,4 +1,4 @@
-Date: 2026-12-15
+Date: 2026-12-16
 Title: Antonín Stárek
 Category: players
 Slug: player-1deca2260b4a2192

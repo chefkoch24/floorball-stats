@@ -1,4 +1,4 @@
-Date: 2026-12-15
+Date: 2026-12-16
 Title: Alan Fliegner
 Category: players
 Slug: player-a8e315da95edf4f1

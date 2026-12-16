@@ -1,4 +1,4 @@
-Date: 2026-12-15
+Date: 2026-12-16
 Title: Matěj Stránský
 Category: players
 Slug: player-fe3c6df2cd189586

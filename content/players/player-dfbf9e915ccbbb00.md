@@ -1,4 +1,4 @@
-Date: 2026-12-15
+Date: 2026-12-16
 Title: Kalle Lintala
 Category: players
 Slug: player-dfbf9e915ccbbb00

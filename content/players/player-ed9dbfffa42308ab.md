@@ -1,4 +1,4 @@
-Date: 2026-12-15
+Date: 2026-12-16
 Title: Elsa Holopainen
 Category: players
 Slug: player-ed9dbfffa42308ab

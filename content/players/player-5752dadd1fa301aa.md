@@ -1,4 +1,4 @@
-Date: 2026-12-15
+Date: 2026-12-16
 Title: Kristina Venerová
 Category: players
 Slug: player-5752dadd1fa301aa
