@@ -1,4 +1,4 @@
-Date: 2026-12-16
+Date: 2026-12-17
 Title: Petra Aallonen
 Category: players
 Slug: player-79cea100adb2319e
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 8
-rank: 51
+rank: 52
 season: fiw-26-27

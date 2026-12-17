@@ -1,4 +1,4 @@
-Date: 2026-12-16
+Date: 2026-12-17
 Title: Sinja Kahilampi
 Category: players
 Slug: player-aa52cb73bdad28f3
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 2
-rank: 140
+rank: 142
 season: fiw-26-27

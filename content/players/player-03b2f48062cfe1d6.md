@@ -1,4 +1,4 @@
-Date: 2026-12-16
+Date: 2026-12-17
 Title: Essi Ronkainen
 Category: players
 Slug: player-03b2f48062cfe1d6
@@ -49,5 +49,5 @@ penalties: 1
 phase: regular-season
 pim: 2
 points: 2
-rank: 132
+rank: 134
 season: fiw-26-27

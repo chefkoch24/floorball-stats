@@ -1,4 +1,4 @@
-Date: 2026-12-16
+Date: 2026-12-17
 Title: Tomáš Brída
 Category: players
 Slug: player-e7b70a447ceff952
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 1
-rank: 179
+rank: 180
 season: sk-26-27

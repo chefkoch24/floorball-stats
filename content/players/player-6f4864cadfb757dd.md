@@ -1,4 +1,4 @@
-Date: 2026-12-16
+Date: 2026-12-17
 Title: Aphichet Ratanaprathum
 Category: players
 Slug: player-6f4864cadfb757dd

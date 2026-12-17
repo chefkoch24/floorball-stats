@@ -1,4 +1,4 @@
-Date: 2026-12-16
+Date: 2026-12-17
 Title: Aneta Mária Petríková
 Category: players
 Slug: player-c957f38dbba30aa7

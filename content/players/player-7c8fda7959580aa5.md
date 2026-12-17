@@ -1,4 +1,4 @@
-Date: 2026-12-16
+Date: 2026-12-17
 Title: Čonka-skyba Filip
 Category: players
 Slug: player-7c8fda7959580aa5
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 2
-rank: 167
+rank: 168
 season: sk-26-27

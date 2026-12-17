@@ -1,4 +1,4 @@
-Date: 2026-12-16
+Date: 2026-12-17
 Title: Artis Saldatenoks
 Category: players
 Slug: player-885bb039edb53e40
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 6
-rank: 73
+rank: 75
 season: lv-26-27

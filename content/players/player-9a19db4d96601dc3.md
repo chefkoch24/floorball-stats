@@ -1,4 +1,4 @@
-Date: 2026-12-16
+Date: 2026-12-17
 Title: Jiří Pecka
 Category: players
 Slug: player-9a19db4d96601dc3

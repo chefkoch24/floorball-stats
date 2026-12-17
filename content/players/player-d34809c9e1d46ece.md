@@ -1,4 +1,4 @@
-Date: 2026-12-16
+Date: 2026-12-17
 Title: Mikuláš Nebrensky
 Category: players
 Slug: player-d34809c9e1d46ece

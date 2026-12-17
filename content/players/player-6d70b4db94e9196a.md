@@ -1,4 +1,4 @@
-Date: 2026-12-16
+Date: 2026-12-17
 Title: Viktória Podmajerská
 Category: players
 Slug: player-6d70b4db94e9196a

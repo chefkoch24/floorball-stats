@@ -1,4 +1,4 @@
-Date: 2026-12-16
+Date: 2026-12-17
 Title: Neea Isomäki
 Category: players
 Slug: player-84bfada069ed4de0
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 3
-rank: 127
+rank: 128
 season: fiw-26-27

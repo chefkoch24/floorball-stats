@@ -1,4 +1,4 @@
-Date: 2026-12-16
+Date: 2026-12-17
 Title: Tanja Parviainen
 Category: players
 Slug: player-2aa7218b8bafe027
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 10
-rank: 32
+rank: 33
 season: fiw-26-27

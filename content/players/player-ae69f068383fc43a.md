@@ -1,4 +1,4 @@
-Date: 2026-12-16
+Date: 2026-12-17
 Title: Janis Graf
 Category: players
 Slug: player-ae69f068383fc43a

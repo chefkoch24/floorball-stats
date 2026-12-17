@@ -1,4 +1,4 @@
-Date: 2026-12-16
+Date: 2026-12-17
 Title: Robota Maroš
 Category: players
 Slug: player-9facb0ebe0c46be9
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 6
-rank: 90
+rank: 91
 season: sk-26-27

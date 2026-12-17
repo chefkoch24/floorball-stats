@@ -1,4 +1,4 @@
-Date: 2026-12-16
+Date: 2026-12-17
 Title: Ričards Riba
 Category: players
 Slug: player-7fe329de8f8359e3
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 11
-rank: 33
+rank: 34
 season: lv-26-27

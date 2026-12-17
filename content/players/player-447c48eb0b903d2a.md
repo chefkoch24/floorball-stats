@@ -1,4 +1,4 @@
-Date: 2026-12-16
+Date: 2026-12-17
 Title: Cid Fiedler
 Category: players
 Slug: player-447c48eb0b903d2a

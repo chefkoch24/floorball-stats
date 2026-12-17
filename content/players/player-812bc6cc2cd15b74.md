@@ -1,4 +1,4 @@
-Date: 2026-12-16
+Date: 2026-12-17
 Title: Stanislav Belko
 Category: players
 Slug: player-812bc6cc2cd15b74
@@ -49,5 +49,5 @@ penalties: 1
 phase: regular-season
 pim: 2
 points: 1
-rank: 178
+rank: 179
 season: sk-26-27

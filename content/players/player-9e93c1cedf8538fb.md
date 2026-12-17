@@ -1,4 +1,4 @@
-Date: 2026-12-16
+Date: 2026-12-17
 Title: Kateřina Jirsová
 Category: players
 Slug: player-9e93c1cedf8538fb

@@ -1,4 +1,4 @@
-Date: 2026-12-16
+Date: 2026-12-17
 Title: Simon Westgärds
 Category: players
 Slug: player-bf77cc31de77475b

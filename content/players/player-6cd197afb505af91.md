@@ -1,4 +1,4 @@
-Date: 2026-12-16
+Date: 2026-12-17
 Title: Kristers Tīsiņš
 Category: players
 Slug: player-6cd197afb505af91
@@ -49,5 +49,5 @@ penalties: 3
 phase: regular-season
 pim: 6
 points: 4
-rank: 101
+rank: 103
 season: lv-26-27

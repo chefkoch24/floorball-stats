@@ -1,4 +1,4 @@
-Date: 2026-12-16
+Date: 2026-12-17
 Title: Jana Pleisch
 Category: players
 Slug: player-176b8c65d9d1b05e
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 2
-rank: 162
+rank: 163
 season: fiw-26-27

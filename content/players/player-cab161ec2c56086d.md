@@ -1,4 +1,4 @@
-Date: 2026-12-16
+Date: 2026-12-17
 Title: Emīls Jančevskis
 Category: players
 Slug: player-cab161ec2c56086d
@@ -49,5 +49,5 @@ penalties: 7
 phase: regular-season
 pim: 14
 points: 11
-rank: 36
+rank: 38
 season: lv-26-27

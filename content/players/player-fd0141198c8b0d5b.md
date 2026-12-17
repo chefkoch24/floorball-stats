@@ -1,4 +1,4 @@
-Date: 2026-12-16
+Date: 2026-12-17
 Title: Melisa Aydemir
 Category: players
 Slug: player-fd0141198c8b0d5b
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 7
-rank: 59
+rank: 61
 season: fiw-26-27

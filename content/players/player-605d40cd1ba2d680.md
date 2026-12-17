@@ -1,4 +1,4 @@
-Date: 2026-12-16
+Date: 2026-12-17
 Title: Brčák Adam
 Category: players
 Slug: player-605d40cd1ba2d680
@@ -49,5 +49,5 @@ penalties: 3
 phase: regular-season
 pim: 6
 points: 1
-rank: 186
+rank: 187
 season: sk-26-27

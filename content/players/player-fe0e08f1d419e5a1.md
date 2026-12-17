@@ -1,4 +1,4 @@
-Date: 2026-12-16
+Date: 2026-12-17
 Title: Selma Bergmann
 Category: players
 Slug: player-fe0e08f1d419e5a1

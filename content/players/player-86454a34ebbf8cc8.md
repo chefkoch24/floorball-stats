@@ -1,4 +1,4 @@
-Date: 2026-12-16
+Date: 2026-12-17
 Title: Vlastimil Kolman
 Category: players
 Slug: player-86454a34ebbf8cc8

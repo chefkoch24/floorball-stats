@@ -1,4 +1,4 @@
-Date: 2026-12-16
+Date: 2026-12-17
 Title: Klāvs Araks
 Category: players
 Slug: player-aef9bd1d94d51336
@@ -49,5 +49,5 @@ penalties: 1
 phase: regular-season
 pim: 2
 points: 13
-rank: 24
+rank: 26
 season: lv-26-27

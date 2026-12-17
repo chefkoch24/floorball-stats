@@ -1,4 +1,4 @@
-Date: 2026-12-16
+Date: 2026-12-17
 Title: Barbora Levová
 Category: players
 Slug: player-bdbf18190e49f6ab

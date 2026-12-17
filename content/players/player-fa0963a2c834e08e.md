@@ -1,4 +1,4 @@
-Date: 2026-12-16
+Date: 2026-12-17
 Title: Simon Laraño
 Category: players
 Slug: player-fa0963a2c834e08e

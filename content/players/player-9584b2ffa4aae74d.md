@@ -1,4 +1,4 @@
-Date: 2026-12-16
+Date: 2026-12-17
 Title: Toms Zālmanis
 Category: players
 Slug: player-9584b2ffa4aae74d

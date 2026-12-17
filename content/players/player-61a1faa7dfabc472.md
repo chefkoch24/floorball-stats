@@ -1,4 +1,4 @@
-Date: 2026-12-16
+Date: 2026-12-17
 Title: Ratúzky Andrej
 Category: players
 Slug: player-61a1faa7dfabc472
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 1
-rank: 177
+rank: 178
 season: sk-26-27

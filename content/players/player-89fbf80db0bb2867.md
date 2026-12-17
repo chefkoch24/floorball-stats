@@ -1,4 +1,4 @@
-Date: 2026-12-16
+Date: 2026-12-17
 Title: Eerika Koski
 Category: players
 Slug: player-89fbf80db0bb2867
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 13
-rank: 23
+rank: 24
 season: fiw-26-27

@@ -1,4 +1,4 @@
-Date: 2026-12-16
+Date: 2026-12-17
 Title: Emilia Mukkala
 Category: players
 Slug: player-5b2f0f88b59adecc
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 2
-rank: 131
+rank: 132
 season: fiw-26-27

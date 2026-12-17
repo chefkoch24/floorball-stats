@@ -1,4 +1,4 @@
-Date: 2026-12-16
+Date: 2026-12-17
 Title: Tomáš Matula
 Category: players
 Slug: player-b5e43d15ad5c0667
@@ -49,5 +49,5 @@ penalties: 1
 phase: regular-season
 pim: 2
 points: 1
-rank: 181
+rank: 182
 season: sk-26-27

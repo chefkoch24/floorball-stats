@@ -1,4 +1,4 @@
-Date: 2026-12-16
+Date: 2026-12-17
 Title: Matkuliak Branislav
 Category: players
 Slug: player-6cf47e0f1b36ed4f
@@ -49,5 +49,5 @@ penalties: 1
 phase: regular-season
 pim: 2
 points: 1
-rank: 197
+rank: 198
 season: sk-26-27

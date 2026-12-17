@@ -1,4 +1,4 @@
-Date: 2026-12-16
+Date: 2026-12-17
 Title: Peter Bednár
 Category: players
 Slug: player-7cbc5543c4cca677
@@ -49,5 +49,5 @@ penalties: 3
 phase: regular-season
 pim: 6
 points: 6
-rank: 93
+rank: 94
 season: sk-26-27

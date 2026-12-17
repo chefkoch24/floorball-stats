@@ -1,4 +1,4 @@
-Date: 2026-12-16
+Date: 2026-12-17
 Title: Saimi Koivisto
 Category: players
 Slug: player-349e94deaa6259a1
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 2
-rank: 166
+rank: 167
 season: fiw-26-27

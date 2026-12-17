@@ -1,4 +1,4 @@
-Date: 2026-12-16
+Date: 2026-12-17
 Title: Emīls Kašs
 Category: players
 Slug: player-8a80a787e5f4ade2
@@ -11,12 +11,12 @@ season_count: 2
 current_season: lv-26-27
 current_season_is_tournament: no
 previous_season: lv-25-26
-current_games: 8
+current_games: 9
 current_goals: 1
 current_assists: 1
 current_points: 2
 current_pim: 6
-regular_games: 8
+regular_games: 9
 regular_goals: 1
 regular_assists: 1
 regular_points: 2
@@ -36,18 +36,18 @@ previous_goals: 0
 previous_assists: 0
 previous_points: 0
 previous_pim: 0
-career_games: 12
+career_games: 13
 career_goals: 1
 career_assists: 1
 career_points: 2
 career_pim: 6
-history_rows_csv: lv-26-27|regular-season|Latvia|Ķekava/RB&B|8|1|1|2|6||lv-25-26|regular-season|Latvia|Ķekava/RB&B|4|0|0|0|0
+history_rows_csv: lv-26-27|regular-season|Latvia|Ķekava/RB&B|9|1|1|2|6||lv-25-26|regular-season|Latvia|Ķekava/RB&B|4|0|0|0|0
 assists: 1
-games: 8
+games: 9
 goals: 1
 penalties: 3
 phase: regular-season
 pim: 6
 points: 2
-rank: 131
+rank: 132
 season: lv-26-27

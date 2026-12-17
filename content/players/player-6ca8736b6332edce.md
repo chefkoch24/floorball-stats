@@ -1,4 +1,4 @@
-Date: 2026-12-16
+Date: 2026-12-17
 Title: Ronja Niemi
 Category: players
 Slug: player-6ca8736b6332edce
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 7
-rank: 65
+rank: 66
 season: fiw-26-27

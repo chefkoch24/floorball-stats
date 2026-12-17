@@ -1,4 +1,4 @@
-Date: 2026-12-16
+Date: 2026-12-17
 Title: Laura Hietamäki
 Category: players
 Slug: player-0bd99f9bf9646b6c
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 11
-rank: 29
+rank: 30
 season: fiw-26-27

@@ -1,4 +1,4 @@
-Date: 2026-12-16
+Date: 2026-12-17
 Title: Eduards Meisters
 Category: players
 Slug: player-027ac615b3a0aef1

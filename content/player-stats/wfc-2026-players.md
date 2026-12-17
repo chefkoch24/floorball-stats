@@ -1,4 +1,4 @@
-Date: 2026-12-16
+Date: 2026-12-17
 Title: IFF WFC Player Stats wfc-2026 Tournament
 Category: wfc-2026-players
 Slug: wfc-2026-players

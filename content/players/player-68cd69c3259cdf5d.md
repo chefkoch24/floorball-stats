@@ -1,4 +1,4 @@
-Date: 2026-12-16
+Date: 2026-12-17
 Title: Janne Lamminen
 Category: players
 Slug: player-68cd69c3259cdf5d

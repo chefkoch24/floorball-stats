@@ -1,4 +1,4 @@
-Date: 2026-12-16
+Date: 2026-12-17
 Title: Artūrs Bergs
 Category: players
 Slug: player-c9d6c7e24dd5d344
@@ -11,12 +11,12 @@ season_count: 2
 current_season: lv-26-27
 current_season_is_tournament: no
 previous_season: lv-25-26
-current_games: 13
+current_games: 14
 current_goals: 1
 current_assists: 2
 current_points: 3
 current_pim: 0
-regular_games: 13
+regular_games: 14
 regular_goals: 1
 regular_assists: 2
 regular_points: 3
@@ -36,14 +36,14 @@ previous_goals: 6
 previous_assists: 6
 previous_points: 12
 previous_pim: 10
-career_games: 46
+career_games: 47
 career_goals: 7
 career_assists: 8
 career_points: 15
 career_pim: 10
-history_rows_csv: lv-26-27|regular-season|Latvia|FBK Valmiera|13|1|2|3|0||lv-25-26|playoffs|Latvia|FBK Valmiera|6|0|0|0|0||lv-25-26|regular-season|Latvia|FBK Valmiera|27|6|6|12|10
+history_rows_csv: lv-26-27|regular-season|Latvia|FBK Valmiera|14|1|2|3|0||lv-25-26|playoffs|Latvia|FBK Valmiera|6|0|0|0|0||lv-25-26|regular-season|Latvia|FBK Valmiera|27|6|6|12|10
 assists: 2
-games: 13
+games: 14
 goals: 1
 penalties: 0
 phase: regular-season

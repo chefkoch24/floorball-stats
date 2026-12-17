@@ -1,4 +1,4 @@
-Date: 2026-12-16
+Date: 2026-12-17
 Title: Matěj Kulhavý
 Category: players
 Slug: player-803dee7456c7f4b0

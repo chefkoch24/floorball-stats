@@ -1,4 +1,4 @@
-Date: 2026-12-16
+Date: 2026-12-17
 Title: Henna Piironen
 Category: players
 Slug: player-e974b3f1d7a72d08
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 9
-rank: 38
+rank: 39
 season: fiw-26-27

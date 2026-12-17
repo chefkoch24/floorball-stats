@@ -1,4 +1,4 @@
-Date: 2026-12-16
+Date: 2026-12-17
 Title: Patriks Zvejnieks
 Category: players
 Slug: player-00952c6ea95ca9a1
@@ -11,12 +11,12 @@ season_count: 2
 current_season: lv-26-27
 current_season_is_tournament: no
 previous_season: lv-25-26
-current_games: 14
+current_games: 15
 current_goals: 2
 current_assists: 0
 current_points: 2
 current_pim: 0
-regular_games: 14
+regular_games: 15
 regular_goals: 2
 regular_assists: 0
 regular_points: 2
@@ -36,18 +36,18 @@ previous_goals: 20
 previous_assists: 3
 previous_points: 23
 previous_pim: 4
-career_games: 43
+career_games: 44
 career_goals: 22
 career_assists: 3
 career_points: 25
 career_pim: 4
-history_rows_csv: lv-26-27|regular-season|Latvia|Ķekava/RB&B|14|2|0|2|0||lv-25-26|playoffs|Latvia|Ķekava/RB&B|4|1|0|1|0||lv-25-26|regular-season|Latvia|Ķekava/RB&B|25|19|3|22|4
+history_rows_csv: lv-26-27|regular-season|Latvia|Ķekava/RB&B|15|2|0|2|0||lv-25-26|playoffs|Latvia|Ķekava/RB&B|4|1|0|1|0||lv-25-26|regular-season|Latvia|Ķekava/RB&B|25|19|3|22|4
 assists: 0
-games: 14
+games: 15
 goals: 2
 penalties: 0
 phase: regular-season
 pim: 0
 points: 2
-rank: 125
+rank: 126
 season: lv-26-27

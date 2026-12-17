@@ -1,4 +1,4 @@
-Date: 2026-12-16
+Date: 2026-12-17
 Title: Josia Pfister
 Category: players
 Slug: player-8a419bbca47eea13

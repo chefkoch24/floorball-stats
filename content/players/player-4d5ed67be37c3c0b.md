@@ -1,4 +1,4 @@
-Date: 2026-12-16
+Date: 2026-12-17
 Title: Louise Jansson
 Category: players
 Slug: player-4d5ed67be37c3c0b

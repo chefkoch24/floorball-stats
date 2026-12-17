@@ -1,4 +1,4 @@
-Date: 2026-12-16
+Date: 2026-12-17
 Title: Ella Sundstrom
 Category: players
 Slug: player-f61b3c71e0ea0a04
@@ -11,15 +11,15 @@ season_count: 1
 current_season: fiw-26-27
 current_season_is_tournament: no
 previous_season: n.a.
-current_games: 9
-current_goals: 7
-current_assists: 5
-current_points: 12
+current_games: 10
+current_goals: 8
+current_assists: 7
+current_points: 15
 current_pim: 2
-regular_games: 8
-regular_goals: 5
-regular_assists: 4
-regular_points: 9
+regular_games: 9
+regular_goals: 6
+regular_assists: 6
+regular_points: 12
 regular_pim: 2
 playoff_games: 0
 playoff_goals: 0
@@ -36,18 +36,18 @@ previous_goals: 0
 previous_assists: 0
 previous_points: 0
 previous_pim: 0
-career_games: 9
-career_goals: 6
-career_assists: 4
-career_points: 10
+career_games: 10
+career_goals: 7
+career_assists: 6
+career_points: 13
 career_pim: 2
-history_rows_csv: fiw-26-27|regular-season|Finland Women|EräViikingit|8|5|4|9|2||fiw-26-27|cup|Finland Women|EräViikingit|1|2|1|3|0||ccw-26-27|tournament|IFF Champions Cup Women|EräViikingit|1|1|0|1|0
-assists: 4
-games: 8
-goals: 5
+history_rows_csv: fiw-26-27|regular-season|Finland Women|EräViikingit|9|6|6|12|2||fiw-26-27|cup|Finland Women|EräViikingit|1|2|1|3|0||ccw-26-27|tournament|IFF Champions Cup Women|EräViikingit|1|1|0|1|0
+assists: 6
+games: 9
+goals: 6
 penalties: 1
 phase: regular-season
 pim: 2
-points: 9
-rank: 41
+points: 12
+rank: 28
 season: fiw-26-27
