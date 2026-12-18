@@ -1,4 +1,4 @@
-Date: 2026-12-17
+Date: 2026-12-18
 Title: Ulla Valtola
 Category: players
 Slug: player-b8acf1a8484d45fd

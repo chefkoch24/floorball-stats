@@ -1,4 +1,4 @@
-Date: 2026-12-17
+Date: 2026-12-18
 Title: Alexandra Vítková
 Category: players
 Slug: player-c05cb6796f8ea837
@@ -11,7 +11,7 @@ season_count: 1
 current_season: czw-26-27
 current_season_is_tournament: no
 previous_season: n.a.
-current_games: 14
+current_games: 15
 current_goals: 1
 current_assists: 5
 current_points: 6
@@ -26,7 +26,7 @@ playoff_goals: 0
 playoff_assists: 0
 playoff_points: 0
 playoff_pim: 0
-cup_games: 1
+cup_games: 2
 cup_goals: 0
 cup_assists: 1
 cup_points: 1
@@ -41,7 +41,7 @@ career_goals: 1
 career_assists: 4
 career_points: 5
 career_pim: 2
-history_rows_csv: czw-26-27|regular-season|Czech Republic Women|GC System Bulldogs Brno|13|1|4|5|2||czw-26-27|cup|Czech Republic Women|GC System Bulldogs Brno|1|0|1|1|0
+history_rows_csv: czw-26-27|regular-season|Czech Republic Women|GC System Bulldogs Brno|13|1|4|5|2||czw-26-27|cup|Czech Republic Women|GC System Bulldogs Brno|2|0|1|1|0
 assists: 4
 games: 13
 goals: 1

@@ -1,4 +1,4 @@
-Date: 2026-12-17
+Date: 2026-12-18
 Title: Vojtěch Ott
 Category: players
 Slug: player-ee4ee0c73af92ed7

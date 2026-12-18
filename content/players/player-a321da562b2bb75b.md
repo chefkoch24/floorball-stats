@@ -1,4 +1,4 @@
-Date: 2026-12-17
+Date: 2026-12-18
 Title: Emīls Zaicevs
 Category: players
 Slug: player-a321da562b2bb75b

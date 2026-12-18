@@ -1,4 +1,4 @@
-Date: 2026-12-17
+Date: 2026-12-18
 Title: Henna Kuukasjärvi
 Category: players
 Slug: player-dfb81818e01e356f

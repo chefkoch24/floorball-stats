@@ -1,4 +1,4 @@
-Date: 2026-12-17
+Date: 2026-12-18
 Title: Jānis Plots
 Category: players
 Slug: player-ef355c819e74ffd8
@@ -11,12 +11,12 @@ season_count: 2
 current_season: lv-26-27
 current_season_is_tournament: no
 previous_season: lv-25-26
-current_games: 9
+current_games: 10
 current_goals: 2
 current_assists: 3
 current_points: 5
 current_pim: 2
-regular_games: 9
+regular_games: 10
 regular_goals: 2
 regular_assists: 3
 regular_points: 5
@@ -36,18 +36,18 @@ previous_goals: 6
 previous_assists: 1
 previous_points: 7
 previous_pim: 12
-career_games: 40
+career_games: 41
 career_goals: 8
 career_assists: 4
 career_points: 12
 career_pim: 14
-history_rows_csv: lv-26-27|regular-season|Latvia|Lielvārde/Unihoc|9|2|3|5|2||lv-25-26|playoffs|Latvia|Lielvārde/Unihoc|4|0|0|0|0||lv-25-26|regular-season|Latvia|Lielvārde/Unihoc|27|6|1|7|12
+history_rows_csv: lv-26-27|regular-season|Latvia|Lielvārde/Unihoc|10|2|3|5|2||lv-25-26|playoffs|Latvia|Lielvārde/Unihoc|4|0|0|0|0||lv-25-26|regular-season|Latvia|Lielvārde/Unihoc|27|6|1|7|12
 assists: 3
-games: 9
+games: 10
 goals: 2
 penalties: 1
 phase: regular-season
 pim: 2
 points: 5
-rank: 88
+rank: 89
 season: lv-26-27

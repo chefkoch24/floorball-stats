@@ -1,4 +1,4 @@
-Date: 2026-12-17
+Date: 2026-12-18
 Title: Valérie Žižková
 Category: players
 Slug: player-a8ad88dd557710af
@@ -11,7 +11,7 @@ season_count: 1
 current_season: czw-26-27
 current_season_is_tournament: no
 previous_season: n.a.
-current_games: 15
+current_games: 16
 current_goals: 3
 current_assists: 4
 current_points: 7
@@ -26,7 +26,7 @@ playoff_goals: 0
 playoff_assists: 0
 playoff_points: 0
 playoff_pim: 0
-cup_games: 3
+cup_games: 4
 cup_goals: 3
 cup_assists: 2
 cup_points: 5
@@ -41,7 +41,7 @@ career_goals: 0
 career_assists: 2
 career_points: 2
 career_pim: 0
-history_rows_csv: czw-26-27|regular-season|Czech Republic Women|FBC ČPP MPL STAVEBNINY OSTRAVA|12|0|2|2|0||czw-26-27|cup|Czech Republic Women|FBC ČPP MPL STAVEBNINY OSTRAVA|3|3|2|5|0
+history_rows_csv: czw-26-27|regular-season|Czech Republic Women|FBC ČPP MPL STAVEBNINY OSTRAVA|12|0|2|2|0||czw-26-27|cup|Czech Republic Women|FBC ČPP MPL STAVEBNINY OSTRAVA|4|3|2|5|0
 assists: 2
 games: 12
 goals: 0

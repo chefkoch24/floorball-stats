@@ -1,4 +1,4 @@
-Date: 2026-12-17
+Date: 2026-12-18
 Title: Andrea Wildermuth
 Category: players
 Slug: player-15f68565cafa6a0d

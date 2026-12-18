@@ -1,4 +1,4 @@
-Date: 2026-12-17
+Date: 2026-12-18
 Title: Gvido Lauga
 Category: players
 Slug: player-97fb21327dae3fcb
@@ -49,5 +49,5 @@ penalties: 3
 phase: regular-season
 pim: 6
 points: 21
-rank: 7
+rank: 8
 season: lv-26-27

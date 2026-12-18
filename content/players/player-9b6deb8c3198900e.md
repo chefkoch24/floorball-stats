@@ -1,4 +1,4 @@
-Date: 2026-12-17
+Date: 2026-12-18
 Title: Dominik Dvořák
 Category: players
 Slug: player-9b6deb8c3198900e

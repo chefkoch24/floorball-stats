@@ -1,4 +1,4 @@
-Date: 2026-12-17
+Date: 2026-12-18
 Title: Reinis Kalniņš
 Category: players
 Slug: player-3afe97ee1d505a37
@@ -11,12 +11,12 @@ season_count: 2
 current_season: lv-26-27
 current_season_is_tournament: no
 previous_season: lv-25-26
-current_games: 12
+current_games: 13
 current_goals: 2
 current_assists: 2
 current_points: 4
 current_pim: 2
-regular_games: 12
+regular_games: 13
 regular_goals: 2
 regular_assists: 2
 regular_points: 4
@@ -36,18 +36,18 @@ previous_goals: 3
 previous_assists: 5
 previous_points: 8
 previous_pim: 2
-career_games: 21
+career_games: 22
 career_goals: 5
 career_assists: 7
 career_points: 12
 career_pim: 4
-history_rows_csv: lv-26-27|regular-season|Latvia|Lielvārde/Unihoc|12|2|2|4|2||lv-25-26|regular-season|Latvia|Lielvārde/Unihoc|9|3|5|8|2
+history_rows_csv: lv-26-27|regular-season|Latvia|Lielvārde/Unihoc|13|2|2|4|2||lv-25-26|regular-season|Latvia|Lielvārde/Unihoc|9|3|5|8|2
 assists: 2
-games: 12
+games: 13
 goals: 2
 penalties: 1
 phase: regular-season
 pim: 2
 points: 4
-rank: 97
+rank: 99
 season: lv-26-27

@@ -1,4 +1,4 @@
-Date: 2026-12-17
+Date: 2026-12-18
 Title: Kateřina Kovaříková
 Category: players
 Slug: player-bf5e2a74fb4596f3

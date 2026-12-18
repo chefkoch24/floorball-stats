@@ -1,4 +1,4 @@
-Date: 2026-12-17
+Date: 2026-12-18
 Title: Nicolas Fedorčák
 Category: players
 Slug: player-eb53619de774b8ef

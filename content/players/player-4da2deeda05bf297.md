@@ -1,4 +1,4 @@
-Date: 2026-12-17
+Date: 2026-12-18
 Title: Salome Müller
 Category: players
 Slug: player-4da2deeda05bf297

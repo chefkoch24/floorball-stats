@@ -1,4 +1,4 @@
-Date: 2026-12-17
+Date: 2026-12-18
 Title: Markéta Lenfeldová
 Category: players
 Slug: player-dc9480482fb5d01f
@@ -11,7 +11,7 @@ season_count: 1
 current_season: czw-26-27
 current_season_is_tournament: no
 previous_season: n.a.
-current_games: 14
+current_games: 15
 current_goals: 4
 current_assists: 5
 current_points: 9
@@ -26,7 +26,7 @@ playoff_goals: 0
 playoff_assists: 0
 playoff_points: 0
 playoff_pim: 0
-cup_games: 1
+cup_games: 2
 cup_goals: 0
 cup_assists: 0
 cup_points: 0
@@ -41,7 +41,7 @@ career_goals: 4
 career_assists: 5
 career_points: 9
 career_pim: 0
-history_rows_csv: czw-26-27|regular-season|Czech Republic Women|1. SC TEMPISH Vítkovice|13|4|5|9|0||czw-26-27|cup|Czech Republic Women|1. SC TEMPISH Vítkovice|1|0|0|0|0
+history_rows_csv: czw-26-27|regular-season|Czech Republic Women|1. SC TEMPISH Vítkovice|13|4|5|9|0||czw-26-27|cup|Czech Republic Women|1. SC TEMPISH Vítkovice|2|0|0|0|0
 assists: 5
 games: 13
 goals: 4

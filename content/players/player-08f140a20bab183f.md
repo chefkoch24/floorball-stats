@@ -1,4 +1,4 @@
-Date: 2026-12-17
+Date: 2026-12-18
 Title: Kristers Mucenieks
 Category: players
 Slug: player-08f140a20bab183f

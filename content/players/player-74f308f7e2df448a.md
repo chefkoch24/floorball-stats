@@ -1,4 +1,4 @@
-Date: 2026-12-17
+Date: 2026-12-18
 Title: Emma Ubaleht
 Category: players
 Slug: player-74f308f7e2df448a

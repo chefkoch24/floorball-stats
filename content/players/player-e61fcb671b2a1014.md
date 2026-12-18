@@ -1,4 +1,4 @@
-Date: 2026-12-17
+Date: 2026-12-18
 Title: Ludvig Hemmingberg
 Category: players
 Slug: player-e61fcb671b2a1014

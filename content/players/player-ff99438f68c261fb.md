@@ -1,4 +1,4 @@
-Date: 2026-12-17
+Date: 2026-12-18
 Title: Abigail Mojová
 Category: players
 Slug: player-ff99438f68c261fb
@@ -11,7 +11,7 @@ season_count: 1
 current_season: czw-26-27
 current_season_is_tournament: no
 previous_season: n.a.
-current_games: 17
+current_games: 18
 current_goals: 7
 current_assists: 0
 current_points: 7
@@ -26,7 +26,7 @@ playoff_goals: 0
 playoff_assists: 0
 playoff_points: 0
 playoff_pim: 0
-cup_games: 5
+cup_games: 6
 cup_goals: 4
 cup_assists: 0
 cup_points: 4
@@ -41,7 +41,7 @@ career_goals: 3
 career_assists: 0
 career_points: 3
 career_pim: 0
-history_rows_csv: czw-26-27|regular-season|Czech Republic Women|FBC Intevo Třinec|12|3|0|3|0||czw-26-27|cup|Czech Republic Women|FBC Intevo Třinec|5|4|0|4|0
+history_rows_csv: czw-26-27|regular-season|Czech Republic Women|FBC Intevo Třinec|12|3|0|3|0||czw-26-27|cup|Czech Republic Women|FBC Intevo Třinec|6|4|0|4|0
 assists: 0
 games: 12
 goals: 3

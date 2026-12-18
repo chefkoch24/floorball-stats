@@ -1,4 +1,4 @@
-Date: 2026-12-17
+Date: 2026-12-18
 Title: Nea Hulkko
 Category: players
 Slug: player-009eaf2a1b46d229

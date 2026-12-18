@@ -1,4 +1,4 @@
-Date: 2026-12-17
+Date: 2026-12-18
 Title: Jan Chmelař
 Category: players
 Slug: player-1c4ac7768bd86d34

@@ -1,4 +1,4 @@
-Date: 2026-12-17
+Date: 2026-12-18
 Title: Toms Akmeņlauks
 Category: players
 Slug: player-8b0d1e62c0f5fedd
@@ -11,12 +11,12 @@ season_count: 3
 current_season: lv-26-27
 current_season_is_tournament: no
 previous_season: lv-25-26
-current_games: 7
+current_games: 8
 current_goals: 4
 current_assists: 6
 current_points: 10
 current_pim: 0
-regular_games: 7
+regular_games: 8
 regular_goals: 4
 regular_assists: 6
 regular_points: 10
@@ -36,14 +36,14 @@ previous_goals: 24
 previous_assists: 32
 previous_points: 56
 previous_pim: 18
-career_games: 50
+career_games: 51
 career_goals: 28
 career_assists: 39
 career_points: 67
 career_pim: 18
-history_rows_csv: lv-26-27|regular-season|Latvia|FK Talsi/TNSS/Krauzers|7|4|6|10|0||lv-25-26|playoffs|Latvia|Talsu NSS/Krauzers|12|3|5|8|4||lv-25-26|regular-season|Latvia|Talsu NSS/Krauzers|24|21|27|48|14||wfc-2024|tournament|IFF WFC|Latvia|7|0|1|1|0
+history_rows_csv: lv-26-27|regular-season|Latvia|FK Talsi/TNSS/Krauzers|8|4|6|10|0||lv-25-26|playoffs|Latvia|Talsu NSS/Krauzers|12|3|5|8|4||lv-25-26|regular-season|Latvia|Talsu NSS/Krauzers|24|21|27|48|14||wfc-2024|tournament|IFF WFC|Latvia|7|0|1|1|0
 assists: 6
-games: 7
+games: 8
 goals: 4
 penalties: 0
 phase: regular-season

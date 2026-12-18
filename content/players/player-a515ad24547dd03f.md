@@ -1,4 +1,4 @@
-Date: 2026-12-17
+Date: 2026-12-18
 Title: Aurel Šitár
 Category: players
 Slug: player-a515ad24547dd03f

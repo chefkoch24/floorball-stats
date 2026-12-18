@@ -1,4 +1,4 @@
-Date: 2026-12-17
+Date: 2026-12-18
 Title: Richard Lelák
 Category: players
 Slug: player-226c79ca97ffeb31

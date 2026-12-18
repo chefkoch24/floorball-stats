@@ -1,4 +1,4 @@
-Date: 2026-12-17
+Date: 2026-12-18
 Title: Kevin Rigogiannis
 Category: players
 Slug: player-edf57103af1eb73d

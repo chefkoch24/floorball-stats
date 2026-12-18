@@ -1,4 +1,4 @@
-Date: 2026-12-17
+Date: 2026-12-18
 Title: Treneris Rebeka Laure
 Category: players
 Slug: player-328e5e9c4b7b52ec

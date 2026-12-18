@@ -1,4 +1,4 @@
-Date: 2026-12-17
+Date: 2026-12-18
 Title: Jan Hruška
 Category: players
 Slug: player-b6d9592feddcf480

@@ -1,4 +1,4 @@
-Date: 2026-12-17
+Date: 2026-12-18
 Title: Justus Savolainen
 Category: players
 Slug: player-837bafe5afac341e

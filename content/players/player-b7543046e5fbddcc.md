@@ -1,4 +1,4 @@
-Date: 2026-12-17
+Date: 2026-12-18
 Title: Maarten Mittmann
 Category: players
 Slug: player-b7543046e5fbddcc

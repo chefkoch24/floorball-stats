@@ -1,4 +1,4 @@
-Date: 2026-12-17
+Date: 2026-12-18
 Title: Philip Richter
 Category: players
 Slug: player-ba025e4ef397e54f

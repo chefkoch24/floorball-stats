@@ -1,4 +1,4 @@
-Date: 2026-12-17
+Date: 2026-12-18
 Title: Lukáš Kučera C
 Category: players
 Slug: player-6ea36e26a5bac54c

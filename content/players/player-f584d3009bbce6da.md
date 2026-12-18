@@ -1,4 +1,4 @@
-Date: 2026-12-17
+Date: 2026-12-18
 Title: Daniela Křížová
 Category: players
 Slug: player-f584d3009bbce6da
@@ -11,7 +11,7 @@ season_count: 1
 current_season: czw-26-27
 current_season_is_tournament: no
 previous_season: n.a.
-current_games: 11
+current_games: 12
 current_goals: 2
 current_assists: 1
 current_points: 3
@@ -26,7 +26,7 @@ playoff_goals: 0
 playoff_assists: 0
 playoff_points: 0
 playoff_pim: 0
-cup_games: 1
+cup_games: 2
 cup_goals: 0
 cup_assists: 0
 cup_points: 0
@@ -41,7 +41,7 @@ career_goals: 2
 career_assists: 1
 career_points: 3
 career_pim: 4
-history_rows_csv: czw-26-27|regular-season|Czech Republic Women|Tatran Střešovice|10|2|1|3|4||czw-26-27|cup|Czech Republic Women|Tatran Střešovice|1|0|0|0|0
+history_rows_csv: czw-26-27|regular-season|Czech Republic Women|Tatran Střešovice|10|2|1|3|4||czw-26-27|cup|Czech Republic Women|Tatran Střešovice|2|0|0|0|0
 assists: 1
 games: 10
 goals: 2

@@ -1,4 +1,4 @@
-Date: 2026-12-17
+Date: 2026-12-18
 Title: Jakub Mikulok
 Category: players
 Slug: player-9a12db8f01a618fc

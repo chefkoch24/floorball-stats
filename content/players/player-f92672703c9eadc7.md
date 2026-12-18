@@ -1,4 +1,4 @@
-Date: 2026-12-17
+Date: 2026-12-18
 Title: Senni Luukkonen
 Category: players
 Slug: player-f92672703c9eadc7

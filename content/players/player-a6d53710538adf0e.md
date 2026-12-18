@@ -1,4 +1,4 @@
-Date: 2026-12-17
+Date: 2026-12-18
 Title: Ondřej Jankovský C
 Category: players
 Slug: player-a6d53710538adf0e

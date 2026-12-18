@@ -1,4 +1,4 @@
-Date: 2026-12-17
+Date: 2026-12-18
 Title: Kristers Leksis
 Category: players
 Slug: player-0645aae42e93ab83
@@ -49,5 +49,5 @@ penalties: 4
 phase: regular-season
 pim: 8
 points: 14
-rank: 22
+rank: 23
 season: lv-26-27

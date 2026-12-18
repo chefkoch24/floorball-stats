@@ -1,4 +1,4 @@
-Date: 2026-12-17
+Date: 2026-12-18
 Title: Natálie Königová
 Category: players
 Slug: player-1e4748bfba0f2e7c

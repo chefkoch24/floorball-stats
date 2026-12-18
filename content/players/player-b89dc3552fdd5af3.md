@@ -1,4 +1,4 @@
-Date: 2026-12-17
+Date: 2026-12-18
 Title: Philip Firsbach
 Category: players
 Slug: player-b89dc3552fdd5af3

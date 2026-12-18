@@ -1,4 +1,4 @@
-Date: 2026-12-17
+Date: 2026-12-18
 Title: Emīls Jančevskis
 Category: players
 Slug: player-cab161ec2c56086d

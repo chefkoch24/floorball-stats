@@ -1,4 +1,4 @@
-Date: 2026-12-17
+Date: 2026-12-18
 Title: Ralfs Matīss Balodis
 Category: players
 Slug: player-afef04ab31fa2abd

@@ -1,4 +1,4 @@
-Date: 2026-12-17
+Date: 2026-12-18
 Title: Andrej Nyitray
 Category: players
 Slug: player-bcb8635bf2d32ed9

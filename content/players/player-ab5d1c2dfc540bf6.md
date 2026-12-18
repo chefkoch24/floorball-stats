@@ -1,4 +1,4 @@
-Date: 2026-12-17
+Date: 2026-12-18
 Title: Christian Freij
 Category: players
 Slug: player-ab5d1c2dfc540bf6

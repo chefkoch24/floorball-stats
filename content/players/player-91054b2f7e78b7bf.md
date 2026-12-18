@@ -1,4 +1,4 @@
-Date: 2026-12-17
+Date: 2026-12-18
 Title: Olafs Zvīnis
 Category: players
 Slug: player-91054b2f7e78b7bf
@@ -49,5 +49,5 @@ penalties: 2
 phase: regular-season
 pim: 4
 points: 9
-rank: 47
+rank: 48
 season: lv-26-27

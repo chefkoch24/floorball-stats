@@ -1,4 +1,4 @@
-Date: 2026-12-17
+Date: 2026-12-18
 Title: Lasse Englund
 Category: players
 Slug: player-c1faa910a3afccf0

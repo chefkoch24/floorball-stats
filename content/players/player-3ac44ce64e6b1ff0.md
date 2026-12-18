@@ -1,4 +1,4 @@
-Date: 2026-12-17
+Date: 2026-12-18
 Title: Alvis Dāle
 Category: players
 Slug: player-3ac44ce64e6b1ff0
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 8
-rank: 55
+rank: 56
 season: lv-26-27

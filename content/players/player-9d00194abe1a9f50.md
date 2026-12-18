@@ -1,4 +1,4 @@
-Date: 2026-12-17
+Date: 2026-12-18
 Title: Linus Nestorsson
 Category: players
 Slug: player-9d00194abe1a9f50

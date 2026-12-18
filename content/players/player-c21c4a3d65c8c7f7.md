@@ -1,4 +1,4 @@
-Date: 2026-12-17
+Date: 2026-12-18
 Title: Alva Degerstedt
 Category: players
 Slug: player-c21c4a3d65c8c7f7

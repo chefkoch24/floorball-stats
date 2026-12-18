@@ -1,4 +1,4 @@
-Date: 2026-12-17
+Date: 2026-12-18
 Title: Arttu Salonen
 Category: players
 Slug: player-af11812c27975ecb

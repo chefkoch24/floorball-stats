@@ -1,4 +1,4 @@
-Date: 2026-12-17
+Date: 2026-12-18
 Title: Adam Fliegner
 Category: players
 Slug: player-d235cc1ed83d8cf0

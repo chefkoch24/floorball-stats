@@ -1,4 +1,4 @@
-Date: 2026-12-17
+Date: 2026-12-18
 Title: Pārstāvis Andris Pīlups
 Category: players
 Slug: player-6c18f15badfad087

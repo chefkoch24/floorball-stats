@@ -1,4 +1,4 @@
-Date: 2026-12-17
+Date: 2026-12-18
 Title: Grēta Berga
 Category: players
 Slug: player-c8cbffa4329ede67

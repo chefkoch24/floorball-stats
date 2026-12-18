@@ -1,4 +1,4 @@
-Date: 2026-12-17
+Date: 2026-12-18
 Title: Maël Rychener
 Category: players
 Slug: player-02d8b0daa6b41ff4

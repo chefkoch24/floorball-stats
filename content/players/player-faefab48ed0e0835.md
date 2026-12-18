@@ -1,4 +1,4 @@
-Date: 2026-12-17
+Date: 2026-12-18
 Title: Rasmus Ristimäki
 Category: players
 Slug: player-faefab48ed0e0835

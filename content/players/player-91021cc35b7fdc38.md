@@ -1,4 +1,4 @@
-Date: 2026-12-17
+Date: 2026-12-18
 Title: Andrin Christen
 Category: players
 Slug: player-91021cc35b7fdc38

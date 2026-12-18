@@ -1,4 +1,4 @@
-Date: 2026-12-17
+Date: 2026-12-18
 Title: Richard Cvacho
 Category: players
 Slug: player-d4d5d9dfeee8c994

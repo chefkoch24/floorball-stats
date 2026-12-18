@@ -1,4 +1,4 @@
-Date: 2026-12-17
+Date: 2026-12-18
 Title: Ema Varošová
 Category: players
 Slug: player-50f9c69aa7fcdd5e
@@ -11,11 +11,11 @@ season_count: 1
 current_season: czw-26-27
 current_season_is_tournament: no
 previous_season: n.a.
-current_games: 15
+current_games: 16
 current_goals: 1
 current_assists: 5
 current_points: 6
-current_pim: 0
+current_pim: 2
 regular_games: 10
 regular_goals: 1
 regular_assists: 1
@@ -26,11 +26,11 @@ playoff_goals: 0
 playoff_assists: 0
 playoff_points: 0
 playoff_pim: 0
-cup_games: 5
+cup_games: 6
 cup_goals: 0
 cup_assists: 4
 cup_points: 4
-cup_pim: 0
+cup_pim: 2
 previous_games: 0
 previous_goals: 0
 previous_assists: 0
@@ -41,7 +41,7 @@ career_goals: 1
 career_assists: 1
 career_points: 2
 career_pim: 0
-history_rows_csv: czw-26-27|regular-season|Czech Republic Women|FBC ČPP MPL STAVEBNINY OSTRAVA|10|1|1|2|0||czw-26-27|cup|Czech Republic Women|FBC ČPP MPL STAVEBNINY OSTRAVA|5|0|4|4|0
+history_rows_csv: czw-26-27|regular-season|Czech Republic Women|FBC ČPP MPL STAVEBNINY OSTRAVA|10|1|1|2|0||czw-26-27|cup|Czech Republic Women|FBC ČPP MPL STAVEBNINY OSTRAVA|6|0|4|4|2
 assists: 1
 games: 10
 goals: 1

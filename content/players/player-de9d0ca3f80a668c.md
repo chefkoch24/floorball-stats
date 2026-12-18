@@ -1,4 +1,4 @@
-Date: 2026-12-17
+Date: 2026-12-18
 Title: Noel Hug
 Category: players
 Slug: player-de9d0ca3f80a668c

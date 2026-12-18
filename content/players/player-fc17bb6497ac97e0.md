@@ -1,4 +1,4 @@
-Date: 2026-12-17
+Date: 2026-12-18
 Title: Emma Šlopková
 Category: players
 Slug: player-fc17bb6497ac97e0

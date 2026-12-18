@@ -1,4 +1,4 @@
-Date: 2026-12-17
+Date: 2026-12-18
 Title: Adam Hemerka
 Category: players
 Slug: player-780ee5fc067e198a

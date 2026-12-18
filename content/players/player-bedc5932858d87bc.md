@@ -1,4 +1,4 @@
-Date: 2026-12-17
+Date: 2026-12-18
 Title: Markuss Jansons
 Category: players
 Slug: player-bedc5932858d87bc

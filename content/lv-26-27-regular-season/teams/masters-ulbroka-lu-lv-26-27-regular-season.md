@@ -1,4 +1,4 @@
-Date: 2026-12-16
+Date: 2026-12-17
 Title: Masters Ulbroka/LU
 Category: lv-26-27-regular-season, teams
 Slug: masters-ulbroka-lu-lv-26-27-regular-season-lv-26-27-regular-season
@@ -107,7 +107,7 @@ powerplay_seconds: 3422
 powerplay_third_period: 10
 powerplay_time: 57:02
 powerplay_time_per_goal: 9:30
-rank: 2
+rank: 3
 scoring_ratio: 1.6
 take_the_lead_goals: 17
 take_the_lead_goals_against: 17

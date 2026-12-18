@@ -1,4 +1,4 @@
-Date: 2026-12-17
+Date: 2026-12-18
 Title: Viktória Vargová
 Category: players
 Slug: player-d17483f0813aceb1

@@ -1,4 +1,4 @@
-Date: 2026-12-17
+Date: 2026-12-18
 Title: Kristýna Gajdečková
 Category: players
 Slug: player-9d2acb08d6d0012e
@@ -11,7 +11,7 @@ season_count: 1
 current_season: czw-26-27
 current_season_is_tournament: no
 previous_season: n.a.
-current_games: 16
+current_games: 17
 current_goals: 11
 current_assists: 5
 current_points: 16
@@ -26,7 +26,7 @@ playoff_goals: 0
 playoff_assists: 0
 playoff_points: 0
 playoff_pim: 0
-cup_games: 3
+cup_games: 4
 cup_goals: 4
 cup_assists: 2
 cup_points: 6
@@ -41,7 +41,7 @@ career_goals: 7
 career_assists: 3
 career_points: 10
 career_pim: 4
-history_rows_csv: czw-26-27|regular-season|Czech Republic Women|FBC ČPP MPL STAVEBNINY OSTRAVA|13|7|3|10|4||czw-26-27|cup|Czech Republic Women|FBC ČPP MPL STAVEBNINY OSTRAVA|3|4|2|6|0
+history_rows_csv: czw-26-27|regular-season|Czech Republic Women|FBC ČPP MPL STAVEBNINY OSTRAVA|13|7|3|10|4||czw-26-27|cup|Czech Republic Women|FBC ČPP MPL STAVEBNINY OSTRAVA|4|4|2|6|0
 assists: 3
 games: 13
 goals: 7

@@ -1,4 +1,4 @@
-Date: 2026-12-17
+Date: 2026-12-18
 Title: Jan Pinkas
 Category: players
 Slug: player-8bb7368a2d7ebbbd

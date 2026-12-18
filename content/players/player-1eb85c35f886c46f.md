@@ -1,4 +1,4 @@
-Date: 2026-12-17
+Date: 2026-12-18
 Title: Veera Kauppi
 Category: players
 Slug: player-1eb85c35f886c46f

@@ -1,4 +1,4 @@
-Date: 2026-12-17
+Date: 2026-12-18
 Title: Tomáš Hanák
 Category: players
 Slug: player-6ccb8d3382dddef4

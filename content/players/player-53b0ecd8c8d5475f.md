@@ -1,4 +1,4 @@
-Date: 2026-12-17
+Date: 2026-12-18
 Title: Dāvis Auziņš
 Category: players
 Slug: player-53b0ecd8c8d5475f
@@ -11,15 +11,15 @@ season_count: 2
 current_season: lv-26-27
 current_season_is_tournament: no
 previous_season: lv-25-26
-current_games: 13
-current_goals: 3
+current_games: 14
+current_goals: 4
 current_assists: 3
-current_points: 6
+current_points: 7
 current_pim: 2
-regular_games: 13
-regular_goals: 3
+regular_games: 14
+regular_goals: 4
 regular_assists: 3
-regular_points: 6
+regular_points: 7
 regular_pim: 2
 playoff_games: 0
 playoff_goals: 0
@@ -36,18 +36,18 @@ previous_goals: 3
 previous_assists: 12
 previous_points: 15
 previous_pim: 8
-career_games: 48
-career_goals: 6
+career_games: 49
+career_goals: 7
 career_assists: 15
-career_points: 21
+career_points: 22
 career_pim: 10
-history_rows_csv: lv-26-27|regular-season|Latvia|FK Talsi/TNSS/Krauzers|13|3|3|6|2||lv-25-26|playoffs|Latvia|Talsu NSS/Krauzers|12|0|2|2|2||lv-25-26|regular-season|Latvia|Talsu NSS/Krauzers|23|3|10|13|6
+history_rows_csv: lv-26-27|regular-season|Latvia|FK Talsi/TNSS/Krauzers|14|4|3|7|2||lv-25-26|playoffs|Latvia|Talsu NSS/Krauzers|12|0|2|2|2||lv-25-26|regular-season|Latvia|Talsu NSS/Krauzers|23|3|10|13|6
 assists: 3
-games: 13
-goals: 3
+games: 14
+goals: 4
 penalties: 1
 phase: regular-season
 pim: 2
-points: 6
-rank: 70
+points: 7
+rank: 62
 season: lv-26-27

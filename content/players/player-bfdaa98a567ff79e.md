@@ -1,4 +1,4 @@
-Date: 2026-12-17
+Date: 2026-12-18
 Title: Natália Lauková
 Category: players
 Slug: player-bfdaa98a567ff79e

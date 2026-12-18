@@ -1,4 +1,4 @@
-Date: 2026-12-17
+Date: 2026-12-18
 Title: Tobias Lindström
 Category: players
 Slug: player-8ebf2f89a3b2a716

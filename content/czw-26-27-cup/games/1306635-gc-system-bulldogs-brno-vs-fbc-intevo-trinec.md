@@ -6,20 +6,20 @@ type: game
 game_id: 1306635
 home_team: GC System Bulldogs Brno
 away_team: FBC Intevo Třinec
-attendance: None
-away_goal_diffs_csv: 
-away_goal_minutes_csv: 
+attendance: 55.0
+away_goal_diffs_csv: -1
+away_goal_minutes_csv: 9.78
 away_major_penalty_minutes_csv: 
 away_penalty_ends_csv: 
 away_penalty_goals_csv: 
 away_penalty_minutes_csv: 
 competition_name: Pohár ČF žen
-game_events_b64: 
-game_events_count: 0
-game_state: scheduled
-game_status: Scheduled
-home_goal_diffs_csv: 
-home_goal_minutes_csv: 
+game_events_b64: W3sibWludXRlIjoiMDk6NDciLCJwZXJpb2QiOjEsInRlYW0iOiJGQkMgSW50ZXZvIFTFmWluZWMiLCJzaWRlIjoiYXdheSIsInNjb3JlIjoiMDoxIiwiZXZlbnRfa2luZCI6ImdvYWwiLCJ0aXRsZSI6Ik1hcmvDqXRhIE1pZXN6a292w6EgYmV6IGFzaXN0ZW5jZSIsInRpdGxlX3VpZCI6bnVsbCwiYXNzaXN0IjpudWxsLCJhc3Npc3RfdWlkIjpudWxsLCJ0YWciOiJnb2FsIn0seyJtaW51dGUiOiIxMzowNiIsInBlcmlvZCI6MSwidGVhbSI6IkdDIFN5c3RlbSBCdWxsZG9ncyBCcm5vIiwic2lkZSI6ImhvbWUiLCJzY29yZSI6IjE6MSIsImV2ZW50X2tpbmQiOiJnb2FsIiwidGl0bGUiOiJCYXJib3JhIEphbm/FoW92w6EgYmV6IGFzaXN0ZW5jZSIsInRpdGxlX3VpZCI6bnVsbCwiYXNzaXN0IjpudWxsLCJhc3Npc3RfdWlkIjpudWxsLCJ0YWciOiJnb2FsIn0seyJtaW51dGUiOiIyMDowMCIsInBlcmlvZCI6MSwidGVhbSI6bnVsbCwic2lkZSI6ImJyZWFrIiwic2NvcmUiOm51bGwsImV2ZW50X2tpbmQiOiJicmVhayIsInRpdGxlIjoiRW5kIDFzdCBwZXJpb2QiLCJhc3Npc3QiOm51bGwsInRhZyI6bnVsbH0seyJtaW51dGUiOiIxNjoxMSIsInBlcmlvZCI6MiwidGVhbSI6IkdDIFN5c3RlbSBCdWxsZG9ncyBCcm5vIiwic2lkZSI6ImhvbWUiLCJzY29yZSI6IjI6MSIsImV2ZW50X2tpbmQiOiJnb2FsIiwidGl0bGUiOiJNaWNoYWVsYSDFvcOha292w6EiLCJ0aXRsZV91aWQiOiJwbGF5ZXItYjY4ZjQxNTBhYWVlNjU1NyIsImFzc2lzdCI6IkxpbGlhbmEgQm9sZm92w6EiLCJhc3Npc3RfdWlkIjoicGxheWVyLWI0MzdjNzJkMDhmNDdlMTEiLCJ0YWciOiJnb2FsIn0seyJtaW51dGUiOiIxODo0OSIsInBlcmlvZCI6MiwidGVhbSI6IkdDIFN5c3RlbSBCdWxsZG9ncyBCcm5vIiwic2lkZSI6ImhvbWUiLCJzY29yZSI6IjM6MSIsImV2ZW50X2tpbmQiOiJnb2FsIiwidGl0bGUiOiJBbm5hIEJydWNow6HEjWtvdsOhIGJleiBhc2lzdGVuY2UiLCJ0aXRsZV91aWQiOm51bGwsImFzc2lzdCI6bnVsbCwiYXNzaXN0X3VpZCI6bnVsbCwidGFnIjoiZ29hbCJ9LHsibWludXRlIjoiNDA6MDAiLCJwZXJpb2QiOjIsInRlYW0iOm51bGwsInNpZGUiOiJicmVhayIsInNjb3JlIjpudWxsLCJldmVudF9raW5kIjoiYnJlYWsiLCJ0aXRsZSI6IkVuZCAybmQgcGVyaW9kIiwiYXNzaXN0IjpudWxsLCJ0YWciOm51bGx9LHsibWludXRlIjoiMjE6MTAiLCJwZXJpb2QiOjIsInRlYW0iOiJHQyBTeXN0ZW0gQnVsbGRvZ3MgQnJubyIsInNpZGUiOiJob21lIiwic2NvcmUiOiI0OjEiLCJldmVudF9raW5kIjoiZ29hbCIsInRpdGxlIjoiQWTDqWxhIMSMw6FzdGXEjWtvdsOhIiwidGl0bGVfdWlkIjoicGxheWVyLWMyMzA0YzZjMjJiMGZkMzQiLCJhc3Npc3QiOiJLYXJvbGluYSBCYXJ0b8WIa292w6EiLCJhc3Npc3RfdWlkIjoicGxheWVyLTRjMjQyYzY5NWIxMmFhZGUiLCJ0YWciOiJnb2FsIn0seyJtaW51dGUiOiIyNDoxNyIsInBlcmlvZCI6MiwidGVhbSI6IkdDIFN5c3RlbSBCdWxsZG9ncyBCcm5vIiwic2lkZSI6ImhvbWUiLCJzY29yZSI6IjU6MSIsImV2ZW50X2tpbmQiOiJnb2FsIiwidGl0bGUiOiJBZMOpbGEgxIzDoXN0ZcSNa292w6EiLCJ0aXRsZV91aWQiOiJwbGF5ZXItYzIzMDRjNmMyMmIwZmQzNCIsImFzc2lzdCI6IkJhcmJvcmEgSmFub8Whb3bDoSIsImFzc2lzdF91aWQiOiJwbGF5ZXItMzY1OTk2MzBiNjc0N2U5ZiIsInRhZyI6ImdvYWwifSx7Im1pbnV0ZSI6IjI1OjQ1IiwicGVyaW9kIjoyLCJ0ZWFtIjoiR0MgU3lzdGVtIEJ1bGxkb2dzIEJybm8iLCJzaWRlIjoiaG9tZSIsInNjb3JlIjoiNjoxIiwiZXZlbnRfa2luZCI6ImdvYWwiLCJ0aXRsZSI6IkxvdGEgTmFqc3JvdsOhIiwidGl0bGVfdWlkIjoicGxheWVyLTM0MDEwYjIyNWZkOTM0NWUiLCJhc3Npc3QiOiJMZW5rYSBWb2rDocSNa292w6EiLCJhc3Npc3RfdWlkIjoicGxheWVyLTg5NTg5N2IwMjg0YWM3NWYiLCJ0YWciOiJnb2FsIn0seyJtaW51dGUiOiIzNzoxMCIsInBlcmlvZCI6MywidGVhbSI6IkdDIFN5c3RlbSBCdWxsZG9ncyBCcm5vIiwic2lkZSI6ImhvbWUiLCJzY29yZSI6Ijc6MSIsImV2ZW50X2tpbmQiOiJnb2FsIiwidGl0bGUiOiJCYXJib3JhIEphxaFrb3bDoSIsInRpdGxlX3VpZCI6InBsYXllci0zZjI0YWNkMWZjZjI2NjBkIiwiYXNzaXN0IjoiQW5uYSBCcnVjaMOhxI1rb3bDoSIsImFzc2lzdF91aWQiOiJwbGF5ZXItYjIwYWJiMmZiNzcyNjhhNiIsInRhZyI6ImdvYWwifSx7Im1pbnV0ZSI6IjQzOjU4IiwicGVyaW9kIjozLCJ0ZWFtIjoiR0MgU3lzdGVtIEJ1bGxkb2dzIEJybm8iLCJzaWRlIjoiaG9tZSIsInNjb3JlIjoiODoxIiwiZXZlbnRfa2luZCI6ImdvYWwiLCJ0aXRsZSI6IkJhcmJvcmEgSmFub8Whb3bDoSIsInRpdGxlX3VpZCI6InBsYXllci0zNjU5OTYzMGI2NzQ3ZTlmIiwiYXNzaXN0IjoiS2Fyb2xpbmEgQmFydG/FiGtvdsOhIiwiYXNzaXN0X3VpZCI6InBsYXllci00YzI0MmM2OTViMTJhYWRlIiwidGFnIjoiZ29hbCJ9LHsibWludXRlIjoiNDQ6NTIiLCJwZXJpb2QiOjMsInRlYW0iOiJHQyBTeXN0ZW0gQnVsbGRvZ3MgQnJubyIsInNpZGUiOiJob21lIiwic2NvcmUiOiI5OjEiLCJldmVudF9raW5kIjoiZ29hbCIsInRpdGxlIjoiTGVua2EgVm9qw6HEjWtvdsOhIiwidGl0bGVfdWlkIjoicGxheWVyLTg5NTg5N2IwMjg0YWM3NWYiLCJhc3Npc3QiOiJOaWtvbCBLb3bDoXJuw61rb3bDoSIsImFzc2lzdF91aWQiOiJwbGF5ZXItNTdlN2Y5M2ZhYjUwYmRhNiIsInRhZyI6ImdvYWwifV0=
+game_events_count: 12
+game_state: played
+game_status: None
+home_goal_diffs_csv: 0,1,2,3,4,5,6,7,8
+home_goal_minutes_csv: 13.1,36.18,38.82,21.17,24.28,25.75,37.17,43.97,44.87
 home_major_penalty_minutes_csv: 
 home_penalty_ends_csv: 
 home_penalty_goals_csv: 
@@ -72,13 +72,13 @@ pregame_h2h_special_away_pk_eff: 80.0
 pregame_h2h_special_away_pp_eff: 25.0
 pregame_h2h_special_home_pk_eff: n.a.
 pregame_h2h_special_home_pp_eff: n.a.
-result_string: None
-start_time: 20:00
-timeline_away_goals_csv: 0
-timeline_diffs_csv: 0
-timeline_home_goals_csv: 0
+result_string: 9:1
+start_time: 09:47
+timeline_away_goals_csv: 0,1,1,1,1,1,1,1,1,1,1
+timeline_diffs_csv: 0,-1,0,1,2,3,4,5,6,7,8
+timeline_home_goals_csv: 0,0,1,2,3,4,5,6,7,8,9
 timeline_max_minute: 60.0
-timeline_minutes_csv: 0.0
+timeline_minutes_csv: 0.0,9.78,13.1,36.18,38.82,21.17,24.28,25.75,37.17,43.97,44.87
 tournament_stage_label: čtvrtfinále
 tournament_stage_type: elimination
 venue: Kategorie II SH SportPoint Brno
@@ -94,34 +94,34 @@ home_boxplay_third_period: 0
 home_close_game_loss: 0
 home_close_game_overtime: 0
 home_close_game_win: 0
-home_draws: 1
-home_equalizer_goals: 0
+home_draws: 0
+home_equalizer_goals: 1
 home_equalizer_goals_against: 0
 home_first_goal_of_match: 0
-home_first_goal_of_match_against: 0
-home_games: 0
-home_goal_difference: 0
-home_goals: 0
-home_goals_against: 0
+home_first_goal_of_match_against: 1
+home_games: 1
+home_goal_difference: 8
+home_goals: 9
+home_goals_against: 1
 home_goals_against_away: 0
-home_goals_against_home: 0
+home_goals_against_home: 1
 home_goals_against_in_boxplay: 0
 home_goals_against_in_powerplay: 0
 home_goals_away: 0
-home_goals_home: 0
+home_goals_home: 9
 home_goals_in_boxplay: 0
-home_goals_in_first_period: 0
-home_goals_in_first_period_against: 0
+home_goals_in_first_period: 1
+home_goals_in_first_period_against: 1
 home_goals_in_overtime: 0
 home_goals_in_overtime_against: 0
 home_goals_in_penalty_shootout: 0
 home_goals_in_penalty_shootout_against: 0
 home_goals_in_powerplay: 0
-home_goals_in_second_period: 0
+home_goals_in_second_period: 5
 home_goals_in_second_period_against: 0
-home_goals_in_third_period: 0
+home_goals_in_third_period: 3
 home_goals_in_third_period_against: 0
-home_home_points: 1
+home_home_points: 3
 home_loss_1: 0
 home_losses: 0
 home_over_time_losses: 0
@@ -139,15 +139,15 @@ home_penalty_shootout_wins: 0
 home_penalty_shot_goals: 0
 home_penalty_shot_goals_against: 0
 home_penalty_third_period: 0
-home_points: 1
-home_points_after_55_min: 0
-home_points_after_58_min: 0
-home_points_after_59_min: 0
-home_points_after_first_period: 0
-home_points_after_second_period: 0
-home_points_after_third_period: 0
+home_points: 3
+home_points_after_55_min: 3
+home_points_after_58_min: 3
+home_points_after_59_min: 3
+home_points_after_first_period: 1
+home_points_after_second_period: 3
+home_points_after_third_period: 3
 home_points_max_difference_2: 0
-home_points_more_2_difference: 0
+home_points_more_2_difference: 3
 home_powerplay: 0
 home_powerplay_efficiency: n.a.
 home_powerplay_first_period: 0
@@ -155,11 +155,11 @@ home_powerplay_overtime: 0
 home_powerplay_second_period: 0
 home_powerplay_seconds: 0
 home_powerplay_third_period: 0
-home_take_the_lead_goals: 0
-home_take_the_lead_goals_against: 0
+home_take_the_lead_goals: 1
+home_take_the_lead_goals_against: 1
 home_win_1: 0
-home_wins: 0
-away_away_points: 1
+home_wins: 1
+away_away_points: 0
 away_boxplay: 0
 away_boxplay_efficiency: n.a.
 away_boxplay_first_period: 0
@@ -170,36 +170,36 @@ away_boxplay_third_period: 0
 away_close_game_loss: 0
 away_close_game_overtime: 0
 away_close_game_win: 0
-away_draws: 1
+away_draws: 0
 away_equalizer_goals: 0
-away_equalizer_goals_against: 0
-away_first_goal_of_match: 0
+away_equalizer_goals_against: 1
+away_first_goal_of_match: 1
 away_first_goal_of_match_against: 0
-away_games: 0
-away_goal_difference: 0
-away_goals: 0
-away_goals_against: 0
-away_goals_against_away: 0
+away_games: 1
+away_goal_difference: -8
+away_goals: 1
+away_goals_against: 9
+away_goals_against_away: 9
 away_goals_against_home: 0
 away_goals_against_in_boxplay: 0
 away_goals_against_in_powerplay: 0
-away_goals_away: 0
+away_goals_away: 1
 away_goals_home: 0
 away_goals_in_boxplay: 0
-away_goals_in_first_period: 0
-away_goals_in_first_period_against: 0
+away_goals_in_first_period: 1
+away_goals_in_first_period_against: 1
 away_goals_in_overtime: 0
 away_goals_in_overtime_against: 0
 away_goals_in_penalty_shootout: 0
 away_goals_in_penalty_shootout_against: 0
 away_goals_in_powerplay: 0
 away_goals_in_second_period: 0
-away_goals_in_second_period_against: 0
+away_goals_in_second_period_against: 5
 away_goals_in_third_period: 0
-away_goals_in_third_period_against: 0
+away_goals_in_third_period_against: 3
 away_home_points: 0
 away_loss_1: 0
-away_losses: 0
+away_losses: 1
 away_over_time_losses: 0
 away_over_time_wins: 0
 away_penalties: 0
@@ -215,11 +215,11 @@ away_penalty_shootout_wins: 0
 away_penalty_shot_goals: 0
 away_penalty_shot_goals_against: 0
 away_penalty_third_period: 0
-away_points: 1
+away_points: 0
 away_points_after_55_min: 0
 away_points_after_58_min: 0
 away_points_after_59_min: 0
-away_points_after_first_period: 0
+away_points_after_first_period: 1
 away_points_after_second_period: 0
 away_points_after_third_period: 0
 away_points_max_difference_2: 0
@@ -231,8 +231,8 @@ away_powerplay_overtime: 0
 away_powerplay_second_period: 0
 away_powerplay_seconds: 0
 away_powerplay_third_period: 0
-away_take_the_lead_goals: 0
-away_take_the_lead_goals_against: 0
+away_take_the_lead_goals: 1
+away_take_the_lead_goals_against: 1
 away_win_1: 0
 away_wins: 0
 home_pregame_away_points: 3

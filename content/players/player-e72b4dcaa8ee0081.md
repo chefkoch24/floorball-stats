@@ -1,4 +1,4 @@
-Date: 2026-12-17
+Date: 2026-12-18
 Title: Albin Lundell
 Category: players
 Slug: player-e72b4dcaa8ee0081

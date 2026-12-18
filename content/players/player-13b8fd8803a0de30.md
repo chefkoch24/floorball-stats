@@ -1,4 +1,4 @@
-Date: 2026-12-17
+Date: 2026-12-18
 Title: Isak Dorell
 Category: players
 Slug: player-13b8fd8803a0de30

@@ -1,4 +1,4 @@
-Date: 2026-12-17
+Date: 2026-12-18
 Title: Martin Svatoň
 Category: players
 Slug: player-ed2f2a9283a807b4

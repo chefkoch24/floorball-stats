@@ -1,4 +1,4 @@
-Date: 2026-12-17
+Date: 2026-12-18
 Title: Ebba André
 Category: players
 Slug: player-34ae2aeb2db9610c

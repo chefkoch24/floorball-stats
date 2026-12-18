@@ -1,4 +1,4 @@
-Date: 2026-12-17
+Date: 2026-12-18
 Title: Zuzana Štípková
 Category: players
 Slug: player-ad7e8de710394aa0
@@ -11,10 +11,10 @@ season_count: 1
 current_season: czw-26-27
 current_season_is_tournament: no
 previous_season: n.a.
-current_games: 14
+current_games: 15
 current_goals: 5
-current_assists: 9
-current_points: 14
+current_assists: 10
+current_points: 15
 current_pim: 2
 regular_games: 13
 regular_goals: 5
@@ -26,10 +26,10 @@ playoff_goals: 0
 playoff_assists: 0
 playoff_points: 0
 playoff_pim: 0
-cup_games: 1
+cup_games: 2
 cup_goals: 0
-cup_assists: 1
-cup_points: 1
+cup_assists: 2
+cup_points: 2
 cup_pim: 0
 previous_games: 0
 previous_goals: 0
@@ -41,7 +41,7 @@ career_goals: 5
 career_assists: 8
 career_points: 13
 career_pim: 2
-history_rows_csv: czw-26-27|regular-season|Czech Republic Women|Tatran Střešovice|13|5|8|13|2||czw-26-27|cup|Czech Republic Women|Tatran Střešovice|1|0|1|1|0
+history_rows_csv: czw-26-27|regular-season|Czech Republic Women|Tatran Střešovice|13|5|8|13|2||czw-26-27|cup|Czech Republic Women|Tatran Střešovice|2|0|2|2|0
 assists: 8
 games: 13
 goals: 5

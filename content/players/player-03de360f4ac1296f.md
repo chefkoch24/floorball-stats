@@ -1,4 +1,4 @@
-Date: 2026-12-17
+Date: 2026-12-18
 Title: Valtteri Koskinen
 Category: players
 Slug: player-03de360f4ac1296f

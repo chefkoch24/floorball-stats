@@ -1,4 +1,4 @@
-Date: 2026-12-17
+Date: 2026-12-18
 Title: Artis Raitums
 Category: players
 Slug: player-4b211c3f5dc8e968
@@ -49,5 +49,5 @@ penalties: 3
 phase: regular-season
 pim: 6
 points: 7
-rank: 67
+rank: 68
 season: lv-26-27

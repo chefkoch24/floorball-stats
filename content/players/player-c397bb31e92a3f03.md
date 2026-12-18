@@ -1,4 +1,4 @@
-Date: 2026-12-17
+Date: 2026-12-18
 Title: Malwina Zagórska
 Category: players
 Slug: player-c397bb31e92a3f03
@@ -11,7 +11,7 @@ season_count: 1
 current_season: czw-26-27
 current_season_is_tournament: no
 previous_season: n.a.
-current_games: 14
+current_games: 15
 current_goals: 5
 current_assists: 3
 current_points: 8
@@ -26,7 +26,7 @@ playoff_goals: 0
 playoff_assists: 0
 playoff_points: 0
 playoff_pim: 0
-cup_games: 1
+cup_games: 2
 cup_goals: 0
 cup_assists: 1
 cup_points: 1
@@ -41,7 +41,7 @@ career_goals: 5
 career_assists: 2
 career_points: 7
 career_pim: 2
-history_rows_csv: czw-26-27|regular-season|Czech Republic Women|Tatran Střešovice|13|5|2|7|2||czw-26-27|cup|Czech Republic Women|Tatran Střešovice|1|0|1|1|0
+history_rows_csv: czw-26-27|regular-season|Czech Republic Women|Tatran Střešovice|13|5|2|7|2||czw-26-27|cup|Czech Republic Women|Tatran Střešovice|2|0|1|1|0
 assists: 2
 games: 13
 goals: 5

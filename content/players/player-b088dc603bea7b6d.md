@@ -1,4 +1,4 @@
-Date: 2026-12-17
+Date: 2026-12-18
 Title: Lasse Fischer
 Category: players
 Slug: player-b088dc603bea7b6d

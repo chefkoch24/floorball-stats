@@ -1,4 +1,4 @@
-Date: 2026-12-17
+Date: 2026-12-18
 Title: Jakub Bohuslávek
 Category: players
 Slug: player-99466b9ed9b6fa5f

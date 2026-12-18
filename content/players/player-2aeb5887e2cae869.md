@@ -1,4 +1,4 @@
-Date: 2026-12-17
+Date: 2026-12-18
 Title: Ondřej Trčka
 Category: players
 Slug: player-2aeb5887e2cae869

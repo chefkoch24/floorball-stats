@@ -1,4 +1,4 @@
-Date: 2026-12-17
+Date: 2026-12-18
 Title: Jānis Ragovskis
 Category: players
 Slug: player-7b5dfac3765e6f32
@@ -11,15 +11,15 @@ season_count: 4
 current_season: lv-26-27
 current_season_is_tournament: no
 previous_season: lv-25-26
-current_games: 12
+current_games: 13
 current_goals: 14
-current_assists: 6
-current_points: 20
+current_assists: 8
+current_points: 22
 current_pim: 4
-regular_games: 12
+regular_games: 13
 regular_goals: 14
-regular_assists: 6
-regular_points: 20
+regular_assists: 8
+regular_points: 22
 regular_pim: 4
 playoff_games: 0
 playoff_goals: 0
@@ -36,18 +36,18 @@ previous_goals: 46
 previous_assists: 28
 previous_points: 74
 previous_pim: 6
-career_games: 60
+career_games: 61
 career_goals: 62
-career_assists: 38
-career_points: 100
+career_assists: 40
+career_points: 102
 career_pim: 12
-history_rows_csv: lv-26-27|regular-season|Latvia|FK Talsi/TNSS/Krauzers|12|14|6|20|4||lv-25-26|playoffs|Latvia|Talsu NSS/Krauzers|12|5|5|10|2||lv-25-26|regular-season|Latvia|Talsu NSS/Krauzers|27|41|23|64|4||wfc-2026|tournament|IFF WFC|Latvia|2|0|2|2|2||wfc-2024|tournament|IFF WFC|Latvia|7|2|2|4|0
-assists: 6
-games: 12
+history_rows_csv: lv-26-27|regular-season|Latvia|FK Talsi/TNSS/Krauzers|13|14|8|22|4||lv-25-26|playoffs|Latvia|Talsu NSS/Krauzers|12|5|5|10|2||lv-25-26|regular-season|Latvia|Talsu NSS/Krauzers|27|41|23|64|4||wfc-2026|tournament|IFF WFC|Latvia|2|0|2|2|2||wfc-2024|tournament|IFF WFC|Latvia|7|2|2|4|0
+assists: 8
+games: 13
 goals: 14
 penalties: 2
 phase: regular-season
 pim: 4
-points: 20
-rank: 8
+points: 22
+rank: 6
 season: lv-26-27

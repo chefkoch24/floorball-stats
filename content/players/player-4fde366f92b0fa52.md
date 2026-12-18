@@ -1,4 +1,4 @@
-Date: 2026-12-17
+Date: 2026-12-18
 Title: Samuli Markus Kolho
 Category: players
 Slug: player-4fde366f92b0fa52

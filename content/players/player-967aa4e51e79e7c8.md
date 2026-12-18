@@ -1,4 +1,4 @@
-Date: 2026-12-17
+Date: 2026-12-18
 Title: Kate Meldere
 Category: players
 Slug: player-967aa4e51e79e7c8

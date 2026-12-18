@@ -1,4 +1,4 @@
-Date: 2026-12-17
+Date: 2026-12-18
 Title: Erlend Vestby Softing
 Category: players
 Slug: player-e648823e073bacc9

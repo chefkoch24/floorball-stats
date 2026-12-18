@@ -1,4 +1,4 @@
-Date: 2026-12-17
+Date: 2026-12-18
 Title: Lassi Tuhkanen
 Category: players
 Slug: player-f3465bddcb445bfb

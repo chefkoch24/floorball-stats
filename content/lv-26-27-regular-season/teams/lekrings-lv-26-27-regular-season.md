@@ -1,4 +1,4 @@
-Date: 2026-12-16
+Date: 2026-12-17
 Title: Lekrings
 Category: lv-26-27-regular-season, teams
 Slug: lekrings-lv-26-27-regular-season-lv-26-27-regular-season

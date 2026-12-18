@@ -1,4 +1,4 @@
-Date: 2026-12-17
+Date: 2026-12-18
 Title: Pavel Vítek
 Category: players
 Slug: player-08bba119bb8c7d03

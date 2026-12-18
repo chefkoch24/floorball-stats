@@ -6,20 +6,20 @@ type: game
 game_id: 1307498
 home_team: Wizards SO Praha 10
 away_team: Tatran Střešovice
-attendance: None
-away_goal_diffs_csv: 
-away_goal_minutes_csv: 
+attendance: 96.0
+away_goal_diffs_csv: -1,-2,-2,-2,-3,-4
+away_goal_minutes_csv: 3.48,31.58,37.12,51.87,57.75,59.55
 away_major_penalty_minutes_csv: 
 away_penalty_ends_csv: 
 away_penalty_goals_csv: 
 away_penalty_minutes_csv: 
 competition_name: Pohár ČF mužů
-game_events_b64: 
-game_events_count: 0
-game_state: scheduled
-game_status: Scheduled
-home_goal_diffs_csv: 
-home_goal_minutes_csv: 
+game_events_b64: W3sibWludXRlIjoiMDM6MjkiLCJwZXJpb2QiOjEsInRlYW0iOiJUYXRyYW4gU3TFmWXFoW92aWNlIiwic2lkZSI6ImF3YXkiLCJzY29yZSI6IjA6MSIsImV2ZW50X2tpbmQiOiJnb2FsIiwidGl0bGUiOiLFoGltb24gVmF2cm91xaFlayIsInRpdGxlX3VpZCI6InBsYXllci1jODFkOGE3NjIyODMxYTE0IiwiYXNzaXN0IjoiSm9uw6HFoSBUdW1hIiwiYXNzaXN0X3VpZCI6InBsYXllci0wMjU2NjQ5MWFhZWMzMDMyIiwidGFnIjoiZ29hbCJ9LHsibWludXRlIjoiMjA6MDAiLCJwZXJpb2QiOjEsInRlYW0iOm51bGwsInNpZGUiOiJicmVhayIsInNjb3JlIjpudWxsLCJldmVudF9raW5kIjoiYnJlYWsiLCJ0aXRsZSI6IkVuZCAxc3QgcGVyaW9kIiwiYXNzaXN0IjpudWxsLCJ0YWciOm51bGx9LHsibWludXRlIjoiNDA6MDAiLCJwZXJpb2QiOjIsInRlYW0iOm51bGwsInNpZGUiOiJicmVhayIsInNjb3JlIjpudWxsLCJldmVudF9raW5kIjoiYnJlYWsiLCJ0aXRsZSI6IkVuZCAybmQgcGVyaW9kIiwiYXNzaXN0IjpudWxsLCJ0YWciOm51bGx9LHsibWludXRlIjoiMzE6MzUiLCJwZXJpb2QiOjIsInRlYW0iOiJUYXRyYW4gU3TFmWXFoW92aWNlIiwic2lkZSI6ImF3YXkiLCJzY29yZSI6IjA6MiIsImV2ZW50X2tpbmQiOiJnb2FsIiwidGl0bGUiOiJKYWt1YiBaYWNob3ZhbCIsInRpdGxlX3VpZCI6InBsYXllci02YTYyMTU1OTlmNzFhMjRiIiwiYXNzaXN0IjoiSmFuIE1hdG91xaEiLCJhc3Npc3RfdWlkIjoicGxheWVyLTczZmQzMTc2Njk3NGU0YmQiLCJ0YWciOiJnb2FsIn0seyJtaW51dGUiOiIzMjoxMSIsInBlcmlvZCI6MiwidGVhbSI6IldpemFyZHMgU08gUHJhaGEgMTAiLCJzaWRlIjoiaG9tZSIsInNjb3JlIjoiMToyIiwiZXZlbnRfa2luZCI6ImdvYWwiLCJ0aXRsZSI6IlZvanTEm2NoIFNlZW1hbiIsInRpdGxlX3VpZCI6bnVsbCwiYXNzaXN0IjoiTWF0xJtqIEJlZG7DocWZIiwiYXNzaXN0X3VpZCI6InBsYXllci1iZTY4NGNhZDNhY2JlOWM4IiwidGFnIjoiZ29hbCJ9LHsibWludXRlIjoiMzc6MDciLCJwZXJpb2QiOjIsInRlYW0iOiJUYXRyYW4gU3TFmWXFoW92aWNlIiwic2lkZSI6ImF3YXkiLCJzY29yZSI6IjE6MyIsImV2ZW50X2tpbmQiOiJnb2FsIiwidGl0bGUiOiJBZGFtIEJ1cmXFoSIsInRpdGxlX3VpZCI6InBsYXllci0zZTg4YWYxNzViMGFhZGI0IiwiYXNzaXN0IjoiSmFuIFByb2Now6F6a2EiLCJhc3Npc3RfdWlkIjoicGxheWVyLTVmOGZmZDc3YTVlYjNkYjgiLCJ0YWciOiJnb2FsIn0seyJtaW51dGUiOiI0MzoyOCIsInBlcmlvZCI6MywidGVhbSI6IldpemFyZHMgU08gUHJhaGEgMTAiLCJzaWRlIjoiaG9tZSIsInNjb3JlIjoiMjozIiwiZXZlbnRfa2luZCI6ImdvYWwiLCJ0aXRsZSI6IkZpbGlwIMSMZXJuw70gYmV6IGFzaXN0ZW5jZSIsInRpdGxlX3VpZCI6bnVsbCwiYXNzaXN0IjpudWxsLCJhc3Npc3RfdWlkIjpudWxsLCJ0YWciOiJnb2FsIn0seyJtaW51dGUiOiI1MTo1MiIsInBlcmlvZCI6MywidGVhbSI6IlRhdHJhbiBTdMWZZcWhb3ZpY2UiLCJzaWRlIjoiYXdheSIsInNjb3JlIjoiMjo0IiwiZXZlbnRfa2luZCI6ImdvYWwiLCJ0aXRsZSI6IkpvbsOhxaEgVHVtYSIsInRpdGxlX3VpZCI6InBsYXllci0wMjU2NjQ5MWFhZWMzMDMyIiwiYXNzaXN0IjoiUGV0ciBNYWplciIsImFzc2lzdF91aWQiOiJwbGF5ZXItYmRhMWQ2N2RhMjBiOTY2YiIsInRhZyI6ImdvYWwifSx7Im1pbnV0ZSI6IjU3OjQ1IiwicGVyaW9kIjozLCJ0ZWFtIjoiVGF0cmFuIFN0xZllxaFvdmljZSIsInNpZGUiOiJhd2F5Iiwic2NvcmUiOiIyOjUiLCJldmVudF9raW5kIjoiZ29hbCIsInRpdGxlIjoiUmFkZWsgSGFuw6FrIiwidGl0bGVfdWlkIjoicGxheWVyLWEwODMyNzEwOTI0ZWQxYWQiLCJhc3Npc3QiOiJNYXTEm2ogxIxlbGFrb3Zza8O9IiwiYXNzaXN0X3VpZCI6InBsYXllci1kMGRhNTkwZDI3YzE1Y2MwIiwidGFnIjoiZ29hbCJ9LHsibWludXRlIjoiNTk6MzMiLCJwZXJpb2QiOjMsInRlYW0iOiJUYXRyYW4gU3TFmWXFoW92aWNlIiwic2lkZSI6ImF3YXkiLCJzY29yZSI6IjI6NiIsImV2ZW50X2tpbmQiOiJnb2FsIiwidGl0bGUiOiJKb27DocWhIFR1bWEiLCJ0aXRsZV91aWQiOiJwbGF5ZXItMDI1NjY0OTFhYWVjMzAzMiIsImFzc2lzdCI6Ik1hdMO6xaEgRmlhbSIsImFzc2lzdF91aWQiOiJwbGF5ZXItYjczOTA3ZWVhM2VjYTc2ZiIsInRhZyI6ImdvYWwifV0=
+game_events_count: 10
+game_state: played
+game_status: None
+home_goal_diffs_csv: -1,-1
+home_goal_minutes_csv: 32.18,43.47
 home_major_penalty_minutes_csv: 
 home_penalty_ends_csv: 
 home_penalty_goals_csv: 
@@ -72,13 +72,13 @@ pregame_h2h_special_away_pk_eff: n.a.
 pregame_h2h_special_away_pp_eff: n.a.
 pregame_h2h_special_home_pk_eff: 57.14
 pregame_h2h_special_home_pp_eff: 40.0
-result_string: None
-start_time: 20:30
-timeline_away_goals_csv: 0
-timeline_diffs_csv: 0
-timeline_home_goals_csv: 0
+result_string: 2:6
+start_time: 03:29
+timeline_away_goals_csv: 0,1,2,2,3,3,4,5,6
+timeline_diffs_csv: 0,-1,-2,-1,-2,-1,-2,-3,-4
+timeline_home_goals_csv: 0,0,0,1,1,2,2,2,2
 timeline_max_minute: 60.0
-timeline_minutes_csv: 0.0
+timeline_minutes_csv: 0.0,3.48,31.58,32.18,37.12,43.47,51.87,57.75,59.55
 tournament_stage_label: osmifinále
 tournament_stage_type: elimination
 venue: Kategorie III SH ZŠ Kunratice
@@ -94,36 +94,36 @@ home_boxplay_third_period: 0
 home_close_game_loss: 0
 home_close_game_overtime: 0
 home_close_game_win: 0
-home_draws: 1
+home_draws: 0
 home_equalizer_goals: 0
 home_equalizer_goals_against: 0
 home_first_goal_of_match: 0
-home_first_goal_of_match_against: 0
-home_games: 0
-home_goal_difference: 0
-home_goals: 0
-home_goals_against: 0
+home_first_goal_of_match_against: 1
+home_games: 1
+home_goal_difference: -4
+home_goals: 2
+home_goals_against: 6
 home_goals_against_away: 0
-home_goals_against_home: 0
+home_goals_against_home: 6
 home_goals_against_in_boxplay: 0
 home_goals_against_in_powerplay: 0
 home_goals_away: 0
-home_goals_home: 0
+home_goals_home: 2
 home_goals_in_boxplay: 0
 home_goals_in_first_period: 0
-home_goals_in_first_period_against: 0
+home_goals_in_first_period_against: 1
 home_goals_in_overtime: 0
 home_goals_in_overtime_against: 0
 home_goals_in_penalty_shootout: 0
 home_goals_in_penalty_shootout_against: 0
 home_goals_in_powerplay: 0
-home_goals_in_second_period: 0
-home_goals_in_second_period_against: 0
-home_goals_in_third_period: 0
-home_goals_in_third_period_against: 0
-home_home_points: 1
+home_goals_in_second_period: 1
+home_goals_in_second_period_against: 2
+home_goals_in_third_period: 1
+home_goals_in_third_period_against: 3
+home_home_points: 0
 home_loss_1: 0
-home_losses: 0
+home_losses: 1
 home_over_time_losses: 0
 home_over_time_wins: 0
 home_penalties: 0
@@ -139,7 +139,7 @@ home_penalty_shootout_wins: 0
 home_penalty_shot_goals: 0
 home_penalty_shot_goals_against: 0
 home_penalty_third_period: 0
-home_points: 1
+home_points: 0
 home_points_after_55_min: 0
 home_points_after_58_min: 0
 home_points_after_59_min: 0
@@ -156,10 +156,10 @@ home_powerplay_second_period: 0
 home_powerplay_seconds: 0
 home_powerplay_third_period: 0
 home_take_the_lead_goals: 0
-home_take_the_lead_goals_against: 0
+home_take_the_lead_goals_against: 1
 home_win_1: 0
 home_wins: 0
-away_away_points: 1
+away_away_points: 3
 away_boxplay: 0
 away_boxplay_efficiency: n.a.
 away_boxplay_first_period: 0
@@ -170,33 +170,33 @@ away_boxplay_third_period: 0
 away_close_game_loss: 0
 away_close_game_overtime: 0
 away_close_game_win: 0
-away_draws: 1
+away_draws: 0
 away_equalizer_goals: 0
 away_equalizer_goals_against: 0
-away_first_goal_of_match: 0
+away_first_goal_of_match: 1
 away_first_goal_of_match_against: 0
-away_games: 0
-away_goal_difference: 0
-away_goals: 0
-away_goals_against: 0
-away_goals_against_away: 0
+away_games: 1
+away_goal_difference: 4
+away_goals: 6
+away_goals_against: 2
+away_goals_against_away: 2
 away_goals_against_home: 0
 away_goals_against_in_boxplay: 0
 away_goals_against_in_powerplay: 0
-away_goals_away: 0
+away_goals_away: 6
 away_goals_home: 0
 away_goals_in_boxplay: 0
-away_goals_in_first_period: 0
+away_goals_in_first_period: 1
 away_goals_in_first_period_against: 0
 away_goals_in_overtime: 0
 away_goals_in_overtime_against: 0
 away_goals_in_penalty_shootout: 0
 away_goals_in_penalty_shootout_against: 0
 away_goals_in_powerplay: 0
-away_goals_in_second_period: 0
-away_goals_in_second_period_against: 0
-away_goals_in_third_period: 0
-away_goals_in_third_period_against: 0
+away_goals_in_second_period: 2
+away_goals_in_second_period_against: 1
+away_goals_in_third_period: 3
+away_goals_in_third_period_against: 1
 away_home_points: 0
 away_loss_1: 0
 away_losses: 0
@@ -215,15 +215,15 @@ away_penalty_shootout_wins: 0
 away_penalty_shot_goals: 0
 away_penalty_shot_goals_against: 0
 away_penalty_third_period: 0
-away_points: 1
-away_points_after_55_min: 0
-away_points_after_58_min: 0
-away_points_after_59_min: 0
-away_points_after_first_period: 0
-away_points_after_second_period: 0
-away_points_after_third_period: 0
+away_points: 3
+away_points_after_55_min: 3
+away_points_after_58_min: 3
+away_points_after_59_min: 3
+away_points_after_first_period: 3
+away_points_after_second_period: 3
+away_points_after_third_period: 3
 away_points_max_difference_2: 0
-away_points_more_2_difference: 0
+away_points_more_2_difference: 3
 away_powerplay: 0
 away_powerplay_efficiency: n.a.
 away_powerplay_first_period: 0
@@ -231,10 +231,10 @@ away_powerplay_overtime: 0
 away_powerplay_second_period: 0
 away_powerplay_seconds: 0
 away_powerplay_third_period: 0
-away_take_the_lead_goals: 0
+away_take_the_lead_goals: 1
 away_take_the_lead_goals_against: 0
 away_win_1: 0
-away_wins: 0
+away_wins: 1
 home_pregame_away_points: 5
 home_pregame_boxplay: 7
 home_pregame_boxplay_efficiency: 57.14

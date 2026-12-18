@@ -1,4 +1,4 @@
-Date: 2026-12-17
+Date: 2026-12-18
 Title: Jussi Hakala
 Category: players
 Slug: player-bc5476d37b0c78e9

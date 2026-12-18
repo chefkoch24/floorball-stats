@@ -1,4 +1,4 @@
-Date: 2026-12-17
+Date: 2026-12-18
 Title: Leon Adelmann
 Category: players
 Slug: player-ebca6a96dff5f7ce

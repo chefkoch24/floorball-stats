@@ -1,4 +1,4 @@
-Date: 2026-12-17
+Date: 2026-12-18
 Title: Agris Rogainis
 Category: players
 Slug: player-dc4c0196237df39e

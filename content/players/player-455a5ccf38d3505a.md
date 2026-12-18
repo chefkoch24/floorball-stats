@@ -1,4 +1,4 @@
-Date: 2026-12-17
+Date: 2026-12-18
 Title: David Hermle
 Category: players
 Slug: player-455a5ccf38d3505a

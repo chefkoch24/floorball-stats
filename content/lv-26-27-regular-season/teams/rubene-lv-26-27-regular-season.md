@@ -1,4 +1,4 @@
-Date: 2026-12-16
+Date: 2026-12-17
 Title: Rubene
 Category: lv-26-27-regular-season, teams
 Slug: rubene-lv-26-27-regular-season-lv-26-27-regular-season
@@ -107,7 +107,7 @@ powerplay_seconds: 2671
 powerplay_third_period: 12
 powerplay_time: 44:31
 powerplay_time_per_goal: 4:27
-rank: 1
+rank: 2
 scoring_ratio: 1.76
 take_the_lead_goals: 23
 take_the_lead_goals_against: 17
