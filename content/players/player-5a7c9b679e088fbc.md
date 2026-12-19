@@ -1,4 +1,4 @@
-Date: 2026-12-18
+Date: 2026-12-19
 Title: Barbora Chudobová
 Category: players
 Slug: player-5a7c9b679e088fbc
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 0
-rank: 226
+rank: 227
 season: czw-26-27

@@ -1,4 +1,4 @@
-Date: 2026-12-18
+Date: 2026-12-19
 Title: Matyáš Pawlas
 Category: players
 Slug: player-3968e5dc58beeaf2
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 0
-rank: 328
+rank: 329
 season: cz-26-27

@@ -1,4 +1,4 @@
-Date: 2026-12-18
+Date: 2026-12-19
 Title: Michaela Sabolová
 Category: players
 Slug: player-5b1f7a398ab3fa91
@@ -49,5 +49,5 @@ penalties: 1
 phase: regular-season
 pim: 2
 points: 3
-rank: 134
+rank: 135
 season: czw-26-27

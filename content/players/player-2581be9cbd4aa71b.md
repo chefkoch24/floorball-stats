@@ -1,4 +1,4 @@
-Date: 2026-12-18
+Date: 2026-12-19
 Title: Lukas Garcia
 Category: players
 Slug: player-2581be9cbd4aa71b

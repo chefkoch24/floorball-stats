@@ -1,4 +1,4 @@
-Date: 2026-12-18
+Date: 2026-12-19
 Title: Oskar Andersson
 Category: players
 Slug: player-86fe46bfa1129c56

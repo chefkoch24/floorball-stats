@@ -1,4 +1,4 @@
-Date: 2026-12-18
+Date: 2026-12-19
 Title: Adam Šmíd
 Category: players
 Slug: player-77da65e123f02eb7
@@ -11,7 +11,7 @@ season_count: 2
 current_season: cz-26-27
 current_season_is_tournament: no
 previous_season: cz-25-26
-current_games: 14
+current_games: 15
 current_goals: 3
 current_assists: 2
 current_points: 5
@@ -26,7 +26,7 @@ playoff_goals: 0
 playoff_assists: 0
 playoff_points: 0
 playoff_pim: 0
-cup_games: 5
+cup_games: 6
 cup_goals: 1
 cup_assists: 1
 cup_points: 2
@@ -41,7 +41,7 @@ career_goals: 12
 career_assists: 8
 career_points: 20
 career_pim: 6
-history_rows_csv: cz-26-27|regular-season|Czech Republic|1. SC TEMPISH Vítkovice|9|2|1|3|2||cz-26-27|cup|Czech Republic|1. SC TEMPISH Vítkovice / Sokol Benátky n/J / Sokol Benátky n/J / 1. SC TEMPISH Vítkovice|5|1|1|2|0||cz-25-26|playoffs|Czech Republic|1. SC NATIOS Vítkovice|6|0|1|1|0||cz-25-26|regular-season|Czech Republic|1. SC NATIOS Vítkovice|22|10|6|16|4
+history_rows_csv: cz-26-27|regular-season|Czech Republic|1. SC TEMPISH Vítkovice|9|2|1|3|2||cz-26-27|cup|Czech Republic|1. SC TEMPISH Vítkovice / Sokol Benátky n/J / Sokol Benátky n/J / 1. SC TEMPISH Vítkovice|6|1|1|2|0||cz-25-26|playoffs|Czech Republic|1. SC NATIOS Vítkovice|6|0|1|1|0||cz-25-26|regular-season|Czech Republic|1. SC NATIOS Vítkovice|22|10|6|16|4
 assists: 1
 games: 9
 goals: 2

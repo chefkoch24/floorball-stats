@@ -1,4 +1,4 @@
-Date: 2026-12-18
+Date: 2026-12-19
 Title: Nikola Skoková
 Category: players
 Slug: player-e01bbcfae78be8c4
@@ -49,5 +49,5 @@ penalties: 2
 phase: regular-season
 pim: 4
 points: 17
-rank: 17
+rank: 18
 season: czw-26-27

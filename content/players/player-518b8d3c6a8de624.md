@@ -1,4 +1,4 @@
-Date: 2026-12-18
+Date: 2026-12-19
 Title: Adéla Žampachová
 Category: players
 Slug: player-518b8d3c6a8de624
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 8
-rank: 62
+rank: 64
 season: czw-26-27

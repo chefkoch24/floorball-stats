@@ -1,4 +1,4 @@
-Date: 2026-12-18
+Date: 2026-12-19
 Title: Kaspar Kallion
 Category: players
 Slug: player-c2198a0ae3e162f3

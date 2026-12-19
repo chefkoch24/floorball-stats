@@ -1,4 +1,4 @@
-Date: 2026-12-18
+Date: 2026-12-19
 Title: Nuppu Hästbacka
 Category: players
 Slug: player-d281d3798e0a9bc5
@@ -49,5 +49,5 @@ penalties: 1
 phase: regular-season
 pim: 2
 points: 2
-rank: 139
+rank: 142
 season: fiw-26-27

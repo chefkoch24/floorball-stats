@@ -1,4 +1,4 @@
-Date: 2026-12-18
+Date: 2026-12-19
 Title: Pavlina Bacova
 Category: players
 Slug: player-fc75b1fd0a0a2b67
@@ -49,5 +49,5 @@ penalties: 1
 phase: regular-season
 pim: 2
 points: 15
-rank: 21
+rank: 22
 season: czw-26-27

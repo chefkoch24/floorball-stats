@@ -1,4 +1,4 @@
-Date: 2026-12-18
+Date: 2026-12-19
 Title: Minka Rönnberg
 Category: players
 Slug: player-e9d2c83fc76ac089
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 1
-rank: 194
+rank: 196
 season: fiw-26-27

@@ -1,4 +1,4 @@
-Date: 2026-12-18
+Date: 2026-12-19
 Title: Karri Vaarala
 Category: players
 Slug: player-60ae51772ab96efc
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 21
-rank: 20
+rank: 22
 season: fi-26-27

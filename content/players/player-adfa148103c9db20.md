@@ -1,4 +1,4 @@
-Date: 2026-12-18
+Date: 2026-12-19
 Title: Rihards Meisters
 Category: players
 Slug: player-adfa148103c9db20
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 0
-rank: 232
+rank: 233
 season: lv-26-27

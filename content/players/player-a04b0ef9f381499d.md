@@ -1,4 +1,4 @@
-Date: 2026-12-18
+Date: 2026-12-19
 Title: Joona Mattila
 Category: players
 Slug: player-a04b0ef9f381499d
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 1
-rank: 213
+rank: 215
 season: fi-26-27

@@ -1,4 +1,4 @@
-Date: 2026-12-18
+Date: 2026-12-19
 Title: Matěj Bendlmajer
 Category: players
 Slug: player-6d59fd76a4b249dc
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 0
-rank: 330
+rank: 331
 season: cz-26-27

@@ -1,4 +1,4 @@
-Date: 2026-12-18
+Date: 2026-12-19
 Title: Josefiina Nissilä
 Category: players
 Slug: player-8bf79d0de3e9f456
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 22
-rank: 5
+rank: 6
 season: fiw-26-27

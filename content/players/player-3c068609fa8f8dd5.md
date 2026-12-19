@@ -1,4 +1,4 @@
-Date: 2026-12-18
+Date: 2026-12-19
 Title: Kryštof Milichovský
 Category: players
 Slug: player-3c068609fa8f8dd5

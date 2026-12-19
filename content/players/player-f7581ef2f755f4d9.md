@@ -1,4 +1,4 @@
-Date: 2026-12-18
+Date: 2026-12-19
 Title: Liliana Šindelářová
 Category: players
 Slug: player-f7581ef2f755f4d9
@@ -49,5 +49,5 @@ penalties: 1
 phase: regular-season
 pim: 2
 points: 3
-rank: 132
+rank: 133
 season: czw-26-27

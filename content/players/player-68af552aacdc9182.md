@@ -1,4 +1,4 @@
-Date: 2026-12-18
+Date: 2026-12-19
 Title: Vojtek Erik
 Category: players
 Slug: player-68af552aacdc9182

@@ -1,4 +1,4 @@
-Date: 2026-12-18
+Date: 2026-12-19
 Title: Valerie Skalická
 Category: players
 Slug: player-6c769bca9d66025d

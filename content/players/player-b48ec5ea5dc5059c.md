@@ -1,4 +1,4 @@
-Date: 2026-12-18
+Date: 2026-12-19
 Title: Adam Kos
 Category: players
 Slug: player-b48ec5ea5dc5059c
@@ -11,11 +11,11 @@ season_count: 2
 current_season: cz-26-27
 current_season_is_tournament: no
 previous_season: cz-25-26
-current_games: 4
+current_games: 5
 current_goals: 0
 current_assists: 0
 current_points: 0
-current_pim: 0
+current_pim: 2
 regular_games: 4
 regular_goals: 0
 regular_assists: 0
@@ -26,11 +26,11 @@ playoff_goals: 0
 playoff_assists: 0
 playoff_points: 0
 playoff_pim: 0
-cup_games: 0
+cup_games: 1
 cup_goals: 0
 cup_assists: 0
 cup_points: 0
-cup_pim: 0
+cup_pim: 2
 previous_games: 10
 previous_goals: 0
 previous_assists: 0
@@ -41,7 +41,7 @@ career_goals: 0
 career_assists: 0
 career_points: 0
 career_pim: 2
-history_rows_csv: cz-26-27|regular-season|Czech Republic|ACEMA Sparta Praha|4|0|0|0|0||cz-25-26|playoffs|Czech Republic|ACEMA Sparta Praha|6|0|0|0|2||cz-25-26|regular-season|Czech Republic|ACEMA Sparta Praha|4|0|0|0|0
+history_rows_csv: cz-26-27|regular-season|Czech Republic|ACEMA Sparta Praha|4|0|0|0|0||cz-26-27|cup|Czech Republic|ACEMA Sparta Praha|1|0|0|0|2||cz-25-26|playoffs|Czech Republic|ACEMA Sparta Praha|6|0|0|0|2||cz-25-26|regular-season|Czech Republic|ACEMA Sparta Praha|4|0|0|0|0
 assists: 0
 games: 4
 goals: 0

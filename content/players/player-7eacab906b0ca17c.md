@@ -1,4 +1,4 @@
-Date: 2026-12-18
+Date: 2026-12-19
 Title: Ralfs Celmiņš
 Category: players
 Slug: player-7eacab906b0ca17c
@@ -11,15 +11,15 @@ season_count: 2
 current_season: lv-26-27
 current_season_is_tournament: no
 previous_season: lv-25-26
-current_games: 10
-current_goals: 2
-current_assists: 0
-current_points: 2
+current_games: 11
+current_goals: 3
+current_assists: 1
+current_points: 4
 current_pim: 12
-regular_games: 10
-regular_goals: 2
-regular_assists: 0
-regular_points: 2
+regular_games: 11
+regular_goals: 3
+regular_assists: 1
+regular_points: 4
 regular_pim: 12
 playoff_games: 0
 playoff_goals: 0
@@ -36,18 +36,18 @@ previous_goals: 25
 previous_assists: 5
 previous_points: 30
 previous_pim: 12
-career_games: 40
-career_goals: 27
-career_assists: 5
-career_points: 32
+career_games: 41
+career_goals: 28
+career_assists: 6
+career_points: 34
 career_pim: 24
-history_rows_csv: lv-26-27|regular-season|Latvia|Rubene|10|2|0|2|12||lv-25-26|playoffs|Latvia|FBK SĀC|4|4|0|4|0||lv-25-26|regular-season|Latvia|FBK SĀC|26|21|5|26|12
-assists: 0
-games: 10
-goals: 2
+history_rows_csv: lv-26-27|regular-season|Latvia|Rubene|11|3|1|4|12||lv-25-26|playoffs|Latvia|FBK SĀC|4|4|0|4|0||lv-25-26|regular-season|Latvia|FBK SĀC|26|21|5|26|12
+assists: 1
+games: 11
+goals: 3
 penalties: 6
 phase: regular-season
 pim: 12
-points: 2
-rank: 127
+points: 4
+rank: 98
 season: lv-26-27

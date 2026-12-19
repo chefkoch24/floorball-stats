@@ -1,4 +1,4 @@
-Date: 2026-12-18
+Date: 2026-12-19
 Title: Anton Westergren
 Category: players
 Slug: player-4f2e5cafe064d648

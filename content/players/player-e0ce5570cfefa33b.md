@@ -1,4 +1,4 @@
-Date: 2026-12-18
+Date: 2026-12-19
 Title: Arvis Kalniņš
 Category: players
 Slug: player-e0ce5570cfefa33b
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 0
-rank: 176
+rank: 177
 season: lv-26-27

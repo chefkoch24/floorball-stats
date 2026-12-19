@@ -1,4 +1,4 @@
-Date: 2026-12-18
+Date: 2026-12-19
 Title: Ingars Jansons
 Category: players
 Slug: player-e0258e8aa74f3a00
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 16
-rank: 19
+rank: 20
 season: lv-26-27

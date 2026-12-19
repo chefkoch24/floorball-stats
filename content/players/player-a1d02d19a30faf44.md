@@ -1,4 +1,4 @@
-Date: 2026-12-18
+Date: 2026-12-19
 Title: René Slezák
 Category: players
 Slug: player-a1d02d19a30faf44

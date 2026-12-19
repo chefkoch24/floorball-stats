@@ -1,4 +1,4 @@
-Date: 2026-12-18
+Date: 2026-12-19
 Title: Hanna Salminen
 Category: players
 Slug: player-4148b0bf148e9a4d
@@ -49,5 +49,5 @@ penalties: 1
 phase: regular-season
 pim: 2
 points: 2
-rank: 158
+rank: 162
 season: fiw-26-27

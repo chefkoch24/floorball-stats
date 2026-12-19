@@ -1,4 +1,4 @@
-Date: 2026-12-18
+Date: 2026-12-19
 Title: Georgs Māziņš
 Category: players
 Slug: player-a5dc4ad2c4a386de
@@ -49,5 +49,5 @@ penalties: 3
 phase: regular-season
 pim: 6
 points: 19
-rank: 11
+rank: 12
 season: lv-26-27

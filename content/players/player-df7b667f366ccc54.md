@@ -1,4 +1,4 @@
-Date: 2026-12-18
+Date: 2026-12-19
 Title: Kirils Namļinskis
 Category: players
 Slug: player-df7b667f366ccc54
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 1
-rank: 158
+rank: 159
 season: lv-26-27

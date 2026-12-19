@@ -1,4 +1,4 @@
-Date: 2026-12-18
+Date: 2026-12-19
 Title: Veronika Novotná
 Category: players
 Slug: player-bbbf83d8e2c6d396
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 0
-rank: 308
+rank: 310
 season: czw-26-27

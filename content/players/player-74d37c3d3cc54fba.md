@@ -1,4 +1,4 @@
-Date: 2026-12-18
+Date: 2026-12-19
 Title: Michal Valachovič
 Category: players
 Slug: player-74d37c3d3cc54fba
@@ -49,5 +49,5 @@ penalties: 1
 phase: regular-season
 pim: 2
 points: 13
-rank: 57
+rank: 60
 season: cz-26-27

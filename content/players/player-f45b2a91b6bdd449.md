@@ -1,4 +1,4 @@
-Date: 2026-12-18
+Date: 2026-12-19
 Title: Emanuele Pasotti
 Category: players
 Slug: player-f45b2a91b6bdd449

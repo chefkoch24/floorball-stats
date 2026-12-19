@@ -437,7 +437,7 @@ away_pregame_points_after_second_period: 1
 away_pregame_points_after_third_period: 3
 away_pregame_points_against_eraviikingit: 2
 away_pregame_points_against_fbc_loisto: 3
-away_pregame_points_against_koovee: 3
+away_pregame_points_against_koovee: 6
 away_pregame_points_against_northern_stars: 3
 away_pregame_points_against_pirkat: 3
 away_pregame_points_against_pss: 3

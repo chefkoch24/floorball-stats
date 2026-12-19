@@ -1,4 +1,4 @@
-Date: 2026-12-18
+Date: 2026-12-19
 Title: Oskar Bäckman
 Category: players
 Slug: player-8ed2d4f865189bae

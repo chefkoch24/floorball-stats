@@ -1,4 +1,4 @@
-Date: 2026-12-18
+Date: 2026-12-19
 Title: Lucie Seifertová
 Category: players
 Slug: player-4900b57c5fa1c4c5
@@ -11,15 +11,15 @@ season_count: 1
 current_season: czw-26-27
 current_season_is_tournament: no
 previous_season: n.a.
-current_games: 17
-current_goals: 5
+current_games: 18
+current_goals: 6
 current_assists: 4
-current_points: 9
+current_points: 10
 current_pim: 0
-regular_games: 12
-regular_goals: 3
+regular_games: 13
+regular_goals: 4
 regular_assists: 4
-regular_points: 7
+regular_points: 8
 regular_pim: 0
 playoff_games: 0
 playoff_goals: 0
@@ -36,18 +36,18 @@ previous_goals: 0
 previous_assists: 0
 previous_points: 0
 previous_pim: 0
-career_games: 12
-career_goals: 3
+career_games: 13
+career_goals: 4
 career_assists: 4
-career_points: 7
+career_points: 8
 career_pim: 0
-history_rows_csv: czw-26-27|regular-season|Czech Republic Women|FbŠ Bohemians|12|3|4|7|0||czw-26-27|cup|Czech Republic Women|FbŠ Bohemians|5|2|0|2|0
+history_rows_csv: czw-26-27|regular-season|Czech Republic Women|FbŠ Bohemians|13|4|4|8|0||czw-26-27|cup|Czech Republic Women|FbŠ Bohemians|5|2|0|2|0
 assists: 4
-games: 12
-goals: 3
+games: 13
+goals: 4
 penalties: 0
 phase: regular-season
 pim: 0
-points: 7
-rank: 71
+points: 8
+rank: 63
 season: czw-26-27

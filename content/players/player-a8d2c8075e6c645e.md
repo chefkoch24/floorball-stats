@@ -1,4 +1,4 @@
-Date: 2026-12-18
+Date: 2026-12-19
 Title: Tomass Šelengovs
 Category: players
 Slug: player-a8d2c8075e6c645e
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 0
-rank: 239
+rank: 240
 season: lv-26-27

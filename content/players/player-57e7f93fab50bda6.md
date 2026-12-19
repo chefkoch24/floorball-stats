@@ -1,4 +1,4 @@
-Date: 2026-12-18
+Date: 2026-12-19
 Title: Nikol Kovárníková
 Category: players
 Slug: player-57e7f93fab50bda6
@@ -49,5 +49,5 @@ penalties: 1
 phase: regular-season
 pim: 2
 points: 4
-rank: 118
+rank: 119
 season: czw-26-27

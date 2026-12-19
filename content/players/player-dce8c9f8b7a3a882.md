@@ -1,4 +1,4 @@
-Date: 2026-12-18
+Date: 2026-12-19
 Title: Sophia Sabolová
 Category: players
 Slug: player-dce8c9f8b7a3a882
@@ -49,5 +49,5 @@ penalties: 2
 phase: regular-season
 pim: 4
 points: 7
-rank: 70
+rank: 73
 season: czw-26-27

@@ -1,4 +1,4 @@
-Date: 2026-12-18
+Date: 2026-12-19
 Title: Alina Hofmann
 Category: players
 Slug: player-ead32d75e146b077

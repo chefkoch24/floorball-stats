@@ -1,4 +1,4 @@
-Date: 2026-12-18
+Date: 2026-12-19
 Title: Monika Blahova
 Category: players
 Slug: player-279de3cf45e9d085
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 20
-rank: 12
+rank: 13
 season: czw-26-27

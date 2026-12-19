@@ -1,4 +1,4 @@
-Date: 2026-12-18
+Date: 2026-12-19
 Title: Jan Samuel Polák
 Category: players
 Slug: player-a2d978d170eadaf3
@@ -49,5 +49,5 @@ penalties: 1
 phase: regular-season
 pim: 2
 points: 0
-rank: 299
+rank: 300
 season: cz-26-27

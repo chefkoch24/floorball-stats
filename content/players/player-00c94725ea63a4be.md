@@ -1,4 +1,4 @@
-Date: 2026-12-18
+Date: 2026-12-19
 Title: Luka Ainoa
 Category: players
 Slug: player-00c94725ea63a4be
@@ -11,15 +11,15 @@ season_count: 2
 current_season: fi-26-27
 current_season_is_tournament: no
 previous_season: ch-25-26
-current_games: 3
-current_goals: 1
+current_games: 4
+current_goals: 2
 current_assists: 5
-current_points: 6
+current_points: 7
 current_pim: 0
-regular_games: 2
-regular_goals: 1
+regular_games: 3
+regular_goals: 2
 regular_assists: 2
-regular_points: 3
+regular_points: 4
 regular_pim: 0
 playoff_games: 0
 playoff_goals: 0
@@ -36,18 +36,18 @@ previous_goals: 4
 previous_assists: 2
 previous_points: 6
 previous_pim: 4
-career_games: 24
-career_goals: 5
+career_games: 25
+career_goals: 6
 career_assists: 4
-career_points: 9
+career_points: 10
 career_pim: 4
-history_rows_csv: fi-26-27|regular-season|Finland|Indians|2|1|2|3|0||fi-26-27|cup|Finland|Indians|1|0|3|3|0||ch-25-26|regular-season|Switzerland|UHC Alligator Malans|22|4|2|6|4
+history_rows_csv: fi-26-27|regular-season|Finland|Indians|3|2|2|4|0||fi-26-27|cup|Finland|Indians|1|0|3|3|0||ch-25-26|regular-season|Switzerland|UHC Alligator Malans|22|4|2|6|4
 assists: 2
-games: 2
-goals: 1
+games: 3
+goals: 2
 penalties: 0
 phase: regular-season
 pim: 0
-points: 3
-rank: 155
+points: 4
+rank: 136
 season: fi-26-27

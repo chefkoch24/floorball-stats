@@ -1,4 +1,4 @@
-Date: 2026-12-18
+Date: 2026-12-19
 Title: Tomáš Chroust
 Category: players
 Slug: player-d8ee4c8afce1568a
@@ -11,7 +11,7 @@ season_count: 2
 current_season: cz-26-27
 current_season_is_tournament: no
 previous_season: cz-25-26
-current_games: 8
+current_games: 9
 current_goals: 4
 current_assists: 3
 current_points: 7
@@ -26,7 +26,7 @@ playoff_goals: 0
 playoff_assists: 0
 playoff_points: 0
 playoff_pim: 0
-cup_games: 3
+cup_games: 4
 cup_goals: 1
 cup_assists: 1
 cup_points: 2
@@ -41,7 +41,7 @@ career_goals: 13
 career_assists: 5
 career_points: 18
 career_pim: 4
-history_rows_csv: cz-26-27|regular-season|Czech Republic|Kanonýři Kladno|5|3|2|5|2||cz-26-27|cup|Czech Republic|Kanonýři Kladno|3|1|1|2|0||cz-25-26|playoffs|Czech Republic|Kanonýři Kladno|3|3|1|4|0||cz-25-26|regular-season|Czech Republic|Kanonýři Kladno|9|7|2|9|2
+history_rows_csv: cz-26-27|regular-season|Czech Republic|Kanonýři Kladno|5|3|2|5|2||cz-26-27|cup|Czech Republic|Kanonýři Kladno|4|1|1|2|0||cz-25-26|playoffs|Czech Republic|Kanonýři Kladno|3|3|1|4|0||cz-25-26|regular-season|Czech Republic|Kanonýři Kladno|9|7|2|9|2
 assists: 2
 games: 5
 goals: 3
@@ -49,5 +49,5 @@ penalties: 1
 phase: regular-season
 pim: 2
 points: 5
-rank: 141
+rank: 143
 season: cz-26-27

@@ -1,4 +1,4 @@
-Date: 2026-12-18
+Date: 2026-12-19
 Title: Jēkabs Berkolts
 Category: players
 Slug: player-d6b7ba38ec0e533c

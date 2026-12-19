@@ -1,4 +1,4 @@
-Date: 2026-12-18
+Date: 2026-12-19
 Title: Milja-Maria Saarikoski
 Category: players
 Slug: player-c52e9d6bb7a3f3a3
@@ -49,5 +49,5 @@ penalties: 1
 phase: regular-season
 pim: 2
 points: 4
-rank: 104
+rank: 107
 season: fiw-26-27

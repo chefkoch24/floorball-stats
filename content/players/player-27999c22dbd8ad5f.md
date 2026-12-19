@@ -1,4 +1,4 @@
-Date: 2026-12-18
+Date: 2026-12-19
 Title: Kalle Karlsson
 Category: players
 Slug: player-27999c22dbd8ad5f

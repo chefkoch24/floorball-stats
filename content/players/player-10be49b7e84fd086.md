@@ -1,4 +1,4 @@
-Date: 2026-12-18
+Date: 2026-12-19
 Title: Kasper Kulmala
 Category: players
 Slug: player-10be49b7e84fd086
@@ -49,5 +49,5 @@ penalties: 1
 phase: regular-season
 pim: 2
 points: 14
-rank: 40
+rank: 42
 season: fi-26-27

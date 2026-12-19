@@ -1,4 +1,4 @@
-Date: 2026-12-18
+Date: 2026-12-19
 Title: Oona Hämäläinen
 Category: players
 Slug: player-e6d1ebbf454d8948
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 1
-rank: 197
+rank: 200
 season: fiw-26-27

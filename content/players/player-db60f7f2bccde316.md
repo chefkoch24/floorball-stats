@@ -1,4 +1,4 @@
-Date: 2026-12-18
+Date: 2026-12-19
 Title: Fannie Granath
 Category: players
 Slug: player-db60f7f2bccde316

@@ -1,4 +1,4 @@
-Date: 2026-12-18
+Date: 2026-12-19
 Title: Ondřej Adamec
 Category: players
 Slug: player-95a5eaedf57daf04
@@ -11,10 +11,10 @@ season_count: 2
 current_season: cz-26-27
 current_season_is_tournament: no
 previous_season: cz-25-26
-current_games: 2
+current_games: 3
 current_goals: 0
-current_assists: 0
-current_points: 0
+current_assists: 1
+current_points: 1
 current_pim: 0
 regular_games: 1
 regular_goals: 0
@@ -26,10 +26,10 @@ playoff_goals: 0
 playoff_assists: 0
 playoff_points: 0
 playoff_pim: 0
-cup_games: 1
+cup_games: 2
 cup_goals: 0
-cup_assists: 0
-cup_points: 0
+cup_assists: 1
+cup_points: 1
 cup_pim: 0
 previous_games: 4
 previous_goals: 0
@@ -41,7 +41,7 @@ career_goals: 0
 career_assists: 0
 career_points: 0
 career_pim: 0
-history_rows_csv: cz-26-27|regular-season|Czech Republic|1. SC TEMPISH Vítkovice|1|0|0|0|0||cz-26-27|cup|Czech Republic|1. SC TEMPISH Vítkovice|1|0|0|0|0||cz-25-26|regular-season|Czech Republic|1. SC NATIOS Vítkovice|4|0|0|0|0
+history_rows_csv: cz-26-27|regular-season|Czech Republic|1. SC TEMPISH Vítkovice|1|0|0|0|0||cz-26-27|cup|Czech Republic|1. SC TEMPISH Vítkovice|2|0|1|1|0||cz-25-26|regular-season|Czech Republic|1. SC NATIOS Vítkovice|4|0|0|0|0
 assists: 0
 games: 1
 goals: 0
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 0
-rank: 344
+rank: 345
 season: cz-26-27

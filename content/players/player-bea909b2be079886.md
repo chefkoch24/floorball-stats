@@ -1,4 +1,4 @@
-Date: 2026-12-18
+Date: 2026-12-19
 Title: Pārstāvis Ints Vancāns
 Category: players
 Slug: player-bea909b2be079886
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 0
-rank: 213
+rank: 214
 season: lv-26-27

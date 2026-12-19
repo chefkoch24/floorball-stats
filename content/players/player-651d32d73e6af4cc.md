@@ -1,4 +1,4 @@
-Date: 2026-12-18
+Date: 2026-12-19
 Title: Lukáš Fukala
 Category: players
 Slug: player-651d32d73e6af4cc
@@ -11,7 +11,7 @@ season_count: 2
 current_season: cz-26-27
 current_season_is_tournament: no
 previous_season: cz-25-26
-current_games: 14
+current_games: 15
 current_goals: 13
 current_assists: 4
 current_points: 17
@@ -26,7 +26,7 @@ playoff_goals: 0
 playoff_assists: 0
 playoff_points: 0
 playoff_pim: 0
-cup_games: 1
+cup_games: 2
 cup_goals: 2
 cup_assists: 0
 cup_points: 2
@@ -41,7 +41,7 @@ career_goals: 26
 career_assists: 17
 career_points: 43
 career_pim: 4
-history_rows_csv: cz-26-27|regular-season|Czech Republic|1. SC TEMPISH Vítkovice|13|11|4|15|0||cz-26-27|cup|Czech Republic|1. SC TEMPISH Vítkovice|1|2|0|2|0||cz-25-26|playoffs|Czech Republic|1. SC NATIOS Vítkovice|6|2|0|2|2||cz-25-26|regular-season|Czech Republic|1. SC NATIOS Vítkovice|26|13|13|26|2
+history_rows_csv: cz-26-27|regular-season|Czech Republic|1. SC TEMPISH Vítkovice|13|11|4|15|0||cz-26-27|cup|Czech Republic|1. SC TEMPISH Vítkovice|2|2|0|2|0||cz-25-26|playoffs|Czech Republic|1. SC NATIOS Vítkovice|6|2|0|2|2||cz-25-26|regular-season|Czech Republic|1. SC NATIOS Vítkovice|26|13|13|26|2
 assists: 4
 games: 13
 goals: 11
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 15
-rank: 39
+rank: 40
 season: cz-26-27

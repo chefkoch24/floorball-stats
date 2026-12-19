@@ -1,4 +1,4 @@
-Date: 2026-12-18
+Date: 2026-12-19
 Title: Aino Järvinen
 Category: players
 Slug: player-dd224ff939d58b42
@@ -49,5 +49,5 @@ penalties: 2
 phase: regular-season
 pim: 4
 points: 1
-rank: 170
+rank: 172
 season: fiw-26-27

@@ -1,4 +1,4 @@
-Date: 2026-12-18
+Date: 2026-12-19
 Title: Lauris Nazarovs
 Category: players
 Slug: player-69f7e5ea7a378a01
@@ -49,5 +49,5 @@ penalties: 10
 phase: regular-season
 pim: 20
 points: 10
-rank: 44
+rank: 47
 season: lv-26-27

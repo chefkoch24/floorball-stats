@@ -1,4 +1,4 @@
-Date: 2026-12-18
+Date: 2026-12-19
 Title: Joakim Victor Lund
 Category: players
 Slug: player-ccd5ce24ab331fe8

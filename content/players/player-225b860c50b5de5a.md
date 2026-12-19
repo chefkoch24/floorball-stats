@@ -1,4 +1,4 @@
-Date: 2026-12-18
+Date: 2026-12-19
 Title: Valte Karvonen
 Category: players
 Slug: player-225b860c50b5de5a
@@ -49,5 +49,5 @@ penalties: 1
 phase: regular-season
 pim: 2
 points: 8
-rank: 85
+rank: 89
 season: fi-26-27

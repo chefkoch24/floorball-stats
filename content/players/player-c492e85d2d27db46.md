@@ -1,4 +1,4 @@
-Date: 2026-12-18
+Date: 2026-12-19
 Title: Mikael Hiekka
 Category: players
 Slug: player-c492e85d2d27db46
@@ -49,5 +49,5 @@ penalties: 1
 phase: regular-season
 pim: 2
 points: 4
-rank: 138
+rank: 140
 season: fi-26-27

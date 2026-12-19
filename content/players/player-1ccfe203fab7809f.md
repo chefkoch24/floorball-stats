@@ -1,4 +1,4 @@
-Date: 2026-12-18
+Date: 2026-12-19
 Title: Levi Walser
 Category: players
 Slug: player-1ccfe203fab7809f

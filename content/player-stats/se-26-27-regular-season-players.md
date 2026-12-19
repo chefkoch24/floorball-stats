@@ -1,4 +1,4 @@
-Date: 2026-12-18
+Date: 2026-12-19
 Title: Sweden Player Stats 26/27 Regular Season
 Category: se-26-27-regular-season-players
 Slug: se-26-27-regular-season-players

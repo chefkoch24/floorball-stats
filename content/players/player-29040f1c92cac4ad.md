@@ -1,4 +1,4 @@
-Date: 2026-12-18
+Date: 2026-12-19
 Title: Alex Carlstedt
 Category: players
 Slug: player-29040f1c92cac4ad

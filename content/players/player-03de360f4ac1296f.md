@@ -1,4 +1,4 @@
-Date: 2026-12-18
+Date: 2026-12-19
 Title: Valtteri Koskinen
 Category: players
 Slug: player-03de360f4ac1296f
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 1
-rank: 225
+rank: 226
 season: fi-26-27

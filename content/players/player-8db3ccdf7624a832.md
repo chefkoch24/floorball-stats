@@ -1,4 +1,4 @@
-Date: 2026-12-18
+Date: 2026-12-19
 Title: Anežka Műllerová
 Category: players
 Slug: player-8db3ccdf7624a832
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 0
-rank: 218
+rank: 219
 season: czw-26-27

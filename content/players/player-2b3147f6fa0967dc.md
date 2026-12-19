@@ -1,4 +1,4 @@
-Date: 2026-12-18
+Date: 2026-12-19
 Title: Veera Kurikkala
 Category: players
 Slug: player-2b3147f6fa0967dc
@@ -49,5 +49,5 @@ penalties: 1
 phase: regular-season
 pim: 2
 points: 1
-rank: 201
+rank: 204
 season: fiw-26-27

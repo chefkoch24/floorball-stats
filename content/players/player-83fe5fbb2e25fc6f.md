@@ -1,4 +1,4 @@
-Date: 2026-12-18
+Date: 2026-12-19
 Title: Rasmus Nyström
 Category: players
 Slug: player-83fe5fbb2e25fc6f
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 4
-rank: 128
+rank: 130
 season: fi-26-27

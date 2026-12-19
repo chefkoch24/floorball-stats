@@ -1,4 +1,4 @@
-Date: 2026-12-18
+Date: 2026-12-19
 Title: Daria Drzymała
 Category: players
 Slug: player-4b0787dc9a159a7e
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 8
-rank: 60
+rank: 61
 season: czw-26-27

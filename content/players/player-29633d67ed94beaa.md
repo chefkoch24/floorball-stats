@@ -1,4 +1,4 @@
-Date: 2026-12-18
+Date: 2026-12-19
 Title: David Slončík
 Category: players
 Slug: player-29633d67ed94beaa
@@ -11,10 +11,10 @@ season_count: 2
 current_season: cz-26-27
 current_season_is_tournament: no
 previous_season: cz-25-26
-current_games: 15
-current_goals: 11
+current_games: 16
+current_goals: 12
 current_assists: 8
-current_points: 19
+current_points: 20
 current_pim: 4
 regular_games: 14
 regular_goals: 11
@@ -26,10 +26,10 @@ playoff_goals: 0
 playoff_assists: 0
 playoff_points: 0
 playoff_pim: 0
-cup_games: 1
-cup_goals: 0
+cup_games: 2
+cup_goals: 1
 cup_assists: 0
-cup_points: 0
+cup_points: 1
 cup_pim: 0
 previous_games: 32
 previous_goals: 11
@@ -41,7 +41,7 @@ career_goals: 22
 career_assists: 14
 career_points: 36
 career_pim: 4
-history_rows_csv: cz-26-27|regular-season|Czech Republic|1. SC TEMPISH Vítkovice|14|11|8|19|4||cz-26-27|cup|Czech Republic|1. SC TEMPISH Vítkovice|1|0|0|0|0||cz-25-26|playoffs|Czech Republic|1. SC NATIOS Vítkovice|6|3|1|4|0||cz-25-26|regular-season|Czech Republic|1. SC NATIOS Vítkovice|26|8|5|13|0
+history_rows_csv: cz-26-27|regular-season|Czech Republic|1. SC TEMPISH Vítkovice|14|11|8|19|4||cz-26-27|cup|Czech Republic|1. SC TEMPISH Vítkovice|2|1|0|1|0||cz-25-26|playoffs|Czech Republic|1. SC NATIOS Vítkovice|6|3|1|4|0||cz-25-26|regular-season|Czech Republic|1. SC NATIOS Vítkovice|26|8|5|13|0
 assists: 8
 games: 14
 goals: 11

@@ -1,4 +1,4 @@
-Date: 2026-12-18
+Date: 2026-12-19
 Title: Anna Gluzová
 Category: players
 Slug: player-c424f5b5d68b201f
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 0
-rank: 220
+rank: 221
 season: czw-26-27

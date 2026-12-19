@@ -1,4 +1,4 @@
-Date: 2026-12-18
+Date: 2026-12-19
 Title: Lenka Kubíčková
 Category: players
 Slug: player-8afe9d56e51ba8d1
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 0
-rank: 277
+rank: 278
 season: czw-26-27

@@ -1,4 +1,4 @@
-Date: 2026-12-18
+Date: 2026-12-19
 Title: Laura Katajisto
 Category: players
 Slug: player-2d15145b2c5ddec5
@@ -49,5 +49,5 @@ penalties: 3
 phase: regular-season
 pim: 6
 points: 2
-rank: 137
+rank: 140
 season: fiw-26-27

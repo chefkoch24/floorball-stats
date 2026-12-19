@@ -1,4 +1,4 @@
-Date: 2026-12-18
+Date: 2026-12-19
 Title: Viktor Pyszko
 Category: players
 Slug: player-c2909c3afd6c4a11
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 0
-rank: 380
+rank: 381
 season: cz-26-27

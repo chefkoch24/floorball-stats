@@ -1,4 +1,4 @@
-Date: 2026-12-18
+Date: 2026-12-19
 Title: Moa Gustafsson
 Category: players
 Slug: player-354eafc8e733cabd

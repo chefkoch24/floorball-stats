@@ -1,4 +1,4 @@
-Date: 2026-12-18
+Date: 2026-12-19
 Title: Adéla Kotulová
 Category: players
 Slug: player-efaadf10b270511f
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 0
-rank: 209
+rank: 210
 season: czw-26-27

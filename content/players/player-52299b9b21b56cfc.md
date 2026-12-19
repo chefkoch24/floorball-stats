@@ -1,4 +1,4 @@
-Date: 2026-12-18
+Date: 2026-12-19
 Title: Alissa Hartmeier
 Category: players
 Slug: player-52299b9b21b56cfc

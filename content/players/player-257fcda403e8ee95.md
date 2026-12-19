@@ -1,4 +1,4 @@
-Date: 2026-12-18
+Date: 2026-12-19
 Title: Sofia Mittentag
 Category: players
 Slug: player-257fcda403e8ee95
@@ -11,15 +11,15 @@ season_count: 1
 current_season: fiw-26-27
 current_season_is_tournament: no
 previous_season: n.a.
-current_games: 10
-current_goals: 11
+current_games: 11
+current_goals: 12
 current_assists: 6
-current_points: 17
+current_points: 18
 current_pim: 2
-regular_games: 9
-regular_goals: 10
+regular_games: 10
+regular_goals: 11
 regular_assists: 6
-regular_points: 16
+regular_points: 17
 regular_pim: 0
 playoff_games: 0
 playoff_goals: 0
@@ -36,18 +36,18 @@ previous_goals: 0
 previous_assists: 0
 previous_points: 0
 previous_pim: 0
-career_games: 9
-career_goals: 10
+career_games: 10
+career_goals: 11
 career_assists: 6
-career_points: 16
+career_points: 17
 career_pim: 0
-history_rows_csv: fiw-26-27|regular-season|Finland Women|Classic|9|10|6|16|0||fiw-26-27|cup|Finland Women|Classic|1|1|0|1|2
+history_rows_csv: fiw-26-27|regular-season|Finland Women|Classic|10|11|6|17|0||fiw-26-27|cup|Finland Women|Classic|1|1|0|1|2
 assists: 6
-games: 9
-goals: 10
+games: 10
+goals: 11
 penalties: 0
 phase: regular-season
 pim: 0
-points: 16
+points: 17
 rank: 19
 season: fiw-26-27

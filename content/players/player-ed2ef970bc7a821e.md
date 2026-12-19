@@ -1,4 +1,4 @@
-Date: 2026-12-18
+Date: 2026-12-19
 Title: Dāvis Zēmelis
 Category: players
 Slug: player-ed2ef970bc7a821e
@@ -11,12 +11,12 @@ season_count: 2
 current_season: lv-26-27
 current_season_is_tournament: no
 previous_season: lv-25-26
-current_games: 11
+current_games: 12
 current_goals: 2
 current_assists: 3
 current_points: 5
 current_pim: 2
-regular_games: 11
+regular_games: 12
 regular_goals: 2
 regular_assists: 3
 regular_points: 5
@@ -36,14 +36,14 @@ previous_goals: 17
 previous_assists: 13
 previous_points: 30
 previous_pim: 14
-career_games: 50
+career_games: 51
 career_goals: 19
 career_assists: 16
 career_points: 35
 career_pim: 16
-history_rows_csv: lv-26-27|regular-season|Latvia|Rubene|11|2|3|5|2||lv-25-26|playoffs|Latvia|Rubene|12|2|3|5|4||lv-25-26|regular-season|Latvia|Rubene|27|15|10|25|10
+history_rows_csv: lv-26-27|regular-season|Latvia|Rubene|12|2|3|5|2||lv-25-26|playoffs|Latvia|Rubene|12|2|3|5|4||lv-25-26|regular-season|Latvia|Rubene|27|15|10|25|10
 assists: 3
-games: 11
+games: 12
 goals: 2
 penalties: 1
 phase: regular-season

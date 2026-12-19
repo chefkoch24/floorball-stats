@@ -1,4 +1,4 @@
-Date: 2026-12-18
+Date: 2026-12-19
 Title: Rihards Mertens
 Category: players
 Slug: player-26fcf6f5a6198d95
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 1
-rank: 149
+rank: 150
 season: lv-26-27

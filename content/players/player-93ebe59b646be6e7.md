@@ -1,4 +1,4 @@
-Date: 2026-12-18
+Date: 2026-12-19
 Title: Zigmārs Pudenko
 Category: players
 Slug: player-93ebe59b646be6e7

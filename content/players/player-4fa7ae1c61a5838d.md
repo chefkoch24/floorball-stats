@@ -1,4 +1,4 @@
-Date: 2026-12-18
+Date: 2026-12-19
 Title: Karo Kantola
 Category: players
 Slug: player-4fa7ae1c61a5838d

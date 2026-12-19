@@ -1,4 +1,4 @@
-Date: 2026-12-18
+Date: 2026-12-19
 Title: Karolína Mezerová
 Category: players
 Slug: player-371b4ba43b52a08a
@@ -11,16 +11,16 @@ season_count: 1
 current_season: czw-26-27
 current_season_is_tournament: no
 previous_season: n.a.
-current_games: 12
+current_games: 13
 current_goals: 2
-current_assists: 6
-current_points: 8
-current_pim: 0
-regular_games: 12
+current_assists: 7
+current_points: 9
+current_pim: 2
+regular_games: 13
 regular_goals: 2
-regular_assists: 6
-regular_points: 8
-regular_pim: 0
+regular_assists: 7
+regular_points: 9
+regular_pim: 2
 playoff_games: 0
 playoff_goals: 0
 playoff_assists: 0
@@ -36,18 +36,18 @@ previous_goals: 0
 previous_assists: 0
 previous_points: 0
 previous_pim: 0
-career_games: 12
+career_games: 13
 career_goals: 2
-career_assists: 6
-career_points: 8
-career_pim: 0
-history_rows_csv: czw-26-27|regular-season|Czech Republic Women|FAT PIPE FLORBAL CHODOV|12|2|6|8|0
-assists: 6
-games: 12
+career_assists: 7
+career_points: 9
+career_pim: 2
+history_rows_csv: czw-26-27|regular-season|Czech Republic Women|FAT PIPE FLORBAL CHODOV|13|2|7|9|2
+assists: 7
+games: 13
 goals: 2
-penalties: 0
+penalties: 1
 phase: regular-season
-pim: 0
-points: 8
-rank: 63
+pim: 2
+points: 9
+rank: 56
 season: czw-26-27

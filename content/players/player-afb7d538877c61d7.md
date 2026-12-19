@@ -1,4 +1,4 @@
-Date: 2026-12-18
+Date: 2026-12-19
 Title: Karel Frýba
 Category: players
 Slug: player-afb7d538877c61d7

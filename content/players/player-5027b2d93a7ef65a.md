@@ -1,4 +1,4 @@
-Date: 2026-12-18
+Date: 2026-12-19
 Title: Tobiáš Božek
 Category: players
 Slug: player-5027b2d93a7ef65a

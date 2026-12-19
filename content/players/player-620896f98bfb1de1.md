@@ -1,4 +1,4 @@
-Date: 2026-12-18
+Date: 2026-12-19
 Title: Adam Klusoň
 Category: players
 Slug: player-620896f98bfb1de1

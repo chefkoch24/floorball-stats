@@ -1,4 +1,4 @@
-Date: 2026-12-18
+Date: 2026-12-19
 Title: Filípek Dominik
 Category: players
 Slug: player-9859e9eeaa2f343e

@@ -1,4 +1,4 @@
-Date: 2026-12-18
+Date: 2026-12-19
 Title: Jan Kourek
 Category: players
 Slug: player-6186b3c7bbb4c838

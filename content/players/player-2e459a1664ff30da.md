@@ -1,4 +1,4 @@
-Date: 2026-12-18
+Date: 2026-12-19
 Title: Tiitus Salokangas
 Category: players
 Slug: player-2e459a1664ff30da
@@ -49,5 +49,5 @@ penalties: 2
 phase: regular-season
 pim: 4
 points: 32
-rank: 4
+rank: 5
 season: fi-26-27

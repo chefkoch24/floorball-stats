@@ -1,25 +1,25 @@
-Date: 2026-12-18
+Date: 2026-12-19
 Title: Samuli Leppäniemi
 Category: players
 Slug: player-ff4c0be735a18845
 type: player
 player: Samuli Leppäniemi
 player_uid: player-ff4c0be735a18845
-team: Classic
+team: Classic / Jymy
 league: Finland
 season_count: 1
 current_season: fi-26-27
 current_season_is_tournament: no
 previous_season: n.a.
-current_games: 1
+current_games: 2
 current_goals: 0
-current_assists: 1
-current_points: 1
+current_assists: 2
+current_points: 2
 current_pim: 0
-regular_games: 1
+regular_games: 2
 regular_goals: 0
-regular_assists: 1
-regular_points: 1
+regular_assists: 2
+regular_points: 2
 regular_pim: 0
 playoff_games: 0
 playoff_goals: 0
@@ -36,18 +36,18 @@ previous_goals: 0
 previous_assists: 0
 previous_points: 0
 previous_pim: 0
-career_games: 1
+career_games: 2
 career_goals: 0
-career_assists: 1
-career_points: 1
+career_assists: 2
+career_points: 2
 career_pim: 0
-history_rows_csv: fi-26-27|regular-season|Finland|Classic|1|0|1|1|0
-assists: 1
-games: 1
+history_rows_csv: fi-26-27|regular-season|Finland|Classic / Jymy|2|0|2|2|0
+assists: 2
+games: 2
 goals: 0
 penalties: 0
 phase: regular-season
 pim: 0
-points: 1
-rank: 223
+points: 2
+rank: 191
 season: fi-26-27

@@ -1,4 +1,4 @@
-Date: 2026-12-18
+Date: 2026-12-19
 Title: Tereza Zvěřinová
 Category: players
 Slug: player-ef89288fb7a3aadb
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 1
-rank: 206
+rank: 207
 season: czw-26-27

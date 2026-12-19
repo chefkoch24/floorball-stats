@@ -1,4 +1,4 @@
-Date: 2026-12-18
+Date: 2026-12-19
 Title: Michaela Cidlinská
 Category: players
 Slug: player-25751eef535eae09
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 7
-rank: 69
+rank: 72
 season: czw-26-27

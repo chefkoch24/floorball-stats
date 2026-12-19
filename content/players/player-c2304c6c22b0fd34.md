@@ -1,4 +1,4 @@
-Date: 2026-12-18
+Date: 2026-12-19
 Title: Adela Casteckova
 Category: players
 Slug: player-c2304c6c22b0fd34
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 15
-rank: 23
+rank: 25
 season: czw-26-27

@@ -1,4 +1,4 @@
-Date: 2026-12-18
+Date: 2026-12-19
 Title: Michal Hložanka
 Category: players
 Slug: player-55ca2b58d1495ac8
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 0
-rank: 335
+rank: 336
 season: cz-26-27

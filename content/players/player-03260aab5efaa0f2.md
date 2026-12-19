@@ -1,4 +1,4 @@
-Date: 2026-12-18
+Date: 2026-12-19
 Title: Filip Neklan
 Category: players
 Slug: player-03260aab5efaa0f2

@@ -1,16 +1,16 @@
-Date: 2026-12-18
+Date: 2026-12-19
 Title: Own Goal
 Category: players
 Slug: player-984e28c0d17fbaae
 type: player
 player: Own Goal
 player_uid: player-984e28c0d17fbaae
-team: Classic / Indians / Jymy / Nokian KrP / Oilers / SPV
-league: Finland
+team: Classic / EräViikingit / FBC Loisto / Pirkat / TPS
+league: Finland Women
 season_count: 3
-current_season: fi-26-27
+current_season: fiw-26-27
 current_season_is_tournament: no
-previous_season: fiw-26-27
+previous_season: fi-26-27
 current_games: 7
 current_goals: 7
 current_assists: 0
@@ -31,23 +31,23 @@ cup_goals: 0
 cup_assists: 0
 cup_points: 0
 cup_pim: 0
-previous_games: 6
-previous_goals: 6
+previous_games: 8
+previous_goals: 8
 previous_assists: 0
-previous_points: 6
+previous_points: 8
 previous_pim: 0
-career_games: 14
-career_goals: 14
+career_games: 16
+career_goals: 16
 career_assists: 0
-career_points: 14
+career_points: 16
 career_pim: 0
-history_rows_csv: fi-26-27|regular-season|Finland|Classic / Indians / Jymy / Nokian KrP / Oilers / SPV|7|7|0|7|0||fiw-26-27|regular-season|Finland Women|Classic / EräViikingit / FBC Loisto / Pirkat / TPS|6|6|0|6|0||wfc-2024|tournament|IFF WFC|Germany|1|1|0|1|0
+history_rows_csv: fi-26-27|regular-season|Finland|Classic / EräViikingit / Indians / Jymy / Nokian KrP / Oilers / SPV|8|8|0|8|0||fiw-26-27|regular-season|Finland Women|Classic / EräViikingit / FBC Loisto / Pirkat / TPS|7|7|0|7|0||wfc-2024|tournament|IFF WFC|Germany|1|1|0|1|0
 assists: 0
-games: 7
-goals: 7
+games: 8
+goals: 8
 penalties: 0
 phase: regular-season
 pim: 0
-points: 7
-rank: 87
+points: 8
+rank: 80
 season: fi-26-27

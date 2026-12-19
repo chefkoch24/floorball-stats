@@ -1,4 +1,4 @@
-Date: 2026-12-18
+Date: 2026-12-19
 Title: Damaris Hangartner
 Category: players
 Slug: player-42d062181ca1c1bf

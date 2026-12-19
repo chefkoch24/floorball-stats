@@ -1,4 +1,4 @@
-Date: 2026-12-18
+Date: 2026-12-19
 Title: Vilma Linden
 Category: players
 Slug: player-eff8d09a0a27def3

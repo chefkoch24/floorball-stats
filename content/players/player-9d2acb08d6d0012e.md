@@ -1,4 +1,4 @@
-Date: 2026-12-18
+Date: 2026-12-19
 Title: Kristýna Gajdečková
 Category: players
 Slug: player-9d2acb08d6d0012e
@@ -49,5 +49,5 @@ penalties: 2
 phase: regular-season
 pim: 4
 points: 10
-rank: 43
+rank: 44
 season: czw-26-27

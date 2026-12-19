@@ -1,4 +1,4 @@
-Date: 2026-12-18
+Date: 2026-12-19
 Title: Aleksis Šērs
 Category: players
 Slug: player-fd7ac852e132bf65
@@ -49,5 +49,5 @@ penalties: 1
 phase: regular-season
 pim: 2
 points: 3
-rank: 117
+rank: 119
 season: lv-26-27

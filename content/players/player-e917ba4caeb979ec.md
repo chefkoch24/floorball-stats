@@ -1,4 +1,4 @@
-Date: 2026-12-18
+Date: 2026-12-19
 Title: Tereza Havlová
 Category: players
 Slug: player-e917ba4caeb979ec
@@ -11,12 +11,12 @@ season_count: 1
 current_season: czw-26-27
 current_season_is_tournament: no
 previous_season: n.a.
-current_games: 17
+current_games: 18
 current_goals: 4
 current_assists: 2
 current_points: 6
 current_pim: 4
-regular_games: 12
+regular_games: 13
 regular_goals: 4
 regular_assists: 2
 regular_points: 6
@@ -36,14 +36,14 @@ previous_goals: 0
 previous_assists: 0
 previous_points: 0
 previous_pim: 0
-career_games: 12
+career_games: 13
 career_goals: 4
 career_assists: 2
 career_points: 6
 career_pim: 2
-history_rows_csv: czw-26-27|regular-season|Czech Republic Women|FbŠ Bohemians|12|4|2|6|2||czw-26-27|cup|Czech Republic Women|FbŠ Bohemians|5|0|0|0|2
+history_rows_csv: czw-26-27|regular-season|Czech Republic Women|FbŠ Bohemians|13|4|2|6|2||czw-26-27|cup|Czech Republic Women|FbŠ Bohemians|5|0|0|0|2
 assists: 2
-games: 12
+games: 13
 goals: 4
 penalties: 1
 phase: regular-season

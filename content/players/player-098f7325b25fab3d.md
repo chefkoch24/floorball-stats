@@ -1,4 +1,4 @@
-Date: 2026-12-18
+Date: 2026-12-19
 Title: Klāvs Kaspars
 Category: players
 Slug: player-098f7325b25fab3d

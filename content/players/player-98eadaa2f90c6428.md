@@ -1,4 +1,4 @@
-Date: 2026-12-18
+Date: 2026-12-19
 Title: Pavel Hájek C
 Category: players
 Slug: player-98eadaa2f90c6428

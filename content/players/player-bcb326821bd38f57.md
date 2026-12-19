@@ -1,4 +1,4 @@
-Date: 2026-12-18
+Date: 2026-12-19
 Title: Tomáš Ondračka
 Category: players
 Slug: player-bcb326821bd38f57

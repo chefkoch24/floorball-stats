@@ -1,4 +1,4 @@
-Date: 2026-12-18
+Date: 2026-12-19
 Title: Viktorie Slezáková
 Category: players
 Slug: player-7c66c8439dfc2d4d
@@ -11,12 +11,12 @@ season_count: 1
 current_season: czw-26-27
 current_season_is_tournament: no
 previous_season: n.a.
-current_games: 10
+current_games: 11
 current_goals: 3
 current_assists: 2
 current_points: 5
 current_pim: 2
-regular_games: 10
+regular_games: 11
 regular_goals: 3
 regular_assists: 2
 regular_points: 5
@@ -36,14 +36,14 @@ previous_goals: 0
 previous_assists: 0
 previous_points: 0
 previous_pim: 0
-career_games: 10
+career_games: 11
 career_goals: 3
 career_assists: 2
 career_points: 5
 career_pim: 2
-history_rows_csv: czw-26-27|regular-season|Czech Republic Women|FAT PIPE FLORBAL CHODOV|10|3|2|5|2
+history_rows_csv: czw-26-27|regular-season|Czech Republic Women|FAT PIPE FLORBAL CHODOV|11|3|2|5|2
 assists: 2
-games: 10
+games: 11
 goals: 3
 penalties: 1
 phase: regular-season

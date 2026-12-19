@@ -1,4 +1,4 @@
-Date: 2026-12-18
+Date: 2026-12-19
 Title: Filip Lingmerth
 Category: players
 Slug: player-2e0875cf16b5edbb

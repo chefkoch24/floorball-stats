@@ -1,4 +1,4 @@
-Date: 2026-12-18
+Date: 2026-12-19
 Title: Abigail Mojová
 Category: players
 Slug: player-ff99438f68c261fb
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 3
-rank: 126
+rank: 127
 season: czw-26-27

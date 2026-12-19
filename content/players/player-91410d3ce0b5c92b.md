@@ -1,4 +1,4 @@
-Date: 2026-12-18
+Date: 2026-12-19
 Title: Anna Rentzsch
 Category: players
 Slug: player-91410d3ce0b5c92b

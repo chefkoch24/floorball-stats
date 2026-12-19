@@ -1,4 +1,4 @@
-Date: 2026-12-18
+Date: 2026-12-19
 Title: Ralfs Orste
 Category: players
 Slug: player-958e2f3d9fcc9914
@@ -49,5 +49,5 @@ penalties: 2
 phase: regular-season
 pim: 4
 points: 1
-rank: 168
+rank: 169
 season: lv-26-27

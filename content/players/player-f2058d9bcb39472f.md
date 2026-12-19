@@ -1,4 +1,4 @@
-Date: 2026-12-18
+Date: 2026-12-19
 Title: Denisa Vyborna
 Category: players
 Slug: player-f2058d9bcb39472f
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 9
-rank: 48
+rank: 49
 season: czw-26-27

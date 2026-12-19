@@ -1,4 +1,4 @@
-Date: 2026-12-18
+Date: 2026-12-19
 Title: DP
 Category: players
 Slug: player-43e407d2ddb59dea
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 1
-rank: 154
+rank: 155
 season: lv-26-27

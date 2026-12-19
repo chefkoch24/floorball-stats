@@ -1,4 +1,4 @@
-Date: 2026-12-18
+Date: 2026-12-19
 Title: Ričards Eglītis
 Category: players
 Slug: player-3983df8d1acc6724
@@ -49,5 +49,5 @@ penalties: 2
 phase: regular-season
 pim: 4
 points: 19
-rank: 12
+rank: 13
 season: lv-26-27

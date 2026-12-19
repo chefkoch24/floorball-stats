@@ -1,4 +1,4 @@
-Date: 2026-12-18
+Date: 2026-12-19
 Title: Jakub Smutný
 Category: players
 Slug: player-46db0ecad9ef0f2d

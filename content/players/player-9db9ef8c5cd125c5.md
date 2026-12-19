@@ -1,4 +1,4 @@
-Date: 2026-12-18
+Date: 2026-12-19
 Title: Virdzeková Michaela
 Category: players
 Slug: player-9db9ef8c5cd125c5

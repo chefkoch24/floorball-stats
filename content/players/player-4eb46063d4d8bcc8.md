@@ -1,4 +1,4 @@
-Date: 2026-12-18
+Date: 2026-12-19
 Title: Tobias Vant Hoff
 Category: players
 Slug: player-4eb46063d4d8bcc8

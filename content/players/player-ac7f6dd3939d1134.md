@@ -1,4 +1,4 @@
-Date: 2026-12-18
+Date: 2026-12-19
 Title: Klára Kamenská
 Category: players
 Slug: player-ac7f6dd3939d1134

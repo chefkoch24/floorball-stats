@@ -1,4 +1,4 @@
-Date: 2026-12-18
+Date: 2026-12-19
 Title: Saku Liikka
 Category: players
 Slug: player-a49a7479298feaf9
@@ -49,5 +49,5 @@ penalties: 1
 phase: regular-season
 pim: 2
 points: 0
-rank: 228
+rank: 229
 season: fi-26-27

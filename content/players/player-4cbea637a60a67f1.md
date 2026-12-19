@@ -1,4 +1,4 @@
-Date: 2026-12-18
+Date: 2026-12-19
 Title: Martin Hriško
 Category: players
 Slug: player-4cbea637a60a67f1
@@ -11,10 +11,10 @@ season_count: 1
 current_season: cz-26-27
 current_season_is_tournament: no
 previous_season: n.a.
-current_games: 13
-current_goals: 4
+current_games: 14
+current_goals: 5
 current_assists: 3
-current_points: 7
+current_points: 8
 current_pim: 2
 regular_games: 12
 regular_goals: 4
@@ -26,10 +26,10 @@ playoff_goals: 0
 playoff_assists: 0
 playoff_points: 0
 playoff_pim: 0
-cup_games: 1
-cup_goals: 0
+cup_games: 2
+cup_goals: 1
 cup_assists: 0
-cup_points: 0
+cup_points: 1
 cup_pim: 0
 previous_games: 0
 previous_goals: 0
@@ -41,7 +41,7 @@ career_goals: 4
 career_assists: 3
 career_points: 7
 career_pim: 2
-history_rows_csv: cz-26-27|regular-season|Czech Republic|1. SC TEMPISH Vítkovice|12|4|3|7|2||cz-26-27|cup|Czech Republic|1. SC TEMPISH Vítkovice|1|0|0|0|0
+history_rows_csv: cz-26-27|regular-season|Czech Republic|1. SC TEMPISH Vítkovice|12|4|3|7|2||cz-26-27|cup|Czech Republic|1. SC TEMPISH Vítkovice|2|1|0|1|0
 assists: 3
 games: 12
 goals: 4
@@ -49,5 +49,5 @@ penalties: 1
 phase: regular-season
 pim: 2
 points: 7
-rank: 108
+rank: 109
 season: cz-26-27

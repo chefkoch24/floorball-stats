@@ -1,4 +1,4 @@
-Date: 2026-12-18
+Date: 2026-12-19
 Title: Ilona Hlavínová
 Category: players
 Slug: player-be4018b2981de14a
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 0
-rank: 255
+rank: 256
 season: czw-26-27

@@ -1,4 +1,4 @@
-Date: 2026-12-18
+Date: 2026-12-19
 Title: Vendula Beránková
 Category: players
 Slug: player-ee8a35d2e387836d
@@ -49,5 +49,5 @@ penalties: 1
 phase: regular-season
 pim: 2
 points: 7
-rank: 64
+rank: 66
 season: czw-26-27

@@ -1,4 +1,4 @@
-Date: 2026-12-18
+Date: 2026-12-19
 Title: Kateřina Jirsová
 Category: players
 Slug: player-9e93c1cedf8538fb
@@ -49,5 +49,5 @@ penalties: 2
 phase: regular-season
 pim: 4
 points: 4
-rank: 112
+rank: 113
 season: czw-26-27

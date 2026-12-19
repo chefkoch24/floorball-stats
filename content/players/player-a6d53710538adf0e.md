@@ -1,4 +1,4 @@
-Date: 2026-12-18
+Date: 2026-12-19
 Title: Ondřej Jankovský C
 Category: players
 Slug: player-a6d53710538adf0e
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 0
-rank: 345
+rank: 346
 season: cz-26-27

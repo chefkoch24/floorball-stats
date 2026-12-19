@@ -1,4 +1,4 @@
-Date: 2026-12-18
+Date: 2026-12-19
 Title: Vendula Řeřichová
 Category: players
 Slug: player-0fbd8fee74532bcf
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 17
-rank: 16
+rank: 17
 season: czw-26-27

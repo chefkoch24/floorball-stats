@@ -1,4 +1,4 @@
-Date: 2026-12-18
+Date: 2026-12-19
 Title: Veeti Hiltunen
 Category: players
 Slug: player-f6de30b9687ad356

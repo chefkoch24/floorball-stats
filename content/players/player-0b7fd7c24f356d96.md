@@ -1,4 +1,4 @@
-Date: 2026-12-18
+Date: 2026-12-19
 Title: Miisa Turunen
 Category: players
 Slug: player-0b7fd7c24f356d96
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 27
-rank: 1
+rank: 2
 season: fiw-26-27

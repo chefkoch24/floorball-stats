@@ -1,4 +1,4 @@
-Date: 2026-12-18
+Date: 2026-12-19
 Title: Martin Čermák
 Category: players
 Slug: player-dcb710f27e74d4d6
@@ -31,17 +31,17 @@ cup_goals: 1
 cup_assists: 1
 cup_points: 2
 cup_pim: 0
-previous_games: 13
+previous_games: 14
 previous_goals: 0
-previous_assists: 1
-previous_points: 1
+previous_assists: 2
+previous_points: 2
 previous_pim: 2
 career_games: 76
 career_goals: 16
 career_assists: 19
 career_points: 35
 career_pim: 10
-history_rows_csv: cz-26-27|regular-season|Czech Republic|Kanonýři Kladno|10|0|0|0|0||se-26-27|regular-season|Sweden|Jönköpings IK|7|3|3|6|2||cz-26-27|cup|Czech Republic|Kanonýři Kladno|3|0|1|1|2||se-26-27|cup|Sweden|Jönköpings IK|3|1|1|2|0||cz-25-26|playoffs|Czech Republic|Kanonýři Kladno|7|0|0|0|0||cz-25-26|regular-season|Czech Republic|Kanonýři Kladno|26|8|6|14|2||se-25-26|regular-season|Sweden|Jönköpings IK|26|5|10|15|6
+history_rows_csv: cz-26-27|regular-season|Czech Republic|Kanonýři Kladno|10|0|0|0|0||se-26-27|regular-season|Sweden|Jönköpings IK|7|3|3|6|2||cz-26-27|cup|Czech Republic|Kanonýři Kladno|4|0|2|2|2||se-26-27|cup|Sweden|Jönköpings IK|3|1|1|2|0||cz-25-26|playoffs|Czech Republic|Kanonýři Kladno|7|0|0|0|0||cz-25-26|regular-season|Czech Republic|Kanonýři Kladno|26|8|6|14|2||se-25-26|regular-season|Sweden|Jönköpings IK|26|5|10|15|6
 assists: 0
 games: 10
 goals: 0
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 0
-rank: 324
+rank: 325
 season: cz-26-27

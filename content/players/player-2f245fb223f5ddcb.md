@@ -1,4 +1,4 @@
-Date: 2026-12-18
+Date: 2026-12-19
 Title: Aino-Maisa Järvenpää
 Category: players
 Slug: player-2f245fb223f5ddcb
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 2
-rank: 145
+rank: 148
 season: fiw-26-27

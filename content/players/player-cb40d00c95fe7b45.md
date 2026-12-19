@@ -1,4 +1,4 @@
-Date: 2026-12-18
+Date: 2026-12-19
 Title: Vrúbelová Ela
 Category: players
 Slug: player-cb40d00c95fe7b45

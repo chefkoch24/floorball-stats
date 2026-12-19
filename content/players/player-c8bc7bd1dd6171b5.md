@@ -1,4 +1,4 @@
-Date: 2026-12-18
+Date: 2026-12-19
 Title: Nela Kubalčíková
 Category: players
 Slug: player-c8bc7bd1dd6171b5
@@ -49,5 +49,5 @@ penalties: 1
 phase: regular-season
 pim: 2
 points: 10
-rank: 45
+rank: 46
 season: czw-26-27

@@ -1,4 +1,4 @@
-Date: 2026-12-18
+Date: 2026-12-19
 Title: Lukáš Bauer
 Category: players
 Slug: player-b85fd0b063e39fc2
@@ -31,23 +31,23 @@ cup_goals: 0
 cup_assists: 0
 cup_points: 0
 cup_pim: 0
-previous_games: 13
+previous_games: 14
 previous_goals: 0
 previous_assists: 0
 previous_points: 0
 previous_pim: 0
-career_games: 63
+career_games: 64
 career_goals: 0
 career_assists: 1
 career_points: 1
 career_pim: 0
-history_rows_csv: cz-26-27|regular-season|Czech Republic|AMIX Florbal MB|13|0|0|0|0||sk-26-27|regular-season|Slovakia|FBC Predator Sabinov|10|0|0|0|0||cz-25-26|playoffs|Czech Republic|Předvýběr.CZ Florbal MB|8|0|1|1|0||cz-25-26|regular-season|Czech Republic|Předvýběr.CZ Florbal MB|26|0|0|0|0||wfc-2024|tournament|IFF WFC|Czechia|6|0|0|0|0
+history_rows_csv: cz-26-27|regular-season|Czech Republic|AMIX Florbal MB|14|0|0|0|0||sk-26-27|regular-season|Slovakia|FBC Predator Sabinov|10|0|0|0|0||cz-25-26|playoffs|Czech Republic|Předvýběr.CZ Florbal MB|8|0|1|1|0||cz-25-26|regular-season|Czech Republic|Předvýběr.CZ Florbal MB|26|0|0|0|0||wfc-2024|tournament|IFF WFC|Czechia|6|0|0|0|0
 assists: 0
-games: 13
+games: 14
 goals: 0
 penalties: 0
 phase: regular-season
 pim: 0
 points: 0
-rank: 309
+rank: 310
 season: cz-26-27

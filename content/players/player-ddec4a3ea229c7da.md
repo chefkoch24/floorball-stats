@@ -1,4 +1,4 @@
-Date: 2026-12-18
+Date: 2026-12-19
 Title: Paul Wurlitzer
 Category: players
 Slug: player-ddec4a3ea229c7da

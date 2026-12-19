@@ -1,4 +1,4 @@
-Date: 2026-12-18
+Date: 2026-12-19
 Title: Jenni Leppänen
 Category: players
 Slug: player-54c4310fe1f671db
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 5
-rank: 95
+rank: 96
 season: fiw-26-27

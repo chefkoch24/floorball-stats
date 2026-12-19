@@ -1,4 +1,4 @@
-Date: 2026-12-18
+Date: 2026-12-19
 Title: Rūdolfs Jānis Gremze
 Category: players
 Slug: player-4d1f32cdc6cbe0b1
@@ -11,12 +11,12 @@ season_count: 2
 current_season: lv-26-27
 current_season_is_tournament: no
 previous_season: lv-25-26
-current_games: 11
+current_games: 12
 current_goals: 4
 current_assists: 7
 current_points: 11
 current_pim: 8
-regular_games: 11
+regular_games: 12
 regular_goals: 4
 regular_assists: 7
 regular_points: 11
@@ -36,18 +36,18 @@ previous_goals: 0
 previous_assists: 0
 previous_points: 0
 previous_pim: 0
-career_games: 15
+career_games: 16
 career_goals: 4
 career_assists: 7
 career_points: 11
 career_pim: 8
-history_rows_csv: lv-26-27|regular-season|Latvia|FBK SĀC|11|4|7|11|8||lv-25-26|regular-season|Latvia|Lielvārde/Unihoc|4|0|0|0|0
+history_rows_csv: lv-26-27|regular-season|Latvia|FBK SĀC|12|4|7|11|8||lv-25-26|regular-season|Latvia|Lielvārde/Unihoc|4|0|0|0|0
 assists: 7
-games: 11
+games: 12
 goals: 4
 penalties: 4
 phase: regular-season
 pim: 8
 points: 11
-rank: 39
+rank: 40
 season: lv-26-27

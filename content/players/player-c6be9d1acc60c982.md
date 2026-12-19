@@ -1,4 +1,4 @@
-Date: 2026-12-18
+Date: 2026-12-19
 Title: Nela Blažková
 Category: players
 Slug: player-c6be9d1acc60c982
@@ -49,5 +49,5 @@ penalties: 3
 phase: regular-season
 pim: 6
 points: 4
-rank: 114
+rank: 115
 season: czw-26-27

@@ -1,4 +1,4 @@
-Date: 2026-12-18
+Date: 2026-12-19
 Title: Kaapo Siekkinen
 Category: players
 Slug: player-b3c993668b8d0c7f
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 6
-rank: 97
+rank: 102
 season: fi-26-27

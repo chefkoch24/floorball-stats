@@ -1,4 +1,4 @@
-Date: 2026-12-18
+Date: 2026-12-19
 Title: Natálie Janečková C
 Category: players
 Slug: player-b64ad8e1f0f7aa6f
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 0
-rank: 294
+rank: 295
 season: czw-26-27

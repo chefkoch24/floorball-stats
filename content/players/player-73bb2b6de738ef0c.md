@@ -1,4 +1,4 @@
-Date: 2026-12-18
+Date: 2026-12-19
 Title: Bohdan Novák
 Category: players
 Slug: player-73bb2b6de738ef0c

@@ -1,4 +1,4 @@
-Date: 2026-12-18
+Date: 2026-12-19
 Title: verneri Tuononen
 Category: players
 Slug: player-d7ef30f33999f4a4

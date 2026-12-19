@@ -1,25 +1,25 @@
-Date: 2026-12-18
+Date: 2026-12-19
 Title: Teemu Karppanen
 Category: players
 Slug: player-962aad18b33c7aff
 type: player
 player: Teemu Karppanen
 player_uid: player-962aad18b33c7aff
-team: Classic
+team: Classic / Classic / Jymy
 league: Finland
 season_count: 2
 current_season: fi-26-27
 current_season_is_tournament: no
 previous_season: fi-25-26
-current_games: 7
+current_games: 8
 current_goals: 5
-current_assists: 10
-current_points: 15
+current_assists: 11
+current_points: 16
 current_pim: 0
-regular_games: 6
+regular_games: 7
 regular_goals: 3
-regular_assists: 6
-regular_points: 9
+regular_assists: 7
+regular_points: 10
 regular_pim: 0
 playoff_games: 0
 playoff_goals: 0
@@ -36,18 +36,18 @@ previous_goals: 17
 previous_assists: 25
 previous_points: 42
 previous_pim: 0
-career_games: 27
+career_games: 28
 career_goals: 20
-career_assists: 31
-career_points: 51
+career_assists: 32
+career_points: 52
 career_pim: 0
-history_rows_csv: fi-26-27|regular-season|Finland|Classic|6|3|6|9|0||fi-26-27|cup|Finland|Classic|1|2|4|6|0||fi-25-26|regular-season|Finland|Classic|21|17|25|42|0
-assists: 6
-games: 6
+history_rows_csv: fi-26-27|regular-season|Finland|Classic / Jymy|7|3|7|10|0||fi-26-27|cup|Finland|Classic|1|2|4|6|0||fi-25-26|regular-season|Finland|Classic|21|17|25|42|0
+assists: 7
+games: 7
 goals: 3
 penalties: 0
 phase: regular-season
 pim: 0
-points: 9
-rank: 75
+points: 10
+rank: 68
 season: fi-26-27

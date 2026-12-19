@@ -1,4 +1,4 @@
-Date: 2026-12-18
+Date: 2026-12-19
 Title: Eerika Koski
 Category: players
 Slug: player-89fbf80db0bb2867
@@ -11,15 +11,15 @@ season_count: 1
 current_season: fiw-26-27
 current_season_is_tournament: no
 previous_season: n.a.
-current_games: 8
-current_goals: 9
-current_assists: 4
-current_points: 13
+current_games: 9
+current_goals: 11
+current_assists: 5
+current_points: 16
 current_pim: 0
-regular_games: 8
-regular_goals: 9
-regular_assists: 4
-regular_points: 13
+regular_games: 9
+regular_goals: 11
+regular_assists: 5
+regular_points: 16
 regular_pim: 0
 playoff_games: 0
 playoff_goals: 0
@@ -36,18 +36,18 @@ previous_goals: 0
 previous_assists: 0
 previous_points: 0
 previous_pim: 0
-career_games: 8
-career_goals: 9
-career_assists: 4
-career_points: 13
+career_games: 9
+career_goals: 11
+career_assists: 5
+career_points: 16
 career_pim: 0
-history_rows_csv: fiw-26-27|regular-season|Finland Women|Classic|8|9|4|13|0
-assists: 4
-games: 8
-goals: 9
+history_rows_csv: fiw-26-27|regular-season|Finland Women|Classic|9|11|5|16|0
+assists: 5
+games: 9
+goals: 11
 penalties: 0
 phase: regular-season
 pim: 0
-points: 13
-rank: 24
+points: 16
+rank: 20
 season: fiw-26-27

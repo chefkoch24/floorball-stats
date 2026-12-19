@@ -1,4 +1,4 @@
-Date: 2026-12-18
+Date: 2026-12-19
 Title: Adam Ögren
 Category: players
 Slug: player-584c2289b9da0b3d

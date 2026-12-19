@@ -1,4 +1,4 @@
-Date: 2026-12-18
+Date: 2026-12-19
 Title: Pēteris Džeriņš
 Category: players
 Slug: player-17dbebd8e863b1fc

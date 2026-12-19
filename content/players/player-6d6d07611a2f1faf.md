@@ -1,4 +1,4 @@
-Date: 2026-12-18
+Date: 2026-12-19
 Title: Filip Alex Vrábel
 Category: players
 Slug: player-6d6d07611a2f1faf

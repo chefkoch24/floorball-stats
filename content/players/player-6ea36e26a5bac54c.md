@@ -1,4 +1,4 @@
-Date: 2026-12-18
+Date: 2026-12-19
 Title: Lukáš Kučera C
 Category: players
 Slug: player-6ea36e26a5bac54c
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 0
-rank: 310
+rank: 311
 season: cz-26-27

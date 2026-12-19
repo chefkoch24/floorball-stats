@@ -1,4 +1,4 @@
-Date: 2026-12-18
+Date: 2026-12-19
 Title: Jasmin Rautanen
 Category: players
 Slug: player-f6a2c29098b7bfcf
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 1
-rank: 178
+rank: 181
 season: fiw-26-27

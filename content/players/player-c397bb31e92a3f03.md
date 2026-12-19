@@ -1,4 +1,4 @@
-Date: 2026-12-18
+Date: 2026-12-19
 Title: Malwina Zagórska
 Category: players
 Slug: player-c397bb31e92a3f03
@@ -49,5 +49,5 @@ penalties: 1
 phase: regular-season
 pim: 2
 points: 7
-rank: 68
+rank: 71
 season: czw-26-27

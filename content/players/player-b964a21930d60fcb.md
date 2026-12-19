@@ -1,4 +1,4 @@
-Date: 2026-12-18
+Date: 2026-12-19
 Title: Anna Včelná
 Category: players
 Slug: player-b964a21930d60fcb
@@ -49,5 +49,5 @@ penalties: 4
 phase: regular-season
 pim: 8
 points: 6
-rank: 73
+rank: 75
 season: czw-26-27

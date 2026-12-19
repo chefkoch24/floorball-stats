@@ -1,4 +1,4 @@
-Date: 2026-12-18
+Date: 2026-12-19
 Title: Aaro Astala
 Category: players
 Slug: player-082c30326fa53cfa
@@ -11,15 +11,15 @@ season_count: 3
 current_season: fi-26-27
 current_season_is_tournament: no
 previous_season: ch-25-26
-current_games: 8
-current_goals: 17
+current_games: 9
+current_goals: 19
 current_assists: 7
-current_points: 24
+current_points: 26
 current_pim: 2
-regular_games: 8
-regular_goals: 17
+regular_games: 9
+regular_goals: 19
 regular_assists: 7
-regular_points: 24
+regular_points: 26
 regular_pim: 2
 playoff_games: 0
 playoff_goals: 0
@@ -36,18 +36,18 @@ previous_goals: 17
 previous_assists: 20
 previous_points: 37
 previous_pim: 2
-career_games: 36
-career_goals: 40
+career_games: 37
+career_goals: 42
 career_assists: 29
-career_points: 69
+career_points: 71
 career_pim: 4
-history_rows_csv: fi-26-27|regular-season|Finland|Oilers|8|17|7|24|2||ch-25-26|playoffs|Switzerland|Floorball Köniz Bern|6|6|2|8|2||ch-25-26|regular-season|Switzerland|Floorball Köniz Bern|16|11|18|29|0||wfc-2024|tournament|IFF WFC|Finland|6|6|2|8|0
+history_rows_csv: fi-26-27|regular-season|Finland|Oilers|9|19|7|26|2||ch-25-26|playoffs|Switzerland|Floorball Köniz Bern|6|6|2|8|2||ch-25-26|regular-season|Switzerland|Floorball Köniz Bern|16|11|18|29|0||wfc-2024|tournament|IFF WFC|Finland|6|6|2|8|0
 assists: 7
-games: 8
-goals: 17
+games: 9
+goals: 19
 penalties: 1
 phase: regular-season
 pim: 2
-points: 24
+points: 26
 rank: 11
 season: fi-26-27

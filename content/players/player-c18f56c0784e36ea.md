@@ -1,4 +1,4 @@
-Date: 2026-12-18
+Date: 2026-12-19
 Title: Marlena Paloaho
 Category: players
 Slug: player-c18f56c0784e36ea
@@ -49,5 +49,5 @@ penalties: 4
 phase: regular-season
 pim: 8
 points: 8
-rank: 53
+rank: 54
 season: fiw-26-27

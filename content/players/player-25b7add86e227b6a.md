@@ -1,4 +1,4 @@
-Date: 2026-12-18
+Date: 2026-12-19
 Title: Liinu Koivisto
 Category: players
 Slug: player-25b7add86e227b6a
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 21
-rank: 6
+rank: 7
 season: fiw-26-27

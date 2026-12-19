@@ -1,4 +1,4 @@
-Date: 2026-12-18
+Date: 2026-12-19
 Title: Karolína Sovadinová
 Category: players
 Slug: player-043b32daffaf426a
@@ -49,5 +49,5 @@ penalties: 4
 phase: regular-season
 pim: 8
 points: 4
-rank: 111
+rank: 112
 season: czw-26-27

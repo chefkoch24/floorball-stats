@@ -1,4 +1,4 @@
-Date: 2026-12-18
+Date: 2026-12-19
 Title: Jan Sitora
 Category: players
 Slug: player-a3b647bfafa33350
@@ -11,10 +11,10 @@ season_count: 2
 current_season: cz-26-27
 current_season_is_tournament: no
 previous_season: cz-25-26
-current_games: 14
+current_games: 15
 current_goals: 7
-current_assists: 3
-current_points: 10
+current_assists: 5
+current_points: 12
 current_pim: 6
 regular_games: 13
 regular_goals: 5
@@ -26,10 +26,10 @@ playoff_goals: 0
 playoff_assists: 0
 playoff_points: 0
 playoff_pim: 0
-cup_games: 1
+cup_games: 2
 cup_goals: 2
-cup_assists: 2
-cup_points: 4
+cup_assists: 4
+cup_points: 6
 cup_pim: 0
 previous_games: 31
 previous_goals: 12
@@ -41,7 +41,7 @@ career_goals: 17
 career_assists: 6
 career_points: 23
 career_pim: 14
-history_rows_csv: cz-26-27|regular-season|Czech Republic|1. SC TEMPISH Vítkovice|13|5|1|6|6||cz-26-27|cup|Czech Republic|1. SC TEMPISH Vítkovice|1|2|2|4|0||cz-25-26|playoffs|Czech Republic|1. SC NATIOS Vítkovice|6|2|2|4|2||cz-25-26|regular-season|Czech Republic|1. SC NATIOS Vítkovice|25|10|3|13|6
+history_rows_csv: cz-26-27|regular-season|Czech Republic|1. SC TEMPISH Vítkovice|13|5|1|6|6||cz-26-27|cup|Czech Republic|1. SC TEMPISH Vítkovice|2|2|4|6|0||cz-25-26|playoffs|Czech Republic|1. SC NATIOS Vítkovice|6|2|2|4|2||cz-25-26|regular-season|Czech Republic|1. SC NATIOS Vítkovice|25|10|3|13|6
 assists: 1
 games: 13
 goals: 5

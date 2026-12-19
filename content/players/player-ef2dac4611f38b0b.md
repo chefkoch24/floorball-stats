@@ -1,4 +1,4 @@
-Date: 2026-12-18
+Date: 2026-12-19
 Title: Eva Řeháková
 Category: players
 Slug: player-ef2dac4611f38b0b
@@ -49,5 +49,5 @@ penalties: 2
 phase: regular-season
 pim: 4
 points: 11
-rank: 36
+rank: 37
 season: czw-26-27

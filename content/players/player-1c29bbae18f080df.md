@@ -1,4 +1,4 @@
-Date: 2026-12-18
+Date: 2026-12-19
 Title: Linnea Könnecke
 Category: players
 Slug: player-1c29bbae18f080df

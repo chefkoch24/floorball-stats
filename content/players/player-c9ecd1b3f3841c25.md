@@ -1,4 +1,4 @@
-Date: 2026-12-18
+Date: 2026-12-19
 Title: Lívia Jurkovičová
 Category: players
 Slug: player-c9ecd1b3f3841c25

@@ -1,4 +1,4 @@
-Date: 2026-12-18
+Date: 2026-12-19
 Title: Nikola Štekerová
 Category: players
 Slug: player-7d02cf6a25ece151
@@ -13,13 +13,13 @@ current_season_is_tournament: no
 previous_season: n.a.
 current_games: 13
 current_goals: 9
-current_assists: 8
-current_points: 17
+current_assists: 11
+current_points: 20
 current_pim: 4
 regular_games: 13
 regular_goals: 9
-regular_assists: 8
-regular_points: 17
+regular_assists: 11
+regular_points: 20
 regular_pim: 4
 playoff_games: 0
 playoff_goals: 0
@@ -38,16 +38,16 @@ previous_points: 0
 previous_pim: 0
 career_games: 13
 career_goals: 9
-career_assists: 8
-career_points: 17
+career_assists: 11
+career_points: 20
 career_pim: 4
-history_rows_csv: czw-26-27|regular-season|Czech Republic Women|FAT PIPE FLORBAL CHODOV|13|9|8|17|4
-assists: 8
+history_rows_csv: czw-26-27|regular-season|Czech Republic Women|FAT PIPE FLORBAL CHODOV|13|9|11|20|4
+assists: 11
 games: 13
 goals: 9
 penalties: 2
 phase: regular-season
 pim: 4
-points: 17
-rank: 15
+points: 20
+rank: 12
 season: czw-26-27

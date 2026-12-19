@@ -1,4 +1,4 @@
-Date: 2026-12-18
+Date: 2026-12-19
 Title: Krystof Manour
 Category: players
 Slug: player-3e7713cc8ab86d4a

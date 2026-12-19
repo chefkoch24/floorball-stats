@@ -1,4 +1,4 @@
-Date: 2026-12-17
+Date: 2026-12-18
 Title: FK Talsi/TNSS/Krauzers
 Category: lv-26-27-regular-season, teams
 Slug: fk-talsi-tnss-krauzers-lv-26-27-regular-season-lv-26-27-regular-season
@@ -107,7 +107,7 @@ powerplay_seconds: 2015
 powerplay_third_period: 13
 powerplay_time: 33:35
 powerplay_time_per_goal: 3:44
-rank: 1
+rank: 2
 scoring_ratio: 1.71
 take_the_lead_goals: 20
 take_the_lead_goals_against: 19

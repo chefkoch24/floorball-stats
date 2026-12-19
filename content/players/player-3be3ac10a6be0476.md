@@ -1,4 +1,4 @@
-Date: 2026-12-18
+Date: 2026-12-19
 Title: Nela Sikorova
 Category: players
 Slug: player-3be3ac10a6be0476
@@ -49,5 +49,5 @@ penalties: 1
 phase: regular-season
 pim: 2
 points: 16
-rank: 20
+rank: 21
 season: czw-26-27

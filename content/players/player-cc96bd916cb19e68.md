@@ -1,4 +1,4 @@
-Date: 2026-12-18
+Date: 2026-12-19
 Title: Elias Haataja
 Category: players
 Slug: player-cc96bd916cb19e68
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 8
-rank: 83
+rank: 87
 season: fi-26-27

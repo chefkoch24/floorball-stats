@@ -1,4 +1,4 @@
-Date: 2026-12-18
+Date: 2026-12-19
 Title: Štěpán Dvořák
 Category: players
 Slug: player-c6e339cbf036d22b
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 0
-rank: 391
+rank: 393
 season: cz-26-27

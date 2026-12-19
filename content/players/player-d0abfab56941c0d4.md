@@ -1,4 +1,4 @@
-Date: 2026-12-18
+Date: 2026-12-19
 Title: Karolína Raszková
 Category: players
 Slug: player-d0abfab56941c0d4
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 0
-rank: 261
+rank: 262
 season: czw-26-27

@@ -1,4 +1,4 @@
-Date: 2026-12-18
+Date: 2026-12-19
 Title: Niklas Kunath
 Category: players
 Slug: player-7cc15de1644d14be

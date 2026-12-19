@@ -1,4 +1,4 @@
-Date: 2026-12-18
+Date: 2026-12-19
 Title: Rihards Avots
 Category: players
 Slug: player-3e2810f80ea0f87b
@@ -49,5 +49,5 @@ penalties: 2
 phase: regular-season
 pim: 4
 points: 11
-rank: 37
+rank: 38
 season: lv-26-27

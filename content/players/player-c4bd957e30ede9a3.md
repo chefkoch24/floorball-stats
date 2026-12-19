@@ -1,4 +1,4 @@
-Date: 2026-12-18
+Date: 2026-12-19
 Title: Jasper Kunzendorf
 Category: players
 Slug: player-c4bd957e30ede9a3

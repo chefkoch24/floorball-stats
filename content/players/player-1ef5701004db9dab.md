@@ -1,4 +1,4 @@
-Date: 2026-12-18
+Date: 2026-12-19
 Title: Roberts Zande
 Category: players
 Slug: player-1ef5701004db9dab
@@ -49,5 +49,5 @@ penalties: 3
 phase: regular-season
 pim: 6
 points: 1
-rank: 150
+rank: 151
 season: lv-26-27

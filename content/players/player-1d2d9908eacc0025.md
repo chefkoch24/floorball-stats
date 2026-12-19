@@ -1,4 +1,4 @@
-Date: 2026-12-18
+Date: 2026-12-19
 Title: Teemu Turigin
 Category: players
 Slug: player-1d2d9908eacc0025
@@ -49,5 +49,5 @@ penalties: 1
 phase: regular-season
 pim: 2
 points: 2
-rank: 191
+rank: 192
 season: fi-26-27

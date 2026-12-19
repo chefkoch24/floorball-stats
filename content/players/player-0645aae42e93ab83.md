@@ -1,4 +1,4 @@
-Date: 2026-12-18
+Date: 2026-12-19
 Title: Kristers Leksis
 Category: players
 Slug: player-0645aae42e93ab83

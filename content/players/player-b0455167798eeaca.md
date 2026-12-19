@@ -1,4 +1,4 @@
-Date: 2026-12-18
+Date: 2026-12-19
 Title: Lea Bělohoubková
 Category: players
 Slug: player-b0455167798eeaca
@@ -49,5 +49,5 @@ penalties: 1
 phase: regular-season
 pim: 2
 points: 0
-rank: 276
+rank: 277
 season: czw-26-27

@@ -1,4 +1,4 @@
-Date: 2026-12-18
+Date: 2026-12-19
 Title: Šifra Michal
 Category: players
 Slug: player-742b2a9f81d64eae

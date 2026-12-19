@@ -1,4 +1,4 @@
-Date: 2026-12-18
+Date: 2026-12-19
 Title: Petra Škodová
 Category: players
 Slug: player-2ed3431b1a1db5b2
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 13
-rank: 26
+rank: 28
 season: czw-26-27

@@ -1,4 +1,4 @@
-Date: 2026-12-18
+Date: 2026-12-19
 Title: Lukas Blom
 Category: players
 Slug: player-8eef41223479abf4

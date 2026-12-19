@@ -1,4 +1,4 @@
-Date: 2026-12-18
+Date: 2026-12-19
 Title: Eliška Hotová
 Category: players
 Slug: player-cfd731ea260efed9
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 3
-rank: 131
+rank: 132
 season: czw-26-27

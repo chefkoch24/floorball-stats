@@ -1,4 +1,4 @@
-Date: 2026-12-18
+Date: 2026-12-19
 Title: Emīls Kašs
 Category: players
 Slug: player-8a80a787e5f4ade2

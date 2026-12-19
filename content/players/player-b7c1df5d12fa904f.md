@@ -1,4 +1,4 @@
-Date: 2026-12-18
+Date: 2026-12-19
 Title: Terézia Kamenská
 Category: players
 Slug: player-b7c1df5d12fa904f

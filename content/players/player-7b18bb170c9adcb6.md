@@ -1,4 +1,4 @@
-Date: 2026-12-18
+Date: 2026-12-19
 Title: Anton Hedin
 Category: players
 Slug: player-7b18bb170c9adcb6

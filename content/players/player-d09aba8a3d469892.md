@@ -1,4 +1,4 @@
-Date: 2026-12-18
+Date: 2026-12-19
 Title: Marius Niemelä
 Category: players
 Slug: player-d09aba8a3d469892
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 16
-rank: 32
+rank: 33
 season: fi-26-27

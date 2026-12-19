@@ -1,4 +1,4 @@
-Date: 2026-12-18
+Date: 2026-12-19
 Title: Joris Hänseler
 Category: players
 Slug: player-0c6ce67bfd47d77f

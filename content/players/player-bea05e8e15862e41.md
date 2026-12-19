@@ -1,4 +1,4 @@
-Date: 2026-12-18
+Date: 2026-12-19
 Title: Sebastián Halas
 Category: players
 Slug: player-bea05e8e15862e41

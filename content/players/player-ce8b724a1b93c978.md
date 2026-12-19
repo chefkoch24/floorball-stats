@@ -1,4 +1,4 @@
-Date: 2026-12-18
+Date: 2026-12-19
 Title: Ernests Ronis
 Category: players
 Slug: player-ce8b724a1b93c978

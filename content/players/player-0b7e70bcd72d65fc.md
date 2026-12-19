@@ -1,4 +1,4 @@
-Date: 2026-12-18
+Date: 2026-12-19
 Title: Lea Maria Deterding
 Category: players
 Slug: player-0b7e70bcd72d65fc

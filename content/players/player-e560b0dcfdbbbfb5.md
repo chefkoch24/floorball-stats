@@ -1,4 +1,4 @@
-Date: 2026-12-18
+Date: 2026-12-19
 Title: Tobias Gustafsson
 Category: players
 Slug: player-e560b0dcfdbbbfb5

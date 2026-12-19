@@ -1,4 +1,4 @@
-Date: 2026-12-18
+Date: 2026-12-19
 Title: Adam Bures
 Category: players
 Slug: player-3e88af175b0aadb4
@@ -11,10 +11,10 @@ season_count: 2
 current_season: cz-26-27
 current_season_is_tournament: no
 previous_season: cz-25-26
-current_games: 11
-current_goals: 6
+current_games: 12
+current_goals: 7
 current_assists: 3
-current_points: 9
+current_points: 10
 current_pim: 0
 regular_games: 11
 regular_goals: 6
@@ -26,10 +26,10 @@ playoff_goals: 0
 playoff_assists: 0
 playoff_points: 0
 playoff_pim: 0
-cup_games: 0
-cup_goals: 0
+cup_games: 1
+cup_goals: 1
 cup_assists: 0
-cup_points: 0
+cup_points: 1
 cup_pim: 0
 previous_games: 35
 previous_goals: 19
@@ -41,7 +41,7 @@ career_goals: 26
 career_assists: 11
 career_points: 37
 career_pim: 6
-history_rows_csv: cz-26-27|regular-season|Czech Republic|Tatran Střešovice|11|6|3|9|0||cc-26-27|tournament|IFF Champions Cup|Tatran Střešovice|1|1|0|1|0||cz-25-26|playoffs|Czech Republic|ESA logistika Tatran Střešovice|9|10|2|12|4||cz-25-26|regular-season|Czech Republic|ESA logistika Tatran Střešovice|26|9|6|15|2
+history_rows_csv: cz-26-27|regular-season|Czech Republic|Tatran Střešovice|11|6|3|9|0||cz-26-27|cup|Czech Republic|Tatran Střešovice|1|1|0|1|0||cc-26-27|tournament|IFF Champions Cup|Tatran Střešovice|1|1|0|1|0||cz-25-26|playoffs|Czech Republic|ESA logistika Tatran Střešovice|9|10|2|12|4||cz-25-26|regular-season|Czech Republic|ESA logistika Tatran Střešovice|26|9|6|15|2
 assists: 3
 games: 11
 goals: 6

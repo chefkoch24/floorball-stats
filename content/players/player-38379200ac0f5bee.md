@@ -1,4 +1,4 @@
-Date: 2026-12-18
+Date: 2026-12-19
 Title: Sofija Mališeva
 Category: players
 Slug: player-38379200ac0f5bee

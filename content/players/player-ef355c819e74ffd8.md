@@ -1,4 +1,4 @@
-Date: 2026-12-18
+Date: 2026-12-19
 Title: Jānis Plots
 Category: players
 Slug: player-ef355c819e74ffd8
@@ -49,5 +49,5 @@ penalties: 1
 phase: regular-season
 pim: 2
 points: 5
-rank: 89
+rank: 90
 season: lv-26-27
