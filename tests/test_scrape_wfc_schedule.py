@@ -48,3 +48,15 @@ def test_scheduled_game_with_zero_score_is_not_a_result():
     assert _game_scores({**scheduled, "GameStatusID": 3, "HomeTeamScore": "4", "AwayTeamScore": "2"}) == (4, 2)
     # 2024 feed: no status field, only played games
     assert _game_scores({"HomeTeamScore": "5", "AwayTeamScore": "1"}) == (5, 1)
+
+
+def test_wfc_2026_playoff_league_is_elimination_stage():
+    game = {"LeagueName": "Playoff A", "LeagueDisplayName": "Playoff A · Semi-final 1"}
+    assert _matches_stage(game, "playoffs")
+    assert not _matches_stage(game, "regular-season")
+    meta = scrape_wfc._stage_metadata(game)
+    assert meta["tournament_stage_type"] == "elimination"
+    assert meta["tournament_round"] == "Semi-final 1"
+    assert meta["tournament_round_order"] == 30
+    assert scrape_wfc._stage_metadata({"LeagueName": "Playoff A", "LeagueDisplayName": "Playoff A · 3rd place"})["tournament_round_order"] == 41
+    assert _matches_stage({"LeagueName": "Play-Offs"}, "playoffs")

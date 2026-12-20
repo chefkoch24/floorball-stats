@@ -47,6 +47,20 @@ ELIMINATION_ROUND_ORDER = {
 }
 
 
+def _round_key(value: object) -> str:
+    # WFC 2024 says "Semifinal 1" and "3rd Place", WFC 2026 "Semi-final 1" and "3rd place".
+    return str(value or "").strip().lower().replace("-", "").replace(" ", "")
+
+
+_ELIMINATION_ROUND_ORDER_BY_KEY = {_round_key(name): order for name, order in ELIMINATION_ROUND_ORDER.items()}
+
+
+def _is_elimination_league(league_name: str) -> bool:
+    # WFC 2024 books the knockout games as "Play-Offs", WFC 2026 as "Playoff A".
+    normalized = league_name.strip().lower()
+    return "play-off" in normalized or "playoff" in normalized
+
+
 @dataclass
 class WfcAuth:
     access_token: str
@@ -161,14 +175,14 @@ def _stage_metadata(game: dict[str, Any]) -> dict[str, Any]:
             "tournament_round": None,
             "tournament_round_order": None,
         }
-    if "play-off" in normalized or "playoffs" in normalized:
+    if _is_elimination_league(league_name):
         round_name = stage_detail or stage_label or league_name or None
         return {
             "tournament_stage_type": "elimination",
             "tournament_stage_label": round_name,
             "tournament_group": None,
             "tournament_round": round_name,
-            "tournament_round_order": ELIMINATION_ROUND_ORDER.get(str(round_name or "").strip()),
+            "tournament_round_order": _ELIMINATION_ROUND_ORDER_BY_KEY.get(_round_key(round_name)),
         }
     return {
         "tournament_stage_type": None,
@@ -499,7 +513,7 @@ def _matches_stage(game: dict[str, Any], phase: str | None) -> bool:
     if phase == "regular-season":
         return league_name.startswith("group")
     if phase == "playoffs":
-        return "play-off" in league_name or "playoffs" in league_name
+        return _is_elimination_league(league_name)
     return True
 
 
