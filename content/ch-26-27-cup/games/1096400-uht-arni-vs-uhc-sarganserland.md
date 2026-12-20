@@ -56,9 +56,9 @@ pregame_h2h_form5_away_tags: W
 pregame_h2h_form5_away_wins: 1
 pregame_h2h_form5_home_goal_diff_per_game: 8.0
 pregame_h2h_form5_home_opponents_csv: UHC Kappelen
-pregame_h2h_form5_home_points_per_game: 2.0
-pregame_h2h_form5_home_tag_codes_csv: OW
-pregame_h2h_form5_home_tags: OTW
+pregame_h2h_form5_home_points_per_game: 3.0
+pregame_h2h_form5_home_tag_codes_csv: W
+pregame_h2h_form5_home_tags: W
 pregame_h2h_form5_home_wins: 1
 pregame_h2h_home_split_goal_diff_per_game: 0.0
 pregame_h2h_home_split_points_per_game: 0.0
@@ -234,15 +234,15 @@ away_take_the_lead_goals: 2
 away_take_the_lead_goals_against: 1
 away_win_1: 1
 away_wins: 0
-home_pregame_away_points: 2
+home_pregame_away_points: 3
 home_pregame_boxplay: 3
 home_pregame_boxplay_efficiency: 100.0
 home_pregame_boxplay_first_period: 1
-home_pregame_boxplay_overtime: 1
+home_pregame_boxplay_overtime: 0
 home_pregame_boxplay_per_game: 3.0
 home_pregame_boxplay_second_period: 1
 home_pregame_boxplay_seconds: 195
-home_pregame_boxplay_third_period: 0
+home_pregame_boxplay_third_period: 1
 home_pregame_boxplay_time: 3:15
 home_pregame_close_game_loss: 0
 home_pregame_close_game_overtime: 0
@@ -291,7 +291,7 @@ home_pregame_home_points: 0
 home_pregame_loss_1: 0
 home_pregame_losses: 0
 home_pregame_over_time_losses: 0
-home_pregame_over_time_wins: 1
+home_pregame_over_time_wins: 0
 home_pregame_penalties: 3
 home_pregame_penalties_per_game: 3.0
 home_pregame_penalty_10: 1
@@ -299,13 +299,13 @@ home_pregame_penalty_2: 2
 home_pregame_penalty_2and2: 0
 home_pregame_penalty_first_period: 1
 home_pregame_penalty_ms: 0
-home_pregame_penalty_overtime: 1
+home_pregame_penalty_overtime: 0
 home_pregame_penalty_second_period: 1
 home_pregame_penalty_shootout_losses: 0
 home_pregame_penalty_shootout_wins: 0
 home_pregame_penalty_shot_goals: 0
 home_pregame_penalty_shot_goals_against: 0
-home_pregame_penalty_third_period: 0
+home_pregame_penalty_third_period: 1
 home_pregame_percent_goals_first_period: 12.5
 home_pregame_percent_goals_first_period_against: n.a.
 home_pregame_percent_goals_overtime: 0.0
@@ -314,7 +314,7 @@ home_pregame_percent_goals_second_period: 37.5
 home_pregame_percent_goals_second_period_against: n.a.
 home_pregame_percent_goals_third_period: 50.0
 home_pregame_percent_goals_third_period_against: n.a.
-home_pregame_points: 2
+home_pregame_points: 3
 home_pregame_points_after_55_min: 3
 home_pregame_points_after_58_min: 3
 home_pregame_points_after_59_min: 3
@@ -324,7 +324,7 @@ home_pregame_points_after_second_period: 3
 home_pregame_points_after_third_period: 3
 home_pregame_points_max_difference_2: 0
 home_pregame_points_more_2_difference: 3
-home_pregame_points_per_game: 2.0
+home_pregame_points_per_game: 3.0
 home_pregame_powerplay: 4
 home_pregame_powerplay_efficiency: 25.0
 home_pregame_powerplay_first_period: 0
@@ -339,7 +339,7 @@ home_pregame_scoring_ratio: n.a.
 home_pregame_take_the_lead_goals: 1
 home_pregame_take_the_lead_goals_against: 0
 home_pregame_win_1: 0
-home_pregame_wins: 0
+home_pregame_wins: 1
 away_pregame_away_points: 3
 away_pregame_boxplay: 0
 away_pregame_boxplay_efficiency: n.a.

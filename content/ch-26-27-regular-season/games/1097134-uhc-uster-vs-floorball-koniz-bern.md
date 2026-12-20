@@ -6,7 +6,7 @@ type: game
 game_id: 1097134
 home_team: UHC Uster
 away_team: Floorball Köniz Bern
-attendance: 0
+attendance: 321
 away_goal_diffs_csv: 
 away_goal_minutes_csv: 
 away_major_penalty_minutes_csv: 
@@ -15,8 +15,8 @@ away_penalty_goals_csv:
 away_penalty_minutes_csv: 
 game_events_b64: 
 game_events_count: 0
-game_state: scheduled
-game_status: Scheduled
+game_state: played
+game_status: Final
 home_goal_diffs_csv: 
 home_goal_minutes_csv: 
 home_major_penalty_minutes_csv: 
@@ -25,9 +25,9 @@ home_penalty_goals_csv:
 home_penalty_minutes_csv: 
 ingame_status: None
 pregame_h2h_away_split_goal_diff_per_game: 1.8
-pregame_h2h_away_split_points_per_game: 1.6
+pregame_h2h_away_split_points_per_game: 1.4
 pregame_h2h_common_away_goal_diff_per_game: 1.22
-pregame_h2h_common_away_points_per_game: 1.67
+pregame_h2h_common_away_points_per_game: 1.56
 pregame_h2h_common_home_goal_diff_per_game: 1.67
 pregame_h2h_common_home_points_per_game: 1.78
 pregame_h2h_common_opponents_count: 8
@@ -71,14 +71,14 @@ pregame_h2h_special_away_pk_eff: 87.5
 pregame_h2h_special_away_pp_eff: 50.0
 pregame_h2h_special_home_pk_eff: 83.33
 pregame_h2h_special_home_pp_eff: 40.0
-result_string: None
+result_string: 2:7
 start_time: 18:00
 timeline_away_goals_csv: 0
 timeline_diffs_csv: 0
 timeline_home_goals_csv: 0
 timeline_max_minute: 60.0
 timeline_minutes_csv: 0.0
-venue: Buchholz Uster
+venue: Buchholz, Uster
 home_away_points: 0
 home_boxplay: 0
 home_boxplay_efficiency: n.a.
@@ -90,21 +90,21 @@ home_boxplay_third_period: 0
 home_close_game_loss: 0
 home_close_game_overtime: 0
 home_close_game_win: 0
-home_draws: 1
+home_draws: 0
 home_equalizer_goals: 0
 home_equalizer_goals_against: 0
 home_first_goal_of_match: 0
 home_first_goal_of_match_against: 0
-home_games: 0
-home_goal_difference: 0
-home_goals: 0
-home_goals_against: 0
+home_games: 1
+home_goal_difference: -5
+home_goals: 2
+home_goals_against: 7
 home_goals_against_away: 0
-home_goals_against_home: 0
+home_goals_against_home: 7
 home_goals_against_in_boxplay: 0
 home_goals_against_in_powerplay: 0
 home_goals_away: 0
-home_goals_home: 0
+home_goals_home: 2
 home_goals_in_boxplay: 0
 home_goals_in_first_period: 0
 home_goals_in_first_period_against: 0
@@ -117,9 +117,9 @@ home_goals_in_second_period: 0
 home_goals_in_second_period_against: 0
 home_goals_in_third_period: 0
 home_goals_in_third_period_against: 0
-home_home_points: 1
+home_home_points: 0
 home_loss_1: 0
-home_losses: 0
+home_losses: 1
 home_over_time_losses: 0
 home_over_time_wins: 0
 home_penalties: 0
@@ -135,13 +135,14 @@ home_penalty_shootout_wins: 0
 home_penalty_shot_goals: 0
 home_penalty_shot_goals_against: 0
 home_penalty_third_period: 0
-home_points: 1
+home_points: 0
 home_points_after_55_min: 0
 home_points_after_58_min: 0
 home_points_after_59_min: 0
 home_points_after_first_period: 0
 home_points_after_second_period: 0
 home_points_after_third_period: 0
+home_points_against_floorball_koniz_bern: 0
 home_points_max_difference_2: 0
 home_points_more_2_difference: 0
 home_powerplay: 0
@@ -155,7 +156,7 @@ home_take_the_lead_goals: 0
 home_take_the_lead_goals_against: 0
 home_win_1: 0
 home_wins: 0
-away_away_points: 1
+away_away_points: 3
 away_boxplay: 0
 away_boxplay_efficiency: n.a.
 away_boxplay_first_period: 0
@@ -166,20 +167,20 @@ away_boxplay_third_period: 0
 away_close_game_loss: 0
 away_close_game_overtime: 0
 away_close_game_win: 0
-away_draws: 1
+away_draws: 0
 away_equalizer_goals: 0
 away_equalizer_goals_against: 0
 away_first_goal_of_match: 0
 away_first_goal_of_match_against: 0
-away_games: 0
-away_goal_difference: 0
-away_goals: 0
-away_goals_against: 0
-away_goals_against_away: 0
+away_games: 1
+away_goal_difference: 5
+away_goals: 7
+away_goals_against: 2
+away_goals_against_away: 2
 away_goals_against_home: 0
 away_goals_against_in_boxplay: 0
 away_goals_against_in_powerplay: 0
-away_goals_away: 0
+away_goals_away: 7
 away_goals_home: 0
 away_goals_in_boxplay: 0
 away_goals_in_first_period: 0
@@ -211,13 +212,14 @@ away_penalty_shootout_wins: 0
 away_penalty_shot_goals: 0
 away_penalty_shot_goals_against: 0
 away_penalty_third_period: 0
-away_points: 1
+away_points: 3
 away_points_after_55_min: 0
 away_points_after_58_min: 0
 away_points_after_59_min: 0
 away_points_after_first_period: 0
 away_points_after_second_period: 0
 away_points_after_third_period: 0
+away_points_against_uhc_uster: 0
 away_points_max_difference_2: 0
 away_points_more_2_difference: 0
 away_powerplay: 0
@@ -230,7 +232,7 @@ away_powerplay_third_period: 0
 away_take_the_lead_goals: 0
 away_take_the_lead_goals_against: 0
 away_win_1: 0
-away_wins: 0
+away_wins: 1
 home_pregame_away_points: 5
 home_pregame_boxplay: 13
 home_pregame_boxplay_efficiency: 84.62
@@ -320,6 +322,7 @@ home_pregame_points_after_first_period_per_game: 1.3
 home_pregame_points_after_second_period: 15
 home_pregame_points_after_third_period: 14
 home_pregame_points_against_floorball_chur_united: 3
+home_pregame_points_against_floorball_koniz_bern: 0
 home_pregame_points_against_grasshopper_club_zurich: 2
 home_pregame_points_against_hc_rychenberg_winterthur: 0
 home_pregame_points_against_kloten_dietlikon_jets: 3
@@ -346,15 +349,15 @@ home_pregame_take_the_lead_goals: 11
 home_pregame_take_the_lead_goals_against: 10
 home_pregame_win_1: 2
 home_pregame_wins: 4
-away_pregame_away_points: 8
+away_pregame_away_points: 7
 away_pregame_boxplay: 19
 away_pregame_boxplay_efficiency: 68.42
 away_pregame_boxplay_first_period: 4
-away_pregame_boxplay_overtime: 2
+away_pregame_boxplay_overtime: 0
 away_pregame_boxplay_per_game: 1.9
 away_pregame_boxplay_second_period: 5
 away_pregame_boxplay_seconds: 1466
-away_pregame_boxplay_third_period: 8
+away_pregame_boxplay_third_period: 10
 away_pregame_boxplay_time: 24:26
 away_pregame_close_game_loss: 1
 away_pregame_close_game_overtime: 1
@@ -401,8 +404,8 @@ away_pregame_goals_in_third_period_against: 19
 away_pregame_goals_per_game: 5.5
 away_pregame_home_points: 9
 away_pregame_loss_1: 2
-away_pregame_losses: 2
-away_pregame_over_time_losses: 2
+away_pregame_losses: 3
+away_pregame_over_time_losses: 1
 away_pregame_over_time_wins: 3
 away_pregame_penalties: 18
 away_pregame_penalties_per_game: 1.8
@@ -411,13 +414,13 @@ away_pregame_penalty_2: 17
 away_pregame_penalty_2and2: 0
 away_pregame_penalty_first_period: 4
 away_pregame_penalty_ms: 1
-away_pregame_penalty_overtime: 1
+away_pregame_penalty_overtime: 0
 away_pregame_penalty_second_period: 5
 away_pregame_penalty_shootout_losses: 0
 away_pregame_penalty_shootout_wins: 0
 away_pregame_penalty_shot_goals: 1
 away_pregame_penalty_shot_goals_against: 1
-away_pregame_penalty_third_period: 8
+away_pregame_penalty_third_period: 9
 away_pregame_percent_goals_first_period: 25.45
 away_pregame_percent_goals_first_period_against: 25.580000000000002
 away_pregame_percent_goals_overtime: 3.64
@@ -426,7 +429,7 @@ away_pregame_percent_goals_second_period: 30.91
 away_pregame_percent_goals_second_period_against: 27.91
 away_pregame_percent_goals_third_period: 38.18
 away_pregame_percent_goals_third_period_against: 44.190000000000005
-away_pregame_points: 17
+away_pregame_points: 16
 away_pregame_points_after_55_min: 17
 away_pregame_points_after_58_min: 16
 away_pregame_points_after_59_min: 16
@@ -442,10 +445,12 @@ away_pregame_points_against_kloten_dietlikon_jets: 2
 away_pregame_points_against_sv_wiler_ersigen: 2
 away_pregame_points_against_tigers_langnau: 0
 away_pregame_points_against_uhc_alligator_malans: 1
+away_pregame_points_against_uhc_uster: 0
 away_pregame_points_against_wasa_st_gallen: 3
+away_pregame_points_against_zug_united: 0
 away_pregame_points_max_difference_2: 5
 away_pregame_points_more_2_difference: 11
-away_pregame_points_per_game: 1.7
+away_pregame_points_per_game: 1.6
 away_pregame_powerplay: 11
 away_pregame_powerplay_efficiency: 45.45
 away_pregame_powerplay_first_period: 6

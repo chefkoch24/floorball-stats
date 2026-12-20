@@ -29,7 +29,7 @@ pregame_h2h_away_split_points_per_game: 2.0
 pregame_h2h_common_away_goal_diff_per_game: 0.0
 pregame_h2h_common_away_points_per_game: 1.4
 pregame_h2h_common_home_goal_diff_per_game: 2.4
-pregame_h2h_common_home_points_per_game: 2.6
+pregame_h2h_common_home_points_per_game: 2.8
 pregame_h2h_common_opponents_count: 5
 pregame_h2h_direct_away_wins: 0
 pregame_h2h_direct_draws: 0
@@ -60,7 +60,7 @@ pregame_h2h_form5_home_tag_codes_csv: W,OW,W,W,W
 pregame_h2h_form5_home_tags: W OTW W W W
 pregame_h2h_form5_home_wins: 5
 pregame_h2h_home_split_goal_diff_per_game: 2.4
-pregame_h2h_home_split_points_per_game: 2.4
+pregame_h2h_home_split_points_per_game: 2.6
 pregame_h2h_resilience_away_blown_leads: 1
 pregame_h2h_resilience_away_close_game_points_per_game: 1.5
 pregame_h2h_resilience_away_comeback_wins: 1
@@ -286,11 +286,11 @@ home_pregame_goals_in_second_period_against: 5
 home_pregame_goals_in_third_period: 14
 home_pregame_goals_in_third_period_against: 10
 home_pregame_goals_per_game: 5.71
-home_pregame_home_points: 12
+home_pregame_home_points: 13
 home_pregame_loss_1: 0
 home_pregame_losses: 0
 home_pregame_over_time_losses: 0
-home_pregame_over_time_wins: 3
+home_pregame_over_time_wins: 2
 home_pregame_penalties: 13
 home_pregame_penalties_per_game: 1.86
 home_pregame_penalty_10: 0
@@ -313,7 +313,7 @@ home_pregame_percent_goals_second_period: 30.0
 home_pregame_percent_goals_second_period_against: 19.23
 home_pregame_percent_goals_third_period: 35.0
 home_pregame_percent_goals_third_period_against: 38.46
-home_pregame_points: 18
+home_pregame_points: 19
 home_pregame_points_after_55_min: 18
 home_pregame_points_after_58_min: 18
 home_pregame_points_after_59_min: 19
@@ -321,6 +321,7 @@ home_pregame_points_after_first_period: 10
 home_pregame_points_after_first_period_per_game: 1.43
 home_pregame_points_after_second_period: 16
 home_pregame_points_after_third_period: 17
+home_pregame_points_against_floorball_chur_united: 0
 home_pregame_points_against_floorball_koniz_bern: 6
 home_pregame_points_against_floorball_thurgau: 2
 home_pregame_points_against_grasshopper_club_zurich: 0
@@ -332,22 +333,22 @@ home_pregame_points_against_uhc_uster: 3
 home_pregame_points_against_zug_united: 2
 home_pregame_points_max_difference_2: 5
 home_pregame_points_more_2_difference: 14
-home_pregame_points_per_game: 2.57
+home_pregame_points_per_game: 2.71
 home_pregame_powerplay: 14
 home_pregame_powerplay_efficiency: 50.0
 home_pregame_powerplay_first_period: 4
-home_pregame_powerplay_overtime: 2
+home_pregame_powerplay_overtime: 0
 home_pregame_powerplay_per_game: 2.0
 home_pregame_powerplay_second_period: 5
 home_pregame_powerplay_seconds: 860
-home_pregame_powerplay_third_period: 3
+home_pregame_powerplay_third_period: 5
 home_pregame_powerplay_time: 14:20
 home_pregame_powerplay_time_per_goal: 2:03
 home_pregame_scoring_ratio: 1.54
 home_pregame_take_the_lead_goals: 13
 home_pregame_take_the_lead_goals_against: 5
 home_pregame_win_1: 5
-home_pregame_wins: 4
+home_pregame_wins: 5
 away_pregame_away_points: 4
 away_pregame_boxplay: 11
 away_pregame_boxplay_efficiency: 81.82
@@ -442,6 +443,7 @@ away_pregame_points_against_floorball_thurgau: 0
 away_pregame_points_against_hc_rychenberg_winterthur: 1
 away_pregame_points_against_kloten_dietlikon_jets: 2
 away_pregame_points_against_tigers_langnau: 3
+away_pregame_points_against_uhc_alligator_malans: 0
 away_pregame_points_against_uhc_uster: 1
 away_pregame_points_against_wasa_st_gallen: 3
 away_pregame_points_against_zug_united: 3

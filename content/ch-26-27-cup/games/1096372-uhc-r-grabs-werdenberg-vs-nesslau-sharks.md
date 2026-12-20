@@ -26,7 +26,7 @@ home_penalty_goals_csv: 2,3
 home_penalty_minutes_csv: 37.7,47.38
 ingame_status: None
 pregame_h2h_away_split_goal_diff_per_game: 5.0
-pregame_h2h_away_split_points_per_game: 2.0
+pregame_h2h_away_split_points_per_game: 3.0
 pregame_h2h_common_away_goal_diff_per_game: n.a.
 pregame_h2h_common_away_points_per_game: n.a.
 pregame_h2h_common_home_goal_diff_per_game: n.a.
@@ -50,9 +50,9 @@ pregame_h2h_first_period_home_goals_per_game: 7.0
 pregame_h2h_first_period_home_points_after_first_per_game: 3.0
 pregame_h2h_form5_away_goal_diff_per_game: 5.0
 pregame_h2h_form5_away_opponents_csv: UHC Eschenbach
-pregame_h2h_form5_away_points_per_game: 2.0
-pregame_h2h_form5_away_tag_codes_csv: OW
-pregame_h2h_form5_away_tags: OTW
+pregame_h2h_form5_away_points_per_game: 3.0
+pregame_h2h_form5_away_tag_codes_csv: W
+pregame_h2h_form5_away_tags: W
 pregame_h2h_form5_away_wins: 1
 pregame_h2h_form5_home_goal_diff_per_game: 16.0
 pregame_h2h_form5_home_opponents_csv: UHC Jonschwil Vipers II
@@ -69,7 +69,7 @@ pregame_h2h_resilience_home_blown_leads: 0
 pregame_h2h_resilience_home_close_game_points_per_game: n.a.
 pregame_h2h_resilience_home_comeback_wins: 0
 pregame_h2h_special_away_pk_eff: 100.0
-pregame_h2h_special_away_pp_eff: 33.33
+pregame_h2h_special_away_pp_eff: 66.67
 pregame_h2h_special_home_pk_eff: 100.0
 pregame_h2h_special_home_pp_eff: 0.0
 result_string: 5:4 (0:2, 3:0, 2:2)
@@ -340,7 +340,7 @@ home_pregame_take_the_lead_goals: 1
 home_pregame_take_the_lead_goals_against: 0
 home_pregame_win_1: 0
 home_pregame_wins: 1
-away_pregame_away_points: 2
+away_pregame_away_points: 3
 away_pregame_boxplay: 2
 away_pregame_boxplay_efficiency: 100.0
 away_pregame_boxplay_first_period: 1
@@ -366,10 +366,10 @@ away_pregame_first_period_goals_per_game: 2.0
 away_pregame_games: 1
 away_pregame_goal_difference: 5
 away_pregame_goal_difference_first_period: 0
-away_pregame_goal_difference_overtime: 2
+away_pregame_goal_difference_overtime: 0
 away_pregame_goal_difference_per_game: 5.0
 away_pregame_goal_difference_second_period: 4
-away_pregame_goal_difference_third_period: -1
+away_pregame_goal_difference_third_period: 1
 away_pregame_goals: 9
 away_pregame_goals_against: 4
 away_pregame_goals_against_away: 4
@@ -383,21 +383,21 @@ away_pregame_goals_home: 0
 away_pregame_goals_in_boxplay: 0
 away_pregame_goals_in_first_period: 2
 away_pregame_goals_in_first_period_against: 2
-away_pregame_goals_in_overtime: 2
+away_pregame_goals_in_overtime: 0
 away_pregame_goals_in_overtime_against: 0
 away_pregame_goals_in_penalty_shootout: 0
 away_pregame_goals_in_penalty_shootout_against: 0
-away_pregame_goals_in_powerplay: 1
+away_pregame_goals_in_powerplay: 2
 away_pregame_goals_in_second_period: 4
 away_pregame_goals_in_second_period_against: 0
-away_pregame_goals_in_third_period: 1
+away_pregame_goals_in_third_period: 3
 away_pregame_goals_in_third_period_against: 2
 away_pregame_goals_per_game: 9.0
 away_pregame_home_points: 0
 away_pregame_loss_1: 0
 away_pregame_losses: 0
 away_pregame_over_time_losses: 0
-away_pregame_over_time_wins: 1
+away_pregame_over_time_wins: 0
 away_pregame_penalties: 2
 away_pregame_penalties_per_game: 2.0
 away_pregame_penalty_10: 0
@@ -414,13 +414,13 @@ away_pregame_penalty_shot_goals_against: 0
 away_pregame_penalty_third_period: 1
 away_pregame_percent_goals_first_period: 22.220000000000002
 away_pregame_percent_goals_first_period_against: 50.0
-away_pregame_percent_goals_overtime: 22.220000000000002
+away_pregame_percent_goals_overtime: 0.0
 away_pregame_percent_goals_overtime_against: 0.0
 away_pregame_percent_goals_second_period: 44.440000000000005
 away_pregame_percent_goals_second_period_against: 0.0
-away_pregame_percent_goals_third_period: 11.110000000000001
+away_pregame_percent_goals_third_period: 33.33
 away_pregame_percent_goals_third_period_against: 50.0
-away_pregame_points: 2
+away_pregame_points: 3
 away_pregame_points_after_55_min: 3
 away_pregame_points_after_58_min: 3
 away_pregame_points_after_59_min: 3
@@ -429,10 +429,10 @@ away_pregame_points_after_first_period_per_game: 1.0
 away_pregame_points_after_second_period: 3
 away_pregame_points_after_third_period: 3
 away_pregame_points_max_difference_2: 0
-away_pregame_points_more_2_difference: 2
-away_pregame_points_per_game: 2.0
+away_pregame_points_more_2_difference: 3
+away_pregame_points_per_game: 3.0
 away_pregame_powerplay: 3
-away_pregame_powerplay_efficiency: 33.33
+away_pregame_powerplay_efficiency: 66.67
 away_pregame_powerplay_first_period: 1
 away_pregame_powerplay_overtime: 0
 away_pregame_powerplay_per_game: 3.0
@@ -440,9 +440,9 @@ away_pregame_powerplay_second_period: 1
 away_pregame_powerplay_seconds: 226
 away_pregame_powerplay_third_period: 1
 away_pregame_powerplay_time: 3:46
-away_pregame_powerplay_time_per_goal: 3:46
+away_pregame_powerplay_time_per_goal: 1:53
 away_pregame_scoring_ratio: 2.25
 away_pregame_take_the_lead_goals: 2
 away_pregame_take_the_lead_goals_against: 0
 away_pregame_win_1: 0
-away_pregame_wins: 0
+away_pregame_wins: 1

@@ -41,7 +41,7 @@ pregame_h2h_direct_ot_ps_games: 0
 pregame_h2h_discipline_away_penalties_per_game: 0.0
 pregame_h2h_discipline_away_pk_goals_against_per_game: 0.0
 pregame_h2h_discipline_home_penalties_per_game: 3.0
-pregame_h2h_discipline_home_pk_goals_against_per_game: 1.0
+pregame_h2h_discipline_home_pk_goals_against_per_game: 0.0
 pregame_h2h_first_period_away_goals_against_per_game: 0.0
 pregame_h2h_first_period_away_goals_per_game: 0.0
 pregame_h2h_first_period_away_points_after_first_per_game: 0.0
@@ -70,8 +70,8 @@ pregame_h2h_resilience_home_close_game_points_per_game: n.a.
 pregame_h2h_resilience_home_comeback_wins: 0
 pregame_h2h_special_away_pk_eff: n.a.
 pregame_h2h_special_away_pp_eff: n.a.
-pregame_h2h_special_home_pk_eff: 50.0
-pregame_h2h_special_home_pp_eff: 100.0
+pregame_h2h_special_home_pk_eff: 100.0
+pregame_h2h_special_home_pp_eff: 75.0
 result_string: 5:9 (1:3, 1:3, 3:3)
 start_time: 19:00
 timeline_away_goals_csv: 0,0,1,2,3,4,5,6,6,6,7,7,8,8,9
@@ -236,7 +236,7 @@ away_win_1: 0
 away_wins: 1
 home_pregame_away_points: 3
 home_pregame_boxplay: 2
-home_pregame_boxplay_efficiency: 50.0
+home_pregame_boxplay_efficiency: 100.0
 home_pregame_boxplay_first_period: 0
 home_pregame_boxplay_overtime: 0
 home_pregame_boxplay_per_game: 2.0
@@ -268,20 +268,20 @@ home_pregame_goals: 12
 home_pregame_goals_against: 2
 home_pregame_goals_against_away: 2
 home_pregame_goals_against_home: 0
-home_pregame_goals_against_in_boxplay: 1
-home_pregame_goals_against_in_boxplay_per_game: 1.0
-home_pregame_goals_against_in_powerplay: 1
+home_pregame_goals_against_in_boxplay: 0
+home_pregame_goals_against_in_boxplay_per_game: 0.0
+home_pregame_goals_against_in_powerplay: 0
 home_pregame_goals_against_per_game: 2.0
 home_pregame_goals_away: 12
 home_pregame_goals_home: 0
-home_pregame_goals_in_boxplay: 1
+home_pregame_goals_in_boxplay: 0
 home_pregame_goals_in_first_period: 4
 home_pregame_goals_in_first_period_against: 0
 home_pregame_goals_in_overtime: 0
 home_pregame_goals_in_overtime_against: 0
 home_pregame_goals_in_penalty_shootout: 0
 home_pregame_goals_in_penalty_shootout_against: 0
-home_pregame_goals_in_powerplay: 4
+home_pregame_goals_in_powerplay: 3
 home_pregame_goals_in_second_period: 6
 home_pregame_goals_in_second_period_against: 1
 home_pregame_goals_in_third_period: 2
@@ -326,7 +326,7 @@ home_pregame_points_max_difference_2: 0
 home_pregame_points_more_2_difference: 3
 home_pregame_points_per_game: 3.0
 home_pregame_powerplay: 4
-home_pregame_powerplay_efficiency: 100.0
+home_pregame_powerplay_efficiency: 75.0
 home_pregame_powerplay_first_period: 1
 home_pregame_powerplay_overtime: 0
 home_pregame_powerplay_per_game: 4.0
@@ -334,7 +334,7 @@ home_pregame_powerplay_second_period: 3
 home_pregame_powerplay_seconds: 120
 home_pregame_powerplay_third_period: 0
 home_pregame_powerplay_time: 2:00
-home_pregame_powerplay_time_per_goal: 0:30
+home_pregame_powerplay_time_per_goal: 0:40
 home_pregame_scoring_ratio: 6.0
 home_pregame_take_the_lead_goals: 1
 home_pregame_take_the_lead_goals_against: 0

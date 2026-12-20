@@ -68,7 +68,7 @@ pregame_h2h_resilience_home_blown_leads: 0
 pregame_h2h_resilience_home_close_game_points_per_game: 2.0
 pregame_h2h_resilience_home_comeback_wins: 2
 pregame_h2h_special_away_pk_eff: 66.67
-pregame_h2h_special_away_pp_eff: 57.14
+pregame_h2h_special_away_pp_eff: 42.86
 pregame_h2h_special_home_pk_eff: 66.67
 pregame_h2h_special_home_pp_eff: 57.14
 result_string: 11:3 (3:1, 3:0, 5:1)
@@ -394,7 +394,7 @@ away_pregame_goals_in_overtime: 1
 away_pregame_goals_in_overtime_against: 0
 away_pregame_goals_in_penalty_shootout: 0
 away_pregame_goals_in_penalty_shootout_against: 0
-away_pregame_goals_in_powerplay: 4
+away_pregame_goals_in_powerplay: 3
 away_pregame_goals_in_second_period: 12
 away_pregame_goals_in_second_period_against: 6
 away_pregame_goals_in_third_period: 16
@@ -447,7 +447,7 @@ away_pregame_points_max_difference_2: 2
 away_pregame_points_more_2_difference: 12
 away_pregame_points_per_game: 2.8
 away_pregame_powerplay: 7
-away_pregame_powerplay_efficiency: 57.14
+away_pregame_powerplay_efficiency: 42.86
 away_pregame_powerplay_first_period: 1
 away_pregame_powerplay_overtime: 0
 away_pregame_powerplay_per_game: 1.4
@@ -455,7 +455,7 @@ away_pregame_powerplay_second_period: 2
 away_pregame_powerplay_seconds: 457
 away_pregame_powerplay_third_period: 4
 away_pregame_powerplay_time: 7:37
-away_pregame_powerplay_time_per_goal: 1:54
+away_pregame_powerplay_time_per_goal: 2:32
 away_pregame_scoring_ratio: 3.14
 away_pregame_take_the_lead_goals: 7
 away_pregame_take_the_lead_goals_against: 3

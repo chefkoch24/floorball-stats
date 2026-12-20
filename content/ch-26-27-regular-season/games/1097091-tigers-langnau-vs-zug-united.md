@@ -55,17 +55,17 @@ pregame_h2h_form5_away_tags: W W L
 pregame_h2h_form5_away_wins: 2
 pregame_h2h_form5_home_goal_diff_per_game: 1.33
 pregame_h2h_form5_home_opponents_csv: Floorball Köniz Bern||Floorball Thurgau||UHC Uster
-pregame_h2h_form5_home_points_per_game: 2.33
-pregame_h2h_form5_home_tag_codes_csv: OW,OW,W
-pregame_h2h_form5_home_tags: OTW OTW W
+pregame_h2h_form5_home_points_per_game: 2.67
+pregame_h2h_form5_home_tag_codes_csv: W,OW,W
+pregame_h2h_form5_home_tags: W OTW W
 pregame_h2h_form5_home_wins: 3
 pregame_h2h_home_split_goal_diff_per_game: 1.33
-pregame_h2h_home_split_points_per_game: 2.33
+pregame_h2h_home_split_points_per_game: 2.67
 pregame_h2h_resilience_away_blown_leads: 1
 pregame_h2h_resilience_away_close_game_points_per_game: 0.0
 pregame_h2h_resilience_away_comeback_wins: 0
 pregame_h2h_resilience_home_blown_leads: 0
-pregame_h2h_resilience_home_close_game_points_per_game: 2.33
+pregame_h2h_resilience_home_close_game_points_per_game: 2.67
 pregame_h2h_resilience_home_comeback_wins: 2
 pregame_h2h_special_away_pk_eff: 25.0
 pregame_h2h_special_away_pp_eff: 28.57
@@ -286,11 +286,11 @@ home_pregame_goals_in_second_period_against: 3
 home_pregame_goals_in_third_period: 6
 home_pregame_goals_in_third_period_against: 4
 home_pregame_goals_per_game: 4.33
-home_pregame_home_points: 7
+home_pregame_home_points: 8
 home_pregame_loss_1: 0
 home_pregame_losses: 0
 home_pregame_over_time_losses: 0
-home_pregame_over_time_wins: 2
+home_pregame_over_time_wins: 1
 home_pregame_penalties: 4
 home_pregame_penalties_per_game: 1.33
 home_pregame_penalty_10: 0
@@ -313,7 +313,7 @@ home_pregame_percent_goals_second_period: 15.379999999999999
 home_pregame_percent_goals_second_period_against: 33.33
 home_pregame_percent_goals_third_period: 46.150000000000006
 home_pregame_percent_goals_third_period_against: 44.440000000000005
-home_pregame_points: 7
+home_pregame_points: 8
 home_pregame_points_after_55_min: 7
 home_pregame_points_after_58_min: 7
 home_pregame_points_after_59_min: 8
@@ -321,6 +321,7 @@ home_pregame_points_after_first_period: 6
 home_pregame_points_after_first_period_per_game: 2.0
 home_pregame_points_after_second_period: 6
 home_pregame_points_after_third_period: 7
+home_pregame_points_against_floorball_chur_united: 0
 home_pregame_points_against_floorball_koniz_bern: 6
 home_pregame_points_against_floorball_thurgau: 2
 home_pregame_points_against_grasshopper_club_zurich: 0
@@ -332,22 +333,22 @@ home_pregame_points_against_uhc_uster: 3
 home_pregame_points_against_zug_united: 2
 home_pregame_points_max_difference_2: 2
 home_pregame_points_more_2_difference: 6
-home_pregame_points_per_game: 2.33
+home_pregame_points_per_game: 2.67
 home_pregame_powerplay: 6
 home_pregame_powerplay_efficiency: 50.0
 home_pregame_powerplay_first_period: 2
-home_pregame_powerplay_overtime: 2
+home_pregame_powerplay_overtime: 0
 home_pregame_powerplay_per_game: 2.0
 home_pregame_powerplay_second_period: 1
 home_pregame_powerplay_seconds: 305
-home_pregame_powerplay_third_period: 1
+home_pregame_powerplay_third_period: 3
 home_pregame_powerplay_time: 5:05
 home_pregame_powerplay_time_per_goal: 1:42
 home_pregame_scoring_ratio: 1.44
 home_pregame_take_the_lead_goals: 4
 home_pregame_take_the_lead_goals_against: 2
 home_pregame_win_1: 2
-home_pregame_wins: 1
+home_pregame_wins: 2
 away_pregame_away_points: 3
 away_pregame_boxplay: 4
 away_pregame_boxplay_efficiency: 25.0
@@ -437,6 +438,7 @@ away_pregame_points_after_first_period_per_game: 1.67
 away_pregame_points_after_second_period: 6
 away_pregame_points_after_third_period: 6
 away_pregame_points_against_floorball_chur_united: 3
+away_pregame_points_against_floorball_koniz_bern: 0
 away_pregame_points_against_floorball_thurgau: 6
 away_pregame_points_against_grasshopper_club_zurich: 0
 away_pregame_points_against_hc_rychenberg_winterthur: 0
@@ -445,6 +447,7 @@ away_pregame_points_against_sv_wiler_ersigen: 0
 away_pregame_points_against_tigers_langnau: 1
 away_pregame_points_against_uhc_alligator_malans: 3
 away_pregame_points_against_uhc_uster: 3
+away_pregame_points_against_wasa_st_gallen: 0
 away_pregame_points_max_difference_2: 0
 away_pregame_points_more_2_difference: 6
 away_pregame_points_per_game: 2.0

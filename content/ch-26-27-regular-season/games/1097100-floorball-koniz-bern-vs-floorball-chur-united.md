@@ -55,9 +55,9 @@ pregame_h2h_form5_away_tags: L L L L L
 pregame_h2h_form5_away_wins: 0
 pregame_h2h_form5_home_goal_diff_per_game: 1.2
 pregame_h2h_form5_home_opponents_csv: Tigers Langnau||Kloten-Dietlikon Jets||UHC Alligator Malans||Grasshopper Club Zürich||Floorball Thurgau
-pregame_h2h_form5_home_points_per_game: 1.8
-pregame_h2h_form5_home_tag_codes_csv: OL,OW,OL,W,OW
-pregame_h2h_form5_home_tags: OTL OTW OTL W OTW
+pregame_h2h_form5_home_points_per_game: 1.6
+pregame_h2h_form5_home_tag_codes_csv: L,OW,OL,W,OW
+pregame_h2h_form5_home_tags: L OTW OTL W OTW
 pregame_h2h_form5_home_wins: 3
 pregame_h2h_home_split_goal_diff_per_game: 1.0
 pregame_h2h_home_split_points_per_game: 2.0
@@ -65,7 +65,7 @@ pregame_h2h_resilience_away_blown_leads: 2
 pregame_h2h_resilience_away_close_game_points_per_game: 0.0
 pregame_h2h_resilience_away_comeback_wins: 0
 pregame_h2h_resilience_home_blown_leads: 0
-pregame_h2h_resilience_home_close_game_points_per_game: 1.5
+pregame_h2h_resilience_home_close_game_points_per_game: 1.25
 pregame_h2h_resilience_home_comeback_wins: 1
 pregame_h2h_special_away_pk_eff: 55.559999999999995
 pregame_h2h_special_away_pp_eff: 37.5
@@ -233,15 +233,15 @@ away_take_the_lead_goals: 1
 away_take_the_lead_goals_against: 1
 away_win_1: 0
 away_wins: 0
-home_pregame_away_points: 5
+home_pregame_away_points: 4
 home_pregame_boxplay: 11
 home_pregame_boxplay_efficiency: 54.55
 home_pregame_boxplay_first_period: 3
-home_pregame_boxplay_overtime: 2
+home_pregame_boxplay_overtime: 0
 home_pregame_boxplay_per_game: 2.2
 home_pregame_boxplay_second_period: 3
 home_pregame_boxplay_seconds: 603
-home_pregame_boxplay_third_period: 3
+home_pregame_boxplay_third_period: 5
 home_pregame_boxplay_time: 10:03
 home_pregame_close_game_loss: 1
 home_pregame_close_game_overtime: 1
@@ -288,8 +288,8 @@ home_pregame_goals_in_third_period_against: 11
 home_pregame_goals_per_game: 5.6
 home_pregame_home_points: 4
 home_pregame_loss_1: 2
-home_pregame_losses: 0
-home_pregame_over_time_losses: 2
+home_pregame_losses: 1
+home_pregame_over_time_losses: 1
 home_pregame_over_time_wins: 2
 home_pregame_penalties: 10
 home_pregame_penalties_per_game: 2.0
@@ -298,13 +298,13 @@ home_pregame_penalty_2: 9
 home_pregame_penalty_2and2: 0
 home_pregame_penalty_first_period: 3
 home_pregame_penalty_ms: 1
-home_pregame_penalty_overtime: 1
+home_pregame_penalty_overtime: 0
 home_pregame_penalty_second_period: 3
 home_pregame_penalty_shootout_losses: 0
 home_pregame_penalty_shootout_wins: 0
 home_pregame_penalty_shot_goals: 0
 home_pregame_penalty_shot_goals_against: 1
-home_pregame_penalty_third_period: 3
+home_pregame_penalty_third_period: 4
 home_pregame_percent_goals_first_period: 21.43
 home_pregame_percent_goals_first_period_against: 27.27
 home_pregame_percent_goals_overtime: 7.140000000000001
@@ -313,7 +313,7 @@ home_pregame_percent_goals_second_period: 39.290000000000006
 home_pregame_percent_goals_second_period_against: 18.18
 home_pregame_percent_goals_third_period: 32.14
 home_pregame_percent_goals_third_period_against: 50.0
-home_pregame_points: 9
+home_pregame_points: 8
 home_pregame_points_after_55_min: 8
 home_pregame_points_after_58_min: 8
 home_pregame_points_after_59_min: 8
@@ -329,10 +329,12 @@ home_pregame_points_against_kloten_dietlikon_jets: 2
 home_pregame_points_against_sv_wiler_ersigen: 2
 home_pregame_points_against_tigers_langnau: 0
 home_pregame_points_against_uhc_alligator_malans: 1
+home_pregame_points_against_uhc_uster: 0
 home_pregame_points_against_wasa_st_gallen: 3
+home_pregame_points_against_zug_united: 0
 home_pregame_points_max_difference_2: 3
 home_pregame_points_more_2_difference: 5
-home_pregame_points_per_game: 1.8
+home_pregame_points_per_game: 1.6
 home_pregame_powerplay: 7
 home_pregame_powerplay_efficiency: 42.86
 home_pregame_powerplay_first_period: 2
@@ -441,6 +443,7 @@ away_pregame_points_against_floorball_thurgau: 0
 away_pregame_points_against_grasshopper_club_zurich: 0
 away_pregame_points_against_hc_rychenberg_winterthur: 0
 away_pregame_points_against_sv_wiler_ersigen: 0
+away_pregame_points_against_tigers_langnau: 0
 away_pregame_points_against_uhc_alligator_malans: 0
 away_pregame_points_against_uhc_uster: 0
 away_pregame_points_against_wasa_st_gallen: 2

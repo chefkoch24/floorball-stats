@@ -29,7 +29,7 @@ pregame_h2h_away_split_points_per_game: 1.0
 pregame_h2h_common_away_goal_diff_per_game: -4.67
 pregame_h2h_common_away_points_per_game: 0.33
 pregame_h2h_common_home_goal_diff_per_game: 1.33
-pregame_h2h_common_home_points_per_game: 2.33
+pregame_h2h_common_home_points_per_game: 2.67
 pregame_h2h_common_opponents_count: 3
 pregame_h2h_direct_away_wins: 0
 pregame_h2h_direct_draws: 0
@@ -55,17 +55,17 @@ pregame_h2h_form5_away_tags: L OTL L L OTL
 pregame_h2h_form5_away_wins: 0
 pregame_h2h_form5_home_goal_diff_per_game: 1.2
 pregame_h2h_form5_home_opponents_csv: Floorball Köniz Bern||Floorball Thurgau||UHC Uster||Zug United||HC Rychenberg Winterthur
-pregame_h2h_form5_home_points_per_game: 2.4
-pregame_h2h_form5_home_tag_codes_csv: OW,OW,W,OW,W
-pregame_h2h_form5_home_tags: OTW OTW W OTW W
+pregame_h2h_form5_home_points_per_game: 2.6
+pregame_h2h_form5_home_tag_codes_csv: W,OW,W,OW,W
+pregame_h2h_form5_home_tags: W OTW W OTW W
 pregame_h2h_form5_home_wins: 5
 pregame_h2h_home_split_goal_diff_per_game: 1.25
-pregame_h2h_home_split_points_per_game: 2.25
+pregame_h2h_home_split_points_per_game: 2.5
 pregame_h2h_resilience_away_blown_leads: 1
 pregame_h2h_resilience_away_close_game_points_per_game: 0.5
 pregame_h2h_resilience_away_comeback_wins: 0
 pregame_h2h_resilience_home_blown_leads: 0
-pregame_h2h_resilience_home_close_game_points_per_game: 2.4
+pregame_h2h_resilience_home_close_game_points_per_game: 2.6
 pregame_h2h_resilience_home_comeback_wins: 3
 pregame_h2h_special_away_pk_eff: 50.0
 pregame_h2h_special_away_pp_eff: 37.5
@@ -286,11 +286,11 @@ home_pregame_goals_in_second_period_against: 3
 home_pregame_goals_in_third_period: 8
 home_pregame_goals_in_third_period_against: 9
 home_pregame_goals_per_game: 5.2
-home_pregame_home_points: 9
+home_pregame_home_points: 10
 home_pregame_loss_1: 0
 home_pregame_losses: 0
 home_pregame_over_time_losses: 0
-home_pregame_over_time_wins: 3
+home_pregame_over_time_wins: 2
 home_pregame_penalties: 8
 home_pregame_penalties_per_game: 1.6
 home_pregame_penalty_10: 0
@@ -313,7 +313,7 @@ home_pregame_percent_goals_second_period: 23.080000000000002
 home_pregame_percent_goals_second_period_against: 15.0
 home_pregame_percent_goals_third_period: 30.769999999999996
 home_pregame_percent_goals_third_period_against: 45.0
-home_pregame_points: 12
+home_pregame_points: 13
 home_pregame_points_after_55_min: 12
 home_pregame_points_after_58_min: 12
 home_pregame_points_after_59_min: 13
@@ -321,6 +321,7 @@ home_pregame_points_after_first_period: 9
 home_pregame_points_after_first_period_per_game: 1.8
 home_pregame_points_after_second_period: 12
 home_pregame_points_after_third_period: 11
+home_pregame_points_against_floorball_chur_united: 0
 home_pregame_points_against_floorball_koniz_bern: 6
 home_pregame_points_against_floorball_thurgau: 2
 home_pregame_points_against_grasshopper_club_zurich: 0
@@ -332,22 +333,22 @@ home_pregame_points_against_uhc_uster: 3
 home_pregame_points_against_zug_united: 2
 home_pregame_points_max_difference_2: 2
 home_pregame_points_more_2_difference: 11
-home_pregame_points_per_game: 2.4
+home_pregame_points_per_game: 2.6
 home_pregame_powerplay: 10
 home_pregame_powerplay_efficiency: 50.0
 home_pregame_powerplay_first_period: 4
-home_pregame_powerplay_overtime: 2
+home_pregame_powerplay_overtime: 0
 home_pregame_powerplay_per_game: 2.0
 home_pregame_powerplay_second_period: 2
 home_pregame_powerplay_seconds: 609
-home_pregame_powerplay_third_period: 2
+home_pregame_powerplay_third_period: 4
 home_pregame_powerplay_time: 10:09
 home_pregame_powerplay_time_per_goal: 2:02
 home_pregame_scoring_ratio: 1.3
 home_pregame_take_the_lead_goals: 8
 home_pregame_take_the_lead_goals_against: 4
 home_pregame_win_1: 4
-home_pregame_wins: 2
+home_pregame_wins: 3
 away_pregame_away_points: 2
 away_pregame_boxplay: 8
 away_pregame_boxplay_efficiency: 50.0
@@ -439,6 +440,7 @@ away_pregame_points_after_third_period: 2
 away_pregame_points_against_floorball_koniz_bern: 1
 away_pregame_points_against_floorball_thurgau: 0
 away_pregame_points_against_grasshopper_club_zurich: 1
+away_pregame_points_against_hc_rychenberg_winterthur: 0
 away_pregame_points_against_sv_wiler_ersigen: 0
 away_pregame_points_against_tigers_langnau: 0
 away_pregame_points_against_uhc_alligator_malans: 0

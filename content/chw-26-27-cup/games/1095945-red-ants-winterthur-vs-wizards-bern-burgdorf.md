@@ -81,7 +81,7 @@ timeline_max_minute: 60.0
 timeline_minutes_csv: 0.0
 tournament_stage_label: Halbfinal
 tournament_stage_type: elimination
-venue: AXA Arena Winterthur
+venue: AXA Arena, Winterthur
 home_away_points: 0
 home_boxplay: 0
 home_boxplay_efficiency: n.a.
