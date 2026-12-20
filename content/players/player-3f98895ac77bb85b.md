@@ -36,12 +36,12 @@ previous_goals: 11
 previous_assists: 12
 previous_points: 23
 previous_pim: 0
-career_games: 36
+career_games: 39
 career_goals: 22
 career_assists: 23
 career_points: 45
 career_pim: 2
-history_rows_csv: 26-27|regular-season|Germany|Berlin Rockets|12|10|10|20|0||26-27|cup|Germany|Berlin Rockets|1|1|1|2|0||25-26|regular-season|Germany|Berlin Rockets|16|11|12|23|0||wfc-2026|tournament|IFF WFC|Germany|1|0|0|0|2||wfc-2024|tournament|IFF WFC|Germany|7|1|1|2|0
+history_rows_csv: 26-27|regular-season|Germany|Berlin Rockets|12|10|10|20|0||26-27|cup|Germany|Berlin Rockets|1|1|1|2|0||25-26|regular-season|Germany|Berlin Rockets|16|11|12|23|0||wfc-2026|tournament|IFF WFC|Germany|4|0|0|0|2||wfc-2024|tournament|IFF WFC|Germany|7|1|1|2|0
 assists: 10
 games: 12
 goals: 10

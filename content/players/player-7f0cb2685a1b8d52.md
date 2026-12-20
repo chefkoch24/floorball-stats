@@ -11,12 +11,12 @@ season_count: 2
 current_season: sk-26-27
 current_season_is_tournament: no
 previous_season: sk-25-26
-current_games: 11
+current_games: 12
 current_goals: 2
 current_assists: 1
 current_points: 3
 current_pim: 4
-regular_games: 11
+regular_games: 12
 regular_goals: 2
 regular_assists: 1
 regular_points: 3
@@ -36,14 +36,14 @@ previous_goals: 0
 previous_assists: 1
 previous_points: 1
 previous_pim: 2
-career_games: 20
+career_games: 21
 career_goals: 2
 career_assists: 2
 career_points: 4
 career_pim: 6
-history_rows_csv: sk-26-27|regular-season|Slovakia|Tsunami Záhorská Bystrica|11|2|1|3|4||sk-25-26|regular-season|Slovakia|ŠK Lido Prírodovedec Bratislava|9|0|1|1|2
+history_rows_csv: sk-26-27|regular-season|Slovakia|Tsunami Záhorská Bystrica|12|2|1|3|4||sk-25-26|regular-season|Slovakia|ŠK Lido Prírodovedec Bratislava|9|0|1|1|2
 assists: 1
-games: 11
+games: 12
 goals: 2
 penalties: 2
 phase: regular-season

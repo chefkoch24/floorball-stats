@@ -7,19 +7,19 @@ player: Krišjānis Tiltiņš
 player_uid: player-927cd1f07d8e039d
 team: Masters Ulbroka/LU
 league: Latvia
-season_count: 3
+season_count: 4
 current_season: lv-26-27
 current_season_is_tournament: no
 previous_season: lv-25-26
-current_games: 9
-current_goals: 17
+current_games: 10
+current_goals: 21
 current_assists: 10
-current_points: 27
+current_points: 31
 current_pim: 2
-regular_games: 9
-regular_goals: 17
+regular_games: 10
+regular_goals: 21
 regular_assists: 10
-regular_points: 27
+regular_points: 31
 regular_pim: 2
 playoff_games: 0
 playoff_goals: 0
@@ -36,18 +36,18 @@ previous_goals: 33
 previous_assists: 32
 previous_points: 65
 previous_pim: 22
-career_games: 48
-career_goals: 51
-career_assists: 45
-career_points: 96
+career_games: 53
+career_goals: 56
+career_assists: 48
+career_points: 104
 career_pim: 26
-history_rows_csv: lv-26-27|regular-season|Latvia|Masters Ulbroka/LU|9|17|10|27|2||lv-25-26|playoffs|Latvia|Masters Ulbroka/LU|10|15|7|22|2||lv-25-26|regular-season|Latvia|Masters Ulbroka/LU|22|18|25|43|20||wfc-2024|tournament|IFF WFC|Latvia|7|1|3|4|2
+history_rows_csv: lv-26-27|regular-season|Latvia|Masters Ulbroka/LU|10|21|10|31|2||lv-25-26|playoffs|Latvia|Masters Ulbroka/LU|10|15|7|22|2||lv-25-26|regular-season|Latvia|Masters Ulbroka/LU|22|18|25|43|20||wfc-2026|tournament|IFF WFC|Latvia|4|1|3|4|0||wfc-2024|tournament|IFF WFC|Latvia|7|1|3|4|2
 assists: 10
-games: 9
-goals: 17
+games: 10
+goals: 21
 penalties: 1
 phase: regular-season
 pim: 2
-points: 27
-rank: 2
+points: 31
+rank: 1
 season: lv-26-27

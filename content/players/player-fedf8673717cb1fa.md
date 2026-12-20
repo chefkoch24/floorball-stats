@@ -11,16 +11,16 @@ season_count: 2
 current_season: sk-26-27
 current_season_is_tournament: no
 previous_season: sk-25-26
-current_games: 11
+current_games: 12
 current_goals: 2
 current_assists: 3
 current_points: 5
-current_pim: 4
-regular_games: 11
+current_pim: 6
+regular_games: 12
 regular_goals: 2
 regular_assists: 3
 regular_points: 5
-regular_pim: 4
+regular_pim: 6
 playoff_games: 0
 playoff_goals: 0
 playoff_assists: 0
@@ -36,18 +36,18 @@ previous_goals: 7
 previous_assists: 7
 previous_points: 14
 previous_pim: 2
-career_games: 33
+career_games: 34
 career_goals: 9
 career_assists: 10
 career_points: 19
-career_pim: 6
-history_rows_csv: sk-26-27|regular-season|Slovakia|Tsunami Záhorská Bystrica|11|2|3|5|4||sk-25-26|regular-season|Slovakia|TEMPISH CAPITOL Floorball Club|22|7|7|14|2
+career_pim: 8
+history_rows_csv: sk-26-27|regular-season|Slovakia|Tsunami Záhorská Bystrica|12|2|3|5|6||sk-25-26|regular-season|Slovakia|TEMPISH CAPITOL Floorball Club|22|7|7|14|2
 assists: 3
-games: 11
+games: 12
 goals: 2
-penalties: 2
+penalties: 3
 phase: regular-season
-pim: 4
+pim: 6
 points: 5
 rank: 113
 season: sk-26-27

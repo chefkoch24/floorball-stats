@@ -7,7 +7,7 @@ player: Tino von Pritzbuer
 player_uid: player-8cfdaa5edf5547b8
 team: WASA St. Gallen
 league: Switzerland
-season_count: 3
+season_count: 4
 current_season: ch-26-27
 current_season_is_tournament: no
 previous_season: ch-25-26
@@ -36,12 +36,12 @@ previous_goals: 0
 previous_assists: 0
 previous_points: 0
 previous_pim: 0
-career_games: 34
+career_games: 37
 career_goals: 0
 career_assists: 0
 career_points: 0
 career_pim: 0
-history_rows_csv: ch-26-27|regular-season|Switzerland|WASA St. Gallen|7|0|0|0|0||ch-26-27|cup|Switzerland|WASA St. Gallen|1|0|0|0|0||ch-25-26|regular-season|Switzerland|WASA St. Gallen|20|0|0|0|0||wfc-2024|tournament|IFF WFC|Germany|7|0|0|0|0
+history_rows_csv: ch-26-27|regular-season|Switzerland|WASA St. Gallen|7|0|0|0|0||ch-26-27|cup|Switzerland|WASA St. Gallen|1|0|0|0|0||ch-25-26|regular-season|Switzerland|WASA St. Gallen|20|0|0|0|0||wfc-2026|tournament|IFF WFC|Germany|3|0|0|0|0||wfc-2024|tournament|IFF WFC|Germany|7|0|0|0|0
 assists: 0
 games: 7
 goals: 0

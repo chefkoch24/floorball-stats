@@ -6,7 +6,7 @@ type: game
 game_id: 1097137
 home_team: WASA St. Gallen
 away_team: Tigers Langnau
-attendance: 0
+attendance: 478
 away_goal_diffs_csv: 
 away_goal_minutes_csv: 
 away_major_penalty_minutes_csv: 

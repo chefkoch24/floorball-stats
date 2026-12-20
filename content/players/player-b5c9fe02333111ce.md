@@ -11,12 +11,12 @@ season_count: 2
 current_season: cz-26-27
 current_season_is_tournament: no
 previous_season: cz-25-26
-current_games: 15
+current_games: 16
 current_goals: 0
 current_assists: 1
 current_points: 1
 current_pim: 0
-regular_games: 14
+regular_games: 15
 regular_goals: 0
 regular_assists: 1
 regular_points: 1
@@ -36,18 +36,18 @@ previous_goals: 0
 previous_assists: 3
 previous_points: 3
 previous_pim: 2
-career_games: 47
+career_games: 48
 career_goals: 0
 career_assists: 4
 career_points: 4
 career_pim: 2
-history_rows_csv: cz-26-27|regular-season|Czech Republic|Kanonýři Kladno|14|0|1|1|0||cz-26-27|cup|Czech Republic|Kanonýři Kladno|1|0|0|0|0||cz-25-26|playoffs|Czech Republic|Kanonýři Kladno|7|0|1|1|0||cz-25-26|regular-season|Czech Republic|Kanonýři Kladno|26|0|2|2|2
+history_rows_csv: cz-26-27|regular-season|Czech Republic|Kanonýři Kladno|15|0|1|1|0||cz-26-27|cup|Czech Republic|Kanonýři Kladno|1|0|0|0|0||cz-25-26|playoffs|Czech Republic|Kanonýři Kladno|7|0|1|1|0||cz-25-26|regular-season|Czech Republic|Kanonýři Kladno|26|0|2|2|2
 assists: 1
-games: 14
+games: 15
 goals: 0
 penalties: 0
 phase: regular-season
 pim: 0
 points: 1
-rank: 248
+rank: 254
 season: cz-26-27

@@ -11,10 +11,10 @@ season_count: 2
 current_season: wfc-2026
 current_season_is_tournament: yes
 previous_season: wfc-2024
-current_games: 2
+current_games: 5
 current_goals: 5
-current_assists: 0
-current_points: 5
+current_assists: 2
+current_points: 7
 current_pim: 0
 regular_games: 0
 regular_goals: 0
@@ -36,18 +36,18 @@ previous_goals: 2
 previous_assists: 3
 previous_points: 5
 previous_pim: 0
-career_games: 8
+career_games: 11
 career_goals: 7
-career_assists: 3
-career_points: 10
+career_assists: 5
+career_points: 12
 career_pim: 0
-history_rows_csv: wfc-2026|tournament|IFF WFC|Estonia|2|5|0|5|0||wfc-2024|tournament|IFF WFC|Estonia|6|2|3|5|0
-assists: 0
-games: 2
-goals: 5
+history_rows_csv: wfc-2026|tournament|IFF WFC|Estonia|5|5|2|7|0||wfc-2024|tournament|IFF WFC|Estonia|6|2|3|5|0
+assists: 2
+games: 3
+goals: 0
 penalties: 0
-phase: regular-season
+phase: playoffs
 pim: 0
-points: 5
-rank: 9
+points: 2
+rank: 112
 season: wfc-2026

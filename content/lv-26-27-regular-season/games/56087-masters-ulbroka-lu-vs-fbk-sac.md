@@ -327,7 +327,7 @@ home_pregame_points_against_fk_talsi_tnss_krauzers: 0
 home_pregame_points_against_kekava_rb_b: 2
 home_pregame_points_against_lekrings: 6
 home_pregame_points_against_lielvarde_unihoc: 6
-home_pregame_points_against_rubene: 0
+home_pregame_points_against_rubene: 1
 home_pregame_points_max_difference_2: 3
 home_pregame_points_more_2_difference: 20
 home_pregame_points_per_game: 1.92

@@ -49,5 +49,5 @@ penalties: 4
 phase: regular-season
 pim: 8
 points: 6
-rank: 87
+rank: 95
 season: czw-26-27

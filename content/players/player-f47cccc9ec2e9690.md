@@ -11,12 +11,12 @@ season_count: 2
 current_season: lv-26-27
 current_season_is_tournament: no
 previous_season: lv-25-26
-current_games: 14
+current_games: 15
 current_goals: 5
 current_assists: 2
 current_points: 7
 current_pim: 2
-regular_games: 14
+regular_games: 15
 regular_goals: 5
 regular_assists: 2
 regular_points: 7
@@ -36,18 +36,18 @@ previous_goals: 14
 previous_assists: 10
 previous_points: 24
 previous_pim: 14
-career_games: 50
+career_games: 51
 career_goals: 19
 career_assists: 12
 career_points: 31
 career_pim: 16
-history_rows_csv: lv-26-27|regular-season|Latvia|Masters Ulbroka/LU|14|5|2|7|2||lv-25-26|playoffs|Latvia|Masters Ulbroka/LU|10|1|2|3|6||lv-25-26|regular-season|Latvia|Masters Ulbroka/LU|26|13|8|21|8
+history_rows_csv: lv-26-27|regular-season|Latvia|Masters Ulbroka/LU|15|5|2|7|2||lv-25-26|playoffs|Latvia|Masters Ulbroka/LU|10|1|2|3|6||lv-25-26|regular-season|Latvia|Masters Ulbroka/LU|26|13|8|21|8
 assists: 2
-games: 14
+games: 15
 goals: 5
 penalties: 1
 phase: regular-season
 pim: 2
 points: 7
-rank: 60
+rank: 62
 season: lv-26-27

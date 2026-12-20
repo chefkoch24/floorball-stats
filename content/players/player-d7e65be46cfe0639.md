@@ -11,10 +11,10 @@ season_count: 2
 current_season: 26-27
 current_season_is_tournament: no
 previous_season: 25-26
-current_games: 13
-current_goals: 3
+current_games: 14
+current_goals: 4
 current_assists: 1
-current_points: 4
+current_points: 5
 current_pim: 8
 regular_games: 12
 regular_goals: 2
@@ -26,10 +26,10 @@ playoff_goals: 0
 playoff_assists: 0
 playoff_points: 0
 playoff_pim: 0
-cup_games: 1
-cup_goals: 1
+cup_games: 2
+cup_goals: 2
 cup_assists: 0
-cup_points: 1
+cup_points: 2
 cup_pim: 2
 previous_games: 25
 previous_goals: 3
@@ -41,7 +41,7 @@ career_goals: 5
 career_assists: 3
 career_points: 8
 career_pim: 10
-history_rows_csv: 26-27|regular-season|Germany|ETV Piranhhas Hamburg|12|2|1|3|6||26-27|cup|Germany|ETV Piranhhas Hamburg|1|1|0|1|2||25-26|playoffs|Germany|ETV Piranhhas Hamburg|8|1|1|2|0||25-26|regular-season|Germany|ETV Piranhhas Hamburg|17|2|1|3|4
+history_rows_csv: 26-27|regular-season|Germany|ETV Piranhhas Hamburg|12|2|1|3|6||26-27|cup|Germany|ETV Piranhhas Hamburg|2|2|0|2|2||25-26|playoffs|Germany|ETV Piranhhas Hamburg|8|1|1|2|0||25-26|regular-season|Germany|ETV Piranhhas Hamburg|17|2|1|3|4
 assists: 1
 games: 12
 goals: 2

@@ -11,12 +11,12 @@ season_count: 2
 current_season: lv-26-27
 current_season_is_tournament: no
 previous_season: lv-25-26
-current_games: 14
+current_games: 15
 current_goals: 10
 current_assists: 9
 current_points: 19
 current_pim: 6
-regular_games: 14
+regular_games: 15
 regular_goals: 10
 regular_assists: 9
 regular_points: 19
@@ -36,18 +36,18 @@ previous_goals: 9
 previous_assists: 8
 previous_points: 17
 previous_pim: 8
-career_games: 47
+career_games: 48
 career_goals: 19
 career_assists: 17
 career_points: 36
 career_pim: 14
-history_rows_csv: lv-26-27|regular-season|Latvia|FK Kurši|14|10|9|19|6||lv-25-26|playoffs|Latvia|Masters Ulbroka/LU|10|2|1|3|2||lv-25-26|regular-season|Latvia|Masters Ulbroka/LU|23|7|7|14|6
+history_rows_csv: lv-26-27|regular-season|Latvia|FK Kurši|15|10|9|19|6||lv-25-26|playoffs|Latvia|Masters Ulbroka/LU|10|2|1|3|2||lv-25-26|regular-season|Latvia|Masters Ulbroka/LU|23|7|7|14|6
 assists: 9
-games: 14
+games: 15
 goals: 10
 penalties: 3
 phase: regular-season
 pim: 6
 points: 19
-rank: 14
+rank: 15
 season: lv-26-27

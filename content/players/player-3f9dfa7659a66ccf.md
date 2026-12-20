@@ -11,7 +11,7 @@ season_count: 2
 current_season: 26-27
 current_season_is_tournament: no
 previous_season: 25-26
-current_games: 13
+current_games: 14
 current_goals: 1
 current_assists: 1
 current_points: 2
@@ -26,7 +26,7 @@ playoff_goals: 0
 playoff_assists: 0
 playoff_points: 0
 playoff_pim: 0
-cup_games: 0
+cup_games: 1
 cup_goals: 0
 cup_assists: 0
 cup_points: 0
@@ -41,7 +41,7 @@ career_goals: 4
 career_assists: 7
 career_points: 11
 career_pim: 0
-history_rows_csv: 26-27|regular-season|Germany|Floor Fighters Chemnitz|13|1|1|2|0||25-26|playoffs|Germany|Floor Fighters Chemnitz|3|0|0|0|0||25-26|regular-season|Germany|Floor Fighters Chemnitz|17|3|6|9|0
+history_rows_csv: 26-27|regular-season|Germany|Floor Fighters Chemnitz|13|1|1|2|0||26-27|cup|Germany|Floor Fighters Chemnitz|1|0|0|0|0||25-26|playoffs|Germany|Floor Fighters Chemnitz|3|0|0|0|0||25-26|regular-season|Germany|Floor Fighters Chemnitz|17|3|6|9|0
 assists: 1
 games: 13
 goals: 1

@@ -52,7 +52,7 @@ goals_in_overtime: 0
 goals_in_overtime_against: 1
 goals_in_penalty_shootout: 0
 goals_in_penalty_shootout_against: 0
-goals_in_powerplay: 14
+goals_in_powerplay: 13
 goals_in_second_period: 16
 goals_in_second_period_against: 20
 goals_in_third_period: 26
@@ -98,7 +98,7 @@ points_max_difference_2: 0
 points_more_2_difference: 19
 points_per_game: 1.75
 powerplay: 28
-powerplay_efficiency: 50.0
+powerplay_efficiency: 46.43
 powerplay_first_period: 8
 powerplay_overtime: 0
 powerplay_per_game: 2.33
@@ -106,7 +106,7 @@ powerplay_second_period: 11
 powerplay_seconds: 2065
 powerplay_third_period: 9
 powerplay_time: 34:25
-powerplay_time_per_goal: 2:28
+powerplay_time_per_goal: 2:39
 rank: 5
 scoring_ratio: 1.04
 take_the_lead_goals: 14

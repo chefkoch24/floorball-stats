@@ -11,12 +11,12 @@ season_count: 2
 current_season: cz-26-27
 current_season_is_tournament: no
 previous_season: cz-25-26
-current_games: 19
+current_games: 20
 current_goals: 4
 current_assists: 5
 current_points: 9
 current_pim: 6
-regular_games: 13
+regular_games: 14
 regular_goals: 2
 regular_assists: 0
 regular_points: 2
@@ -36,18 +36,18 @@ previous_goals: 2
 previous_assists: 2
 previous_points: 4
 previous_pim: 0
-career_games: 36
+career_games: 37
 career_goals: 4
 career_assists: 2
 career_points: 6
 career_pim: 4
-history_rows_csv: cz-26-27|regular-season|Czech Republic|Florbal Ústí|13|2|0|2|4||cz-26-27|cup|Czech Republic|Florbal Ústí|6|2|5|7|2||cz-25-26|regular-season|Czech Republic|Florbal Ústí|23|2|2|4|0
+history_rows_csv: cz-26-27|regular-season|Czech Republic|Florbal Ústí|14|2|0|2|4||cz-26-27|cup|Czech Republic|Florbal Ústí|6|2|5|7|2||cz-25-26|regular-season|Czech Republic|Florbal Ústí|23|2|2|4|0
 assists: 0
-games: 13
+games: 14
 goals: 2
 penalties: 2
 phase: regular-season
 pim: 4
 points: 2
-rank: 199
+rank: 203
 season: cz-26-27

@@ -1,0 +1,53 @@
+Date: 2026-12-20
+Title: Lucas Oijvall Enaje
+Category: players
+Slug: player-6ab9f549c59ea081
+type: player
+player: Lucas Oijvall Enaje
+player_uid: player-6ab9f549c59ea081
+team: Philippines
+league: IFF WFC
+season_count: 1
+current_season: wfc-2026
+current_season_is_tournament: yes
+previous_season: n.a.
+current_games: 2
+current_goals: 2
+current_assists: 0
+current_points: 2
+current_pim: 4
+regular_games: 0
+regular_goals: 0
+regular_assists: 0
+regular_points: 0
+regular_pim: 0
+playoff_games: 0
+playoff_goals: 0
+playoff_assists: 0
+playoff_points: 0
+playoff_pim: 0
+cup_games: 0
+cup_goals: 0
+cup_assists: 0
+cup_points: 0
+cup_pim: 0
+previous_games: 0
+previous_goals: 0
+previous_assists: 0
+previous_points: 0
+previous_pim: 0
+career_games: 2
+career_goals: 2
+career_assists: 0
+career_points: 2
+career_pim: 4
+history_rows_csv: wfc-2026|tournament|IFF WFC|Philippines|2|2|0|2|4
+assists: 0
+games: 2
+goals: 2
+penalties: 2
+phase: playoffs
+pim: 4
+points: 2
+rank: 90
+season: wfc-2026

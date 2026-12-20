@@ -11,16 +11,16 @@ season_count: 1
 current_season: czw-26-27
 current_season_is_tournament: no
 previous_season: n.a.
-current_games: 18
+current_games: 19
 current_goals: 9
 current_assists: 6
 current_points: 15
-current_pim: 8
-regular_games: 13
+current_pim: 10
+regular_games: 14
 regular_goals: 7
 regular_assists: 2
 regular_points: 9
-regular_pim: 4
+regular_pim: 6
 playoff_games: 0
 playoff_goals: 0
 playoff_assists: 0
@@ -36,18 +36,18 @@ previous_goals: 0
 previous_assists: 0
 previous_points: 0
 previous_pim: 0
-career_games: 13
+career_games: 14
 career_goals: 7
 career_assists: 2
 career_points: 9
-career_pim: 4
-history_rows_csv: czw-26-27|regular-season|Czech Republic Women|GMS Florbal Chomutov|13|7|2|9|4||czw-26-27|cup|Czech Republic Women|GMS Florbal Chomutov|5|2|4|6|4
+career_pim: 6
+history_rows_csv: czw-26-27|regular-season|Czech Republic Women|GMS Florbal Chomutov|14|7|2|9|6||czw-26-27|cup|Czech Republic Women|GMS Florbal Chomutov|5|2|4|6|4
 assists: 2
-games: 13
+games: 14
 goals: 7
-penalties: 2
+penalties: 3
 phase: regular-season
-pim: 4
+pim: 6
 points: 9
-rank: 50
+rank: 54
 season: czw-26-27

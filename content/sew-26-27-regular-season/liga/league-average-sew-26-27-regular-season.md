@@ -62,7 +62,7 @@ losses: 5.07
 over_time_losses: 0.43
 over_time_wins: 0.43
 penalties: 7.86
-penalties_per_game: 0.71
+penalties_per_game: 0.72
 penalty_10: 0.21
 penalty_2: 7.43
 penalty_2and2: 0.14

@@ -36,12 +36,12 @@ previous_goals: 17
 previous_assists: 21
 previous_points: 38
 previous_pim: 6
-career_games: 42
+career_games: 45
 career_goals: 25
 career_assists: 35
 career_points: 60
 career_pim: 8
-history_rows_csv: ch-26-27|regular-season|Switzerland|Tigers Langnau|9|6|13|19|2||ch-26-27|cup|Switzerland|Tigers Langnau|2|1|1|2|0||ch-25-26|playoffs|Switzerland|Tigers Langnau|4|3|2|5|2||ch-25-26|regular-season|Switzerland|Tigers Langnau|22|14|19|33|4||wfc-2026|tournament|IFF WFC|Switzerland|1|1|0|1|0||wfc-2024|tournament|IFF WFC|Switzerland|6|1|1|2|0
+history_rows_csv: ch-26-27|regular-season|Switzerland|Tigers Langnau|9|6|13|19|2||ch-26-27|cup|Switzerland|Tigers Langnau|2|1|1|2|0||ch-25-26|playoffs|Switzerland|Tigers Langnau|4|3|2|5|2||ch-25-26|regular-season|Switzerland|Tigers Langnau|22|14|19|33|4||wfc-2026|tournament|IFF WFC|Switzerland|4|1|0|1|0||wfc-2024|tournament|IFF WFC|Switzerland|6|1|1|2|0
 assists: 13
 games: 9
 goals: 6

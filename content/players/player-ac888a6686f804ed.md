@@ -31,17 +31,17 @@ cup_goals: 0
 cup_assists: 0
 cup_points: 0
 cup_pim: 0
-previous_games: 1
-previous_goals: 0
-previous_assists: 0
-previous_points: 0
+previous_games: 5
+previous_goals: 1
+previous_assists: 3
+previous_points: 4
 previous_pim: 2
-career_games: 9
-career_goals: 4
-career_assists: 3
-career_points: 7
+career_games: 13
+career_goals: 5
+career_assists: 6
+career_points: 11
 career_pim: 4
-history_rows_csv: fi-25-26|regular-season|Finland|Nokian KrP|1|0|1|1|0||wfc-2026|tournament|IFF WFC|Latvia|1|0|0|0|2||wfc-2024|tournament|IFF WFC|Latvia|7|4|2|6|2
+history_rows_csv: fi-25-26|regular-season|Finland|Nokian KrP|1|0|1|1|0||wfc-2026|tournament|IFF WFC|Latvia|5|1|3|4|2||wfc-2024|tournament|IFF WFC|Latvia|7|4|2|6|2
 assists: 1
 games: 1
 goals: 0

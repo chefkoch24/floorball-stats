@@ -31,17 +31,17 @@ cup_goals: 0
 cup_assists: 0
 cup_points: 0
 cup_pim: 0
-previous_games: 2
-previous_goals: 3
-previous_assists: 2
-previous_points: 5
+previous_games: 6
+previous_goals: 7
+previous_assists: 4
+previous_points: 11
 previous_pim: 0
-career_games: 33
-career_goals: 12
-career_assists: 7
-career_points: 19
+career_games: 37
+career_goals: 16
+career_assists: 9
+career_points: 25
 career_pim: 2
-history_rows_csv: cz-25-26|playoffs|Czech Republic|FBC ČPP Bystroň Group OSTRAVA|2|0|0|0|0||cz-25-26|regular-season|Czech Republic|FBC ČPP Bystroň Group OSTRAVA|24|6|1|7|0||wfc-2026|tournament|IFF WFC|Slovenia|2|3|2|5|0||wfc-2024|tournament|IFF WFC|Slovenia|5|3|4|7|2
+history_rows_csv: cz-25-26|playoffs|Czech Republic|FBC ČPP Bystroň Group OSTRAVA|2|0|0|0|0||cz-25-26|regular-season|Czech Republic|FBC ČPP Bystroň Group OSTRAVA|24|6|1|7|0||wfc-2026|tournament|IFF WFC|Slovenia|6|7|4|11|0||wfc-2024|tournament|IFF WFC|Slovenia|5|3|4|7|2
 assists: 0
 games: 2
 goals: 0

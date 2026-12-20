@@ -11,16 +11,16 @@ season_count: 2
 current_season: cz-26-27
 current_season_is_tournament: no
 previous_season: cz-25-26
-current_games: 14
+current_games: 15
 current_goals: 6
 current_assists: 6
 current_points: 12
-current_pim: 0
-regular_games: 14
+current_pim: 2
+regular_games: 15
 regular_goals: 6
 regular_assists: 6
 regular_points: 12
-regular_pim: 0
+regular_pim: 2
 playoff_games: 0
 playoff_goals: 0
 playoff_assists: 0
@@ -36,18 +36,18 @@ previous_goals: 19
 previous_assists: 16
 previous_points: 35
 previous_pim: 12
-career_games: 41
+career_games: 42
 career_goals: 25
 career_assists: 22
 career_points: 47
-career_pim: 12
-history_rows_csv: cz-26-27|regular-season|Czech Republic|BA SOKOLI Pardubice|14|6|6|12|0||cz-25-26|playoffs|Czech Republic|BA SOKOLI Pardubice|6|3|5|8|2||cz-25-26|regular-season|Czech Republic|BA SOKOLI Pardubice|21|16|11|27|10
+career_pim: 14
+history_rows_csv: cz-26-27|regular-season|Czech Republic|BA SOKOLI Pardubice|15|6|6|12|2||cz-25-26|playoffs|Czech Republic|BA SOKOLI Pardubice|6|3|5|8|2||cz-25-26|regular-season|Czech Republic|BA SOKOLI Pardubice|21|16|11|27|10
 assists: 6
-games: 14
+games: 15
 goals: 6
-penalties: 0
+penalties: 1
 phase: regular-season
-pim: 0
+pim: 2
 points: 12
-rank: 66
+rank: 71
 season: cz-26-27

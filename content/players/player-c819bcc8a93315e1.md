@@ -1,0 +1,53 @@
+Date: 2026-12-20
+Title: Ludvig Linell
+Category: players
+Slug: player-c819bcc8a93315e1
+type: player
+player: Ludvig Linell
+player_uid: player-c819bcc8a93315e1
+team: Thailand
+league: IFF WFC
+season_count: 1
+current_season: wfc-2026
+current_season_is_tournament: yes
+previous_season: n.a.
+current_games: 2
+current_goals: 1
+current_assists: 3
+current_points: 4
+current_pim: 0
+regular_games: 0
+regular_goals: 0
+regular_assists: 0
+regular_points: 0
+regular_pim: 0
+playoff_games: 0
+playoff_goals: 0
+playoff_assists: 0
+playoff_points: 0
+playoff_pim: 0
+cup_games: 0
+cup_goals: 0
+cup_assists: 0
+cup_points: 0
+cup_pim: 0
+previous_games: 0
+previous_goals: 0
+previous_assists: 0
+previous_points: 0
+previous_pim: 0
+career_games: 2
+career_goals: 1
+career_assists: 3
+career_points: 4
+career_pim: 0
+history_rows_csv: wfc-2026|tournament|IFF WFC|Thailand|2|1|3|4|0
+assists: 3
+games: 2
+goals: 1
+penalties: 0
+phase: playoffs
+pim: 0
+points: 4
+rank: 52
+season: wfc-2026

@@ -36,12 +36,12 @@ previous_goals: 4
 previous_assists: 5
 previous_points: 9
 previous_pim: 14
-career_games: 52
-career_goals: 7
-career_assists: 13
-career_points: 20
+career_games: 55
+career_goals: 8
+career_assists: 15
+career_points: 23
 career_pim: 18
-history_rows_csv: se-26-27|regular-season|Sweden|IBF Falun|7|0|5|5|4||se-26-27|cup|Sweden|IBF Falun|2|1|0|1|0||se-25-26|playoffs|Sweden|IBF Falun|11|1|5|6|6||se-25-26|regular-season|Sweden|IBF Falun|26|3|0|3|8||wfc-2026|tournament|IFF WFC|Switzerland|2|1|1|2|0||wfc-2024|tournament|IFF WFC|Switzerland|6|2|2|4|0
+history_rows_csv: se-26-27|regular-season|Sweden|IBF Falun|7|0|5|5|4||se-26-27|cup|Sweden|IBF Falun|2|1|0|1|0||se-25-26|playoffs|Sweden|IBF Falun|11|1|5|6|6||se-25-26|regular-season|Sweden|IBF Falun|26|3|0|3|8||wfc-2026|tournament|IFF WFC|Switzerland|5|2|3|5|0||wfc-2024|tournament|IFF WFC|Switzerland|6|2|2|4|0
 assists: 5
 games: 7
 goals: 0

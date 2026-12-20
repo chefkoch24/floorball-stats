@@ -36,12 +36,12 @@ previous_goals: 22
 previous_assists: 8
 previous_points: 30
 previous_pim: 4
-career_games: 40
-career_goals: 27
-career_assists: 13
-career_points: 40
+career_games: 43
+career_goals: 29
+career_assists: 14
+career_points: 43
 career_pim: 6
-history_rows_csv: ch-26-27|regular-season|Switzerland|UHC Uster|10|3|3|6|0||ch-26-27|cup|Switzerland|UHC Uster|3|1|0|1|0||ch-25-26|regular-season|Switzerland|Unihockey Basel Regio|22|22|8|30|4||wfc-2026|tournament|IFF WFC|Germany|1|0|0|0|2||wfc-2024|tournament|IFF WFC|Germany|7|2|2|4|0
+history_rows_csv: ch-26-27|regular-season|Switzerland|UHC Uster|10|3|3|6|0||ch-26-27|cup|Switzerland|UHC Uster|3|1|0|1|0||ch-25-26|regular-season|Switzerland|Unihockey Basel Regio|22|22|8|30|4||wfc-2026|tournament|IFF WFC|Germany|4|2|1|3|2||wfc-2024|tournament|IFF WFC|Germany|7|2|2|4|0
 assists: 3
 games: 10
 goals: 3

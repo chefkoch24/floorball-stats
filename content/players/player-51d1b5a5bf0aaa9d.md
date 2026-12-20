@@ -11,12 +11,12 @@ season_count: 1
 current_season: cz-26-27
 current_season_is_tournament: no
 previous_season: n.a.
-current_games: 11
+current_games: 12
 current_goals: 4
 current_assists: 2
 current_points: 6
 current_pim: 10
-regular_games: 11
+regular_games: 12
 regular_goals: 4
 regular_assists: 2
 regular_points: 6
@@ -36,18 +36,18 @@ previous_goals: 0
 previous_assists: 0
 previous_points: 0
 previous_pim: 0
-career_games: 11
+career_games: 12
 career_goals: 4
 career_assists: 2
 career_points: 6
 career_pim: 10
-history_rows_csv: cz-26-27|regular-season|Czech Republic|FBŠ Hummel Hattrick Brno|11|4|2|6|10
+history_rows_csv: cz-26-27|regular-season|Czech Republic|FBŠ Hummel Hattrick Brno|12|4|2|6|10
 assists: 2
-games: 11
+games: 12
 goals: 4
 penalties: 5
 phase: regular-season
 pim: 10
 points: 6
-rank: 128
+rank: 133
 season: cz-26-27

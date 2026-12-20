@@ -75,7 +75,7 @@ penalty_shootout_wins: 0.0
 penalty_shot_goals: 0.25
 penalty_shot_goals_against: 0.38
 penalty_third_period: 3.38
-percent_goals_first_period: 17.77
+percent_goals_first_period: 17.76
 percent_goals_first_period_against: 20.81
 percent_goals_overtime: 0.0
 percent_goals_overtime_against: 0.0
@@ -98,7 +98,7 @@ powerplay: 8.62
 powerplay_efficiency: 39.77
 powerplay_first_period: 2.0
 powerplay_overtime: 0.12
-powerplay_per_game: 0.79
+powerplay_per_game: 0.78
 powerplay_second_period: 3.0
 powerplay_seconds: 709.75
 powerplay_third_period: 3.5

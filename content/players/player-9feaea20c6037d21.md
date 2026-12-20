@@ -7,10 +7,10 @@ player: Steven Friedli
 player_uid: player-9feaea20c6037d21
 team: Kloten-Dietlikon Jets
 league: Switzerland
-season_count: 2
+season_count: 3
 current_season: ch-26-27
 current_season_is_tournament: no
-previous_season: wfc-2024
+previous_season: wfc-2026
 current_games: 14
 current_goals: 3
 current_assists: 1
@@ -31,17 +31,17 @@ cup_goals: 3
 cup_assists: 0
 cup_points: 3
 cup_pim: 0
-previous_games: 5
+previous_games: 2
 previous_goals: 2
-previous_assists: 1
-previous_points: 3
-previous_pim: 0
-career_games: 15
-career_goals: 2
+previous_assists: 0
+previous_points: 2
+previous_pim: 2
+career_games: 17
+career_goals: 4
 career_assists: 2
-career_points: 4
-career_pim: 0
-history_rows_csv: ch-26-27|regular-season|Switzerland|Kloten-Dietlikon Jets|10|0|1|1|0||ch-26-27|cup|Switzerland|Kloten-Dietlikon Jets|4|3|0|3|0||wfc-2024|tournament|IFF WFC|Canada|5|2|1|3|0
+career_points: 6
+career_pim: 2
+history_rows_csv: ch-26-27|regular-season|Switzerland|Kloten-Dietlikon Jets|10|0|1|1|0||ch-26-27|cup|Switzerland|Kloten-Dietlikon Jets|4|3|0|3|0||wfc-2026|tournament|IFF WFC|Canada|2|2|0|2|2||wfc-2024|tournament|IFF WFC|Canada|5|2|1|3|0
 assists: 1
 games: 10
 goals: 0

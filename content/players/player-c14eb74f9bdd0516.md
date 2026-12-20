@@ -1,0 +1,53 @@
+Date: 2026-12-20
+Title: Yosuke Saito
+Category: players
+Slug: player-c14eb74f9bdd0516
+type: player
+player: Yosuke Saito
+player_uid: player-c14eb74f9bdd0516
+team: Japan
+league: IFF WFC
+season_count: 1
+current_season: wfc-2026
+current_season_is_tournament: yes
+previous_season: n.a.
+current_games: 3
+current_goals: 0
+current_assists: 0
+current_points: 0
+current_pim: 2
+regular_games: 0
+regular_goals: 0
+regular_assists: 0
+regular_points: 0
+regular_pim: 0
+playoff_games: 0
+playoff_goals: 0
+playoff_assists: 0
+playoff_points: 0
+playoff_pim: 0
+cup_games: 0
+cup_goals: 0
+cup_assists: 0
+cup_points: 0
+cup_pim: 0
+previous_games: 0
+previous_goals: 0
+previous_assists: 0
+previous_points: 0
+previous_pim: 0
+career_games: 3
+career_goals: 0
+career_assists: 0
+career_points: 0
+career_pim: 2
+history_rows_csv: wfc-2026|tournament|IFF WFC|Japan|3|0|0|0|2
+assists: 0
+games: 3
+goals: 0
+penalties: 1
+phase: playoffs
+pim: 2
+points: 0
+rank: 319
+season: wfc-2026

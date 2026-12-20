@@ -38,7 +38,7 @@ pregame_h2h_direct_home_points_per_game: 0.0
 pregame_h2h_direct_home_wins: 0
 pregame_h2h_direct_ot_ps_games: 0
 pregame_h2h_discipline_away_penalties_per_game: 2.2
-pregame_h2h_discipline_away_pk_goals_against_per_game: 1.6
+pregame_h2h_discipline_away_pk_goals_against_per_game: 1.4
 pregame_h2h_discipline_home_penalties_per_game: 1.0
 pregame_h2h_discipline_home_pk_goals_against_per_game: 0.6
 pregame_h2h_first_period_away_goals_against_per_game: 1.6
@@ -67,7 +67,7 @@ pregame_h2h_resilience_away_comeback_wins: 1
 pregame_h2h_resilience_home_blown_leads: 2
 pregame_h2h_resilience_home_close_game_points_per_game: 2.0
 pregame_h2h_resilience_home_comeback_wins: 1
-pregame_h2h_special_away_pk_eff: 20.0
+pregame_h2h_special_away_pk_eff: 30.0
 pregame_h2h_special_away_pp_eff: 22.220000000000002
 pregame_h2h_special_home_pk_eff: 40.0
 pregame_h2h_special_home_pp_eff: 50.0
@@ -324,6 +324,7 @@ home_pregame_points_after_third_period: 23
 home_pregame_points_against_floorball_chur_united: 3
 home_pregame_points_against_floorball_koniz_bern: 1
 home_pregame_points_against_floorball_thurgau: 0
+home_pregame_points_against_grasshopper_club_zurich: 0
 home_pregame_points_against_hc_rychenberg_winterthur: 3
 home_pregame_points_against_kloten_dietlikon_jets: 3
 home_pregame_points_against_tigers_langnau: 3
@@ -351,7 +352,7 @@ home_pregame_win_1: 2
 home_pregame_wins: 7
 away_pregame_away_points: 11
 away_pregame_boxplay: 21
-away_pregame_boxplay_efficiency: 42.86
+away_pregame_boxplay_efficiency: 47.62
 away_pregame_boxplay_first_period: 6
 away_pregame_boxplay_overtime: 1
 away_pregame_boxplay_per_game: 2.1
@@ -383,8 +384,8 @@ away_pregame_goals: 64
 away_pregame_goals_against: 61
 away_pregame_goals_against_away: 36
 away_pregame_goals_against_home: 25
-away_pregame_goals_against_in_boxplay: 12
-away_pregame_goals_against_in_boxplay_per_game: 1.2
+away_pregame_goals_against_in_boxplay: 11
+away_pregame_goals_against_in_boxplay_per_game: 1.1
 away_pregame_goals_against_in_powerplay: 2
 away_pregame_goals_against_per_game: 6.1
 away_pregame_goals_away: 44
@@ -445,6 +446,7 @@ away_pregame_points_against_kloten_dietlikon_jets: 3
 away_pregame_points_against_sv_wiler_ersigen: 0
 away_pregame_points_against_tigers_langnau: 1
 away_pregame_points_against_uhc_alligator_malans: 3
+away_pregame_points_against_uhc_uster: 0
 away_pregame_points_against_wasa_st_gallen: 1
 away_pregame_points_against_zug_united: 0
 away_pregame_points_max_difference_2: 2

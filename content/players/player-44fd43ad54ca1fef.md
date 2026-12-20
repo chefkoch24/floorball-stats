@@ -7,7 +7,7 @@ player: Antti Suomela
 player_uid: player-44fd43ad54ca1fef
 team: Oilers
 league: Finland
-season_count: 2
+season_count: 3
 current_season: fi-26-27
 current_season_is_tournament: no
 previous_season: fi-25-26
@@ -36,12 +36,12 @@ previous_goals: 15
 previous_assists: 18
 previous_points: 33
 previous_pim: 4
-career_games: 25
+career_games: 28
 career_goals: 17
-career_assists: 28
-career_points: 45
+career_assists: 29
+career_points: 46
 career_pim: 8
-history_rows_csv: fi-26-27|regular-season|Finland|Oilers|8|2|10|12|4||fi-25-26|regular-season|Finland|Oilers|17|15|18|33|4
+history_rows_csv: fi-26-27|regular-season|Finland|Oilers|8|2|10|12|4||fi-25-26|regular-season|Finland|Oilers|17|15|18|33|4||wfc-2026|tournament|IFF WFC|Finland|3|0|1|1|0
 assists: 10
 games: 8
 goals: 2

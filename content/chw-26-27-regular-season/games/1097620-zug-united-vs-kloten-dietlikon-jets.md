@@ -70,7 +70,7 @@ pregame_h2h_resilience_home_comeback_wins: 1
 pregame_h2h_special_away_pk_eff: 66.67
 pregame_h2h_special_away_pp_eff: 16.669999999999998
 pregame_h2h_special_home_pk_eff: 75.0
-pregame_h2h_special_home_pp_eff: 60.0
+pregame_h2h_special_home_pp_eff: 80.0
 result_string: 6:3 (3:1, 3:0, 0:2)
 start_time: 17:00
 timeline_away_goals_csv: 0,0,0,0,1,1,1,1,2,3
@@ -280,7 +280,7 @@ home_pregame_goals_in_overtime: 1
 home_pregame_goals_in_overtime_against: 0
 home_pregame_goals_in_penalty_shootout: 0
 home_pregame_goals_in_penalty_shootout_against: 0
-home_pregame_goals_in_powerplay: 3
+home_pregame_goals_in_powerplay: 4
 home_pregame_goals_in_second_period: 9
 home_pregame_goals_in_second_period_against: 6
 home_pregame_goals_in_third_period: 16
@@ -329,11 +329,12 @@ home_pregame_points_against_red_ants_winterthur: 3
 home_pregame_points_against_uhc_laupen_zh: 3
 home_pregame_points_against_uhv_skorpion_emmental: 2
 home_pregame_points_against_unihockey_berner_oberland: 0
+home_pregame_points_against_wizards_bern_burgdorf: 0
 home_pregame_points_max_difference_2: 2
 home_pregame_points_more_2_difference: 9
 home_pregame_points_per_game: 2.75
 home_pregame_powerplay: 5
-home_pregame_powerplay_efficiency: 60.0
+home_pregame_powerplay_efficiency: 80.0
 home_pregame_powerplay_first_period: 0
 home_pregame_powerplay_overtime: 0
 home_pregame_powerplay_per_game: 1.25
@@ -341,7 +342,7 @@ home_pregame_powerplay_second_period: 2
 home_pregame_powerplay_seconds: 217
 home_pregame_powerplay_third_period: 3
 home_pregame_powerplay_time: 3:37
-home_pregame_powerplay_time_per_goal: 1:12
+home_pregame_powerplay_time_per_goal: 0:54
 home_pregame_scoring_ratio: 3.45
 home_pregame_take_the_lead_goals: 6
 home_pregame_take_the_lead_goals_against: 3
@@ -441,6 +442,7 @@ away_pregame_points_against_floorball_uri: 3
 away_pregame_points_against_red_ants_winterthur: 3
 away_pregame_points_against_uhc_laupen_zh: 0
 away_pregame_points_against_uhv_skorpion_emmental: 2
+away_pregame_points_against_unihockey_berner_oberland: 0
 away_pregame_points_against_wizards_bern_burgdorf: 0
 away_pregame_points_against_zug_united: 0
 away_pregame_points_max_difference_2: 5

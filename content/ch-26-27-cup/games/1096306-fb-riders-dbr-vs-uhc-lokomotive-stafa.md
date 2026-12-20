@@ -105,7 +105,7 @@ home_goals_against: 12
 home_goals_against_away: 0
 home_goals_against_home: 12
 home_goals_against_in_boxplay: 3
-home_goals_against_in_powerplay: 0
+home_goals_against_in_powerplay: 1
 home_goals_away: 0
 home_goals_home: 2
 home_goals_in_boxplay: 0
@@ -115,7 +115,7 @@ home_goals_in_overtime: 0
 home_goals_in_overtime_against: 0
 home_goals_in_penalty_shootout: 0
 home_goals_in_penalty_shootout_against: 0
-home_goals_in_powerplay: 0
+home_goals_in_powerplay: 1
 home_goals_in_second_period: 1
 home_goals_in_second_period_against: 6
 home_goals_in_third_period: 1
@@ -148,7 +148,7 @@ home_points_after_third_period: 0
 home_points_max_difference_2: 0
 home_points_more_2_difference: 0
 home_powerplay: 2
-home_powerplay_efficiency: 0.0
+home_powerplay_efficiency: 50.0
 home_powerplay_first_period: 0
 home_powerplay_overtime: 0
 home_powerplay_second_period: 0
@@ -160,7 +160,7 @@ home_win_1: 0
 home_wins: 0
 away_away_points: 3
 away_boxplay: 2
-away_boxplay_efficiency: 100.0
+away_boxplay_efficiency: 50.0
 away_boxplay_first_period: 0
 away_boxplay_overtime: 0
 away_boxplay_second_period: 0
@@ -180,11 +180,11 @@ away_goals: 12
 away_goals_against: 2
 away_goals_against_away: 2
 away_goals_against_home: 0
-away_goals_against_in_boxplay: 0
+away_goals_against_in_boxplay: 1
 away_goals_against_in_powerplay: 0
 away_goals_away: 12
 away_goals_home: 0
-away_goals_in_boxplay: 0
+away_goals_in_boxplay: 1
 away_goals_in_first_period: 4
 away_goals_in_first_period_against: 0
 away_goals_in_overtime: 0

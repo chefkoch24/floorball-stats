@@ -7,16 +7,16 @@ player: Artis Raitums
 player_uid: player-4b211c3f5dc8e968
 team: FK Talsi/TNSS/Krauzers
 league: Latvia
-season_count: 3
+season_count: 4
 current_season: lv-26-27
 current_season_is_tournament: no
 previous_season: lv-25-26
-current_games: 10
+current_games: 11
 current_goals: 0
 current_assists: 7
 current_points: 7
 current_pim: 6
-regular_games: 10
+regular_games: 11
 regular_goals: 0
 regular_assists: 7
 regular_points: 7
@@ -36,18 +36,18 @@ previous_goals: 19
 previous_assists: 21
 previous_points: 40
 previous_pim: 10
-career_games: 56
-career_goals: 19
-career_assists: 31
-career_points: 50
+career_games: 61
+career_goals: 21
+career_assists: 32
+career_points: 53
 career_pim: 16
-history_rows_csv: lv-26-27|regular-season|Latvia|FK Talsi/TNSS/Krauzers|10|0|7|7|6||lv-25-26|playoffs|Latvia|Talsu NSS/Krauzers|12|4|5|9|4||lv-25-26|regular-season|Latvia|Talsu NSS/Krauzers|27|15|16|31|6||wfc-2024|tournament|IFF WFC|Latvia|7|0|3|3|0
+history_rows_csv: lv-26-27|regular-season|Latvia|FK Talsi/TNSS/Krauzers|11|0|7|7|6||lv-25-26|playoffs|Latvia|Talsu NSS/Krauzers|12|4|5|9|4||lv-25-26|regular-season|Latvia|Talsu NSS/Krauzers|27|15|16|31|6||wfc-2026|tournament|IFF WFC|Latvia|4|2|1|3|0||wfc-2024|tournament|IFF WFC|Latvia|7|0|3|3|0
 assists: 7
-games: 10
+games: 11
 goals: 0
 penalties: 3
 phase: regular-season
 pim: 6
 points: 7
-rank: 71
+rank: 73
 season: lv-26-27

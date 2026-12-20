@@ -7,11 +7,11 @@ player: Tristan Benetka
 player_uid: player-d1bf1058a5dd573a
 team: Thailand
 league: IFF WFC
-season_count: 1
-current_season: wfc-2024
+season_count: 2
+current_season: wfc-2026
 current_season_is_tournament: yes
-previous_season: n.a.
-current_games: 5
+previous_season: wfc-2024
+current_games: 2
 current_goals: 0
 current_assists: 0
 current_points: 0
@@ -31,17 +31,17 @@ cup_goals: 0
 cup_assists: 0
 cup_points: 0
 cup_pim: 0
-previous_games: 0
+previous_games: 5
 previous_goals: 0
 previous_assists: 0
 previous_points: 0
 previous_pim: 0
-career_games: 5
+career_games: 7
 career_goals: 0
 career_assists: 0
 career_points: 0
 career_pim: 0
-history_rows_csv: wfc-2024|tournament|IFF WFC|Thailand|5|0|0|0|0
+history_rows_csv: wfc-2026|tournament|IFF WFC|Thailand|2|0|0|0|0||wfc-2024|tournament|IFF WFC|Thailand|5|0|0|0|0
 assists: 0
 games: 2
 goals: 0
@@ -49,5 +49,5 @@ penalties: 0
 phase: playoffs
 pim: 0
 points: 0
-rank: 339
-season: wfc-2024
+rank: 314
+season: wfc-2026

@@ -11,12 +11,12 @@ season_count: 2
 current_season: sk-26-27
 current_season_is_tournament: no
 previous_season: sk-25-26
-current_games: 11
+current_games: 12
 current_goals: 7
 current_assists: 5
 current_points: 12
 current_pim: 2
-regular_games: 11
+regular_games: 12
 regular_goals: 7
 regular_assists: 5
 regular_points: 12
@@ -36,18 +36,18 @@ previous_goals: 8
 previous_assists: 5
 previous_points: 13
 previous_pim: 4
-career_games: 31
+career_games: 32
 career_goals: 15
 career_assists: 10
 career_points: 25
 career_pim: 6
-history_rows_csv: sk-26-27|regular-season|Slovakia|FBC Grasshoppers AC UNIZA Žilina|11|7|5|12|2||sk-25-26|regular-season|Slovakia|FBC Grasshoppers AC UNIZA Žilina|20|8|5|13|4
+history_rows_csv: sk-26-27|regular-season|Slovakia|FBC Grasshoppers AC UNIZA Žilina|12|7|5|12|2||sk-25-26|regular-season|Slovakia|FBC Grasshoppers AC UNIZA Žilina|20|8|5|13|4
 assists: 5
-games: 11
+games: 12
 goals: 7
 penalties: 1
 phase: regular-season
 pim: 2
 points: 12
-rank: 48
+rank: 49
 season: sk-26-27

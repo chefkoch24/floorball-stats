@@ -7,7 +7,7 @@ player: Anton Weyrauch
 player_uid: player-2cba1ffc5e141fba
 team: Berlin Rockets
 league: Germany
-season_count: 2
+season_count: 3
 current_season: 26-27
 current_season_is_tournament: no
 previous_season: 25-26
@@ -36,12 +36,12 @@ previous_goals: 14
 previous_assists: 9
 previous_points: 23
 previous_pim: 8
-career_games: 32
-career_goals: 25
+career_games: 35
+career_goals: 26
 career_assists: 18
-career_points: 43
-career_pim: 12
-history_rows_csv: 26-27|regular-season|Germany|Berlin Rockets|12|11|9|20|4||26-27|cup|Germany|Berlin Rockets|2|2|2|4|2||25-26|regular-season|Germany|Berlin Rockets|20|14|9|23|8
+career_points: 44
+career_pim: 14
+history_rows_csv: 26-27|regular-season|Germany|Berlin Rockets|12|11|9|20|4||26-27|cup|Germany|Berlin Rockets|2|2|2|4|2||25-26|regular-season|Germany|Berlin Rockets|20|14|9|23|8||wfc-2026|tournament|IFF WFC|Germany|3|1|0|1|2
 assists: 9
 games: 12
 goals: 11

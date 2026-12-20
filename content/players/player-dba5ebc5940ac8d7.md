@@ -11,12 +11,12 @@ season_count: 2
 current_season: cz-26-27
 current_season_is_tournament: no
 previous_season: cz-25-26
-current_games: 12
+current_games: 13
 current_goals: 10
 current_assists: 5
 current_points: 15
 current_pim: 4
-regular_games: 12
+regular_games: 13
 regular_goals: 10
 regular_assists: 5
 regular_points: 15
@@ -36,18 +36,18 @@ previous_goals: 12
 previous_assists: 5
 previous_points: 17
 previous_pim: 0
-career_games: 30
+career_games: 31
 career_goals: 22
 career_assists: 10
 career_points: 32
 career_pim: 4
-history_rows_csv: cz-26-27|regular-season|Czech Republic|FBC ČPP MPL STAVEBNINY OSTRAVA|12|10|5|15|4||cz-25-26|playoffs|Czech Republic|FBC ČPP Bystroň Group OSTRAVA|1|0|0|0|0||cz-25-26|regular-season|Czech Republic|FBC ČPP Bystroň Group OSTRAVA|17|12|5|17|0
+history_rows_csv: cz-26-27|regular-season|Czech Republic|FBC ČPP MPL STAVEBNINY OSTRAVA|13|10|5|15|4||cz-25-26|playoffs|Czech Republic|FBC ČPP Bystroň Group OSTRAVA|1|0|0|0|0||cz-25-26|regular-season|Czech Republic|FBC ČPP Bystroň Group OSTRAVA|17|12|5|17|0
 assists: 5
-games: 12
+games: 13
 goals: 10
 penalties: 2
 phase: regular-season
 pim: 4
 points: 15
-rank: 43
+rank: 48
 season: cz-26-27

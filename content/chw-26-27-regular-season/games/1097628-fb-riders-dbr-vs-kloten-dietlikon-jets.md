@@ -40,7 +40,7 @@ pregame_h2h_direct_ot_ps_games: 0
 pregame_h2h_discipline_away_penalties_per_game: 1.6
 pregame_h2h_discipline_away_pk_goals_against_per_game: 0.2
 pregame_h2h_discipline_home_penalties_per_game: 1.4
-pregame_h2h_discipline_home_pk_goals_against_per_game: 0.6
+pregame_h2h_discipline_home_pk_goals_against_per_game: 0.8
 pregame_h2h_first_period_away_goals_against_per_game: 1.8
 pregame_h2h_first_period_away_goals_per_game: 0.8
 pregame_h2h_first_period_away_points_after_first_per_game: 0.6
@@ -69,7 +69,7 @@ pregame_h2h_resilience_home_close_game_points_per_game: 0.0
 pregame_h2h_resilience_home_comeback_wins: 0
 pregame_h2h_special_away_pk_eff: 87.5
 pregame_h2h_special_away_pp_eff: 27.27
-pregame_h2h_special_home_pk_eff: 57.14
+pregame_h2h_special_home_pk_eff: 42.86
 pregame_h2h_special_home_pp_eff: 25.0
 result_string: 1:6 (0:2, 1:2, 0:2)
 start_time: 17:00
@@ -235,7 +235,7 @@ away_win_1: 0
 away_wins: 1
 home_pregame_away_points: 0
 home_pregame_boxplay: 9
-home_pregame_boxplay_efficiency: 66.67
+home_pregame_boxplay_efficiency: 55.559999999999995
 home_pregame_boxplay_first_period: 1
 home_pregame_boxplay_overtime: 0
 home_pregame_boxplay_per_game: 1.29
@@ -267,8 +267,8 @@ home_pregame_goals: 13
 home_pregame_goals_against: 56
 home_pregame_goals_against_away: 19
 home_pregame_goals_against_home: 37
-home_pregame_goals_against_in_boxplay: 3
-home_pregame_goals_against_in_boxplay_per_game: 0.43
+home_pregame_goals_against_in_boxplay: 4
+home_pregame_goals_against_in_boxplay_per_game: 0.57
 home_pregame_goals_against_in_powerplay: 1
 home_pregame_goals_against_per_game: 8.0
 home_pregame_goals_away: 7
@@ -442,6 +442,7 @@ away_pregame_points_against_floorball_uri: 3
 away_pregame_points_against_red_ants_winterthur: 3
 away_pregame_points_against_uhc_laupen_zh: 0
 away_pregame_points_against_uhv_skorpion_emmental: 2
+away_pregame_points_against_unihockey_berner_oberland: 0
 away_pregame_points_against_wizards_bern_burgdorf: 0
 away_pregame_points_against_zug_united: 0
 away_pregame_points_max_difference_2: 5

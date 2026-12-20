@@ -36,12 +36,12 @@ previous_goals: 11
 previous_assists: 6
 previous_points: 17
 previous_pim: 2
-career_games: 49
-career_goals: 20
+career_games: 52
+career_goals: 21
 career_assists: 14
-career_points: 34
+career_points: 35
 career_pim: 4
-history_rows_csv: cz-26-27|regular-season|Czech Republic|AMIX Florbal MB|12|6|8|14|2||cz-25-26|playoffs|Czech Republic|Předvýběr.CZ Florbal MB|8|0|0|0|0||cz-25-26|regular-season|Czech Republic|Předvýběr.CZ Florbal MB|22|11|6|17|2||wfc-2026|tournament|IFF WFC|Czechia|1|1|0|1|0||wfc-2024|tournament|IFF WFC|Czechia|6|2|0|2|0
+history_rows_csv: cz-26-27|regular-season|Czech Republic|AMIX Florbal MB|12|6|8|14|2||cz-25-26|playoffs|Czech Republic|Předvýběr.CZ Florbal MB|8|0|0|0|0||cz-25-26|regular-season|Czech Republic|Předvýběr.CZ Florbal MB|22|11|6|17|2||wfc-2026|tournament|IFF WFC|Czechia|4|2|0|2|0||wfc-2024|tournament|IFF WFC|Czechia|6|2|0|2|0
 assists: 8
 games: 12
 goals: 6
@@ -49,5 +49,5 @@ penalties: 1
 phase: regular-season
 pim: 2
 points: 14
-rank: 53
+rank: 58
 season: cz-26-27

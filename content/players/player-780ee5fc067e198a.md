@@ -7,7 +7,7 @@ player: Adam Hemerka
 player_uid: player-780ee5fc067e198a
 team: Classic
 league: Finland
-season_count: 3
+season_count: 4
 current_season: fi-26-27
 current_season_is_tournament: no
 previous_season: cz-25-26
@@ -36,12 +36,12 @@ previous_goals: 20
 previous_assists: 18
 previous_points: 38
 previous_pim: 10
-career_games: 42
+career_games: 45
 career_goals: 26
 career_assists: 25
 career_points: 51
 career_pim: 16
-history_rows_csv: fi-26-27|regular-season|Finland|Classic|8|6|6|12|4||cz-25-26|playoffs|Czech Republic|Předvýběr.CZ Florbal MB|4|0|2|2|2||cz-25-26|regular-season|Czech Republic|Předvýběr.CZ Florbal MB|24|20|16|36|8||wfc-2024|tournament|IFF WFC|Czechia|6|0|1|1|2
+history_rows_csv: fi-26-27|regular-season|Finland|Classic|8|6|6|12|4||cz-25-26|playoffs|Czech Republic|Předvýběr.CZ Florbal MB|4|0|2|2|2||cz-25-26|regular-season|Czech Republic|Předvýběr.CZ Florbal MB|24|20|16|36|8||wfc-2026|tournament|IFF WFC|Czechia|3|0|0|0|0||wfc-2024|tournament|IFF WFC|Czechia|6|0|1|1|2
 assists: 6
 games: 8
 goals: 6

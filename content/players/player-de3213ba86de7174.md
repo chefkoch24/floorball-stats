@@ -7,14 +7,14 @@ player: von Pritzbuer
 player_uid: player-de3213ba86de7174
 team: Germany
 league: IFF WFC
-season_count: 1
-current_season: wfc-2024
+season_count: 2
+current_season: wfc-2026
 current_season_is_tournament: yes
-previous_season: n.a.
-current_games: 2
+previous_season: wfc-2024
+current_games: 3
 current_goals: 0
-current_assists: 2
-current_points: 2
+current_assists: 5
+current_points: 5
 current_pim: 0
 regular_games: 0
 regular_goals: 0
@@ -31,23 +31,23 @@ cup_goals: 0
 cup_assists: 0
 cup_points: 0
 cup_pim: 0
-previous_games: 0
+previous_games: 2
 previous_goals: 0
-previous_assists: 0
-previous_points: 0
+previous_assists: 2
+previous_points: 2
 previous_pim: 0
-career_games: 2
+career_games: 5
 career_goals: 0
-career_assists: 2
-career_points: 2
+career_assists: 7
+career_points: 7
 career_pim: 0
-history_rows_csv: wfc-2024|tournament|IFF WFC|Germany|2|0|2|2|0
-assists: 2
-games: 2
+history_rows_csv: wfc-2026|tournament|IFF WFC|Germany|3|0|5|5|0||wfc-2024|tournament|IFF WFC|Germany|2|0|2|2|0
+assists: 5
+games: 3
 goals: 0
 penalties: 0
 phase: playoffs
 pim: 0
-points: 2
-rank: 120
-season: wfc-2024
+points: 5
+rank: 29
+season: wfc-2026

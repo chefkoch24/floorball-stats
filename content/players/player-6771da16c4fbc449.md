@@ -7,7 +7,7 @@ player: Markuss Januševskis
 player_uid: player-6771da16c4fbc449
 team: UHC Sparkasse Weißenfels
 league: Germany
-season_count: 2
+season_count: 3
 current_season: 26-27
 current_season_is_tournament: no
 previous_season: 25-26
@@ -36,12 +36,12 @@ previous_goals: 33
 previous_assists: 34
 previous_points: 67
 previous_pim: 10
-career_games: 43
-career_goals: 45
-career_assists: 42
-career_points: 87
+career_games: 47
+career_goals: 48
+career_assists: 43
+career_points: 91
 career_pim: 18
-history_rows_csv: 26-27|regular-season|Germany|UHC Sparkasse Weißenfels|11|12|8|20|8||26-27|cup|Germany|UHC Sparkasse Weißenfels|2|3|5|8|2||25-26|playoffs|Germany|UHC Sparkasse Weißenfels|12|11|12|23|8||25-26|regular-season|Germany|UHC Sparkasse Weißenfels|20|22|22|44|2
+history_rows_csv: 26-27|regular-season|Germany|UHC Sparkasse Weißenfels|11|12|8|20|8||26-27|cup|Germany|UHC Sparkasse Weißenfels|2|3|5|8|2||25-26|playoffs|Germany|UHC Sparkasse Weißenfels|12|11|12|23|8||25-26|regular-season|Germany|UHC Sparkasse Weißenfels|20|22|22|44|2||wfc-2026|tournament|IFF WFC|Latvia|4|3|1|4|0
 assists: 8
 games: 11
 goals: 12

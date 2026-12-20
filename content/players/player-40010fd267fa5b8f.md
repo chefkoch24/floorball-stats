@@ -36,12 +36,12 @@ previous_goals: 30
 previous_assists: 19
 previous_points: 49
 previous_pim: 2
-career_games: 40
-career_goals: 51
+career_games: 43
+career_goals: 53
 career_assists: 31
-career_points: 82
+career_points: 84
 career_pim: 2
-history_rows_csv: fi-26-27|regular-season|Finland|Classic|11|18|10|28|0||fi-25-26|regular-season|Finland|Classic|22|30|19|49|2||wfc-2026|tournament|IFF WFC|Finland|1|1|0|1|0||wfc-2024|tournament|IFF WFC|Finland|6|2|2|4|0
+history_rows_csv: fi-26-27|regular-season|Finland|Classic|11|18|10|28|0||fi-25-26|regular-season|Finland|Classic|22|30|19|49|2||wfc-2026|tournament|IFF WFC|Finland|4|3|0|3|0||wfc-2024|tournament|IFF WFC|Finland|6|2|2|4|0
 assists: 10
 games: 11
 goals: 18
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 28
-rank: 9
+rank: 11
 season: fi-26-27

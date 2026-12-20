@@ -7,7 +7,7 @@ player: Morics Krumins
 player_uid: player-af2862908b5b7db3
 team: Warberg IC
 league: Sweden
-season_count: 3
+season_count: 4
 current_season: se-26-27
 current_season_is_tournament: no
 previous_season: se-25-26
@@ -36,12 +36,12 @@ previous_goals: 6
 previous_assists: 9
 previous_points: 15
 previous_pim: 8
-career_games: 39
-career_goals: 10
-career_assists: 12
-career_points: 22
+career_games: 43
+career_goals: 12
+career_assists: 14
+career_points: 26
 career_pim: 14
-history_rows_csv: se-26-27|regular-season|Sweden|Warberg IC|6|0|1|1|2||se-26-27|cup|Sweden|Warberg IC|3|1|0|1|2||se-25-26|regular-season|Sweden|Warberg IC|26|6|9|15|8||wfc-2024|tournament|IFF WFC|Latvia|7|4|2|6|4
+history_rows_csv: se-26-27|regular-season|Sweden|Warberg IC|6|0|1|1|2||se-26-27|cup|Sweden|Warberg IC|3|1|0|1|2||se-25-26|regular-season|Sweden|Warberg IC|26|6|9|15|8||wfc-2026|tournament|IFF WFC|Latvia|4|2|2|4|0||wfc-2024|tournament|IFF WFC|Latvia|7|4|2|6|4
 assists: 1
 games: 6
 goals: 0

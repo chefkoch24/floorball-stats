@@ -7,14 +7,14 @@ player: Veerasak Pimpa
 player_uid: player-b0f27453b1cdd813
 team: Thailand
 league: IFF WFC
-season_count: 1
-current_season: wfc-2024
+season_count: 2
+current_season: wfc-2026
 current_season_is_tournament: yes
-previous_season: n.a.
-current_games: 5
+previous_season: wfc-2024
+current_games: 2
 current_goals: 0
-current_assists: 2
-current_points: 2
+current_assists: 1
+current_points: 1
 current_pim: 0
 regular_games: 0
 regular_goals: 0
@@ -31,23 +31,23 @@ cup_goals: 0
 cup_assists: 0
 cup_points: 0
 cup_pim: 0
-previous_games: 0
+previous_games: 5
 previous_goals: 0
-previous_assists: 0
-previous_points: 0
+previous_assists: 2
+previous_points: 2
 previous_pim: 0
-career_games: 5
+career_games: 7
 career_goals: 0
-career_assists: 2
-career_points: 2
+career_assists: 3
+career_points: 3
 career_pim: 0
-history_rows_csv: wfc-2024|tournament|IFF WFC|Thailand|5|0|2|2|0
-assists: 0
+history_rows_csv: wfc-2026|tournament|IFF WFC|Thailand|2|0|1|1|0||wfc-2024|tournament|IFF WFC|Thailand|5|0|2|2|0
+assists: 1
 games: 2
 goals: 0
 penalties: 0
 phase: playoffs
 pim: 0
-points: 0
-rank: 340
-season: wfc-2024
+points: 1
+rank: 189
+season: wfc-2026

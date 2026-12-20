@@ -7,7 +7,7 @@ team:FB Riders DBR
 platzierungsverlauf:chw-26-27-regular-season/teams/fb-riders-dbr-chw-26-27-regular-season_platzierungsverlauf.png
 away_points: 0
 boxplay: 12
-boxplay_efficiency: 66.67
+boxplay_efficiency: 58.33
 boxplay_first_period: 1
 boxplay_overtime: 0
 boxplay_per_game: 1.09
@@ -39,8 +39,8 @@ goals: 21
 goals_against: 88
 goals_against_away: 34
 goals_against_home: 54
-goals_against_in_boxplay: 4
-goals_against_in_boxplay_per_game: 0.36
+goals_against_in_boxplay: 5
+goals_against_in_boxplay_per_game: 0.45
 goals_against_in_powerplay: 1
 goals_against_per_game: 8.0
 goals_away: 8

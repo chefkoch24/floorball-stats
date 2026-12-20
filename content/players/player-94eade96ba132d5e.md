@@ -11,11 +11,11 @@ season_count: 1
 current_season: wfc-2026
 current_season_is_tournament: yes
 previous_season: n.a.
-current_games: 2
+current_games: 4
 current_goals: 1
 current_assists: 2
 current_points: 3
-current_pim: 0
+current_pim: 2
 regular_games: 0
 regular_goals: 0
 regular_assists: 0
@@ -36,18 +36,18 @@ previous_goals: 0
 previous_assists: 0
 previous_points: 0
 previous_pim: 0
-career_games: 2
+career_games: 4
 career_goals: 1
 career_assists: 2
 career_points: 3
-career_pim: 0
-history_rows_csv: wfc-2026|tournament|IFF WFC|Singapore|2|1|2|3|0
-assists: 2
+career_pim: 2
+history_rows_csv: wfc-2026|tournament|IFF WFC|Singapore|4|1|2|3|2
+assists: 0
 games: 2
-goals: 1
-penalties: 0
-phase: regular-season
-pim: 0
-points: 3
-rank: 26
+goals: 0
+penalties: 1
+phase: playoffs
+pim: 2
+points: 0
+rank: 219
 season: wfc-2026

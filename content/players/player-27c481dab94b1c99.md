@@ -7,7 +7,7 @@ player: Daniel Kalentun
 player_uid: player-27c481dab94b1c99
 team: Pixbo IBK
 league: Sweden
-season_count: 2
+season_count: 3
 current_season: se-26-27
 current_season_is_tournament: no
 previous_season: se-25-26
@@ -36,12 +36,12 @@ previous_goals: 18
 previous_assists: 17
 previous_points: 35
 previous_pim: 8
-career_games: 43
+career_games: 46
 career_goals: 21
-career_assists: 23
-career_points: 44
+career_assists: 24
+career_points: 45
 career_pim: 12
-history_rows_csv: se-26-27|regular-season|Sweden|Pixbo IBK|7|3|6|9|4||se-26-27|cup|Sweden|Pixbo IBK|2|0|1|1|0||se-25-26|playoffs|Sweden|IBF Falun|11|3|0|3|0||se-25-26|regular-season|Sweden|IBF Falun|25|15|17|32|8
+history_rows_csv: se-26-27|regular-season|Sweden|Pixbo IBK|7|3|6|9|4||se-26-27|cup|Sweden|Pixbo IBK|2|0|1|1|0||se-25-26|playoffs|Sweden|IBF Falun|11|3|0|3|0||se-25-26|regular-season|Sweden|IBF Falun|25|15|17|32|8||wfc-2026|tournament|IFF WFC|Sweden|3|0|1|1|0
 assists: 6
 games: 7
 goals: 3

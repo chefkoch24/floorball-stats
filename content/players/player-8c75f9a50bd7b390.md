@@ -31,17 +31,17 @@ cup_goals: 0
 cup_assists: 0
 cup_points: 0
 cup_pim: 0
-previous_games: 1
-previous_goals: 1
-previous_assists: 0
-previous_points: 1
+previous_games: 4
+previous_goals: 2
+previous_assists: 2
+previous_points: 4
 previous_pim: 0
-career_games: 43
-career_goals: 23
-career_assists: 10
-career_points: 33
+career_games: 46
+career_goals: 24
+career_assists: 12
+career_points: 36
 career_pim: 8
-history_rows_csv: se-25-26|playoffs|Sweden|Linköping IBK|11|5|1|6|2||se-25-26|regular-season|Sweden|Linköping IBK|25|9|6|15|4||wfc-2026|tournament|IFF WFC|Denmark|1|1|0|1|0||wfc-2024|tournament|IFF WFC|Denmark|6|8|3|11|2
+history_rows_csv: se-25-26|playoffs|Sweden|Linköping IBK|11|5|1|6|2||se-25-26|regular-season|Sweden|Linköping IBK|25|9|6|15|4||wfc-2026|tournament|IFF WFC|Denmark|4|2|2|4|0||wfc-2024|tournament|IFF WFC|Denmark|6|8|3|11|2
 assists: 1
 games: 11
 goals: 5

@@ -11,12 +11,12 @@ season_count: 2
 current_season: cz-26-27
 current_season_is_tournament: no
 previous_season: cz-25-26
-current_games: 13
+current_games: 14
 current_goals: 5
 current_assists: 4
 current_points: 9
 current_pim: 4
-regular_games: 13
+regular_games: 14
 regular_goals: 5
 regular_assists: 4
 regular_points: 9
@@ -36,18 +36,18 @@ previous_goals: 0
 previous_assists: 3
 previous_points: 3
 previous_pim: 2
-career_games: 25
+career_games: 26
 career_goals: 5
 career_assists: 7
 career_points: 12
 career_pim: 6
-history_rows_csv: cz-26-27|regular-season|Czech Republic|FAT PIPE FLORBAL CHODOV|13|5|4|9|4||cz-25-26|playoffs|Czech Republic|FAT PIPE FLORBAL CHODOV|1|0|0|0|0||cz-25-26|regular-season|Czech Republic|FAT PIPE FLORBAL CHODOV|11|0|3|3|2
+history_rows_csv: cz-26-27|regular-season|Czech Republic|FAT PIPE FLORBAL CHODOV|14|5|4|9|4||cz-25-26|playoffs|Czech Republic|FAT PIPE FLORBAL CHODOV|1|0|0|0|0||cz-25-26|regular-season|Czech Republic|FAT PIPE FLORBAL CHODOV|11|0|3|3|2
 assists: 4
-games: 13
+games: 14
 goals: 5
 penalties: 2
 phase: regular-season
 pim: 4
 points: 9
-rank: 92
+rank: 96
 season: cz-26-27

@@ -11,12 +11,12 @@ season_count: 3
 current_season: cz-26-27
 current_season_is_tournament: no
 previous_season: cz-25-26
-current_games: 19
+current_games: 20
 current_goals: 5
 current_assists: 9
 current_points: 14
 current_pim: 2
-regular_games: 10
+regular_games: 11
 regular_goals: 3
 regular_assists: 2
 regular_points: 5
@@ -36,18 +36,18 @@ previous_goals: 11
 previous_assists: 8
 previous_points: 19
 previous_pim: 2
-career_games: 60
+career_games: 61
 career_goals: 19
 career_assists: 16
 career_points: 35
 career_pim: 10
-history_rows_csv: cz-26-27|regular-season|Czech Republic|ACEMA Sparta Praha|10|3|2|5|0||cz-26-27|cup|Czech Republic|FBC Mohelnice / ACEMA Sparta Praha|9|2|7|9|2||25-26|playoffs|Germany|Floor Fighters Chemnitz|3|0|0|0|0||25-26|regular-season|Germany|Floor Fighters Chemnitz|20|5|6|11|8||cz-25-26|regular-season|Czech Republic|Florbal Ústí|27|11|8|19|2
+history_rows_csv: cz-26-27|regular-season|Czech Republic|ACEMA Sparta Praha|11|3|2|5|0||cz-26-27|cup|Czech Republic|FBC Mohelnice / ACEMA Sparta Praha|9|2|7|9|2||25-26|playoffs|Germany|Floor Fighters Chemnitz|3|0|0|0|0||25-26|regular-season|Germany|Floor Fighters Chemnitz|20|5|6|11|8||cz-25-26|regular-season|Czech Republic|Florbal Ústí|27|11|8|19|2
 assists: 2
-games: 10
+games: 11
 goals: 3
 penalties: 0
 phase: regular-season
 pim: 0
 points: 5
-rank: 144
+rank: 151
 season: cz-26-27

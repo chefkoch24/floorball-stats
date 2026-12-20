@@ -30,7 +30,7 @@ games: 11.0
 goal_difference: 0.0
 goal_difference_first_period: 0.0
 goal_difference_overtime: 0.0
-goal_difference_per_game: 0.0
+goal_difference_per_game: -0.0
 goal_difference_second_period: 0.0
 goal_difference_third_period: 0.0
 goals: 64.79

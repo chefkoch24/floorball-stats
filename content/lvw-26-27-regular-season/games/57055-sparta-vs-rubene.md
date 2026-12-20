@@ -430,7 +430,7 @@ away_pregame_points_after_first_period_per_game: 2.14
 away_pregame_points_after_second_period: 15
 away_pregame_points_after_third_period: 15
 away_pregame_points_against_lekrings_cpss: 9
-away_pregame_points_against_nnd_rjtc: 0
+away_pregame_points_against_nnd_rjtc: 1
 away_pregame_points_against_sparta: 6
 away_pregame_points_max_difference_2: 0
 away_pregame_points_more_2_difference: 15

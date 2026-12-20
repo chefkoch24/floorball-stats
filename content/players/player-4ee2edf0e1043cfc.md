@@ -7,7 +7,7 @@ player: Nils Hofferbert
 player_uid: player-4ee2edf0e1043cfc
 team: DJK Holzbüttgen
 league: Germany
-season_count: 3
+season_count: 4
 current_season: 26-27
 current_season_is_tournament: no
 previous_season: 25-26
@@ -36,12 +36,12 @@ previous_goals: 28
 previous_assists: 28
 previous_points: 56
 previous_pim: 10
-career_games: 42
-career_goals: 46
-career_assists: 44
-career_points: 90
+career_games: 45
+career_goals: 50
+career_assists: 45
+career_points: 95
 career_pim: 14
-history_rows_csv: 26-27|regular-season|Germany|DJK Holzbüttgen|12|16|13|29|4||26-27|cup|Germany|DJK Holzbüttgen|1|0|1|1|2||25-26|playoffs|Germany|DJK Holzbüttgen|3|2|5|7|2||25-26|regular-season|Germany|DJK Holzbüttgen|20|26|23|49|8||wfc-2024|tournament|IFF WFC|Germany|7|2|3|5|0
+history_rows_csv: 26-27|regular-season|Germany|DJK Holzbüttgen|12|16|13|29|4||26-27|cup|Germany|DJK Holzbüttgen|1|0|1|1|2||25-26|playoffs|Germany|DJK Holzbüttgen|3|2|5|7|2||25-26|regular-season|Germany|DJK Holzbüttgen|20|26|23|49|8||wfc-2026|tournament|IFF WFC|Germany|3|4|1|5|0||wfc-2024|tournament|IFF WFC|Germany|7|2|3|5|0
 assists: 13
 games: 12
 goals: 16

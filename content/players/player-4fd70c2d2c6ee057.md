@@ -7,7 +7,7 @@ player: Noah Püntener
 player_uid: player-4fd70c2d2c6ee057
 team: HC Rychenberg Winterthur
 league: Switzerland
-season_count: 2
+season_count: 3
 current_season: ch-26-27
 current_season_is_tournament: no
 previous_season: ch-25-26
@@ -36,12 +36,12 @@ previous_goals: 18
 previous_assists: 0
 previous_points: 18
 previous_pim: 2
-career_games: 41
-career_goals: 24
+career_games: 44
+career_goals: 25
 career_assists: 4
-career_points: 28
+career_points: 29
 career_pim: 6
-history_rows_csv: ch-26-27|regular-season|Switzerland|HC Rychenberg Winterthur|10|6|4|10|4||ch-26-27|cup|Switzerland|HC Rychenberg Winterthur|3|0|3|3|0||ch-25-26|playoffs|Switzerland|HC Rychenberg Winterthur|10|9|0|9|2||ch-25-26|regular-season|Switzerland|HC Rychenberg Winterthur|21|9|0|9|0
+history_rows_csv: ch-26-27|regular-season|Switzerland|HC Rychenberg Winterthur|10|6|4|10|4||ch-26-27|cup|Switzerland|HC Rychenberg Winterthur|3|0|3|3|0||ch-25-26|playoffs|Switzerland|HC Rychenberg Winterthur|10|9|0|9|2||ch-25-26|regular-season|Switzerland|HC Rychenberg Winterthur|21|9|0|9|0||wfc-2026|tournament|IFF WFC|Switzerland|3|1|0|1|0
 assists: 4
 games: 10
 goals: 6

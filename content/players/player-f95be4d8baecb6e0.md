@@ -11,12 +11,12 @@ season_count: 2
 current_season: lv-26-27
 current_season_is_tournament: no
 previous_season: lv-25-26
-current_games: 9
+current_games: 10
 current_goals: 1
 current_assists: 1
 current_points: 2
 current_pim: 4
-regular_games: 9
+regular_games: 10
 regular_goals: 1
 regular_assists: 1
 regular_points: 2
@@ -36,14 +36,14 @@ previous_goals: 1
 previous_assists: 0
 previous_points: 1
 previous_pim: 4
-career_games: 34
+career_games: 35
 career_goals: 2
 career_assists: 1
 career_points: 3
 career_pim: 8
-history_rows_csv: lv-26-27|regular-season|Latvia|FK Kurši|9|1|1|2|4||lv-25-26|playoffs|Latvia|Ķekava/RB&B|7|0|0|0|0||lv-25-26|regular-season|Latvia|Ķekava/RB&B|18|1|0|1|4
+history_rows_csv: lv-26-27|regular-season|Latvia|FK Kurši|10|1|1|2|4||lv-25-26|playoffs|Latvia|Ķekava/RB&B|7|0|0|0|0||lv-25-26|regular-season|Latvia|Ķekava/RB&B|18|1|0|1|4
 assists: 1
-games: 9
+games: 10
 goals: 1
 penalties: 2
 phase: regular-season

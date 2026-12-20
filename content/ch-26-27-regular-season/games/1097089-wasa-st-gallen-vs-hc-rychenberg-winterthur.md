@@ -444,6 +444,7 @@ away_pregame_points_against_grasshopper_club_zurich: 5
 away_pregame_points_against_kloten_dietlikon_jets: 0
 away_pregame_points_against_sv_wiler_ersigen: 0
 away_pregame_points_against_tigers_langnau: 0
+away_pregame_points_against_uhc_alligator_malans: 0
 away_pregame_points_against_uhc_uster: 3
 away_pregame_points_against_wasa_st_gallen: 2
 away_pregame_points_against_zug_united: 3

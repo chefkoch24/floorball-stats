@@ -11,7 +11,7 @@ season_count: 2
 current_season: wfc-2026
 current_season_is_tournament: yes
 previous_season: wfc-2024
-current_games: 1
+current_games: 5
 current_goals: 1
 current_assists: 0
 current_points: 1
@@ -36,18 +36,18 @@ previous_goals: 1
 previous_assists: 5
 previous_points: 6
 previous_pim: 0
-career_games: 6
+career_games: 10
 career_goals: 2
 career_assists: 5
 career_points: 7
 career_pim: 0
-history_rows_csv: wfc-2026|tournament|IFF WFC|Slovenia|1|1|0|1|0||wfc-2024|tournament|IFF WFC|Slovenia|5|1|5|6|0
+history_rows_csv: wfc-2026|tournament|IFF WFC|Slovenia|5|1|0|1|0||wfc-2024|tournament|IFF WFC|Slovenia|5|1|5|6|0
 assists: 0
-games: 1
-goals: 1
+games: 4
+goals: 0
 penalties: 0
-phase: regular-season
+phase: playoffs
 pim: 0
-points: 1
-rank: 74
+points: 0
+rank: 263
 season: wfc-2026

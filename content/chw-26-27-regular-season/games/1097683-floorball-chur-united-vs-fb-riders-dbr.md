@@ -348,7 +348,7 @@ home_pregame_win_1: 2
 home_pregame_wins: 7
 away_pregame_away_points: 0
 away_pregame_boxplay: 12
-away_pregame_boxplay_efficiency: 66.67
+away_pregame_boxplay_efficiency: 58.33
 away_pregame_boxplay_first_period: 1
 away_pregame_boxplay_overtime: 0
 away_pregame_boxplay_per_game: 1.09
@@ -380,8 +380,8 @@ away_pregame_goals: 21
 away_pregame_goals_against: 88
 away_pregame_goals_against_away: 34
 away_pregame_goals_against_home: 54
-away_pregame_goals_against_in_boxplay: 4
-away_pregame_goals_against_in_boxplay_per_game: 0.36
+away_pregame_goals_against_in_boxplay: 5
+away_pregame_goals_against_in_boxplay_per_game: 0.45
 away_pregame_goals_against_in_powerplay: 1
 away_pregame_goals_against_per_game: 8.0
 away_pregame_goals_away: 8

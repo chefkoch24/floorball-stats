@@ -11,12 +11,12 @@ season_count: 1
 current_season: czw-26-27
 current_season_is_tournament: no
 previous_season: n.a.
-current_games: 16
+current_games: 17
 current_goals: 5
 current_assists: 1
 current_points: 6
 current_pim: 8
-regular_games: 10
+regular_games: 11
 regular_goals: 3
 regular_assists: 1
 regular_points: 4
@@ -36,18 +36,18 @@ previous_goals: 0
 previous_assists: 0
 previous_points: 0
 previous_pim: 0
-career_games: 10
+career_games: 11
 career_goals: 3
 career_assists: 1
 career_points: 4
 career_pim: 8
-history_rows_csv: czw-26-27|regular-season|Czech Republic Women|FBC Intevo Třinec|10|3|1|4|8||czw-26-27|cup|Czech Republic Women|FBC Intevo Třinec|6|2|0|2|0
+history_rows_csv: czw-26-27|regular-season|Czech Republic Women|FBC Intevo Třinec|11|3|1|4|8||czw-26-27|cup|Czech Republic Women|FBC Intevo Třinec|6|2|0|2|0
 assists: 1
-games: 10
+games: 11
 goals: 3
 penalties: 4
 phase: regular-season
 pim: 8
 points: 4
-rank: 112
+rank: 120
 season: czw-26-27

@@ -7,7 +7,7 @@ player: Jan Bürki
 player_uid: player-07cebeb3ad3f932b
 team: FBC Kalmarsund
 league: Sweden
-season_count: 3
+season_count: 4
 current_season: se-26-27
 current_season_is_tournament: no
 previous_season: ch-25-26
@@ -36,12 +36,12 @@ previous_goals: 11
 previous_assists: 19
 previous_points: 30
 previous_pim: 10
-career_games: 44
+career_games: 47
 career_goals: 14
 career_assists: 26
 career_points: 40
 career_pim: 10
-history_rows_csv: se-26-27|regular-season|Sweden|FBC Kalmarsund|7|2|3|5|0||se-26-27|cup|Sweden|FBC Kalmarsund|2|0|0|0|2||ch-25-26|playoffs|Switzerland|SV Wiler-Ersigen|10|3|4|7|2||ch-25-26|regular-season|Switzerland|SV Wiler-Ersigen|21|8|15|23|8||wfc-2024|tournament|IFF WFC|Switzerland|6|1|4|5|0
+history_rows_csv: se-26-27|regular-season|Sweden|FBC Kalmarsund|7|2|3|5|0||se-26-27|cup|Sweden|FBC Kalmarsund|2|0|0|0|2||ch-25-26|playoffs|Switzerland|SV Wiler-Ersigen|10|3|4|7|2||ch-25-26|regular-season|Switzerland|SV Wiler-Ersigen|21|8|15|23|8||wfc-2026|tournament|IFF WFC|Switzerland|3|0|0|0|0||wfc-2024|tournament|IFF WFC|Switzerland|6|1|4|5|0
 assists: 3
 games: 7
 goals: 2

@@ -441,7 +441,7 @@ away_pregame_points_against_fk_talsi_tnss_krauzers: 5
 away_pregame_points_against_kekava_rb_b: 6
 away_pregame_points_against_lekrings: 4
 away_pregame_points_against_lielvarde_unihoc: 2
-away_pregame_points_against_masters_ulbroka_lu: 3
+away_pregame_points_against_masters_ulbroka_lu: 5
 away_pregame_points_max_difference_2: 11
 away_pregame_points_more_2_difference: 10
 away_pregame_points_per_game: 2.62

@@ -395,7 +395,7 @@ away_pregame_goals_in_overtime: 1
 away_pregame_goals_in_overtime_against: 0
 away_pregame_goals_in_penalty_shootout: 0
 away_pregame_goals_in_penalty_shootout_against: 0
-away_pregame_goals_in_powerplay: 4
+away_pregame_goals_in_powerplay: 5
 away_pregame_goals_in_second_period: 19
 away_pregame_goals_in_second_period_against: 11
 away_pregame_goals_in_third_period: 22
@@ -444,11 +444,12 @@ away_pregame_points_against_red_ants_winterthur: 3
 away_pregame_points_against_uhc_laupen_zh: 3
 away_pregame_points_against_uhv_skorpion_emmental: 2
 away_pregame_points_against_unihockey_berner_oberland: 0
+away_pregame_points_against_wizards_bern_burgdorf: 0
 away_pregame_points_max_difference_2: 5
 away_pregame_points_more_2_difference: 15
 away_pregame_points_per_game: 2.56
 away_pregame_powerplay: 12
-away_pregame_powerplay_efficiency: 33.33
+away_pregame_powerplay_efficiency: 41.67
 away_pregame_powerplay_first_period: 2
 away_pregame_powerplay_overtime: 0
 away_pregame_powerplay_per_game: 1.33
@@ -456,7 +457,7 @@ away_pregame_powerplay_second_period: 3
 away_pregame_powerplay_seconds: 919
 away_pregame_powerplay_third_period: 7
 away_pregame_powerplay_time: 15:19
-away_pregame_powerplay_time_per_goal: 3:50
+away_pregame_powerplay_time_per_goal: 3:04
 away_pregame_scoring_ratio: 2.19
 away_pregame_take_the_lead_goals: 10
 away_pregame_take_the_lead_goals_against: 5

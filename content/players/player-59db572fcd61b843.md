@@ -36,12 +36,12 @@ previous_goals: 8
 previous_assists: 14
 previous_points: 22
 previous_pim: 4
-career_games: 47
+career_games: 50
 career_goals: 11
 career_assists: 22
 career_points: 33
 career_pim: 6
-history_rows_csv: ch-26-27|regular-season|Switzerland|SV Wiler-Ersigen|8|0|6|6|0||ch-26-27|cup|Switzerland|SV Wiler-Ersigen|2|1|1|2|2||ch-25-26|playoffs|Switzerland|SV Wiler-Ersigen|10|1|4|5|0||ch-25-26|regular-season|Switzerland|SV Wiler-Ersigen|21|7|10|17|4||wfc-2026|tournament|IFF WFC|Switzerland|2|0|1|1|2||wfc-2024|tournament|IFF WFC|Switzerland|6|3|1|4|0
+history_rows_csv: ch-26-27|regular-season|Switzerland|SV Wiler-Ersigen|8|0|6|6|0||ch-26-27|cup|Switzerland|SV Wiler-Ersigen|2|1|1|2|2||ch-25-26|playoffs|Switzerland|SV Wiler-Ersigen|10|1|4|5|0||ch-25-26|regular-season|Switzerland|SV Wiler-Ersigen|21|7|10|17|4||wfc-2026|tournament|IFF WFC|Switzerland|5|0|1|1|2||wfc-2024|tournament|IFF WFC|Switzerland|6|3|1|4|0
 assists: 6
 games: 8
 goals: 0

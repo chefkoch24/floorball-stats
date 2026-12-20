@@ -31,17 +31,17 @@ cup_goals: 0
 cup_assists: 0
 cup_points: 0
 cup_pim: 0
-previous_games: 1
-previous_goals: 0
-previous_assists: 3
-previous_points: 3
+previous_games: 3
+previous_goals: 2
+previous_assists: 5
+previous_points: 7
 previous_pim: 0
-career_games: 25
-career_goals: 10
-career_assists: 15
-career_points: 25
+career_games: 27
+career_goals: 12
+career_assists: 17
+career_points: 29
 career_pim: 0
-history_rows_csv: ch-25-26|regular-season|Switzerland|Unihockey Basel Regio|19|9|6|15|0||wfc-2026|tournament|IFF WFC|Thailand|1|0|3|3|0||wfc-2024|tournament|IFF WFC|Thailand|5|1|6|7|0
+history_rows_csv: ch-25-26|regular-season|Switzerland|Unihockey Basel Regio|19|9|6|15|0||wfc-2026|tournament|IFF WFC|Thailand|3|2|5|7|0||wfc-2024|tournament|IFF WFC|Thailand|5|1|6|7|0
 assists: 6
 games: 19
 goals: 9

@@ -70,7 +70,7 @@ pregame_h2h_resilience_home_comeback_wins: 0
 pregame_h2h_special_away_pk_eff: 60.0
 pregame_h2h_special_away_pp_eff: 40.0
 pregame_h2h_special_home_pk_eff: 71.43
-pregame_h2h_special_home_pp_eff: 30.0
+pregame_h2h_special_home_pp_eff: 40.0
 result_string: 7:3
 start_time: 19:00
 timeline_away_goals_csv: 0
@@ -280,7 +280,7 @@ home_pregame_goals_in_overtime: 1
 home_pregame_goals_in_overtime_against: 0
 home_pregame_goals_in_penalty_shootout: 0
 home_pregame_goals_in_penalty_shootout_against: 0
-home_pregame_goals_in_powerplay: 4
+home_pregame_goals_in_powerplay: 5
 home_pregame_goals_in_second_period: 19
 home_pregame_goals_in_second_period_against: 11
 home_pregame_goals_in_third_period: 22
@@ -329,11 +329,12 @@ home_pregame_points_against_red_ants_winterthur: 3
 home_pregame_points_against_uhc_laupen_zh: 3
 home_pregame_points_against_uhv_skorpion_emmental: 2
 home_pregame_points_against_unihockey_berner_oberland: 0
+home_pregame_points_against_wizards_bern_burgdorf: 0
 home_pregame_points_max_difference_2: 5
 home_pregame_points_more_2_difference: 15
 home_pregame_points_per_game: 2.5
 home_pregame_powerplay: 12
-home_pregame_powerplay_efficiency: 33.33
+home_pregame_powerplay_efficiency: 41.67
 home_pregame_powerplay_first_period: 2
 home_pregame_powerplay_overtime: 0
 home_pregame_powerplay_per_game: 1.5
@@ -341,7 +342,7 @@ home_pregame_powerplay_second_period: 3
 home_pregame_powerplay_seconds: 919
 home_pregame_powerplay_third_period: 7
 home_pregame_powerplay_time: 15:19
-home_pregame_powerplay_time_per_goal: 3:50
+home_pregame_powerplay_time_per_goal: 3:04
 home_pregame_scoring_ratio: 2.17
 home_pregame_take_the_lead_goals: 10
 home_pregame_take_the_lead_goals_against: 5

@@ -11,12 +11,12 @@ season_count: 2
 current_season: sk-26-27
 current_season_is_tournament: no
 previous_season: sk-25-26
-current_games: 11
+current_games: 12
 current_goals: 13
 current_assists: 4
 current_points: 17
 current_pim: 0
-regular_games: 11
+regular_games: 12
 regular_goals: 13
 regular_assists: 4
 regular_points: 17
@@ -36,14 +36,14 @@ previous_goals: 12
 previous_assists: 6
 previous_points: 18
 previous_pim: 4
-career_games: 31
+career_games: 32
 career_goals: 25
 career_assists: 10
 career_points: 35
 career_pim: 4
-history_rows_csv: sk-26-27|regular-season|Slovakia|Tsunami Záhorská Bystrica|11|13|4|17|0||sk-25-26|playoffs|Slovakia|Tsunami Záhorská Bystrica|10|7|3|10|2||sk-25-26|regular-season|Slovakia|Tsunami Záhorská Bystrica|10|5|3|8|2
+history_rows_csv: sk-26-27|regular-season|Slovakia|Tsunami Záhorská Bystrica|12|13|4|17|0||sk-25-26|playoffs|Slovakia|Tsunami Záhorská Bystrica|10|7|3|10|2||sk-25-26|regular-season|Slovakia|Tsunami Záhorská Bystrica|10|5|3|8|2
 assists: 4
-games: 11
+games: 12
 goals: 13
 penalties: 0
 phase: regular-season

@@ -36,12 +36,12 @@ previous_goals: 63
 previous_assists: 47
 previous_points: 110
 previous_pim: 14
-career_games: 58
-career_goals: 89
-career_assists: 72
-career_points: 161
+career_games: 62
+career_goals: 91
+career_assists: 75
+career_points: 166
 career_pim: 22
-history_rows_csv: sk-26-27|regular-season|Slovakia|1. FBC Trenčín|14|20|22|42|6||sk-25-26|playoffs|Slovakia|1. FBC Trenčín|15|16|18|34|10||sk-25-26|regular-season|Slovakia|1. FBC Trenčín|21|47|29|76|4||wfc-2026|tournament|IFF WFC|Slovakia|1|1|1|2|2||wfc-2024|tournament|IFF WFC|Slovakia|7|5|2|7|0
+history_rows_csv: sk-26-27|regular-season|Slovakia|1. FBC Trenčín|14|20|22|42|6||sk-25-26|playoffs|Slovakia|1. FBC Trenčín|15|16|18|34|10||sk-25-26|regular-season|Slovakia|1. FBC Trenčín|21|47|29|76|4||wfc-2026|tournament|IFF WFC|Slovakia|5|3|4|7|2||wfc-2024|tournament|IFF WFC|Slovakia|7|5|2|7|0
 assists: 22
 games: 14
 goals: 20

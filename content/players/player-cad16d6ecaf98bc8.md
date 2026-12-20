@@ -6,17 +6,17 @@ type: player
 player: Treneris Kaspars Reikmanis
 player_uid: player-cad16d6ecaf98bc8
 team: Rubene
-league: Latvia
+league: Latvia Women
 season_count: 3
-current_season: lv-26-27
+current_season: lvw-26-27
 current_season_is_tournament: no
-previous_season: lvw-26-27
-current_games: 3
+previous_season: lv-26-27
+current_games: 1
 current_goals: 0
 current_assists: 0
 current_points: 0
 current_pim: 0
-regular_games: 3
+regular_games: 1
 regular_goals: 0
 regular_assists: 0
 regular_points: 0
@@ -31,7 +31,7 @@ cup_goals: 0
 cup_assists: 0
 cup_points: 0
 cup_pim: 0
-previous_games: 1
+previous_games: 3
 previous_goals: 0
 previous_assists: 0
 previous_points: 0

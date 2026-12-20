@@ -329,6 +329,7 @@ home_pregame_points_against_red_ants_winterthur: 0
 home_pregame_points_against_uhc_laupen_zh: 3
 home_pregame_points_against_uhv_skorpion_emmental: 0
 home_pregame_points_against_unihockey_berner_oberland: 3
+home_pregame_points_against_zug_united: 0
 home_pregame_points_max_difference_2: 2
 home_pregame_points_more_2_difference: 15
 home_pregame_points_per_game: 2.22
@@ -349,7 +350,7 @@ home_pregame_win_1: 1
 home_pregame_wins: 6
 away_pregame_away_points: 0
 away_pregame_boxplay: 12
-away_pregame_boxplay_efficiency: 66.67
+away_pregame_boxplay_efficiency: 58.33
 away_pregame_boxplay_first_period: 1
 away_pregame_boxplay_overtime: 0
 away_pregame_boxplay_per_game: 1.33
@@ -381,8 +382,8 @@ away_pregame_goals: 15
 away_pregame_goals_against: 69
 away_pregame_goals_against_away: 19
 away_pregame_goals_against_home: 50
-away_pregame_goals_against_in_boxplay: 4
-away_pregame_goals_against_in_boxplay_per_game: 0.44
+away_pregame_goals_against_in_boxplay: 5
+away_pregame_goals_against_in_boxplay_per_game: 0.56
 away_pregame_goals_against_in_powerplay: 1
 away_pregame_goals_against_per_game: 7.67
 away_pregame_goals_away: 7

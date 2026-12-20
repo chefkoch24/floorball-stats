@@ -7,7 +7,7 @@ player: Andrin Hollenstein
 player_uid: player-8b48a4c8fc964e6b
 team: SV Wiler-Ersigen
 league: Switzerland
-season_count: 3
+season_count: 4
 current_season: ch-26-27
 current_season_is_tournament: no
 previous_season: ch-25-26
@@ -36,12 +36,12 @@ previous_goals: 5
 previous_assists: 4
 previous_points: 9
 previous_pim: 6
-career_games: 46
+career_games: 49
 career_goals: 8
 career_assists: 7
 career_points: 15
 career_pim: 8
-history_rows_csv: ch-26-27|regular-season|Switzerland|SV Wiler-Ersigen|10|2|2|4|0||ch-26-27|cup|Switzerland|SV Wiler-Ersigen|3|1|0|1|0||ch-25-26|playoffs|Switzerland|SV Wiler-Ersigen|10|2|1|3|0||ch-25-26|regular-season|Switzerland|SV Wiler-Ersigen|20|3|3|6|6||wfc-2024|tournament|IFF WFC|Switzerland|6|1|1|2|2
+history_rows_csv: ch-26-27|regular-season|Switzerland|SV Wiler-Ersigen|10|2|2|4|0||ch-26-27|cup|Switzerland|SV Wiler-Ersigen|3|1|0|1|0||ch-25-26|playoffs|Switzerland|SV Wiler-Ersigen|10|2|1|3|0||ch-25-26|regular-season|Switzerland|SV Wiler-Ersigen|20|3|3|6|6||wfc-2026|tournament|IFF WFC|Switzerland|3|0|0|0|0||wfc-2024|tournament|IFF WFC|Switzerland|6|1|1|2|2
 assists: 2
 games: 10
 goals: 2

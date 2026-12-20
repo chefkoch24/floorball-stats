@@ -11,10 +11,10 @@ season_count: 1
 current_season: wfc-2026
 current_season_is_tournament: yes
 previous_season: n.a.
-current_games: 1
-current_goals: 1
+current_games: 4
+current_goals: 2
 current_assists: 1
-current_points: 2
+current_points: 3
 current_pim: 0
 regular_games: 0
 regular_goals: 0
@@ -36,18 +36,18 @@ previous_goals: 0
 previous_assists: 0
 previous_points: 0
 previous_pim: 0
-career_games: 1
-career_goals: 1
+career_games: 4
+career_goals: 2
 career_assists: 1
-career_points: 2
+career_points: 3
 career_pim: 0
-history_rows_csv: wfc-2026|tournament|IFF WFC|Denmark|1|1|1|2|0
-assists: 1
-games: 1
+history_rows_csv: wfc-2026|tournament|IFF WFC|Denmark|4|2|1|3|0
+assists: 0
+games: 3
 goals: 1
 penalties: 0
-phase: regular-season
+phase: playoffs
 pim: 0
-points: 2
-rank: 55
+points: 1
+rank: 155
 season: wfc-2026

@@ -36,12 +36,12 @@ previous_goals: 20
 previous_assists: 12
 previous_points: 32
 previous_pim: 10
-career_games: 48
-career_goals: 26
+career_games: 51
+career_goals: 27
 career_assists: 18
-career_points: 44
+career_points: 45
 career_pim: 14
-history_rows_csv: ch-26-27|regular-season|Switzerland|HC Rychenberg Winterthur|10|6|4|10|2||ch-26-27|cup|Switzerland|HC Rychenberg Winterthur|2|3|0|3|2||ch-25-26|playoffs|Switzerland|HC Rychenberg Winterthur|10|9|0|9|4||ch-25-26|regular-season|Switzerland|HC Rychenberg Winterthur|21|11|12|23|6||wfc-2026|tournament|IFF WFC|Switzerland|1|0|0|0|2||wfc-2024|tournament|IFF WFC|Switzerland|6|0|2|2|0
+history_rows_csv: ch-26-27|regular-season|Switzerland|HC Rychenberg Winterthur|10|6|4|10|2||ch-26-27|cup|Switzerland|HC Rychenberg Winterthur|2|3|0|3|2||ch-25-26|playoffs|Switzerland|HC Rychenberg Winterthur|10|9|0|9|4||ch-25-26|regular-season|Switzerland|HC Rychenberg Winterthur|21|11|12|23|6||wfc-2026|tournament|IFF WFC|Switzerland|4|1|0|1|2||wfc-2024|tournament|IFF WFC|Switzerland|6|0|2|2|0
 assists: 4
 games: 10
 goals: 6

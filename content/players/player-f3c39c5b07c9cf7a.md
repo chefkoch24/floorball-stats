@@ -11,10 +11,10 @@ season_count: 2
 current_season: wfc-2026
 current_season_is_tournament: yes
 previous_season: wfc-2024
-current_games: 2
-current_goals: 1
-current_assists: 3
-current_points: 4
+current_games: 6
+current_goals: 2
+current_assists: 4
+current_points: 6
 current_pim: 0
 regular_games: 0
 regular_goals: 0
@@ -36,18 +36,18 @@ previous_goals: 3
 previous_assists: 2
 previous_points: 5
 previous_pim: 2
-career_games: 9
-career_goals: 4
-career_assists: 5
-career_points: 9
+career_games: 13
+career_goals: 5
+career_assists: 6
+career_points: 11
 career_pim: 2
-history_rows_csv: wfc-2026|tournament|IFF WFC|Latvia|2|1|3|4|0||wfc-2024|tournament|IFF WFC|Latvia|7|3|2|5|2
-assists: 3
-games: 2
+history_rows_csv: wfc-2026|tournament|IFF WFC|Latvia|6|2|4|6|0||wfc-2024|tournament|IFF WFC|Latvia|7|3|2|5|2
+assists: 1
+games: 4
 goals: 1
 penalties: 0
-phase: regular-season
+phase: playoffs
 pim: 0
-points: 4
-rank: 17
+points: 2
+rank: 102
 season: wfc-2026

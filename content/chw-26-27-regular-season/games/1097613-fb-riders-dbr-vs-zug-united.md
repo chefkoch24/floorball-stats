@@ -81,7 +81,7 @@ timeline_minutes_csv: 0.0,3.75,5.97,21.83,24.38,24.93,26.4,26.65,33.82,40.23,46.
 venue: MZH Schwarz Rüti ZH
 home_away_points: 0
 home_boxplay: 3
-home_boxplay_efficiency: 33.33
+home_boxplay_efficiency: 0.0
 home_boxplay_first_period: 0
 home_boxplay_overtime: 0
 home_boxplay_second_period: 2
@@ -101,7 +101,7 @@ home_goals: 1
 home_goals_against: 13
 home_goals_against_away: 0
 home_goals_against_home: 13
-home_goals_against_in_boxplay: 2
+home_goals_against_in_boxplay: 3
 home_goals_against_in_powerplay: 1
 home_goals_away: 0
 home_goals_home: 1
@@ -189,7 +189,7 @@ away_goals_in_overtime: 0
 away_goals_in_overtime_against: 0
 away_goals_in_penalty_shootout: 0
 away_goals_in_penalty_shootout_against: 0
-away_goals_in_powerplay: 2
+away_goals_in_powerplay: 3
 away_goals_in_second_period: 5
 away_goals_in_second_period_against: 1
 away_goals_in_third_period: 6
@@ -223,7 +223,7 @@ away_points_against_fb_riders_dbr: 3
 away_points_max_difference_2: 0
 away_points_more_2_difference: 3
 away_powerplay: 3
-away_powerplay_efficiency: 66.67
+away_powerplay_efficiency: 100.0
 away_powerplay_first_period: 0
 away_powerplay_overtime: 0
 away_powerplay_second_period: 2
@@ -444,6 +444,7 @@ away_pregame_points_against_red_ants_winterthur: 3
 away_pregame_points_against_uhc_laupen_zh: 3
 away_pregame_points_against_uhv_skorpion_emmental: 2
 away_pregame_points_against_unihockey_berner_oberland: 0
+away_pregame_points_against_wizards_bern_burgdorf: 0
 away_pregame_points_max_difference_2: 2
 away_pregame_points_more_2_difference: 6
 away_pregame_points_per_game: 2.67

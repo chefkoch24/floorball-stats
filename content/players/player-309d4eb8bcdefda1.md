@@ -7,7 +7,7 @@ player: Mika Hanni
 player_uid: player-309d4eb8bcdefda1
 team: Floorball Thurgau
 league: Switzerland
-season_count: 2
+season_count: 3
 current_season: ch-26-27
 current_season_is_tournament: no
 previous_season: ch-25-26
@@ -36,12 +36,12 @@ previous_goals: 3
 previous_assists: 7
 previous_points: 10
 previous_pim: 12
-career_games: 46
+career_games: 49
 career_goals: 4
 career_assists: 11
 career_points: 15
 career_pim: 16
-history_rows_csv: ch-26-27|regular-season|Switzerland|Floorball Thurgau|10|1|2|3|4||ch-26-27|cup|Switzerland|Floorball Thurgau|1|0|0|0|0||cc-26-27|tournament|IFF Champions Cup|Floorball Thurgau|2|0|2|2|0||ch-25-26|playoffs|Switzerland|Floorball Thurgau|12|1|4|5|2||ch-25-26|regular-season|Switzerland|Floorball Thurgau|22|2|3|5|10
+history_rows_csv: ch-26-27|regular-season|Switzerland|Floorball Thurgau|10|1|2|3|4||ch-26-27|cup|Switzerland|Floorball Thurgau|1|0|0|0|0||cc-26-27|tournament|IFF Champions Cup|Floorball Thurgau|2|0|2|2|0||ch-25-26|playoffs|Switzerland|Floorball Thurgau|12|1|4|5|2||ch-25-26|regular-season|Switzerland|Floorball Thurgau|22|2|3|5|10||wfc-2026|tournament|IFF WFC|Switzerland|3|0|0|0|0
 assists: 2
 games: 10
 goals: 1

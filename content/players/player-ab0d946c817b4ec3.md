@@ -7,19 +7,19 @@ player: Mikko Laakso
 player_uid: player-ab0d946c817b4ec3
 team: Nokian KrP
 league: Finland
-season_count: 2
+season_count: 3
 current_season: fi-26-27
 current_season_is_tournament: no
 previous_season: fi-25-26
-current_games: 13
-current_goals: 23
+current_games: 14
+current_goals: 24
 current_assists: 10
-current_points: 33
+current_points: 34
 current_pim: 4
-regular_games: 13
-regular_goals: 23
+regular_games: 14
+regular_goals: 24
 regular_assists: 10
-regular_points: 33
+regular_points: 34
 regular_pim: 4
 playoff_games: 0
 playoff_goals: 0
@@ -36,18 +36,18 @@ previous_goals: 31
 previous_assists: 22
 previous_points: 53
 previous_pim: 0
-career_games: 40
-career_goals: 55
+career_games: 43
+career_goals: 56
 career_assists: 33
-career_points: 88
+career_points: 89
 career_pim: 6
-history_rows_csv: fi-26-27|regular-season|Finland|Nokian KrP|13|23|10|33|4||cc-26-27|tournament|IFF Champions Cup|Nokian KrP|3|1|1|2|2||fi-25-26|regular-season|Finland|Nokian KrP|24|31|22|53|0
+history_rows_csv: fi-26-27|regular-season|Finland|Nokian KrP|14|24|10|34|4||cc-26-27|tournament|IFF Champions Cup|Nokian KrP|3|1|1|2|2||fi-25-26|regular-season|Finland|Nokian KrP|24|31|22|53|0||wfc-2026|tournament|IFF WFC|Finland|2|0|0|0|0
 assists: 10
-games: 13
-goals: 23
+games: 14
+goals: 24
 penalties: 2
 phase: regular-season
 pim: 4
-points: 33
-rank: 3
+points: 34
+rank: 4
 season: fi-26-27

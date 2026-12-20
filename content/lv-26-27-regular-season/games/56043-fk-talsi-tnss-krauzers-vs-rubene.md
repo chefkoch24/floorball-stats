@@ -322,7 +322,7 @@ home_pregame_points_after_second_period: 3
 home_pregame_points_after_third_period: 3
 home_pregame_points_against_fbk_sac: 6
 home_pregame_points_against_fbk_valmiera: 4
-home_pregame_points_against_fk_kursi: 3
+home_pregame_points_against_fk_kursi: 6
 home_pregame_points_against_kekava_rb_b: 6
 home_pregame_points_against_lekrings: 3
 home_pregame_points_against_lielvarde_unihoc: 6
@@ -441,7 +441,7 @@ away_pregame_points_against_fk_talsi_tnss_krauzers: 5
 away_pregame_points_against_kekava_rb_b: 6
 away_pregame_points_against_lekrings: 4
 away_pregame_points_against_lielvarde_unihoc: 2
-away_pregame_points_against_masters_ulbroka_lu: 3
+away_pregame_points_against_masters_ulbroka_lu: 5
 away_pregame_points_max_difference_2: 6
 away_pregame_points_more_2_difference: 1
 away_pregame_points_per_game: 2.33

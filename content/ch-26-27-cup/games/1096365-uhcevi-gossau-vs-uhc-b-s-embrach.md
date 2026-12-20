@@ -380,7 +380,7 @@ away_pregame_goals_against_in_powerplay: 0
 away_pregame_goals_against_per_game: 3.0
 away_pregame_goals_away: 15
 away_pregame_goals_home: 0
-away_pregame_goals_in_boxplay: 0
+away_pregame_goals_in_boxplay: 1
 away_pregame_goals_in_first_period: 6
 away_pregame_goals_in_first_period_against: 2
 away_pregame_goals_in_overtime: 0

@@ -324,7 +324,7 @@ home_pregame_points_against_hawks: 6
 home_pregame_points_against_indians: 6
 home_pregame_points_against_lasb: 6
 home_pregame_points_against_nokian_krp: 3
-home_pregame_points_against_o2_jyvaskyla: 3
+home_pregame_points_against_o2_jyvaskyla: 6
 home_pregame_points_against_ols: 6
 home_pregame_points_against_spv: 0
 home_pregame_points_against_tps: 4

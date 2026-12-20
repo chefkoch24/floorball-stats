@@ -36,12 +36,12 @@ previous_goals: 28
 previous_assists: 66
 previous_points: 94
 previous_pim: 2
-career_games: 50
-career_goals: 43
-career_assists: 99
-career_points: 142
+career_games: 53
+career_goals: 44
+career_assists: 102
+career_points: 146
 career_pim: 2
-history_rows_csv: ch-26-27|regular-season|Switzerland|Zug United|10|9|24|33|0||ch-26-27|cup|Switzerland|Zug United|3|2|9|11|0||ch-25-26|playoffs|Switzerland|Zug United|11|10|20|30|0||ch-25-26|regular-season|Switzerland|Zug United|22|18|46|64|2||wfc-2026|tournament|IFF WFC|Sweden|1|2|2|4|0||wfc-2024|tournament|IFF WFC|Sweden|6|4|7|11|0
+history_rows_csv: ch-26-27|regular-season|Switzerland|Zug United|10|9|24|33|0||ch-26-27|cup|Switzerland|Zug United|3|2|9|11|0||ch-25-26|playoffs|Switzerland|Zug United|11|10|20|30|0||ch-25-26|regular-season|Switzerland|Zug United|22|18|46|64|2||wfc-2026|tournament|IFF WFC|Sweden|4|3|5|8|0||wfc-2024|tournament|IFF WFC|Sweden|6|4|7|11|0
 assists: 24
 games: 10
 goals: 9

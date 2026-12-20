@@ -11,12 +11,12 @@ season_count: 1
 current_season: skw-26-27
 current_season_is_tournament: no
 previous_season: n.a.
-current_games: 11
+current_games: 12
 current_goals: 1
 current_assists: 2
 current_points: 3
 current_pim: 6
-regular_games: 11
+regular_games: 12
 regular_goals: 1
 regular_assists: 2
 regular_points: 3
@@ -36,18 +36,18 @@ previous_goals: 0
 previous_assists: 0
 previous_points: 0
 previous_pim: 0
-career_games: 11
+career_games: 12
 career_goals: 1
 career_assists: 2
 career_points: 3
 career_pim: 6
-history_rows_csv: skw-26-27|regular-season|Slovakia Women|Oxdog Snipers Bratislava|11|1|2|3|6
+history_rows_csv: skw-26-27|regular-season|Slovakia Women|Oxdog Snipers Bratislava|12|1|2|3|6
 assists: 2
-games: 11
+games: 12
 goals: 1
 penalties: 3
 phase: regular-season
 pim: 6
 points: 3
-rank: 87
+rank: 88
 season: skw-26-27

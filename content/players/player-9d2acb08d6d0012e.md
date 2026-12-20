@@ -11,16 +11,16 @@ season_count: 1
 current_season: czw-26-27
 current_season_is_tournament: no
 previous_season: n.a.
-current_games: 17
+current_games: 18
 current_goals: 11
 current_assists: 5
 current_points: 16
-current_pim: 4
-regular_games: 13
+current_pim: 6
+regular_games: 14
 regular_goals: 7
 regular_assists: 3
 regular_points: 10
-regular_pim: 4
+regular_pim: 6
 playoff_games: 0
 playoff_goals: 0
 playoff_assists: 0
@@ -36,18 +36,18 @@ previous_goals: 0
 previous_assists: 0
 previous_points: 0
 previous_pim: 0
-career_games: 13
+career_games: 14
 career_goals: 7
 career_assists: 3
 career_points: 10
-career_pim: 4
-history_rows_csv: czw-26-27|regular-season|Czech Republic Women|FBC ČPP MPL STAVEBNINY OSTRAVA|13|7|3|10|4||czw-26-27|cup|Czech Republic Women|FBC ČPP MPL STAVEBNINY OSTRAVA|4|4|2|6|0
+career_pim: 6
+history_rows_csv: czw-26-27|regular-season|Czech Republic Women|FBC ČPP MPL STAVEBNINY OSTRAVA|14|7|3|10|6||czw-26-27|cup|Czech Republic Women|FBC ČPP MPL STAVEBNINY OSTRAVA|4|4|2|6|0
 assists: 3
-games: 13
+games: 14
 goals: 7
-penalties: 2
+penalties: 3
 phase: regular-season
-pim: 4
+pim: 6
 points: 10
-rank: 44
+rank: 46
 season: czw-26-27

@@ -11,7 +11,7 @@ season_count: 2
 current_season: wfc-2026
 current_season_is_tournament: yes
 previous_season: wfc-2024
-current_games: 1
+current_games: 3
 current_goals: 0
 current_assists: 0
 current_points: 0
@@ -36,18 +36,18 @@ previous_goals: 4
 previous_assists: 3
 previous_points: 7
 previous_pim: 4
-career_games: 7
+career_games: 9
 career_goals: 4
 career_assists: 3
 career_points: 7
 career_pim: 6
-history_rows_csv: wfc-2026|tournament|IFF WFC|Philippines|1|0|0|0|2||wfc-2024|tournament|IFF WFC|Philippines|6|4|3|7|4
+history_rows_csv: wfc-2026|tournament|IFF WFC|Philippines|3|0|0|0|2||wfc-2024|tournament|IFF WFC|Philippines|6|4|3|7|4
 assists: 0
-games: 1
+games: 2
 goals: 0
-penalties: 1
-phase: regular-season
-pim: 2
+penalties: 0
+phase: playoffs
+pim: 0
 points: 0
-rank: 124
+rank: 261
 season: wfc-2026

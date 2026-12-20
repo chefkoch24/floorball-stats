@@ -11,11 +11,11 @@ season_count: 1
 current_season: wfc-2026
 current_season_is_tournament: yes
 previous_season: n.a.
-current_games: 1
-current_goals: 2
+current_games: 3
+current_goals: 4
 current_assists: 0
-current_points: 2
-current_pim: 0
+current_points: 4
+current_pim: 4
 regular_games: 0
 regular_goals: 0
 regular_assists: 0
@@ -36,18 +36,18 @@ previous_goals: 0
 previous_assists: 0
 previous_points: 0
 previous_pim: 0
-career_games: 1
-career_goals: 2
+career_games: 3
+career_goals: 4
 career_assists: 0
-career_points: 2
-career_pim: 0
-history_rows_csv: wfc-2026|tournament|IFF WFC|Canada|1|2|0|2|0
+career_points: 4
+career_pim: 4
+history_rows_csv: wfc-2026|tournament|IFF WFC|Canada|3|4|0|4|4
 assists: 0
-games: 1
+games: 2
 goals: 2
-penalties: 0
-phase: regular-season
-pim: 0
+penalties: 2
+phase: playoffs
+pim: 4
 points: 2
-rank: 33
+rank: 82
 season: wfc-2026

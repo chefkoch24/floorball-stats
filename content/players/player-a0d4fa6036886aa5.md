@@ -36,12 +36,12 @@ previous_goals: 4
 previous_assists: 14
 previous_points: 18
 previous_pim: 2
-career_games: 42
+career_games: 45
 career_goals: 8
 career_assists: 19
 career_points: 27
 career_pim: 2
-history_rows_csv: se-26-27|regular-season|Sweden|Växjö IBK|6|3|4|7|0||se-26-27|cup|Sweden|Växjö IBK|2|1|1|2|0||se-25-26|playoffs|Sweden|Växjö IBK|9|1|3|4|2||se-25-26|regular-season|Sweden|Växjö IBK|26|3|11|14|0||wfc-2026|tournament|IFF WFC|Sweden|1|1|1|2|0
+history_rows_csv: se-26-27|regular-season|Sweden|Växjö IBK|6|3|4|7|0||se-26-27|cup|Sweden|Växjö IBK|2|1|1|2|0||se-25-26|playoffs|Sweden|Växjö IBK|9|1|3|4|2||se-25-26|regular-season|Sweden|Växjö IBK|26|3|11|14|0||wfc-2026|tournament|IFF WFC|Sweden|4|1|1|2|0
 assists: 4
 games: 6
 goals: 3

@@ -7,7 +7,7 @@ player: Michel Wocke
 player_uid: player-14fdefdcbb1242b6
 team: HC Rychenberg Winterthur
 league: Switzerland
-season_count: 3
+season_count: 4
 current_season: ch-26-27
 current_season_is_tournament: no
 previous_season: ch-25-26
@@ -36,12 +36,12 @@ previous_goals: 7
 previous_assists: 10
 previous_points: 17
 previous_pim: 4
-career_games: 49
-career_goals: 10
-career_assists: 13
-career_points: 23
+career_games: 52
+career_goals: 12
+career_assists: 14
+career_points: 26
 career_pim: 8
-history_rows_csv: ch-26-27|regular-season|Switzerland|HC Rychenberg Winterthur|10|2|2|4|4||ch-26-27|cup|Switzerland|HC Rychenberg Winterthur|3|1|1|2|2||cc-26-27|tournament|IFF Champions Cup|HC Rychenberg Winterthur|1|0|1|1|0||ch-25-26|playoffs|Switzerland|HC Rychenberg Winterthur|10|2|2|4|2||ch-25-26|regular-season|Switzerland|HC Rychenberg Winterthur|21|5|8|13|2||wfc-2024|tournament|IFF WFC|Germany|7|1|0|1|0
+history_rows_csv: ch-26-27|regular-season|Switzerland|HC Rychenberg Winterthur|10|2|2|4|4||ch-26-27|cup|Switzerland|HC Rychenberg Winterthur|3|1|1|2|2||cc-26-27|tournament|IFF Champions Cup|HC Rychenberg Winterthur|1|0|1|1|0||ch-25-26|playoffs|Switzerland|HC Rychenberg Winterthur|10|2|2|4|2||ch-25-26|regular-season|Switzerland|HC Rychenberg Winterthur|21|5|8|13|2||wfc-2026|tournament|IFF WFC|Germany|3|2|1|3|0||wfc-2024|tournament|IFF WFC|Germany|7|1|0|1|0
 assists: 2
 games: 10
 goals: 2

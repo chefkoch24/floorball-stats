@@ -7,18 +7,18 @@ game_id: 137592
 home_team: ŠK Florbal Modra
 away_team: MKŠS FBK Kysucké Nové Mesto
 attendance: None
-away_goal_diffs_csv: 
-away_goal_minutes_csv: 
+away_goal_diffs_csv: 0,0,-1,-2,-3,-4,-5
+away_goal_minutes_csv: 9.22,12.62,26.6,38.55,41.43,43.43,46.08
 away_major_penalty_minutes_csv: 
 away_penalty_ends_csv: 
 away_penalty_goals_csv: 
 away_penalty_minutes_csv: 
-game_events_b64: 
-game_events_count: 0
-game_state: scheduled
-game_status: Scheduled
-home_goal_diffs_csv: 
-home_goal_minutes_csv: 
+game_events_b64: W3sibWludXRlIjoiMDM6NDYiLCJwZXJpb2QiOjEsInRlYW0iOiLFoEsgRmxvcmJhbCBNb2RyYSIsInNpZGUiOiJob21lIiwic2NvcmUiOiIxOjAiLCJldmVudF9raW5kIjoiZ29hbCIsInRpdGxlIjoiU2NoaWZmZWxvdmEgRG9taW5pa2EiLCJ0aXRsZV91aWQiOiJwbGF5ZXItMGY1MGMxYWZkMDhiZWI4NyIsImFzc2lzdCI6IsWgdHJib3bDoSBMaW5kYSIsImFzc2lzdF91aWQiOiJwbGF5ZXItYWMzZjg4YWNjNTIzNDA0NCIsInRhZyI6ImdvYWwifSx7Im1pbnV0ZSI6IjA5OjEzIiwicGVyaW9kIjoxLCJ0ZWFtIjoiTUvFoFMgRkJLIEt5c3Vja8OpIE5vdsOpIE1lc3RvIiwic2lkZSI6ImF3YXkiLCJzY29yZSI6IjE6MSIsImV2ZW50X2tpbmQiOiJnb2FsIiwidGl0bGUiOiJNbMOtY2hvdsOhIEtyaXN0w61uYSIsInRpdGxlX3VpZCI6InBsYXllci1jYzFlNjlkODNkNTM5YTEyIiwiYXNzaXN0IjoiUHJpZcSNa292w6EgWm9qYSIsImFzc2lzdF91aWQiOiJwbGF5ZXItOTBiMWExYmRhYTRiOTM2OCIsInRhZyI6ImdvYWwifSx7Im1pbnV0ZSI6IjExOjM5IiwicGVyaW9kIjoxLCJ0ZWFtIjoixaBLIEZsb3JiYWwgTW9kcmEiLCJzaWRlIjoiaG9tZSIsInNjb3JlIjoiMjoxIiwiZXZlbnRfa2luZCI6ImdvYWwiLCJ0aXRsZSI6IkhvbGVrxaFpb3bDoSBUaW1lYSIsInRpdGxlX3VpZCI6InBsYXllci0xMDYyZDlhNGMwNzY2MDliIiwiYXNzaXN0IjoiVGXFoW92acSNb3bDoSBOaWtvbCIsImFzc2lzdF91aWQiOiJwbGF5ZXItOTkzZmY2MzU4OTQ1ODc2ZCIsInRhZyI6ImdvYWwifSx7Im1pbnV0ZSI6IjEyOjM3IiwicGVyaW9kIjoxLCJ0ZWFtIjoiTUvFoFMgRkJLIEt5c3Vja8OpIE5vdsOpIE1lc3RvIiwic2lkZSI6ImF3YXkiLCJzY29yZSI6IjI6MiIsImV2ZW50X2tpbmQiOiJnb2FsIiwidGl0bGUiOiJDaMO6cGVrb3bDoSBMYXVyYSIsInRpdGxlX3VpZCI6InBsYXllci05YjBjZjdkMmRkNDMwZDVmIiwiYXNzaXN0IjoiRmFrdG9yb3bDoSBBbGV4YW5kcmEiLCJhc3Npc3RfdWlkIjoicGxheWVyLTQwNmU1NDVlN2JmYjRiMDAiLCJ0YWciOiJnb2FsIn0seyJtaW51dGUiOiIyMDowMCIsInBlcmlvZCI6MSwidGVhbSI6bnVsbCwic2lkZSI6ImJyZWFrIiwic2NvcmUiOm51bGwsImV2ZW50X2tpbmQiOiJicmVhayIsInRpdGxlIjoiRW5kIDFzdCBwZXJpb2QiLCJhc3Npc3QiOm51bGwsInRhZyI6bnVsbH0seyJtaW51dGUiOiIwNjozNiIsInBlcmlvZCI6MiwidGVhbSI6Ik1LxaBTIEZCSyBLeXN1Y2vDqSBOb3bDqSBNZXN0byIsInNpZGUiOiJhd2F5Iiwic2NvcmUiOiIyOjMiLCJldmVudF9raW5kIjoiZ29hbCIsInRpdGxlIjoiSGzDoXZrb3bDoSBLbMOhcmEiLCJ0aXRsZV91aWQiOiJwbGF5ZXItOTYxMDE5NWI1ZTAzZGQxOSIsImFzc2lzdCI6IkTDumJyYXZza8OhIFZlcm9uaWthIiwiYXNzaXN0X3VpZCI6InBsYXllci1lNmI2ZTc1NWM5NDE3YjExIiwidGFnIjoiZ29hbCJ9LHsibWludXRlIjoiMTg6MzMiLCJwZXJpb2QiOjIsInRlYW0iOiJNS8WgUyBGQksgS3lzdWNrw6kgTm92w6kgTWVzdG8iLCJzaWRlIjoiYXdheSIsInNjb3JlIjoiMjo0IiwiZXZlbnRfa2luZCI6ImdvYWwiLCJ0aXRsZSI6IkZha3Rvcm92w6EgQWxleGFuZHJhIiwidGl0bGVfdWlkIjoicGxheWVyLTQwNmU1NDVlN2JmYjRiMDAiLCJhc3Npc3QiOiJDaMO6cGVrb3bDoSBMYXVyYSIsImFzc2lzdF91aWQiOiJwbGF5ZXItOWIwY2Y3ZDJkZDQzMGQ1ZiIsInRhZyI6ImdvYWwifSx7Im1pbnV0ZSI6IjQwOjAwIiwicGVyaW9kIjoyLCJ0ZWFtIjpudWxsLCJzaWRlIjoiYnJlYWsiLCJzY29yZSI6bnVsbCwiZXZlbnRfa2luZCI6ImJyZWFrIiwidGl0bGUiOiJFbmQgMm5kIHBlcmlvZCIsImFzc2lzdCI6bnVsbCwidGFnIjpudWxsfSx7Im1pbnV0ZSI6IjAxOjI2IiwicGVyaW9kIjozLCJ0ZWFtIjoiTUvFoFMgRkJLIEt5c3Vja8OpIE5vdsOpIE1lc3RvIiwic2lkZSI6ImF3YXkiLCJzY29yZSI6IjI6NSIsImV2ZW50X2tpbmQiOiJnb2FsIiwidGl0bGUiOiJEw7picmF2c2vDoSBWZXJvbmlrYSIsInRpdGxlX3VpZCI6InBsYXllci1lNmI2ZTc1NWM5NDE3YjExIiwiYXNzaXN0IjoiWsOhdGVrb3bDoSBTw6FyYSIsImFzc2lzdF91aWQiOiJwbGF5ZXItZWY4MDE5NTBiMGNlNmIxOSIsInRhZyI6ImdvYWwifSx7Im1pbnV0ZSI6IjAzOjI2IiwicGVyaW9kIjozLCJ0ZWFtIjoiTUvFoFMgRkJLIEt5c3Vja8OpIE5vdsOpIE1lc3RvIiwic2lkZSI6ImF3YXkiLCJzY29yZSI6IjI6NiIsImV2ZW50X2tpbmQiOiJnb2FsIiwidGl0bGUiOiJEw7picmF2c2vDoSBWZXJvbmlrYSIsInRpdGxlX3VpZCI6InBsYXllci1lNmI2ZTc1NWM5NDE3YjExIiwiYXNzaXN0IjoiQ2jDunBla292w6EgTGF1cmEiLCJhc3Npc3RfdWlkIjoicGxheWVyLTliMGNmN2QyZGQ0MzBkNWYiLCJ0YWciOiJnb2FsIn0seyJtaW51dGUiOiIwNjowNSIsInBlcmlvZCI6MywidGVhbSI6Ik1LxaBTIEZCSyBLeXN1Y2vDqSBOb3bDqSBNZXN0byIsInNpZGUiOiJhd2F5Iiwic2NvcmUiOiIyOjciLCJldmVudF9raW5kIjoiZ29hbCIsInRpdGxlIjoiQm9zw6EgWmRlbmthIE3DoXJpYSIsInRpdGxlX3VpZCI6bnVsbCwiYXNzaXN0IjoiRmFrdG9yb3bDoSBBbGV4YW5kcmEiLCJhc3Npc3RfdWlkIjoicGxheWVyLTQwNmU1NDVlN2JmYjRiMDAiLCJ0YWciOiJnb2FsIn1d
+game_events_count: 11
+game_state: played
+game_status: Played
+home_goal_diffs_csv: 1,1
+home_goal_minutes_csv: 3.77,11.65
 home_major_penalty_minutes_csv: 
 home_penalty_ends_csv: 
 home_penalty_goals_csv: 
@@ -71,13 +71,13 @@ pregame_h2h_special_away_pk_eff: 75.0
 pregame_h2h_special_away_pp_eff: 25.0
 pregame_h2h_special_home_pk_eff: 66.67
 pregame_h2h_special_home_pp_eff: 40.0
-result_string: None
+result_string: 2:7
 start_time: 12:00
-timeline_away_goals_csv: 0
-timeline_diffs_csv: 0
-timeline_home_goals_csv: 0
+timeline_away_goals_csv: 0,0,1,1,2,3,4,5,6,7
+timeline_diffs_csv: 0,1,0,1,0,-1,-2,-3,-4,-5
+timeline_home_goals_csv: 0,1,1,2,2,2,2,2,2,2
 timeline_max_minute: 60.0
-timeline_minutes_csv: 0.0
+timeline_minutes_csv: 0.0,3.77,9.22,11.65,12.62,26.6,38.55,41.43,43.43,46.08
 home_away_points: 0
 home_boxplay: 0
 home_boxplay_efficiency: n.a.
@@ -89,36 +89,36 @@ home_boxplay_third_period: 0
 home_close_game_loss: 0
 home_close_game_overtime: 0
 home_close_game_win: 0
-home_draws: 1
+home_draws: 0
 home_equalizer_goals: 0
-home_equalizer_goals_against: 0
-home_first_goal_of_match: 0
+home_equalizer_goals_against: 2
+home_first_goal_of_match: 1
 home_first_goal_of_match_against: 0
-home_games: 0
-home_goal_difference: 0
-home_goals: 0
-home_goals_against: 0
+home_games: 1
+home_goal_difference: -5
+home_goals: 2
+home_goals_against: 7
 home_goals_against_away: 0
-home_goals_against_home: 0
+home_goals_against_home: 7
 home_goals_against_in_boxplay: 0
 home_goals_against_in_powerplay: 0
 home_goals_away: 0
-home_goals_home: 0
+home_goals_home: 2
 home_goals_in_boxplay: 0
-home_goals_in_first_period: 0
-home_goals_in_first_period_against: 0
+home_goals_in_first_period: 2
+home_goals_in_first_period_against: 2
 home_goals_in_overtime: 0
 home_goals_in_overtime_against: 0
 home_goals_in_penalty_shootout: 0
 home_goals_in_penalty_shootout_against: 0
 home_goals_in_powerplay: 0
 home_goals_in_second_period: 0
-home_goals_in_second_period_against: 0
+home_goals_in_second_period_against: 2
 home_goals_in_third_period: 0
-home_goals_in_third_period_against: 0
-home_home_points: 1
+home_goals_in_third_period_against: 3
+home_home_points: 0
 home_loss_1: 0
-home_losses: 0
+home_losses: 1
 home_over_time_losses: 0
 home_over_time_wins: 0
 home_penalties: 0
@@ -134,13 +134,14 @@ home_penalty_shootout_wins: 0
 home_penalty_shot_goals: 0
 home_penalty_shot_goals_against: 0
 home_penalty_third_period: 0
-home_points: 1
+home_points: 0
 home_points_after_55_min: 0
 home_points_after_58_min: 0
 home_points_after_59_min: 0
-home_points_after_first_period: 0
+home_points_after_first_period: 1
 home_points_after_second_period: 0
 home_points_after_third_period: 0
+home_points_against_mkss_fbk_kysucke_nove_mesto: 0
 home_points_max_difference_2: 0
 home_points_more_2_difference: 0
 home_powerplay: 0
@@ -150,11 +151,11 @@ home_powerplay_overtime: 0
 home_powerplay_second_period: 0
 home_powerplay_seconds: 0
 home_powerplay_third_period: 0
-home_take_the_lead_goals: 0
-home_take_the_lead_goals_against: 0
+home_take_the_lead_goals: 2
+home_take_the_lead_goals_against: 1
 home_win_1: 0
 home_wins: 0
-away_away_points: 1
+away_away_points: 3
 away_boxplay: 0
 away_boxplay_efficiency: n.a.
 away_boxplay_first_period: 0
@@ -165,32 +166,32 @@ away_boxplay_third_period: 0
 away_close_game_loss: 0
 away_close_game_overtime: 0
 away_close_game_win: 0
-away_draws: 1
-away_equalizer_goals: 0
+away_draws: 0
+away_equalizer_goals: 2
 away_equalizer_goals_against: 0
 away_first_goal_of_match: 0
-away_first_goal_of_match_against: 0
-away_games: 0
-away_goal_difference: 0
-away_goals: 0
-away_goals_against: 0
-away_goals_against_away: 0
+away_first_goal_of_match_against: 1
+away_games: 1
+away_goal_difference: 5
+away_goals: 7
+away_goals_against: 2
+away_goals_against_away: 2
 away_goals_against_home: 0
 away_goals_against_in_boxplay: 0
 away_goals_against_in_powerplay: 0
-away_goals_away: 0
+away_goals_away: 7
 away_goals_home: 0
 away_goals_in_boxplay: 0
-away_goals_in_first_period: 0
-away_goals_in_first_period_against: 0
+away_goals_in_first_period: 2
+away_goals_in_first_period_against: 2
 away_goals_in_overtime: 0
 away_goals_in_overtime_against: 0
 away_goals_in_penalty_shootout: 0
 away_goals_in_penalty_shootout_against: 0
 away_goals_in_powerplay: 0
-away_goals_in_second_period: 0
+away_goals_in_second_period: 2
 away_goals_in_second_period_against: 0
-away_goals_in_third_period: 0
+away_goals_in_third_period: 3
 away_goals_in_third_period_against: 0
 away_home_points: 0
 away_loss_1: 0
@@ -210,15 +211,16 @@ away_penalty_shootout_wins: 0
 away_penalty_shot_goals: 0
 away_penalty_shot_goals_against: 0
 away_penalty_third_period: 0
-away_points: 1
-away_points_after_55_min: 0
-away_points_after_58_min: 0
-away_points_after_59_min: 0
-away_points_after_first_period: 0
-away_points_after_second_period: 0
-away_points_after_third_period: 0
+away_points: 3
+away_points_after_55_min: 3
+away_points_after_58_min: 3
+away_points_after_59_min: 3
+away_points_after_first_period: 1
+away_points_after_second_period: 3
+away_points_after_third_period: 3
+away_points_against_sk_florbal_modra: 3
 away_points_max_difference_2: 0
-away_points_more_2_difference: 0
+away_points_more_2_difference: 3
 away_powerplay: 0
 away_powerplay_efficiency: n.a.
 away_powerplay_first_period: 0
@@ -226,10 +228,10 @@ away_powerplay_overtime: 0
 away_powerplay_second_period: 0
 away_powerplay_seconds: 0
 away_powerplay_third_period: 0
-away_take_the_lead_goals: 0
-away_take_the_lead_goals_against: 0
+away_take_the_lead_goals: 1
+away_take_the_lead_goals_against: 2
 away_win_1: 0
-away_wins: 0
+away_wins: 1
 home_pregame_away_points: 3
 home_pregame_boxplay: 17
 home_pregame_boxplay_efficiency: 76.47
@@ -437,7 +439,7 @@ away_pregame_points_against_nts_fk_zs_nemsova: 5
 away_pregame_points_against_oxdog_snipers_bratislava: 6
 away_pregame_points_against_sk_98_pruske: 6
 away_pregame_points_against_sk_fbk_kometa_spisska_nova_ves: 0
-away_pregame_points_against_sk_florbal_modra: 3
+away_pregame_points_against_sk_florbal_modra: 6
 away_pregame_points_max_difference_2: 10
 away_pregame_points_more_2_difference: 18
 away_pregame_points_per_game: 2.15

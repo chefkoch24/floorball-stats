@@ -11,12 +11,12 @@ season_count: 2
 current_season: cz-26-27
 current_season_is_tournament: no
 previous_season: cz-25-26
-current_games: 16
+current_games: 17
 current_goals: 7
 current_assists: 10
 current_points: 17
 current_pim: 8
-regular_games: 13
+regular_games: 14
 regular_goals: 3
 regular_assists: 4
 regular_points: 7
@@ -36,18 +36,18 @@ previous_goals: 22
 previous_assists: 8
 previous_points: 30
 previous_pim: 0
-career_games: 49
+career_games: 50
 career_goals: 25
 career_assists: 12
 career_points: 37
 career_pim: 8
-history_rows_csv: cz-26-27|regular-season|Czech Republic|ACEMA Sparta Praha|13|3|4|7|8||cz-26-27|cup|Czech Republic|ACEMA Sparta Praha|3|4|6|10|0||cz-25-26|playoffs|Czech Republic|ACEMA Sparta Praha|10|2|0|2|0||cz-25-26|regular-season|Czech Republic|ACEMA Sparta Praha|26|20|8|28|0
+history_rows_csv: cz-26-27|regular-season|Czech Republic|ACEMA Sparta Praha|14|3|4|7|8||cz-26-27|cup|Czech Republic|ACEMA Sparta Praha|3|4|6|10|0||cz-25-26|playoffs|Czech Republic|ACEMA Sparta Praha|10|2|0|2|0||cz-25-26|regular-season|Czech Republic|ACEMA Sparta Praha|26|20|8|28|0
 assists: 4
-games: 13
+games: 14
 goals: 3
 penalties: 4
 phase: regular-season
 pim: 8
 points: 7
-rank: 116
+rank: 119
 season: cz-26-27

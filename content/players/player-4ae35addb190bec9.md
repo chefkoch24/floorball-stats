@@ -11,12 +11,12 @@ season_count: 1
 current_season: lvw-26-27
 current_season_is_tournament: no
 previous_season: n.a.
-current_games: 8
+current_games: 9
 current_goals: 6
 current_assists: 8
 current_points: 14
 current_pim: 2
-regular_games: 8
+regular_games: 9
 regular_goals: 6
 regular_assists: 8
 regular_points: 14
@@ -36,14 +36,14 @@ previous_goals: 0
 previous_assists: 0
 previous_points: 0
 previous_pim: 0
-career_games: 8
+career_games: 9
 career_goals: 6
 career_assists: 8
 career_points: 14
 career_pim: 2
-history_rows_csv: lvw-26-27|regular-season|Latvia Women|Rubene|8|6|8|14|2
+history_rows_csv: lvw-26-27|regular-season|Latvia Women|Rubene|9|6|8|14|2
 assists: 8
-games: 8
+games: 9
 goals: 6
 penalties: 1
 phase: regular-season

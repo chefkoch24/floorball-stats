@@ -11,12 +11,12 @@ season_count: 1
 current_season: lvw-26-27
 current_season_is_tournament: no
 previous_season: n.a.
-current_games: 7
+current_games: 8
 current_goals: 5
 current_assists: 9
 current_points: 14
 current_pim: 4
-regular_games: 7
+regular_games: 8
 regular_goals: 5
 regular_assists: 9
 regular_points: 14
@@ -36,14 +36,14 @@ previous_goals: 0
 previous_assists: 0
 previous_points: 0
 previous_pim: 0
-career_games: 7
+career_games: 8
 career_goals: 5
 career_assists: 9
 career_points: 14
 career_pim: 4
-history_rows_csv: lvw-26-27|regular-season|Latvia Women|NND/RJTC|7|5|9|14|4
+history_rows_csv: lvw-26-27|regular-season|Latvia Women|NND/RJTC|8|5|9|14|4
 assists: 9
-games: 7
+games: 8
 goals: 5
 penalties: 2
 phase: regular-season

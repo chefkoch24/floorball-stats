@@ -11,12 +11,12 @@ season_count: 2
 current_season: lv-26-27
 current_season_is_tournament: no
 previous_season: lv-25-26
-current_games: 13
+current_games: 14
 current_goals: 2
 current_assists: 2
 current_points: 4
 current_pim: 12
-regular_games: 13
+regular_games: 14
 regular_goals: 2
 regular_assists: 2
 regular_points: 4
@@ -36,18 +36,18 @@ previous_goals: 12
 previous_assists: 17
 previous_points: 29
 previous_pim: 18
-career_games: 44
+career_games: 45
 career_goals: 14
 career_assists: 19
 career_points: 33
 career_pim: 30
-history_rows_csv: lv-26-27|regular-season|Latvia|Rubene|13|2|2|4|12||lv-25-26|playoffs|Latvia|FBK SĀC|4|1|4|5|2||lv-25-26|regular-season|Latvia|FBK SĀC|27|11|13|24|16
+history_rows_csv: lv-26-27|regular-season|Latvia|Rubene|14|2|2|4|12||lv-25-26|playoffs|Latvia|FBK SĀC|4|1|4|5|2||lv-25-26|regular-season|Latvia|FBK SĀC|27|11|13|24|16
 assists: 2
-games: 13
+games: 14
 goals: 2
 penalties: 6
 phase: regular-season
 pim: 12
 points: 4
-rank: 104
+rank: 105
 season: lv-26-27

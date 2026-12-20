@@ -11,12 +11,12 @@ season_count: 1
 current_season: czw-26-27
 current_season_is_tournament: no
 previous_season: n.a.
-current_games: 35
+current_games: 36
 current_goals: 4
 current_assists: 2
 current_points: 6
 current_pim: 8
-regular_games: 26
+regular_games: 27
 regular_goals: 2
 regular_assists: 2
 regular_points: 4
@@ -36,18 +36,18 @@ previous_goals: 0
 previous_assists: 0
 previous_points: 0
 previous_pim: 0
-career_games: 26
+career_games: 27
 career_goals: 2
 career_assists: 2
 career_points: 4
 career_pim: 6
-history_rows_csv: czw-26-27|regular-season|Czech Republic Women|K1 Florbal Brno Židenice|26|2|2|4|6||czw-26-27|cup|Czech Republic Women|K1 Florbal Brno Židenice|9|2|0|2|2
+history_rows_csv: czw-26-27|regular-season|Czech Republic Women|K1 Florbal Brno Židenice|27|2|2|4|6||czw-26-27|cup|Czech Republic Women|K1 Florbal Brno Židenice|9|2|0|2|2
 assists: 2
-games: 26
+games: 27
 goals: 2
 penalties: 3
 phase: regular-season
 pim: 6
 points: 4
-rank: 122
+rank: 133
 season: czw-26-27

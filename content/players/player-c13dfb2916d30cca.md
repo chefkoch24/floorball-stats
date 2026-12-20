@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 27
-rank: 4
+rank: 6
 season: sk-26-27

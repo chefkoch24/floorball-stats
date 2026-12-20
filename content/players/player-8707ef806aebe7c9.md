@@ -11,12 +11,12 @@ season_count: 1
 current_season: lv-26-27
 current_season_is_tournament: no
 previous_season: n.a.
-current_games: 14
+current_games: 15
 current_goals: 0
 current_assists: 1
 current_points: 1
 current_pim: 0
-regular_games: 14
+regular_games: 15
 regular_goals: 0
 regular_assists: 1
 regular_points: 1
@@ -36,18 +36,18 @@ previous_goals: 0
 previous_assists: 0
 previous_points: 0
 previous_pim: 0
-career_games: 14
+career_games: 15
 career_goals: 0
 career_assists: 1
 career_points: 1
 career_pim: 0
-history_rows_csv: lv-26-27|regular-season|Latvia|FK Kurši|14|0|1|1|0
+history_rows_csv: lv-26-27|regular-season|Latvia|FK Kurši|15|0|1|1|0
 assists: 1
-games: 14
+games: 15
 goals: 0
 penalties: 0
 phase: regular-season
 pim: 0
 points: 1
-rank: 169
+rank: 171
 season: lv-26-27

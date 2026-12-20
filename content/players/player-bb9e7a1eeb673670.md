@@ -7,7 +7,7 @@ player: Bruno Beķeris
 player_uid: player-bb9e7a1eeb673670
 team: Lekrings
 league: Latvia
-season_count: 3
+season_count: 4
 current_season: lv-26-27
 current_season_is_tournament: no
 previous_season: lv-25-26
@@ -36,12 +36,12 @@ previous_goals: 22
 previous_assists: 10
 previous_points: 32
 previous_pim: 18
-career_games: 62
-career_goals: 32
-career_assists: 13
-career_points: 45
+career_games: 66
+career_goals: 34
+career_assists: 14
+career_points: 48
 career_pim: 22
-history_rows_csv: lv-26-27|regular-season|Latvia|Lekrings|14|9|3|12|4||lv-25-26|playoffs|Latvia|Lekrings|15|9|4|13|10||lv-25-26|regular-season|Latvia|Lekrings|26|13|6|19|8||wfc-2024|tournament|IFF WFC|Latvia|7|1|0|1|0
+history_rows_csv: lv-26-27|regular-season|Latvia|Lekrings|14|9|3|12|4||lv-25-26|playoffs|Latvia|Lekrings|15|9|4|13|10||lv-25-26|regular-season|Latvia|Lekrings|26|13|6|19|8||wfc-2026|tournament|IFF WFC|Latvia|4|2|1|3|0||wfc-2024|tournament|IFF WFC|Latvia|7|1|0|1|0
 assists: 3
 games: 14
 goals: 9
@@ -49,5 +49,5 @@ penalties: 2
 phase: regular-season
 pim: 4
 points: 12
-rank: 31
+rank: 33
 season: lv-26-27

@@ -31,17 +31,17 @@ cup_goals: 0
 cup_assists: 0
 cup_points: 0
 cup_pim: 0
-previous_games: 2
-previous_goals: 3
-previous_assists: 1
-previous_points: 4
+previous_games: 4
+previous_goals: 7
+previous_assists: 2
+previous_points: 9
 previous_pim: 0
-career_games: 10
-career_goals: 10
-career_assists: 1
-career_points: 11
+career_games: 12
+career_goals: 14
+career_assists: 2
+career_points: 16
 career_pim: 8
-history_rows_csv: se-25-26|regular-season|Sweden|Nykvarns IBF|3|1|0|1|2||wfc-2026|tournament|IFF WFC|Thailand|2|3|1|4|0||wfc-2024|tournament|IFF WFC|Thailand|5|6|0|6|6
+history_rows_csv: se-25-26|regular-season|Sweden|Nykvarns IBF|3|1|0|1|2||wfc-2026|tournament|IFF WFC|Thailand|4|7|2|9|0||wfc-2024|tournament|IFF WFC|Thailand|5|6|0|6|6
 assists: 0
 games: 3
 goals: 1

@@ -36,12 +36,12 @@ previous_goals: 20
 previous_assists: 21
 previous_points: 41
 previous_pim: 6
-career_games: 46
+career_games: 49
 career_goals: 28
-career_assists: 29
-career_points: 57
+career_assists: 30
+career_points: 58
 career_pim: 8
-history_rows_csv: ch-26-27|regular-season|Switzerland|Floorball Thurgau|10|7|6|13|2||ch-26-27|cup|Switzerland|Floorball Thurgau|1|1|0|1|0||cc-26-27|tournament|IFF Champions Cup|Floorball Thurgau|1|1|1|2|0||ch-25-26|playoffs|Switzerland|Floorball Thurgau|12|7|9|16|2||ch-25-26|regular-season|Switzerland|Floorball Thurgau|22|13|12|25|4||wfc-2026|tournament|IFF WFC|Switzerland|1|0|1|1|0
+history_rows_csv: ch-26-27|regular-season|Switzerland|Floorball Thurgau|10|7|6|13|2||ch-26-27|cup|Switzerland|Floorball Thurgau|1|1|0|1|0||cc-26-27|tournament|IFF Champions Cup|Floorball Thurgau|1|1|1|2|0||ch-25-26|playoffs|Switzerland|Floorball Thurgau|12|7|9|16|2||ch-25-26|regular-season|Switzerland|Floorball Thurgau|22|13|12|25|4||wfc-2026|tournament|IFF WFC|Switzerland|4|0|2|2|0
 assists: 6
 games: 10
 goals: 7

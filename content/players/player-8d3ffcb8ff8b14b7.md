@@ -36,12 +36,12 @@ previous_goals: 55
 previous_assists: 32
 previous_points: 87
 previous_pim: 18
-career_games: 53
-career_goals: 73
-career_assists: 43
-career_points: 116
+career_games: 56
+career_goals: 77
+career_assists: 44
+career_points: 121
 career_pim: 26
-history_rows_csv: se-26-27|regular-season|Sweden|Storvreta IBK|7|11|6|17|4||se-26-27|cup|Sweden|Storvreta IBK|2|6|1|7|0||cc-26-27|tournament|IFF Champions Cup|Storvreta IBK|3|2|1|3|0||se-25-26|playoffs|Sweden|Storvreta IBK|10|10|6|16|4||se-25-26|regular-season|Sweden|Storvreta IBK|26|45|26|71|14||wfc-2026|tournament|IFF WFC|Sweden|1|3|2|5|0||wfc-2024|tournament|IFF WFC|Sweden|6|2|2|4|4
+history_rows_csv: se-26-27|regular-season|Sweden|Storvreta IBK|7|11|6|17|4||se-26-27|cup|Sweden|Storvreta IBK|2|6|1|7|0||cc-26-27|tournament|IFF Champions Cup|Storvreta IBK|3|2|1|3|0||se-25-26|playoffs|Sweden|Storvreta IBK|10|10|6|16|4||se-25-26|regular-season|Sweden|Storvreta IBK|26|45|26|71|14||wfc-2026|tournament|IFF WFC|Sweden|4|7|3|10|0||wfc-2024|tournament|IFF WFC|Sweden|6|2|2|4|4
 assists: 6
 games: 7
 goals: 11

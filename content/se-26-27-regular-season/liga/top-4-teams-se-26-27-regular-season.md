@@ -9,7 +9,7 @@ boxplay: 10.5
 boxplay_efficiency: 54.94
 boxplay_first_period: 3.5
 boxplay_overtime: 0.0
-boxplay_per_game: 0.95
+boxplay_per_game: 0.96
 boxplay_second_period: 3.25
 boxplay_seconds: 831.0
 boxplay_third_period: 3.75

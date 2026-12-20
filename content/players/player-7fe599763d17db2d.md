@@ -7,7 +7,7 @@ player: Heikki Iiskola
 player_uid: player-7fe599763d17db2d
 team: Växjö IBK
 league: Sweden
-season_count: 3
+season_count: 4
 current_season: se-26-27
 current_season_is_tournament: no
 previous_season: se-25-26
@@ -36,12 +36,12 @@ previous_goals: 20
 previous_assists: 25
 previous_points: 45
 previous_pim: 10
-career_games: 48
-career_goals: 31
+career_games: 51
+career_goals: 34
 career_assists: 32
-career_points: 63
+career_points: 66
 career_pim: 10
-history_rows_csv: se-26-27|regular-season|Sweden|Växjö IBK|7|8|5|13|0||se-26-27|cup|Sweden|Växjö IBK|2|3|0|3|2||se-25-26|playoffs|Sweden|Växjö IBK|9|7|4|11|0||se-25-26|regular-season|Sweden|Växjö IBK|26|13|21|34|10||wfc-2024|tournament|IFF WFC|Finland|6|3|2|5|0
+history_rows_csv: se-26-27|regular-season|Sweden|Växjö IBK|7|8|5|13|0||se-26-27|cup|Sweden|Växjö IBK|2|3|0|3|2||se-25-26|playoffs|Sweden|Växjö IBK|9|7|4|11|0||se-25-26|regular-season|Sweden|Växjö IBK|26|13|21|34|10||wfc-2026|tournament|IFF WFC|Finland|3|3|0|3|0||wfc-2024|tournament|IFF WFC|Finland|6|3|2|5|0
 assists: 5
 games: 7
 goals: 8

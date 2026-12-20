@@ -36,12 +36,12 @@ previous_goals: 1
 previous_assists: 0
 previous_points: 1
 previous_pim: 0
-career_games: 27
+career_games: 29
 career_goals: 4
 career_assists: 2
 career_points: 6
 career_pim: 6
-history_rows_csv: se-26-27|regular-season|Sweden|IBK Lund Elit|6|3|2|5|4||se-26-27|cup|Sweden|IBK Lund Elit|1|0|0|0|0||se-25-26|regular-season|Sweden|Strängnäs IBK|14|1|0|1|0||wfc-2026|tournament|IFF WFC|Norway|1|0|0|0|2||wfc-2024|tournament|IFF WFC|Norway|6|0|0|0|0
+history_rows_csv: se-26-27|regular-season|Sweden|IBK Lund Elit|6|3|2|5|4||se-26-27|cup|Sweden|IBK Lund Elit|1|0|0|0|0||se-25-26|regular-season|Sweden|Strängnäs IBK|14|1|0|1|0||wfc-2026|tournament|IFF WFC|Norway|3|0|0|0|2||wfc-2024|tournament|IFF WFC|Norway|6|0|0|0|0
 assists: 2
 games: 6
 goals: 3

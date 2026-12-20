@@ -81,7 +81,7 @@ timeline_minutes_csv: 0.0,8.93,15.62,21.1,35.48,38.15,47.88,48.5,49.4,56.23
 venue: Paul Reinhart Halle Weinfelden
 home_away_points: 0
 home_boxplay: 3
-home_boxplay_efficiency: 0.0
+home_boxplay_efficiency: 33.33
 home_boxplay_first_period: 2
 home_boxplay_overtime: 0
 home_boxplay_second_period: 0
@@ -101,7 +101,7 @@ home_goals: 3
 home_goals_against: 6
 home_goals_against_away: 0
 home_goals_against_home: 6
-home_goals_against_in_boxplay: 3
+home_goals_against_in_boxplay: 2
 home_goals_against_in_powerplay: 0
 home_goals_away: 0
 home_goals_home: 3
@@ -189,7 +189,7 @@ away_goals_in_overtime: 0
 away_goals_in_overtime_against: 0
 away_goals_in_penalty_shootout: 0
 away_goals_in_penalty_shootout_against: 0
-away_goals_in_powerplay: 3
+away_goals_in_powerplay: 2
 away_goals_in_second_period: 2
 away_goals_in_second_period_against: 1
 away_goals_in_third_period: 2
@@ -223,7 +223,7 @@ away_points_against_floorball_thurgau: 3
 away_points_max_difference_2: 0
 away_points_more_2_difference: 3
 away_powerplay: 3
-away_powerplay_efficiency: 100.0
+away_powerplay_efficiency: 66.67
 away_powerplay_first_period: 2
 away_powerplay_overtime: 0
 away_powerplay_second_period: 0
@@ -329,6 +329,7 @@ home_pregame_points_against_kloten_dietlikon_jets: 3
 home_pregame_points_against_sv_wiler_ersigen: 0
 home_pregame_points_against_tigers_langnau: 1
 home_pregame_points_against_uhc_alligator_malans: 3
+home_pregame_points_against_uhc_uster: 0
 home_pregame_points_against_wasa_st_gallen: 1
 home_pregame_points_against_zug_united: 0
 home_pregame_points_max_difference_2: 2
