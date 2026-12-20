@@ -2,5 +2,11 @@
   "backend": "sweden",
   "season": "sew-26-27",
   "phase": "regular-season",
-  "competition_id": 44030
+  "competition_id": 44030,
+  "ssl": {
+    "season_uuid": "vt4kt77vxk",
+    "series_uuid": "qRl-8B5wsw8lj",
+    "game_type_uuid": "qQ9-af37Ti40B",
+    "season_start": "2026-07-01"
+  }
 }

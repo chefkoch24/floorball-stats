@@ -5,5 +5,11 @@
   "cup": {
     "competition_name": "Svenska Cupen Herrar",
     "sweden_category_id": 7012
+  },
+  "ssl": {
+    "season_uuid": "vt4kt77vxk",
+    "series_uuid": "qZo-330EsKpZc",
+    "game_type_uuid": "qQ9-7debq38kX",
+    "season_start": "2026-07-01"
   }
 }

@@ -5,5 +5,11 @@
   "cup": {
     "competition_name": "Svenska Cupen Damer",
     "sweden_category_id": 7013
+  },
+  "ssl": {
+    "season_uuid": "vt4kt77vxk",
+    "series_uuid": "qZo-330Twnpf3",
+    "game_type_uuid": "qQ9-7debq38kX",
+    "season_start": "2026-07-01"
   }
 }

@@ -68,6 +68,16 @@ jobs:
           key: saisonmanager-web-${{ github.run_id }}
           restore-keys: saisonmanager-web-
 
+      # Federation game ids of ssl.se games (src/scrape_sweden_ssl.py) never change;
+      # cached so each game's id is asked for once.
+      - name: Restore ssl.se game id cache
+        if: steps.berlin_gate.outputs.run_refresh == 'true' || github.event_name == 'workflow_dispatch'
+        uses: actions/cache@v4
+        with:
+          path: .cache/ssl
+          key: ssl-ext-ids-${{ github.run_id }}
+          restore-keys: ssl-ext-ids-
+
       - name: Run daily refresh
         if: steps.berlin_gate.outputs.run_refresh == 'true' || github.event_name == 'workflow_dispatch'
         env:
