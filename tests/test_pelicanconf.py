@@ -91,3 +91,12 @@ def test_wfc_teams_get_their_flag():
     assert team_logo("Czechia", "wfc-2024-playoffs") == "theme/team-logos/flags/cz.png"
     assert team_logo("Atlantis", "wfc-2026-regular-season") is None
     assert team_logo("Finland", "fi-26-27-regular-season") is None
+
+
+def test_national_teams_get_their_iff_code():
+    from pelicanconf import team_initials
+    assert team_initials("Slovakia") == "SVK"
+    assert team_initials("Slovenia") == "SLO"
+    assert team_initials("Switzerland") == "SUI"
+    assert team_initials("Japan") == "JPN"
+    assert team_initials("Thorengruppen IBK") == "THO"

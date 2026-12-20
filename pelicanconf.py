@@ -368,8 +368,20 @@ CREST_SKIP_WORDS = {
 }
 
 
+# IFF/IOC codes of the national teams; the first letters would give "SLO" to both Slovakia and Slovenia.
+NATIONAL_TEAM_CODES = {
+    'canada': 'CAN', 'czechia': 'CZE', 'denmark': 'DEN', 'estonia': 'EST', 'finland': 'FIN',
+    'germany': 'GER', 'japan': 'JPN', 'latvia': 'LAT', 'norway': 'NOR', 'philippines': 'PHI',
+    'singapore': 'SGP', 'slovakia': 'SVK', 'slovenia': 'SLO', 'sweden': 'SWE', 'switzerland': 'SUI',
+    'thailand': 'THA',
+}
+
+
 def team_initials(name):
     """Two or three letters for a team's monogram crest ("Thorengruppen IBK" -> "THO")."""
+    code = NATIONAL_TEAM_CODES.get(str(name or '').strip().casefold())
+    if code:
+        return code
     words = re.findall(r"[^\W\d_]+", str(name or ''))
     core = [word for word in words if word.lower() not in CREST_SKIP_WORDS] or words
     if not core:

@@ -2,6 +2,7 @@ from __future__ import annotations
 
 import argparse
 import html
+import re
 from dataclasses import dataclass
 from datetime import date
 from pathlib import Path
@@ -23,6 +24,8 @@ ROUND_LABELS = {
     "13th-16th:2": "13th-16th Semifinal 2",
 }
 GROUP_LABELS = ["Group A", "Group B", "Group C", "Group D"]
+# Games that decide a final place: "Final" (1st and 2nd) and "3rd place" ... "15th place".
+PLACEMENT_ROUND_RE = re.compile(r"^(?:final|(?P<place>\d+)(?:st|nd|rd|th)\s+place)$", re.IGNORECASE)
 
 
 @dataclass
@@ -294,6 +297,55 @@ def _game_sort_key(game: GameRow) -> tuple[str, str, str]:
     return ((game.date or "9999-12-31"), _normalized_time_value(game.start_time), game.title)
 
 
+def _placement_place(round_label: str) -> int | None:
+    """Better of the two places a placement game decides, or None for any other round."""
+    match = PLACEMENT_ROUND_RE.match((round_label or "").strip())
+    if not match:
+        return None
+    return int(match["place"]) if match["place"] else 1
+
+
+def _winner_and_loser(game: GameRow) -> tuple[str, str] | None:
+    home_goals = _to_int_optional(game.home_goals)
+    away_goals = _to_int_optional(game.away_goals)
+    if game.game_state.strip().lower() == "scheduled" or home_goals is None or away_goals is None:
+        return None
+    if home_goals == away_goals:
+        # A shootout winner can be missing from the goal count; the shootout goals decide.
+        home_goals, away_goals = _to_int(game.home_ps_goals), _to_int(game.away_ps_goals)
+    if home_goals == away_goals:
+        return None
+    return (game.home_team, game.away_team) if home_goals > away_goals else (game.away_team, game.home_team)
+
+
+def final_standings(playoff_games: list[GameRow]) -> list[tuple[int, str]]:
+    """Final places from the placement games, once the final is played; empty before that."""
+    places: dict[int, str] = {}
+    for game in playoff_games:
+        place = _placement_place(game.round_label)
+        result = _winner_and_loser(game) if place is not None else None
+        if result is None:
+            continue
+        places[place], places[place + 1] = result
+    if 1 not in places:
+        return []
+    return sorted(places.items())
+
+
+def _final_standings_html(standings: list[tuple[int, str]], teams: list[TeamRow], *, season: str) -> list[str]:
+    slugs = {team.team: team.slug for team in teams}
+    parts = ['<section id="final-standings" class="panel">']
+    parts.append('  <h2 class="panel-title">Final standings</h2>')
+    parts.append('  <div class="table-wrapper"><table class="data-table"><thead><tr><th>Place</th><th>Team</th></tr></thead><tbody>')
+    for place, name in standings:
+        slug = slugs.get(name)
+        name_html = f'<a href="/{html.escape(slug)}.html">{html.escape(name)}</a>' if slug else html.escape(name)
+        parts.append(f"<tr><td>{place}</td><td>{_flag_html(name, season)}{name_html}</td></tr>")
+    parts.append('  </tbody></table></div>')
+    parts.append('</section>')
+    return parts
+
+
 def _build_page_content(
     teams: list[TeamRow],
     regular_games: list[GameRow],
@@ -311,6 +363,10 @@ def _build_page_content(
     parts.append(f'    <span class="chip">Elimination games: {len(playoff_games)}</span>')
     parts.append('  </div>')
     parts.append('</section>')
+
+    standings = final_standings(playoff_games)
+    if standings:
+        parts.extend(_final_standings_html(standings, teams, season=season))
 
     parts.append('<section class="section-grid">')
     for group_label in GROUP_LABELS:
