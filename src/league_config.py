@@ -42,6 +42,7 @@ def apply_league_config(args: Any, config: dict[str, Any]) -> None:
     args.cup_name = cup.get("competition_name", getattr(args, "cup_name", None))
     args.cup_sweden_category_id = cup.get("sweden_category_id", getattr(args, "cup_sweden_category_id", None))
     args.cup_swiss_tournament_ids = cup.get("swiss_tournament_ids", getattr(args, "cup_swiss_tournament_ids", None))
+    args.cup_sportswik_league_id = cup.get("sportswik_league_id", getattr(args, "cup_sportswik_league_id", None))
     args.cup_torneopal_category_id = cup.get("torneopal_category_id", getattr(args, "cup_torneopal_category_id", None))
     args.cup_torneopal_competition_id = cup.get("torneopal_competition_id", getattr(args, "cup_torneopal_competition_id", None))
 
@@ -54,6 +55,7 @@ def apply_league_config(args: Any, config: dict[str, Any]) -> None:
     args.swiss_mode = swiss.get("mode", args.swiss_mode)
     args.swiss_group = swiss.get("group", args.swiss_group)
     args.swiss_start_round = swiss.get("start_round", args.swiss_start_round)
+    args.swiss_sportswik_league_id = swiss.get("sportswik_league_id", getattr(args, "swiss_sportswik_league_id", None))
 
     czech = config.get("czech", {}) or {}
     args.czech_schedule_url = czech.get("schedule_urls", args.czech_schedule_url)

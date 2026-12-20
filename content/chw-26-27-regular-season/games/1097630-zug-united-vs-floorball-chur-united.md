@@ -70,7 +70,7 @@ pregame_h2h_resilience_home_comeback_wins: 1
 pregame_h2h_special_away_pk_eff: 80.0
 pregame_h2h_special_away_pp_eff: 50.0
 pregame_h2h_special_home_pk_eff: 80.0
-pregame_h2h_special_home_pp_eff: 44.440000000000005
+pregame_h2h_special_home_pp_eff: 33.33
 result_string: 11:1 (1:0, 6:0, 4:1)
 start_time: 19:00
 timeline_away_goals_csv: 0,0,0,0,0,0,0,0,0,0,0,1,1
@@ -280,7 +280,7 @@ home_pregame_goals_in_overtime: 1
 home_pregame_goals_in_overtime_against: 0
 home_pregame_goals_in_penalty_shootout: 0
 home_pregame_goals_in_penalty_shootout_against: 0
-home_pregame_goals_in_powerplay: 4
+home_pregame_goals_in_powerplay: 3
 home_pregame_goals_in_second_period: 12
 home_pregame_goals_in_second_period_against: 9
 home_pregame_goals_in_third_period: 17
@@ -333,7 +333,7 @@ home_pregame_points_max_difference_2: 2
 home_pregame_points_more_2_difference: 12
 home_pregame_points_per_game: 2.33
 home_pregame_powerplay: 9
-home_pregame_powerplay_efficiency: 44.440000000000005
+home_pregame_powerplay_efficiency: 33.33
 home_pregame_powerplay_first_period: 1
 home_pregame_powerplay_overtime: 0
 home_pregame_powerplay_per_game: 1.5
@@ -341,7 +341,7 @@ home_pregame_powerplay_second_period: 3
 home_pregame_powerplay_seconds: 697
 home_pregame_powerplay_third_period: 5
 home_pregame_powerplay_time: 11:37
-home_pregame_powerplay_time_per_goal: 2:54
+home_pregame_powerplay_time_per_goal: 3:52
 home_pregame_scoring_ratio: 1.88
 home_pregame_take_the_lead_goals: 7
 home_pregame_take_the_lead_goals_against: 5
@@ -435,6 +435,7 @@ away_pregame_points_after_first_period: 14
 away_pregame_points_after_first_period_per_game: 2.33
 away_pregame_points_after_second_period: 11
 away_pregame_points_after_third_period: 13
+away_pregame_points_against_fb_riders_dbr: 0
 away_pregame_points_against_floorball_uri: 3
 away_pregame_points_against_kloten_dietlikon_jets: 3
 away_pregame_points_against_red_ants_winterthur: 3

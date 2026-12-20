@@ -16,8 +16,8 @@ away_penalty_minutes_csv:
 competition_name: Mobiliar Unihockey Cup Männer
 game_events_b64: 
 game_events_count: 0
-game_state: scheduled
-game_status: Played
+game_state: played
+game_status: Final
 home_goal_diffs_csv: 
 home_goal_minutes_csv: 
 home_major_penalty_minutes_csv: 
@@ -81,7 +81,7 @@ timeline_max_minute: 60.0
 timeline_minutes_csv: 0.0
 tournament_stage_label: 1/128-Final
 tournament_stage_type: elimination
-venue: Preisegg Hasle-Rüegsau
+venue: Preisegg, Hasle-Rüegsau
 home_away_points: 0
 home_boxplay: 0
 home_boxplay_efficiency: n.a.
@@ -98,7 +98,7 @@ home_equalizer_goals: 0
 home_equalizer_goals_against: 0
 home_first_goal_of_match: 0
 home_first_goal_of_match_against: 0
-home_games: 0
+home_games: 1
 home_goal_difference: -3
 home_goals: 4
 home_goals_against: 7
@@ -174,7 +174,7 @@ away_equalizer_goals: 0
 away_equalizer_goals_against: 0
 away_first_goal_of_match: 0
 away_first_goal_of_match_against: 0
-away_games: 0
+away_games: 1
 away_goal_difference: 3
 away_goals: 7
 away_goals_against: 4

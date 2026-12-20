@@ -274,7 +274,7 @@ home_pregame_goals_against_in_powerplay: 0
 home_pregame_goals_against_per_game: 4.0
 home_pregame_goals_away: 22
 home_pregame_goals_home: 0
-home_pregame_goals_in_boxplay: 2
+home_pregame_goals_in_boxplay: 1
 home_pregame_goals_in_first_period: 9
 home_pregame_goals_in_first_period_against: 4
 home_pregame_goals_in_overtime: 0

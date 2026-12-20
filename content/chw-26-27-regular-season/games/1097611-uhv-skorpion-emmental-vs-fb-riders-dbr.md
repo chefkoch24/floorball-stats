@@ -326,6 +326,7 @@ home_pregame_points_against_floorball_chur_united: 0
 home_pregame_points_against_floorball_uri: 3
 home_pregame_points_against_kloten_dietlikon_jets: 1
 home_pregame_points_against_red_ants_winterthur: 0
+home_pregame_points_against_uhc_laupen_zh: 0
 home_pregame_points_against_unihockey_berner_oberland: 3
 home_pregame_points_against_wizards_bern_burgdorf: 3
 home_pregame_points_against_zug_united: 1
@@ -435,6 +436,7 @@ away_pregame_points_after_first_period: 0
 away_pregame_points_after_first_period_per_game: 0.0
 away_pregame_points_after_second_period: 0
 away_pregame_points_after_third_period: 0
+away_pregame_points_against_floorball_chur_united: 0
 away_pregame_points_against_floorball_uri: 1
 away_pregame_points_against_kloten_dietlikon_jets: 0
 away_pregame_points_against_red_ants_winterthur: 0

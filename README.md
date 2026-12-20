@@ -256,7 +256,35 @@ Operational rule:
 - use SQLite for local inspection
 - use CSV only for fallback, testing, and transitional compatibility
 
-## Switzerland (renderengine backend)
+## Switzerland (Sportswik web app since November 2026)
+
+swissunihockey.ch moved its results to the Sportswik app `myapp.swissunihockey.ch`; the old renderengine and the
+game pages answer 404 since then. `src/scrape_switzerland_sportswik.py` opens the league page in headless Chrome
+(Playwright) and reads `api-hub.swissunihockey.ch/api/leagueapi/getleaguegames` from inside the page, because the API
+only answers requests from the app itself. Anonymous visitors get schedule and results, not goal and penalty events
+(those need a login). Set the Sportswik league id in the config and the pipeline uses this path:
+
+| Config | Key | League id |
+| --- | --- | --- |
+| `switzerland-lupl-26-27.json` | `swiss.sportswik_league_id` | 9380 |
+| `switzerland-lupl-women-26-27.json` | `swiss.sportswik_league_id` | 9534 |
+| `switzerland-cup-26-27.json` | `cup.sportswik_league_id` | 9232 |
+| `switzerland-cup-women-26-27.json` | `cup.sportswik_league_id` | 9227 |
+
+The scraper merges with the events already stored in Neon (`DATABASE_URL`/`NEON_DATABASE_URL`):
+
+- games with stored goal events stay as they are (old game ids, full events up to 2026-11-22)
+- stored schedule rows get the Sportswik result as a result row (`3:2 n.V.`, `3:4 n.P.`), keeping the old game id
+- games not stored yet are added with the Sportswik `GameID`
+- an unknown team name stops a league run (prevents duplicate team pages); cups accept lower-league clubs
+- events at exactly 60:00 that the old scraper filed as period 4 are moved back to period 3, so those games no longer
+  count as overtime wins
+
+New games therefore have results, table points and OT/PS flags, but no scorers or penalties. Playoffs still use the
+old path until their league id is known. The API v2 (`api-v2.swissunihockey.ch`) needs a consumer key from
+it@swissunihockey.ch and would bring events back.
+
+### Old renderengine backend (offline)
 
 Use a schedule page URL (the scraper extracts `game_id` links) or pass explicit IDs:
 
@@ -370,7 +398,7 @@ Sources per country (checked 1 November 2026):
 | Country | Cup | Source | Status |
 | --- | --- | --- | --- |
 | Sweden | Svenska Cupen Herrar (category 7012), Damer (7013) | StatsApp API of the SSL (`seasons/<id>/competitioncategories/<id>/competitionswithmatchesandstandings`; the cups are not in the federation competition list). Every round and group is its own competition. Full goal and penalty events | imported, live-checked (46 men's games in 13 competitions) |
-| Switzerland | Mobiliar Unihockey Cup Männer (tournament 406200), Frauen (406199) | swissunihockey.ch game pages (same parser as the league) and the cup bracket API `wc.swissunihockey.ch/cups`, `/games?mode=cup`. Byes ("Freilos") are dropped | imported, live-checked (252 men's, 60 women's game ids; all rounds from 1/128). Mobiliar Ligacup (406201, 406203, lower leagues) and Supercup (406249, 406250) are not imported |
+| Switzerland | Mobiliar Unihockey Cup Männer (tournament 406200, Sportswik league 9232), Frauen (406199, Sportswik 9227) | Since November 2026 the Sportswik app like the league (results only, see the Switzerland section); before that swissunihockey.ch game pages and the cup bracket API `wc.swissunihockey.ch/cups`. Byes ("Freilos") are dropped | imported, live-checked (151 men's, 46 women's games on Sportswik). Mobiliar Ligacup (406201, 406203, lower leagues) and Supercup (406249, 406250) are not imported |
 | Czech Republic | Pohár ČF mužů (competition 4828), žen (4829) | ceskyflorbal.cz, same site and parser as the league (`/competition/detail/matches/8XMP?competitionFisId=4828`) | imported, live-checked (272 men's, 59 women's matches). Needs a non-datacenter IP like the league |
 | Germany | FD-Pokal Herren (Saisonmanager league 2451), Damen (2452) | Saisonmanager like the 1. FBL (API key, or the public-page fallback). The "Spieltag" is the round | imported, covered by unit tests only: not run against Saisonmanager (no API key here; the web fallback needs Chrome and waits 10 s per game) |
 | Finland | Suomen Cup miehet (Torneopal category 366), naiset (365) | The Torneopal result service `tulospalvelu.salibandy.fi`, not fliiga.com. Its REST API answers scripts with a Cloudflare 403, so `src/scrape_torneopal.py` goes through the website like the Saisonmanager fallback: headless Chrome opens `/category/366!sb2026/tables` and `/match/<id>` and reads the JSON the page requests itself (robots.txt only blocks `/person/`; 3 s pause, finished games cached in `.cache/torneopal`). Goals, assists, 2-minute penalties; shootout winner as period 5 goal | imported, live-checked on five games (PS game, round of 16, planned quarter-final); needs Playwright and Google Chrome. Regional group games are included (95 listed games in the men's cup), forfeits are dropped |
@@ -378,7 +406,7 @@ Sources per country (checked 1 November 2026):
 | Latvia | none for seniors | floorball.lv "Latvijas kauss" lists only youth age groups (U12 to U16) in 2026/27 | no senior cup source |
 
 Early cup rounds contain clubs from lower divisions. Their games are imported (the league team's path through the
-cup), their names are plain text without a team page. A full Swiss refresh reads about 750 game pages.
+cup), their names are plain text without a team page.
 
 ## IFF Champions Cup
 

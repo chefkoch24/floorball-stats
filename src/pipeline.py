@@ -23,6 +23,7 @@ from src.scrape_slovakia import scrape_competition as scrape_slovakia_competitio
 from src.scrape_torneopal import scrape_cup as scrape_torneopal_cup
 from src.scrape_wfc import scrape_league_organizer_games as scrape_wfc_league_organizer_games
 from src.scrape_champions_cup import scrape_competition as scrape_champions_cup_competition
+from src.scrape_switzerland_sportswik import scrape_league as scrape_sportswik_league
 from src.scrape_switzerland import (
     fetch_cup_game_ids,
     fetch_game_ids_by_rounds,
@@ -61,8 +62,8 @@ def _load_wfc_events_from_db(database_url: str, season: str, phase: str) -> pd.D
     return df
 
 
-def _write_events_from_db(database_url: str, season: str, phase: str, output_path: Path) -> int:
-    """Materialize the events stored in Postgres as the raw CSV the scrapers would write."""
+def _load_events_from_db(database_url: str, season: str, phase: str) -> pd.DataFrame:
+    """The events stored in Postgres for one season and phase, in the raw CSV's columns."""
     import psycopg  # type: ignore
 
     with psycopg.connect(database_url) as conn, conn.cursor() as cur:
@@ -71,7 +72,12 @@ def _write_events_from_db(database_url: str, season: str, phase: str, output_pat
         rows = cur.fetchall()
     frame = pd.DataFrame(rows, columns=columns).drop(columns=["source_key", "season", "phase"], errors="ignore")
     # The events table holds the union of all backends' columns; keep this backend's.
-    frame = frame.dropna(axis=1, how="all")
+    return frame.dropna(axis=1, how="all")
+
+
+def _write_events_from_db(database_url: str, season: str, phase: str, output_path: Path) -> int:
+    """Materialize the events stored in Postgres as the raw CSV the scrapers would write."""
+    frame = _load_events_from_db(database_url, season, phase)
     if frame.empty:
         raise ValueError(f"No {phase} events stored in Postgres for season {season}; nothing to build yet.")
     output_path.parent.mkdir(parents=True, exist_ok=True)
@@ -97,6 +103,9 @@ def _scrape_cup(
     czech_season_start_year: int | None,
     cup_torneopal_category_id: int | None = None,
     cup_torneopal_competition_id: str | None = None,
+    cup_sportswik_league_id: int | None = None,
+    season: str | None = None,
+    database_url: str | None = None,
 ) -> None:
     """Scrape one national cup into ``raw_csv``. Backends without a cup source raise."""
     if backend == "sweden":
@@ -112,6 +121,9 @@ def _scrape_cup(
             cup_name=cup_name,
             cup=True,
         )
+    elif backend == "switzerland" and cup_sportswik_league_id:
+        stored = _load_events_from_db(database_url, season, "cup") if database_url and season else None
+        scrape_sportswik_league(int(cup_sportswik_league_id), str(raw_csv), stored=stored, cup=True)
     elif backend == "switzerland":
         if not cup_swiss_tournament_ids:
             raise ValueError("cup.swiss_tournament_ids is required for the Swiss cup (for example 406200)")
@@ -178,6 +190,8 @@ def run_pipeline(
     cup_name: str | None = None,
     cup_sweden_category_id: int | None = None,
     cup_swiss_tournament_ids: list[int] | None = None,
+    cup_sportswik_league_id: int | None = None,
+    swiss_sportswik_league_id: int | None = None,
     cup_torneopal_category_id: int | None = None,
     cup_torneopal_competition_id: str | None = None,
     champions_cup_league_organizer_id: int | None = None,
@@ -225,6 +239,9 @@ def run_pipeline(
                 czech_season_start_year=czech_season_start_year,
                 cup_torneopal_category_id=cup_torneopal_category_id,
                 cup_torneopal_competition_id=cup_torneopal_competition_id,
+                cup_sportswik_league_id=cup_sportswik_league_id,
+                season=season,
+                database_url=database_url,
             )
             tag_cup_csv(raw_csv, cup_name)
         elif backend == "sweden":
@@ -247,6 +264,10 @@ def run_pipeline(
                     output_path=str(raw_csv),
                     include_unplayed=True,
                 )
+        elif backend == "switzerland" and swiss_sportswik_league_id:
+            # Since November 2026 the games come from the Sportswik web app (src/scrape_switzerland_sportswik.py).
+            stored = _load_events_from_db(database_url, season, phase) if database_url else None
+            scrape_sportswik_league(int(swiss_sportswik_league_id), str(raw_csv), stored=stored)
         elif backend == "switzerland":
             game_ids = set(swiss_game_ids or [])
             for url in swiss_schedule_urls or []:
@@ -451,6 +472,8 @@ def parse_args():
     parser.add_argument("--cup_name", type=str, default=None)
     parser.add_argument("--cup_sweden_category_id", type=int, default=None)
     parser.add_argument("--cup_swiss_tournament_ids", type=str, default=None)
+    parser.add_argument("--cup_sportswik_league_id", type=int, default=None)
+    parser.add_argument("--swiss_sportswik_league_id", type=int, default=None)
     parser.add_argument("--cup_torneopal_category_id", type=int, default=None)
     parser.add_argument("--cup_torneopal_competition_id", type=str, default=None)
     parser.add_argument("--champions_cup_league_organizer_id", type=int, default=None)
@@ -533,6 +556,8 @@ def main():
         cup_name=args.cup_name,
         cup_sweden_category_id=args.cup_sweden_category_id,
         cup_swiss_tournament_ids=cup_swiss_tournament_ids,
+        cup_sportswik_league_id=args.cup_sportswik_league_id,
+        swiss_sportswik_league_id=args.swiss_sportswik_league_id,
         cup_torneopal_category_id=args.cup_torneopal_category_id,
         cup_torneopal_competition_id=args.cup_torneopal_competition_id,
         champions_cup_league_organizer_id=args.champions_cup_league_organizer_id,

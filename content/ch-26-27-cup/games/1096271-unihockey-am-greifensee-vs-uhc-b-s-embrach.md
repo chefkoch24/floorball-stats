@@ -105,7 +105,7 @@ home_goals_against: 15
 home_goals_against_away: 0
 home_goals_against_home: 15
 home_goals_against_in_boxplay: 0
-home_goals_against_in_powerplay: 1
+home_goals_against_in_powerplay: 0
 home_goals_away: 0
 home_goals_home: 3
 home_goals_in_boxplay: 0
@@ -184,7 +184,7 @@ away_goals_against_in_boxplay: 0
 away_goals_against_in_powerplay: 0
 away_goals_away: 15
 away_goals_home: 0
-away_goals_in_boxplay: 1
+away_goals_in_boxplay: 0
 away_goals_in_first_period: 6
 away_goals_in_first_period_against: 2
 away_goals_in_overtime: 0

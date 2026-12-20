@@ -49,9 +49,9 @@ pregame_h2h_first_period_home_goals_per_game: 0.5
 pregame_h2h_first_period_home_points_after_first_per_game: 0.25
 pregame_h2h_form5_away_goal_diff_per_game: 1.25
 pregame_h2h_form5_away_opponents_csv: Floorball Köniz Bern||Floorball Thurgau||UHC Uster||Zug United
-pregame_h2h_form5_away_points_per_game: 2.25
-pregame_h2h_form5_away_tag_codes_csv: OW,OW,W,OW
-pregame_h2h_form5_away_tags: OTW OTW W OTW
+pregame_h2h_form5_away_points_per_game: 2.5
+pregame_h2h_form5_away_tag_codes_csv: W,OW,W,OW
+pregame_h2h_form5_away_tags: W OTW W OTW
 pregame_h2h_form5_away_wins: 4
 pregame_h2h_form5_home_goal_diff_per_game: 0.5
 pregame_h2h_form5_home_opponents_csv: Grasshopper Club Zürich||SV Wiler-Ersigen||Floorball Chur United||WASA St. Gallen
@@ -62,7 +62,7 @@ pregame_h2h_form5_home_wins: 3
 pregame_h2h_home_split_goal_diff_per_game: 0.0
 pregame_h2h_home_split_points_per_game: 1.5
 pregame_h2h_resilience_away_blown_leads: 0
-pregame_h2h_resilience_away_close_game_points_per_game: 2.25
+pregame_h2h_resilience_away_close_game_points_per_game: 2.5
 pregame_h2h_resilience_away_comeback_wins: 3
 pregame_h2h_resilience_home_blown_leads: 1
 pregame_h2h_resilience_home_close_game_points_per_game: 1.75
@@ -325,6 +325,7 @@ home_pregame_points_against_floorball_chur_united: 3
 home_pregame_points_against_floorball_koniz_bern: 3
 home_pregame_points_against_floorball_thurgau: 3
 home_pregame_points_against_grasshopper_club_zurich: 5
+home_pregame_points_against_kloten_dietlikon_jets: 0
 home_pregame_points_against_sv_wiler_ersigen: 0
 home_pregame_points_against_tigers_langnau: 0
 home_pregame_points_against_uhc_uster: 3
@@ -401,11 +402,11 @@ away_pregame_goals_in_second_period_against: 3
 away_pregame_goals_in_third_period: 7
 away_pregame_goals_in_third_period_against: 7
 away_pregame_goals_per_game: 5.0
-away_pregame_home_points: 9
+away_pregame_home_points: 10
 away_pregame_loss_1: 0
 away_pregame_losses: 0
 away_pregame_over_time_losses: 0
-away_pregame_over_time_wins: 3
+away_pregame_over_time_wins: 2
 away_pregame_penalties: 7
 away_pregame_penalties_per_game: 1.75
 away_pregame_penalty_10: 0
@@ -428,7 +429,7 @@ away_pregame_percent_goals_second_period: 25.0
 away_pregame_percent_goals_second_period_against: 20.0
 away_pregame_percent_goals_third_period: 35.0
 away_pregame_percent_goals_third_period_against: 46.67
-away_pregame_points: 9
+away_pregame_points: 10
 away_pregame_points_after_55_min: 9
 away_pregame_points_after_58_min: 9
 away_pregame_points_after_59_min: 10
@@ -436,6 +437,7 @@ away_pregame_points_after_first_period: 6
 away_pregame_points_after_first_period_per_game: 1.5
 away_pregame_points_after_second_period: 9
 away_pregame_points_after_third_period: 8
+away_pregame_points_against_floorball_chur_united: 0
 away_pregame_points_against_floorball_koniz_bern: 6
 away_pregame_points_against_floorball_thurgau: 2
 away_pregame_points_against_grasshopper_club_zurich: 0
@@ -447,19 +449,19 @@ away_pregame_points_against_uhc_uster: 3
 away_pregame_points_against_zug_united: 2
 away_pregame_points_max_difference_2: 2
 away_pregame_points_more_2_difference: 8
-away_pregame_points_per_game: 2.25
+away_pregame_points_per_game: 2.5
 away_pregame_powerplay: 9
 away_pregame_powerplay_efficiency: 44.440000000000005
 away_pregame_powerplay_first_period: 3
-away_pregame_powerplay_overtime: 2
+away_pregame_powerplay_overtime: 0
 away_pregame_powerplay_per_game: 2.25
 away_pregame_powerplay_second_period: 2
 away_pregame_powerplay_seconds: 537
-away_pregame_powerplay_third_period: 2
+away_pregame_powerplay_third_period: 4
 away_pregame_powerplay_time: 8:57
 away_pregame_powerplay_time_per_goal: 2:14
 away_pregame_scoring_ratio: 1.33
 away_pregame_take_the_lead_goals: 7
 away_pregame_take_the_lead_goals_against: 4
 away_pregame_win_1: 3
-away_pregame_wins: 1
+away_pregame_wins: 2

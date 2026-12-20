@@ -50,9 +50,9 @@ pregame_h2h_first_period_home_goals_per_game: 2.0
 pregame_h2h_first_period_home_points_after_first_per_game: 3.0
 pregame_h2h_form5_away_goal_diff_per_game: 4.33
 pregame_h2h_form5_away_opponents_csv: White Indians Inwil-Baar||Glattal Falcons||UHC Sarganserland
-pregame_h2h_form5_away_points_per_game: 2.67
-pregame_h2h_form5_away_tag_codes_csv: W,W,OW
-pregame_h2h_form5_away_tags: W W OTW
+pregame_h2h_form5_away_points_per_game: 3.0
+pregame_h2h_form5_away_tag_codes_csv: W,W,W
+pregame_h2h_form5_away_tags: W W W
 pregame_h2h_form5_away_wins: 3
 pregame_h2h_form5_home_goal_diff_per_game: 4.5
 pregame_h2h_form5_home_opponents_csv: Red Devils March-Höfe||Tigers Langnau
@@ -344,11 +344,11 @@ away_pregame_away_points: 6
 away_pregame_boxplay: 5
 away_pregame_boxplay_efficiency: 60.0
 away_pregame_boxplay_first_period: 1
-away_pregame_boxplay_overtime: 1
+away_pregame_boxplay_overtime: 0
 away_pregame_boxplay_per_game: 1.67
 away_pregame_boxplay_second_period: 0
 away_pregame_boxplay_seconds: 366
-away_pregame_boxplay_third_period: 3
+away_pregame_boxplay_third_period: 4
 away_pregame_boxplay_time: 6:06
 away_pregame_close_game_loss: 0
 away_pregame_close_game_overtime: 0
@@ -393,11 +393,11 @@ away_pregame_goals_in_second_period_against: 3
 away_pregame_goals_in_third_period: 5
 away_pregame_goals_in_third_period_against: 1
 away_pregame_goals_per_game: 7.33
-away_pregame_home_points: 2
+away_pregame_home_points: 3
 away_pregame_loss_1: 0
 away_pregame_losses: 0
 away_pregame_over_time_losses: 0
-away_pregame_over_time_wins: 1
+away_pregame_over_time_wins: 0
 away_pregame_penalties: 5
 away_pregame_penalties_per_game: 1.67
 away_pregame_penalty_10: 0
@@ -405,13 +405,13 @@ away_pregame_penalty_2: 5
 away_pregame_penalty_2and2: 0
 away_pregame_penalty_first_period: 1
 away_pregame_penalty_ms: 0
-away_pregame_penalty_overtime: 1
+away_pregame_penalty_overtime: 0
 away_pregame_penalty_second_period: 0
 away_pregame_penalty_shootout_losses: 0
 away_pregame_penalty_shootout_wins: 0
 away_pregame_penalty_shot_goals: 0
 away_pregame_penalty_shot_goals_against: 0
-away_pregame_penalty_third_period: 3
+away_pregame_penalty_third_period: 4
 away_pregame_percent_goals_first_period: 45.45
 away_pregame_percent_goals_first_period_against: 55.559999999999995
 away_pregame_percent_goals_overtime: 0.0
@@ -420,7 +420,7 @@ away_pregame_percent_goals_second_period: 31.819999999999997
 away_pregame_percent_goals_second_period_against: 33.33
 away_pregame_percent_goals_third_period: 22.73
 away_pregame_percent_goals_third_period_against: 11.110000000000001
-away_pregame_points: 8
+away_pregame_points: 9
 away_pregame_points_after_55_min: 9
 away_pregame_points_after_58_min: 9
 away_pregame_points_after_59_min: 9
@@ -430,7 +430,7 @@ away_pregame_points_after_second_period: 9
 away_pregame_points_after_third_period: 9
 away_pregame_points_max_difference_2: 3
 away_pregame_points_more_2_difference: 6
-away_pregame_points_per_game: 2.67
+away_pregame_points_per_game: 3.0
 away_pregame_powerplay: 3
 away_pregame_powerplay_efficiency: 66.67
 away_pregame_powerplay_first_period: 1
@@ -445,4 +445,4 @@ away_pregame_scoring_ratio: 2.44
 away_pregame_take_the_lead_goals: 3
 away_pregame_take_the_lead_goals_against: 4
 away_pregame_win_1: 0
-away_pregame_wins: 2
+away_pregame_wins: 3

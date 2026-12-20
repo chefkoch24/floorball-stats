@@ -363,6 +363,7 @@ away_pregame_points_after_first_period: 0
 away_pregame_points_after_first_period_per_game: 0.0
 away_pregame_points_after_second_period: 0
 away_pregame_points_after_third_period: 0
+away_pregame_points_against_floorball_chur_united: 0
 away_pregame_points_against_floorball_uri: 1
 away_pregame_points_against_kloten_dietlikon_jets: 0
 away_pregame_points_against_red_ants_winterthur: 0
