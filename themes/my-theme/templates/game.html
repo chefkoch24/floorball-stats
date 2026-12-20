@@ -42,7 +42,8 @@
         </{{ 'a' if side_url else 'div' }}>
         {% endfor %}
     </div>
-    {% if not game_scheduled %}
+    {# Result-only games (Sportswik since 11/2026) have no events, so no period scores. #}
+    {% if not game_scheduled and (article.game_events_count|default(0)|int) > 0 %}
     <div class="fs-scoreboard__periods">
         <span>P1 {{ article.home_goals_in_first_period|default(0) }}:{{ article.away_goals_in_first_period|default(0) }}</span>
         <span>P2 {{ article.home_goals_in_second_period|default(0) }}:{{ article.away_goals_in_second_period|default(0) }}</span>
