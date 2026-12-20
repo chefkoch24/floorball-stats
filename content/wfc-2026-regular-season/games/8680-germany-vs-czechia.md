@@ -6,7 +6,7 @@ type: game
 game_id: 8680
 home_team: Germany
 away_team: Czechia
-attendance: 809.0
+attendance: 809
 away_goal_diffs_csv: -1,-2,-3,-4,-5,-6,-7,-8,-9,-10,-11,-12,-13,-14,-15,-16
 away_goal_minutes_csv: 14.52,18.12,23.78,24.1,25.68,31.1,33.52,39.0,40.37,42.27,47.22,49.68,53.2,53.82,55.2,59.18
 away_major_penalty_minutes_csv: 

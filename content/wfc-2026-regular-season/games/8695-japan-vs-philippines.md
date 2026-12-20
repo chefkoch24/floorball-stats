@@ -6,7 +6,7 @@ type: game
 game_id: 8695
 home_team: Japan
 away_team: Philippines
-attendance: 2490.0
+attendance: 2490
 away_goal_diffs_csv: 5,5
 away_goal_minutes_csv: 52.67,57.77
 away_major_penalty_minutes_csv: 

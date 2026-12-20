@@ -6,7 +6,7 @@ type: game
 game_id: 8690
 home_team: Singapore
 away_team: Thailand
-attendance: 274.0
+attendance: 274
 away_goal_diffs_csv: -1,-1,-2,-3,-2,2
 away_goal_minutes_csv: 9.6,24.53,25.53,36.13,42.23,59.6
 away_major_penalty_minutes_csv: 

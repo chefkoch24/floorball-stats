@@ -6,7 +6,7 @@ type: game
 game_id: 8679
 home_team: Slovakia
 away_team: Sweden
-attendance: 2852.0
+attendance: 2852
 away_goal_diffs_csv: -1,-2,-3,-4,-5,-6,-6,-7,-8,-8,-9,-10,-11
 away_goal_minutes_csv: 7.75,10.0,15.35,28.13,29.78,32.98,36.28,39.18,39.68,49.12,54.33,56.13,58.22
 away_major_penalty_minutes_csv: 

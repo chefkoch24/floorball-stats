@@ -6,7 +6,7 @@ type: game
 game_id: 8691
 home_team: Denmark
 away_team: Japan
-attendance: 293.0
+attendance: 293
 away_goal_diffs_csv: 1
 away_goal_minutes_csv: 13.53
 away_major_penalty_minutes_csv: 

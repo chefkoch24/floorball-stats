@@ -6,7 +6,7 @@ type: game
 game_id: 8692
 home_team: Philippines
 away_team: Canada
-attendance: 413.0
+attendance: 413
 away_goal_diffs_csv: -1,-2,-2,-1,-2
 away_goal_minutes_csv: 2.22,10.57,17.32,50.63,59.95
 away_major_penalty_minutes_csv: 

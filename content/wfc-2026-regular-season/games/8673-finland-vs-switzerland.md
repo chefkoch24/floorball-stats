@@ -6,7 +6,7 @@ type: game
 game_id: 8673
 home_team: Finland
 away_team: Switzerland
-attendance: 6403.0
+attendance: 6403
 away_goal_diffs_csv: 6,5
 away_goal_minutes_csv: 58.8,59.55
 away_major_penalty_minutes_csv: 

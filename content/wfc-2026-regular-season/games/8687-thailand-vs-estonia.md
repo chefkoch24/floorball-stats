@@ -6,7 +6,7 @@ type: game
 game_id: 8687
 home_team: Thailand
 away_team: Estonia
-attendance: 296.0
+attendance: 296
 away_goal_diffs_csv: -1,-2,-3,-3,-4,-5,-5,-6,-7,-8,-7,-8
 away_goal_minutes_csv: 3.17,3.82,6.93,11.2,15.82,32.13,36.95,37.08,44.2,52.42,56.18,59.03
 away_major_penalty_minutes_csv: 

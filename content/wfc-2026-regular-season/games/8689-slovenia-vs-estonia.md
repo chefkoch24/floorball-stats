@@ -6,7 +6,7 @@ type: game
 game_id: 8689
 home_team: Slovenia
 away_team: Estonia
-attendance: 1673.0
+attendance: 1673
 away_goal_diffs_csv: 0,-1,0
 away_goal_minutes_csv: 17.27,33.37,59.05
 away_major_penalty_minutes_csv: 

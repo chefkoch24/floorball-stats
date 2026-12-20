@@ -6,7 +6,7 @@ type: game
 game_id: 8694
 home_team: Japan
 away_team: Canada
-attendance: 298.0
+attendance: 298
 away_goal_diffs_csv: -1,-2,-3,-4
 away_goal_minutes_csv: 2.4,4.28,16.68,18.28
 away_major_penalty_minutes_csv: 

@@ -6,7 +6,7 @@ type: game
 game_id: 8675
 home_team: Finland
 away_team: Norway
-attendance: 3942.0
+attendance: 3942
 away_goal_diffs_csv: 
 away_goal_minutes_csv: 
 away_major_penalty_minutes_csv: 
@@ -326,6 +326,7 @@ home_pregame_points_after_first_period: 3
 home_pregame_points_after_first_period_per_game: 3.0
 home_pregame_points_after_second_period: 3
 home_pregame_points_after_third_period: 3
+home_pregame_points_against_latvia: 3
 home_pregame_points_against_norway: 3
 home_pregame_points_against_switzerland: 3
 home_pregame_points_max_difference_2: 0

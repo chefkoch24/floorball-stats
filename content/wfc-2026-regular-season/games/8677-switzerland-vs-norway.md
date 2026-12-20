@@ -6,7 +6,7 @@ type: game
 game_id: 8677
 home_team: Switzerland
 away_team: Norway
-attendance: 527.0
+attendance: 527
 away_goal_diffs_csv: -1,-2,1
 away_goal_minutes_csv: 2.87,6.15,33.47
 away_major_penalty_minutes_csv: 

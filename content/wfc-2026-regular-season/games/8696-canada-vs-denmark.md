@@ -6,7 +6,7 @@ type: game
 game_id: 8696
 home_team: Canada
 away_team: Denmark
-attendance: 648.0
+attendance: 648
 away_goal_diffs_csv: -1,-2,-3,-4,-5,-6,-5,-6,-7
 away_goal_minutes_csv: 0.3,8.92,21.3,28.78,29.45,29.87,57.73,59.02,59.77
 away_major_penalty_minutes_csv: 

@@ -6,7 +6,7 @@ type: game
 game_id: 8674
 home_team: Norway
 away_team: Latvia
-attendance: 472.0
+attendance: 472
 away_goal_diffs_csv: -1,-1,-2,-3,-4,-5
 away_goal_minutes_csv: 13.05,18.42,31.65,40.78,48.63,53.55
 away_major_penalty_minutes_csv: 

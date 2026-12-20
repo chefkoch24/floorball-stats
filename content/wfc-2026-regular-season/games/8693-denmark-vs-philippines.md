@@ -6,7 +6,7 @@ type: game
 game_id: 8693
 home_team: Denmark
 away_team: Philippines
-attendance: 264.0
+attendance: 264
 away_goal_diffs_csv: 1,0,0,-1
 away_goal_minutes_csv: 15.97,18.98,31.78,33.87
 away_major_penalty_minutes_csv: 

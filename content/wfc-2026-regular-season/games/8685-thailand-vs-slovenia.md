@@ -6,7 +6,7 @@ type: game
 game_id: 8685
 home_team: Thailand
 away_team: Slovenia
-attendance: 713.0
+attendance: 713
 away_goal_diffs_csv: 0,-1,-2,-3
 away_goal_minutes_csv: 5.02,14.83,36.38,55.17
 away_major_penalty_minutes_csv: 

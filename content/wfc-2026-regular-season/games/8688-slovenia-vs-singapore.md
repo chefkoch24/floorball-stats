@@ -6,7 +6,7 @@ type: game
 game_id: 8688
 home_team: Slovenia
 away_team: Singapore
-attendance: 184.0
+attendance: 184
 away_goal_diffs_csv: 0,0,2,2,1,2
 away_goal_minutes_csv: 8.03,20.48,39.65,45.2,53.03,58.4
 away_major_penalty_minutes_csv: 

@@ -6,7 +6,7 @@ type: game
 game_id: 8686
 home_team: Estonia
 away_team: Singapore
-attendance: 254.0
+attendance: 254
 away_goal_diffs_csv: -1,2,1,0,4,3
 away_goal_minutes_csv: 15.02,23.77,27.08,34.47,53.03,53.58
 away_major_penalty_minutes_csv: 
