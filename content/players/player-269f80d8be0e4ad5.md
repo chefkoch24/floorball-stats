@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Viktória Komzalová
 Category: players
 Slug: player-269f80d8be0e4ad5
@@ -11,12 +11,12 @@ season_count: 1
 current_season: skw-26-27
 current_season_is_tournament: no
 previous_season: n.a.
-current_games: 11
+current_games: 12
 current_goals: 5
 current_assists: 4
 current_points: 9
 current_pim: 0
-regular_games: 11
+regular_games: 12
 regular_goals: 5
 regular_assists: 4
 regular_points: 9
@@ -36,18 +36,18 @@ previous_goals: 0
 previous_assists: 0
 previous_points: 0
 previous_pim: 0
-career_games: 11
+career_games: 12
 career_goals: 5
 career_assists: 4
 career_points: 9
 career_pim: 0
-history_rows_csv: skw-26-27|regular-season|Slovakia Women|MKŠS FBK Kysucké Nové Mesto|11|5|4|9|0
+history_rows_csv: skw-26-27|regular-season|Slovakia Women|MKŠS FBK Kysucké Nové Mesto|12|5|4|9|0
 assists: 4
-games: 11
+games: 12
 goals: 5
 penalties: 0
 phase: regular-season
 pim: 0
 points: 9
-rank: 40
+rank: 42
 season: skw-26-27

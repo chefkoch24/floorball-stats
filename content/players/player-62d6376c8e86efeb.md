@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Treneris Normunds Kīsnics
 Category: players
 Slug: player-62d6376c8e86efeb

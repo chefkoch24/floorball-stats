@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Peter-pavol Nováky
 Category: players
 Slug: player-6ce33a0e1d119aad

@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Oskars Siliņš
 Category: players
 Slug: player-a63320ba3ce130b0
@@ -11,12 +11,12 @@ season_count: 2
 current_season: lv-26-27
 current_season_is_tournament: no
 previous_season: lv-25-26
-current_games: 15
+current_games: 16
 current_goals: 10
 current_assists: 1
 current_points: 11
 current_pim: 4
-regular_games: 15
+regular_games: 16
 regular_goals: 10
 regular_assists: 1
 regular_points: 11
@@ -36,18 +36,18 @@ previous_goals: 8
 previous_assists: 4
 previous_points: 12
 previous_pim: 6
-career_games: 39
+career_games: 40
 career_goals: 18
 career_assists: 5
 career_points: 23
 career_pim: 10
-history_rows_csv: lv-26-27|regular-season|Latvia|FBK Valmiera|15|10|1|11|4||lv-25-26|playoffs|Latvia|FBK Valmiera|6|1|1|2|4||lv-25-26|regular-season|Latvia|FBK Valmiera|18|7|3|10|2
+history_rows_csv: lv-26-27|regular-season|Latvia|FBK Valmiera|16|10|1|11|4||lv-25-26|playoffs|Latvia|FBK Valmiera|6|1|1|2|4||lv-25-26|regular-season|Latvia|FBK Valmiera|18|7|3|10|2
 assists: 1
-games: 15
+games: 16
 goals: 10
 penalties: 2
 phase: regular-season
 pim: 4
 points: 11
-rank: 32
+rank: 35
 season: lv-26-27

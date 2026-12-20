@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Patáková Nikol
 Category: players
 Slug: player-0d13ab70ec173b64
@@ -49,5 +49,5 @@ penalties: 1
 phase: regular-season
 pim: 2
 points: 12
-rank: 22
+rank: 25
 season: skw-26-27

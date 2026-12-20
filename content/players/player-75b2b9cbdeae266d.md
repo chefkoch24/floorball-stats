@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Kiira Purontaka
 Category: players
 Slug: player-75b2b9cbdeae266d
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 9
-rank: 45
+rank: 48
 season: fiw-26-27

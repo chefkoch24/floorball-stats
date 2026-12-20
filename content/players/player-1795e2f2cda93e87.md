@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Pokorný Matej
 Category: players
 Slug: player-1795e2f2cda93e87
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 4
-rank: 115
+rank: 118
 season: sk-26-27

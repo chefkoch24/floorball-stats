@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Lucie Řezáčová
 Category: players
 Slug: player-f2bb8eba7a2f661b

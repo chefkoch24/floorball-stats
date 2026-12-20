@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Toms Rīsmanis
 Category: players
 Slug: player-2ef223bf1a819b04

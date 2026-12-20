@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Pápay Alex
 Category: players
 Slug: player-9ef2271dc836c49b
@@ -49,5 +49,5 @@ penalties: 1
 phase: regular-season
 pim: 2
 points: 5
-rank: 113
+rank: 116
 season: sk-26-27

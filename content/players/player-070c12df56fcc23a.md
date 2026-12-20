@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Šimek Filip
 Category: players
 Slug: player-070c12df56fcc23a
@@ -49,5 +49,5 @@ penalties: 1
 phase: regular-season
 pim: 2
 points: 1
-rank: 186
+rank: 190
 season: sk-26-27

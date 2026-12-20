@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Kārlis Dūmiņš
 Category: players
 Slug: player-04de3e6c320cbf20
@@ -49,5 +49,5 @@ penalties: 3
 phase: regular-season
 pim: 6
 points: 18
-rank: 14
+rank: 15
 season: lv-26-27

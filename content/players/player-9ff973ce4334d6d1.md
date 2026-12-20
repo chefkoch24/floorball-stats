@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Marta Lība Zameca
 Category: players
 Slug: player-9ff973ce4334d6d1
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 6
-rank: 21
+rank: 22
 season: lvw-26-27

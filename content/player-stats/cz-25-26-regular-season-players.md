@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Czech Republic Player Stats 25/26 Regular Season
 Category: cz-25-26-regular-season-players
 Slug: cz-25-26-regular-season-players

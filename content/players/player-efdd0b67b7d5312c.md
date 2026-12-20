@@ -1,20 +1,20 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Daofu Jin
 Category: players
 Slug: player-efdd0b67b7d5312c
 type: player
 player: Daofu Jin
 player_uid: player-efdd0b67b7d5312c
-team: Berlin Rockets
+team: SC Potsdam / SC Potsdam / Berlin Rockets / Berlin Rockets
 league: Germany
 season_count: 2
 current_season: 26-27
 current_season_is_tournament: no
 previous_season: 25-26
-current_games: 9
-current_goals: 0
-current_assists: 0
-current_points: 0
+current_games: 12
+current_goals: 2
+current_assists: 1
+current_points: 3
 current_pim: 0
 regular_games: 9
 regular_goals: 0
@@ -26,10 +26,10 @@ playoff_goals: 0
 playoff_assists: 0
 playoff_points: 0
 playoff_pim: 0
-cup_games: 0
-cup_goals: 0
-cup_assists: 0
-cup_points: 0
+cup_games: 3
+cup_goals: 2
+cup_assists: 1
+cup_points: 3
 cup_pim: 0
 previous_games: 12
 previous_goals: 2
@@ -41,7 +41,7 @@ career_goals: 2
 career_assists: 0
 career_points: 2
 career_pim: 4
-history_rows_csv: 26-27|regular-season|Germany|Berlin Rockets|9|0|0|0|0||25-26|regular-season|Germany|Berlin Rockets|12|2|0|2|4
+history_rows_csv: 26-27|regular-season|Germany|Berlin Rockets|9|0|0|0|0||26-27|cup|Germany|SC Potsdam / SC Potsdam / Berlin Rockets|3|2|1|3|0||25-26|regular-season|Germany|Berlin Rockets|12|2|0|2|4
 assists: 0
 games: 9
 goals: 0

@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Ville Harjunalanen
 Category: players
 Slug: player-2d42ba5b3d9bf353
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 2
-rank: 171
+rank: 174
 season: fi-26-27

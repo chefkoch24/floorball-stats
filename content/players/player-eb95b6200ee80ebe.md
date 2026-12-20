@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Georg-Martin Gahnz
 Category: players
 Slug: player-eb95b6200ee80ebe
@@ -11,10 +11,10 @@ season_count: 2
 current_season: 26-27
 current_season_is_tournament: no
 previous_season: 25-26
-current_games: 11
+current_games: 12
 current_goals: 3
-current_assists: 5
-current_points: 8
+current_assists: 7
+current_points: 10
 current_pim: 4
 regular_games: 11
 regular_goals: 3
@@ -26,10 +26,10 @@ playoff_goals: 0
 playoff_assists: 0
 playoff_points: 0
 playoff_pim: 0
-cup_games: 0
+cup_games: 1
 cup_goals: 0
-cup_assists: 0
-cup_points: 0
+cup_assists: 2
+cup_points: 2
 cup_pim: 0
 previous_games: 14
 previous_goals: 3
@@ -41,7 +41,7 @@ career_goals: 6
 career_assists: 8
 career_points: 14
 career_pim: 4
-history_rows_csv: 26-27|regular-season|Germany|Blau-Weiß 96 Schenefeld|11|3|5|8|4||25-26|regular-season|Germany|Blau-Weiß 96 Schenefeld|14|3|3|6|0
+history_rows_csv: 26-27|regular-season|Germany|Blau-Weiß 96 Schenefeld|11|3|5|8|4||26-27|cup|Germany|Blau-Weiß 96 Schenefeld|1|0|2|2|0||25-26|regular-season|Germany|Blau-Weiß 96 Schenefeld|14|3|3|6|0
 assists: 5
 games: 11
 goals: 3

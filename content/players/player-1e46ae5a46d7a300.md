@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Léon Cosandey
 Category: players
 Slug: player-1e46ae5a46d7a300

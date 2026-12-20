@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Jonna Stenvall
 Category: players
 Slug: player-a3fb74eb3c11df3a

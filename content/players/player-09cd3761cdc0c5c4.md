@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Paľo Lukáš
 Category: players
 Slug: player-09cd3761cdc0c5c4
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 1
-rank: 177
+rank: 182
 season: sk-26-27

@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Marius Suominen
 Category: players
 Slug: player-04d0ab62e600ed24
@@ -49,5 +49,5 @@ penalties: 2
 phase: regular-season
 pim: 4
 points: 4
-rank: 126
+rank: 129
 season: fi-26-27

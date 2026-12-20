@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Oliver Olekšák
 Category: players
 Slug: player-f862ba50b9219bb7
@@ -11,15 +11,15 @@ season_count: 2
 current_season: sk-26-27
 current_season_is_tournament: no
 previous_season: sk-25-26
-current_games: 11
+current_games: 12
 current_goals: 10
-current_assists: 9
-current_points: 19
+current_assists: 10
+current_points: 20
 current_pim: 2
-regular_games: 11
+regular_games: 12
 regular_goals: 10
-regular_assists: 9
-regular_points: 19
+regular_assists: 10
+regular_points: 20
 regular_pim: 2
 playoff_games: 0
 playoff_goals: 0
@@ -36,18 +36,18 @@ previous_goals: 8
 previous_assists: 2
 previous_points: 10
 previous_pim: 0
-career_games: 33
+career_games: 34
 career_goals: 18
-career_assists: 11
-career_points: 29
+career_assists: 12
+career_points: 30
 career_pim: 2
-history_rows_csv: sk-26-27|regular-season|Slovakia|FaBK ATU Košice|11|10|9|19|2||sk-25-26|playoffs|Slovakia|FaBK ATU Košice|4|0|0|0|0||sk-25-26|regular-season|Slovakia|FaBK ATU Košice|18|8|2|10|0
-assists: 9
-games: 11
+history_rows_csv: sk-26-27|regular-season|Slovakia|FaBK ATU Košice|12|10|10|20|2||sk-25-26|playoffs|Slovakia|FaBK ATU Košice|4|0|0|0|0||sk-25-26|regular-season|Slovakia|FaBK ATU Košice|18|8|2|10|0
+assists: 10
+games: 12
 goals: 10
 penalties: 1
 phase: regular-season
 pim: 2
-points: 19
-rank: 18
+points: 20
+rank: 19
 season: sk-26-27

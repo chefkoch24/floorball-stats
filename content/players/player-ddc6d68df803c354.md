@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Samuel Jančo
 Category: players
 Slug: player-ddc6d68df803c354
@@ -49,5 +49,5 @@ penalties: 1
 phase: regular-season
 pim: 2
 points: 14
-rank: 37
+rank: 41
 season: sk-26-27

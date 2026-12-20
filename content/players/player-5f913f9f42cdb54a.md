@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Viktor Gade
 Category: players
 Slug: player-5f913f9f42cdb54a

@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Santer Martin
 Category: players
 Slug: player-b17ec6fd8616a261
@@ -11,15 +11,15 @@ season_count: 2
 current_season: sk-26-27
 current_season_is_tournament: no
 previous_season: sk-25-26
-current_games: 10
-current_goals: 7
+current_games: 11
+current_goals: 8
 current_assists: 4
-current_points: 11
+current_points: 12
 current_pim: 0
-regular_games: 10
-regular_goals: 7
+regular_games: 11
+regular_goals: 8
 regular_assists: 4
-regular_points: 11
+regular_points: 12
 regular_pim: 0
 playoff_games: 0
 playoff_goals: 0
@@ -36,18 +36,18 @@ previous_goals: 4
 previous_assists: 12
 previous_points: 16
 previous_pim: 2
-career_games: 32
-career_goals: 11
+career_games: 33
+career_goals: 12
 career_assists: 16
-career_points: 27
+career_points: 28
 career_pim: 2
-history_rows_csv: sk-26-27|regular-season|Slovakia|FBK Nižná|10|7|4|11|0||sk-25-26|playoffs|Slovakia|FBK Nižná|3|1|2|3|0||sk-25-26|regular-season|Slovakia|FBK Nižná|19|3|10|13|2
+history_rows_csv: sk-26-27|regular-season|Slovakia|FBK Nižná|11|8|4|12|0||sk-25-26|playoffs|Slovakia|FBK Nižná|3|1|2|3|0||sk-25-26|regular-season|Slovakia|FBK Nižná|19|3|10|13|2
 assists: 4
-games: 10
-goals: 7
+games: 11
+goals: 8
 penalties: 0
 phase: regular-season
 pim: 0
-points: 11
-rank: 49
+points: 12
+rank: 47
 season: sk-26-27

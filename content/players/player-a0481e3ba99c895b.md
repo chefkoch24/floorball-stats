@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Martin Kátlovský
 Category: players
 Slug: player-a0481e3ba99c895b
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 20
-rank: 17
+rank: 18
 season: sk-26-27

@@ -320,7 +320,7 @@ home_pregame_points_after_first_period: 10
 home_pregame_points_after_first_period_per_game: 1.0
 home_pregame_points_after_second_period: 11
 home_pregame_points_after_third_period: 11
-home_pregame_points_against_1_fbc_trencin: 0
+home_pregame_points_against_1_fbc_trencin: 3
 home_pregame_points_against_dtf_team_detva_joxers: 3
 home_pregame_points_against_fabk_atu_kosice: 0
 home_pregame_points_against_fbc_grasshoppers_ac_uniza_zilina: 0

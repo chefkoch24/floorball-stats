@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Lucia Smolková
 Category: players
 Slug: player-89b04e03f6defa0e
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 0
-rank: 153
+rank: 157
 season: skw-26-27

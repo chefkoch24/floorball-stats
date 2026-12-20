@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Emeli Falkman
 Category: players
 Slug: player-a8c64a88604bbd5c
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 13
-rank: 25
+rank: 27
 season: fiw-26-27

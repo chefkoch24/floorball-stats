@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Artis Černovskis
 Category: players
 Slug: player-7cffb70936ac63fb

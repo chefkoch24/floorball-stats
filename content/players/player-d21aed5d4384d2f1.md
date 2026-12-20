@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Venla Nousiainen
 Category: players
 Slug: player-d21aed5d4384d2f1
@@ -11,15 +11,15 @@ season_count: 1
 current_season: fiw-26-27
 current_season_is_tournament: no
 previous_season: n.a.
-current_games: 8
-current_goals: 6
-current_assists: 4
-current_points: 10
+current_games: 9
+current_goals: 7
+current_assists: 6
+current_points: 13
 current_pim: 0
-regular_games: 7
-regular_goals: 5
-regular_assists: 4
-regular_points: 9
+regular_games: 8
+regular_goals: 6
+regular_assists: 6
+regular_points: 12
 regular_pim: 0
 playoff_games: 0
 playoff_goals: 0
@@ -36,18 +36,18 @@ previous_goals: 0
 previous_assists: 0
 previous_points: 0
 previous_pim: 0
-career_games: 7
-career_goals: 5
-career_assists: 4
-career_points: 9
+career_games: 8
+career_goals: 6
+career_assists: 6
+career_points: 12
 career_pim: 0
-history_rows_csv: fiw-26-27|regular-season|Finland Women|TPS|7|5|4|9|0||fiw-26-27|cup|Finland Women|TPS|1|1|0|1|0
-assists: 4
-games: 7
-goals: 5
+history_rows_csv: fiw-26-27|regular-season|Finland Women|TPS|8|6|6|12|0||fiw-26-27|cup|Finland Women|TPS|1|1|0|1|0
+assists: 6
+games: 8
+goals: 6
 penalties: 0
 phase: regular-season
 pim: 0
-points: 9
-rank: 47
+points: 12
+rank: 32
 season: fiw-26-27

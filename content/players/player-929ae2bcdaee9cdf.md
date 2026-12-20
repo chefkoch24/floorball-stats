@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Marek Koščo
 Category: players
 Slug: player-929ae2bcdaee9cdf
@@ -49,5 +49,5 @@ penalties: 1
 phase: regular-season
 pim: 2
 points: 9
-rank: 64
+rank: 66
 season: sk-26-27

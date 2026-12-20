@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Paul Denk
 Category: players
 Slug: player-ccaf8399798f1f5c
@@ -11,7 +11,7 @@ season_count: 1
 current_season: 26-27
 current_season_is_tournament: no
 previous_season: n.a.
-current_games: 6
+current_games: 7
 current_goals: 1
 current_assists: 0
 current_points: 1
@@ -26,7 +26,7 @@ playoff_goals: 0
 playoff_assists: 0
 playoff_points: 0
 playoff_pim: 0
-cup_games: 2
+cup_games: 3
 cup_goals: 1
 cup_assists: 0
 cup_points: 1
@@ -41,7 +41,7 @@ career_goals: 0
 career_assists: 0
 career_points: 0
 career_pim: 0
-history_rows_csv: 26-27|regular-season|Germany|VfL Red Hocks Kaufering|4|0|0|0|0||26-27|cup|Germany|VfL Red Hocks Kaufering / VfL Red Hocks Kaufering II / VfL Red Hocks Kaufering II / VfL Red Hocks Kaufering|2|1|0|1|2
+history_rows_csv: 26-27|regular-season|Germany|VfL Red Hocks Kaufering|4|0|0|0|0||26-27|cup|Germany|VfL Red Hocks Kaufering / VfL Red Hocks Kaufering II / VfL Red Hocks Kaufering II / VfL Red Hocks Kaufering|3|1|0|1|2
 assists: 0
 games: 4
 goals: 0

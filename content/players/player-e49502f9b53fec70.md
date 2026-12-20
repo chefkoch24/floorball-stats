@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Pascal Rieß
 Category: players
 Slug: player-e49502f9b53fec70
@@ -11,10 +11,10 @@ season_count: 1
 current_season: 26-27
 current_season_is_tournament: no
 previous_season: n.a.
-current_games: 15
+current_games: 16
 current_goals: 7
-current_assists: 4
-current_points: 11
+current_assists: 5
+current_points: 12
 current_pim: 4
 regular_games: 14
 regular_goals: 7
@@ -26,10 +26,10 @@ playoff_goals: 0
 playoff_assists: 0
 playoff_points: 0
 playoff_pim: 0
-cup_games: 1
+cup_games: 2
 cup_goals: 0
-cup_assists: 0
-cup_points: 0
+cup_assists: 1
+cup_points: 1
 cup_pim: 0
 previous_games: 0
 previous_goals: 0
@@ -41,7 +41,7 @@ career_goals: 7
 career_assists: 4
 career_points: 11
 career_pim: 4
-history_rows_csv: 26-27|regular-season|Germany|VfL Red Hocks Kaufering|14|7|4|11|4||26-27|cup|Germany|VfL Red Hocks Kaufering|1|0|0|0|0
+history_rows_csv: 26-27|regular-season|Germany|VfL Red Hocks Kaufering|14|7|4|11|4||26-27|cup|Germany|VfL Red Hocks Kaufering|2|0|1|1|0
 assists: 4
 games: 14
 goals: 7

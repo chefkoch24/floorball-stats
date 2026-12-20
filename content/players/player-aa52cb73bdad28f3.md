@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Sinja Kahilampi
 Category: players
 Slug: player-aa52cb73bdad28f3

@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Julian Langfeldt
 Category: players
 Slug: player-d3b34c638cc827d2
@@ -11,10 +11,10 @@ season_count: 2
 current_season: 26-27
 current_season_is_tournament: no
 previous_season: 25-26
-current_games: 11
+current_games: 12
 current_goals: 3
-current_assists: 1
-current_points: 4
+current_assists: 2
+current_points: 5
 current_pim: 0
 regular_games: 8
 regular_goals: 1
@@ -26,10 +26,10 @@ playoff_goals: 0
 playoff_assists: 0
 playoff_points: 0
 playoff_pim: 0
-cup_games: 3
+cup_games: 4
 cup_goals: 2
-cup_assists: 1
-cup_points: 3
+cup_assists: 2
+cup_points: 4
 cup_pim: 0
 previous_games: 13
 previous_goals: 0
@@ -41,7 +41,7 @@ career_goals: 1
 career_assists: 1
 career_points: 2
 career_pim: 0
-history_rows_csv: 26-27|regular-season|Germany|Blau-Weiß 96 Schenefeld|8|1|0|1|0||26-27|cup|Germany|BW96 Schenefeld II / Blau-Weiß 96 Schenefeld|3|2|1|3|0||25-26|regular-season|Germany|Blau-Weiß 96 Schenefeld|13|0|1|1|0
+history_rows_csv: 26-27|regular-season|Germany|Blau-Weiß 96 Schenefeld|8|1|0|1|0||26-27|cup|Germany|BW96 Schenefeld II / Blau-Weiß 96 Schenefeld|4|2|2|4|0||25-26|regular-season|Germany|Blau-Weiß 96 Schenefeld|13|0|1|1|0
 assists: 0
 games: 8
 goals: 1

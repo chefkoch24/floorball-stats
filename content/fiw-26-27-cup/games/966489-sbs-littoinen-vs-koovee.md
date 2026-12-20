@@ -6,7 +6,7 @@ type: game
 game_id: 966489
 home_team: SBS Littoinen
 away_team: Koovee
-attendance: 207.0
+attendance: 207
 away_goal_diffs_csv: -1,-2,-3,-4,-5,-6,-7
 away_goal_minutes_csv: 9.8,25.57,28.0,34.93,44.45,51.38,56.27
 away_major_penalty_minutes_csv: 

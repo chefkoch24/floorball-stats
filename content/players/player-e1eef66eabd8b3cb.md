@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: eeva-maria heininen
 Category: players
 Slug: player-e1eef66eabd8b3cb
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 1
-rank: 187
+rank: 188
 season: fiw-26-27

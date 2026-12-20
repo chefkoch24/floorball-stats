@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Martin Hriško
 Category: players
 Slug: player-4cbea637a60a67f1

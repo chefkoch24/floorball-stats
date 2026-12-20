@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Hugo Hesselager Malm
 Category: players
 Slug: player-d6d367c7e69fef92

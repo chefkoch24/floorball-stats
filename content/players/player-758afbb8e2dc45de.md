@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Markus Jelsnes
 Category: players
 Slug: player-758afbb8e2dc45de

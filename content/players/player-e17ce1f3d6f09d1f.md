@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Dudinský Adam
 Category: players
 Slug: player-e17ce1f3d6f09d1f
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 1
-rank: 188
+rank: 192
 season: sk-26-27

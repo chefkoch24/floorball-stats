@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Jana Birová
 Category: players
 Slug: player-275d6f101b787dff
@@ -11,15 +11,15 @@ season_count: 1
 current_season: skw-26-27
 current_season_is_tournament: no
 previous_season: n.a.
-current_games: 11
-current_goals: 1
+current_games: 12
+current_goals: 2
 current_assists: 1
-current_points: 2
+current_points: 3
 current_pim: 4
-regular_games: 11
-regular_goals: 1
+regular_games: 12
+regular_goals: 2
 regular_assists: 1
-regular_points: 2
+regular_points: 3
 regular_pim: 4
 playoff_games: 0
 playoff_goals: 0
@@ -36,18 +36,18 @@ previous_goals: 0
 previous_assists: 0
 previous_points: 0
 previous_pim: 0
-career_games: 11
-career_goals: 1
+career_games: 12
+career_goals: 2
 career_assists: 1
-career_points: 2
+career_points: 3
 career_pim: 4
-history_rows_csv: skw-26-27|regular-season|Slovakia Women|FBK Harvard Partizánske|11|1|1|2|4
+history_rows_csv: skw-26-27|regular-season|Slovakia Women|FBK Harvard Partizánske|12|2|1|3|4
 assists: 1
-games: 11
-goals: 1
+games: 12
+goals: 2
 penalties: 2
 phase: regular-season
 pim: 4
-points: 2
-rank: 94
+points: 3
+rank: 82
 season: skw-26-27

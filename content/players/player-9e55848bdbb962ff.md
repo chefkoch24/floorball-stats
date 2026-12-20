@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Mačňák Marián
 Category: players
 Slug: player-9e55848bdbb962ff
@@ -11,15 +11,15 @@ season_count: 2
 current_season: sk-26-27
 current_season_is_tournament: no
 previous_season: sk-25-26
-current_games: 9
+current_games: 10
 current_goals: 1
-current_assists: 4
-current_points: 5
+current_assists: 5
+current_points: 6
 current_pim: 6
-regular_games: 9
+regular_games: 10
 regular_goals: 1
-regular_assists: 4
-regular_points: 5
+regular_assists: 5
+regular_points: 6
 regular_pim: 6
 playoff_games: 0
 playoff_goals: 0
@@ -36,18 +36,18 @@ previous_goals: 10
 previous_assists: 3
 previous_points: 13
 previous_pim: 18
-career_games: 32
+career_games: 33
 career_goals: 11
-career_assists: 7
-career_points: 18
+career_assists: 8
+career_points: 19
 career_pim: 24
-history_rows_csv: sk-26-27|regular-season|Slovakia|FBK Nižná|9|1|4|5|6||sk-25-26|playoffs|Slovakia|FBK Nižná|3|1|0|1|4||sk-25-26|regular-season|Slovakia|FBK Nižná|20|9|3|12|14
-assists: 4
-games: 9
+history_rows_csv: sk-26-27|regular-season|Slovakia|FBK Nižná|10|1|5|6|6||sk-25-26|playoffs|Slovakia|FBK Nižná|3|1|0|1|4||sk-25-26|regular-season|Slovakia|FBK Nižná|20|9|3|12|14
+assists: 5
+games: 10
 goals: 1
 penalties: 3
 phase: regular-season
 pim: 6
-points: 5
-rank: 112
+points: 6
+rank: 104
 season: sk-26-27

@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Hannes Langenstraß
 Category: players
 Slug: player-f4a2f4729d9ac8b0

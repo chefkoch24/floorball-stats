@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Šuška Ján
 Category: players
 Slug: player-c794abd5d833e632
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 7
-rank: 85
+rank: 91
 season: sk-26-27

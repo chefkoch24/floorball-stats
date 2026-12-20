@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Simon Hult
 Category: players
 Slug: player-6c217d0e5722aca8

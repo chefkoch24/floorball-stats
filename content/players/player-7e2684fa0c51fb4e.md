@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Timotej Kollár
 Category: players
 Slug: player-7e2684fa0c51fb4e
@@ -11,15 +11,15 @@ season_count: 2
 current_season: sk-26-27
 current_season_is_tournament: no
 previous_season: sk-25-26
-current_games: 10
-current_goals: 9
+current_games: 11
+current_goals: 10
 current_assists: 5
-current_points: 14
+current_points: 15
 current_pim: 2
-regular_games: 10
-regular_goals: 9
+regular_games: 11
+regular_goals: 10
 regular_assists: 5
-regular_points: 14
+regular_points: 15
 regular_pim: 2
 playoff_games: 0
 playoff_goals: 0
@@ -36,18 +36,18 @@ previous_goals: 16
 previous_assists: 8
 previous_points: 24
 previous_pim: 2
-career_games: 29
-career_goals: 25
+career_games: 30
+career_goals: 26
 career_assists: 13
-career_points: 38
+career_points: 39
 career_pim: 4
-history_rows_csv: sk-26-27|regular-season|Slovakia|Florbalový klub AS Trenčín|10|9|5|14|2||sk-25-26|regular-season|Slovakia|Florbalový klub AS Trenčín|19|16|8|24|2
+history_rows_csv: sk-26-27|regular-season|Slovakia|Florbalový klub AS Trenčín|11|10|5|15|2||sk-25-26|regular-season|Slovakia|Florbalový klub AS Trenčín|19|16|8|24|2
 assists: 5
-games: 10
-goals: 9
+games: 11
+goals: 10
 penalties: 1
 phase: regular-season
 pim: 2
-points: 14
-rank: 33
+points: 15
+rank: 35
 season: sk-26-27

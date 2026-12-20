@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Erik Brosius
 Category: players
 Slug: player-4b2e4491d1999abf
@@ -11,7 +11,7 @@ season_count: 2
 current_season: 26-27
 current_season_is_tournament: no
 previous_season: 25-26
-current_games: 12
+current_games: 13
 current_goals: 1
 current_assists: 1
 current_points: 2
@@ -26,7 +26,7 @@ playoff_goals: 0
 playoff_assists: 0
 playoff_points: 0
 playoff_pim: 0
-cup_games: 1
+cup_games: 2
 cup_goals: 1
 cup_assists: 0
 cup_points: 1
@@ -41,7 +41,7 @@ career_goals: 1
 career_assists: 2
 career_points: 3
 career_pim: 6
-history_rows_csv: 26-27|regular-season|Germany|Berlin Rockets|11|0|1|1|0||26-27|cup|Germany|Berlin Rockets|1|1|0|1|2||25-26|regular-season|Germany|Berlin Rockets / SC Potsdam / SC Potsdam / Berlin Rockets|19|1|1|2|6
+history_rows_csv: 26-27|regular-season|Germany|Berlin Rockets|11|0|1|1|0||26-27|cup|Germany|Berlin Rockets|2|1|0|1|2||25-26|regular-season|Germany|Berlin Rockets / SC Potsdam / SC Potsdam / Berlin Rockets|19|1|1|2|6
 assists: 1
 games: 11
 goals: 0

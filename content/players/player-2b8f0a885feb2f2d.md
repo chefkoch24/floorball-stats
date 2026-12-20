@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Rasmus Vanhala
 Category: players
 Slug: player-2b8f0a885feb2f2d
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 2
-rank: 179
+rank: 181
 season: fi-26-27

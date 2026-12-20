@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Adrians Bukšs
 Category: players
 Slug: player-0ed5a8b2d67fb8fa
@@ -11,15 +11,15 @@ season_count: 2
 current_season: lv-26-27
 current_season_is_tournament: no
 previous_season: lv-25-26
-current_games: 11
-current_goals: 0
+current_games: 12
+current_goals: 1
 current_assists: 3
-current_points: 3
+current_points: 4
 current_pim: 6
-regular_games: 11
-regular_goals: 0
+regular_games: 12
+regular_goals: 1
 regular_assists: 3
-regular_points: 3
+regular_points: 4
 regular_pim: 6
 playoff_games: 0
 playoff_goals: 0
@@ -36,18 +36,18 @@ previous_goals: 4
 previous_assists: 7
 previous_points: 11
 previous_pim: 20
-career_games: 41
-career_goals: 4
+career_games: 42
+career_goals: 5
 career_assists: 10
-career_points: 14
+career_points: 15
 career_pim: 26
-history_rows_csv: lv-26-27|regular-season|Latvia|FBK Valmiera|11|0|3|3|6||lv-25-26|playoffs|Latvia|FBK Valmiera|6|0|1|1|2||lv-25-26|regular-season|Latvia|FBK Valmiera|24|4|6|10|18
+history_rows_csv: lv-26-27|regular-season|Latvia|FBK Valmiera|12|1|3|4|6||lv-25-26|playoffs|Latvia|FBK Valmiera|6|0|1|1|2||lv-25-26|regular-season|Latvia|FBK Valmiera|24|4|6|10|18
 assists: 3
-games: 11
-goals: 0
+games: 12
+goals: 1
 penalties: 3
 phase: regular-season
 pim: 6
-points: 3
-rank: 123
+points: 4
+rank: 107
 season: lv-26-27

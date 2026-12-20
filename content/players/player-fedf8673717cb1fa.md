@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Martin Lauko
 Category: players
 Slug: player-fedf8673717cb1fa
@@ -49,5 +49,5 @@ penalties: 2
 phase: regular-season
 pim: 4
 points: 5
-rank: 109
+rank: 113
 season: sk-26-27

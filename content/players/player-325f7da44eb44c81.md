@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Vršková Michaela
 Category: players
 Slug: player-325f7da44eb44c81
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 9
-rank: 36
+rank: 38
 season: skw-26-27

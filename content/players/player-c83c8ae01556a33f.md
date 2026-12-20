@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Matias Salmela
 Category: players
 Slug: player-c83c8ae01556a33f
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 2
-rank: 170
+rank: 173
 season: fi-26-27

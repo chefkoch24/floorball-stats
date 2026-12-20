@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Ponomarenko Bohdan
 Category: players
 Slug: player-cb3bfbd08e14719a
@@ -11,15 +11,15 @@ season_count: 2
 current_season: sk-26-27
 current_season_is_tournament: no
 previous_season: sk-25-26
-current_games: 12
-current_goals: 12
+current_games: 13
+current_goals: 13
 current_assists: 10
-current_points: 22
+current_points: 23
 current_pim: 4
-regular_games: 12
-regular_goals: 12
+regular_games: 13
+regular_goals: 13
 regular_assists: 10
-regular_points: 22
+regular_points: 23
 regular_pim: 4
 playoff_games: 0
 playoff_goals: 0
@@ -36,18 +36,18 @@ previous_goals: 19
 previous_assists: 17
 previous_points: 36
 previous_pim: 10
-career_games: 40
-career_goals: 31
+career_games: 41
+career_goals: 32
 career_assists: 27
-career_points: 58
+career_points: 59
 career_pim: 14
-history_rows_csv: sk-26-27|regular-season|Slovakia|Oxdog Snipers Bratislava|12|12|10|22|4||sk-25-26|playoffs|Slovakia|Snipers Bratislava|5|3|1|4|0||sk-25-26|regular-season|Slovakia|Snipers Bratislava|23|16|16|32|10
+history_rows_csv: sk-26-27|regular-season|Slovakia|Oxdog Snipers Bratislava|13|13|10|23|4||sk-25-26|playoffs|Slovakia|Snipers Bratislava|5|3|1|4|0||sk-25-26|regular-season|Slovakia|Snipers Bratislava|23|16|16|32|10
 assists: 10
-games: 12
-goals: 12
+games: 13
+goals: 13
 penalties: 2
 phase: regular-season
 pim: 4
-points: 22
-rank: 10
+points: 23
+rank: 14
 season: sk-26-27

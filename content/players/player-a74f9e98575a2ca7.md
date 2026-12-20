@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Saana Kurvinen
 Category: players
 Slug: player-a74f9e98575a2ca7
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 4
-rank: 110
+rank: 112
 season: fiw-26-27

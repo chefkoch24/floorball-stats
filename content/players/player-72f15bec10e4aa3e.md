@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Jooa Palojoki
 Category: players
 Slug: player-72f15bec10e4aa3e
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 1
-rank: 201
+rank: 203
 season: fi-26-27

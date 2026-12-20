@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Rak Dominic
 Category: players
 Slug: player-e400a06740bea95a
@@ -11,12 +11,12 @@ season_count: 2
 current_season: sk-26-27
 current_season_is_tournament: no
 previous_season: sk-25-26
-current_games: 11
+current_games: 12
 current_goals: 3
 current_assists: 4
 current_points: 7
 current_pim: 6
-regular_games: 11
+regular_games: 12
 regular_goals: 3
 regular_assists: 4
 regular_points: 7
@@ -36,18 +36,18 @@ previous_goals: 19
 previous_assists: 4
 previous_points: 23
 previous_pim: 4
-career_games: 38
+career_games: 39
 career_goals: 22
 career_assists: 8
 career_points: 30
 career_pim: 10
-history_rows_csv: sk-26-27|regular-season|Slovakia|Oxdog Snipers Bratislava|11|3|4|7|6||sk-25-26|playoffs|Slovakia|Snipers Bratislava|5|1|0|1|0||sk-25-26|regular-season|Slovakia|Snipers Bratislava|22|18|4|22|4
+history_rows_csv: sk-26-27|regular-season|Slovakia|Oxdog Snipers Bratislava|12|3|4|7|6||sk-25-26|playoffs|Slovakia|Snipers Bratislava|5|1|0|1|0||sk-25-26|regular-season|Slovakia|Snipers Bratislava|22|18|4|22|4
 assists: 4
-games: 11
+games: 12
 goals: 3
 penalties: 3
 phase: regular-season
 pim: 6
 points: 7
-rank: 88
+rank: 94
 season: sk-26-27

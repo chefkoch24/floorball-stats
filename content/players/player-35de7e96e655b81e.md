@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Michal Amrich
 Category: players
 Slug: player-35de7e96e655b81e
@@ -11,15 +11,15 @@ season_count: 2
 current_season: sk-26-27
 current_season_is_tournament: no
 previous_season: sk-25-26
-current_games: 11
-current_goals: 15
+current_games: 12
+current_goals: 16
 current_assists: 8
-current_points: 23
+current_points: 24
 current_pim: 0
-regular_games: 11
-regular_goals: 15
+regular_games: 12
+regular_goals: 16
 regular_assists: 8
-regular_points: 23
+regular_points: 24
 regular_pim: 0
 playoff_games: 0
 playoff_goals: 0
@@ -36,18 +36,18 @@ previous_goals: 25
 previous_assists: 21
 previous_points: 46
 previous_pim: 4
-career_games: 41
-career_goals: 40
+career_games: 42
+career_goals: 41
 career_assists: 29
-career_points: 69
+career_points: 70
 career_pim: 4
-history_rows_csv: sk-26-27|regular-season|Slovakia|1. FBC Trenčín|11|15|8|23|0||sk-25-26|playoffs|Slovakia|1. FBC Trenčín|10|5|3|8|4||sk-25-26|regular-season|Slovakia|1. FBC Trenčín|20|20|18|38|0
+history_rows_csv: sk-26-27|regular-season|Slovakia|1. FBC Trenčín|12|16|8|24|0||sk-25-26|playoffs|Slovakia|1. FBC Trenčín|10|5|3|8|4||sk-25-26|regular-season|Slovakia|1. FBC Trenčín|20|20|18|38|0
 assists: 8
-games: 11
-goals: 15
+games: 12
+goals: 16
 penalties: 0
 phase: regular-season
 pim: 0
-points: 23
-rank: 9
+points: 24
+rank: 10
 season: sk-26-27

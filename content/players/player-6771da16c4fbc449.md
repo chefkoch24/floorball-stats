@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Markuss Januševskis
 Category: players
 Slug: player-6771da16c4fbc449
@@ -11,10 +11,10 @@ season_count: 2
 current_season: 26-27
 current_season_is_tournament: no
 previous_season: 25-26
-current_games: 12
-current_goals: 14
-current_assists: 11
-current_points: 25
+current_games: 13
+current_goals: 15
+current_assists: 13
+current_points: 28
 current_pim: 10
 regular_games: 11
 regular_goals: 12
@@ -26,10 +26,10 @@ playoff_goals: 0
 playoff_assists: 0
 playoff_points: 0
 playoff_pim: 0
-cup_games: 1
-cup_goals: 2
-cup_assists: 3
-cup_points: 5
+cup_games: 2
+cup_goals: 3
+cup_assists: 5
+cup_points: 8
 cup_pim: 2
 previous_games: 32
 previous_goals: 33
@@ -41,7 +41,7 @@ career_goals: 45
 career_assists: 42
 career_points: 87
 career_pim: 18
-history_rows_csv: 26-27|regular-season|Germany|UHC Sparkasse Weißenfels|11|12|8|20|8||26-27|cup|Germany|UHC Sparkasse Weißenfels|1|2|3|5|2||25-26|playoffs|Germany|UHC Sparkasse Weißenfels|12|11|12|23|8||25-26|regular-season|Germany|UHC Sparkasse Weißenfels|20|22|22|44|2
+history_rows_csv: 26-27|regular-season|Germany|UHC Sparkasse Weißenfels|11|12|8|20|8||26-27|cup|Germany|UHC Sparkasse Weißenfels|2|3|5|8|2||25-26|playoffs|Germany|UHC Sparkasse Weißenfels|12|11|12|23|8||25-26|regular-season|Germany|UHC Sparkasse Weißenfels|20|22|22|44|2
 assists: 8
 games: 11
 goals: 12

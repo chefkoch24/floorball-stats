@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Vanessa Grönblom
 Category: players
 Slug: player-ee7cfc971c62292c
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 7
-rank: 68
+rank: 70
 season: fiw-26-27

@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Alma Hedman
 Category: players
 Slug: player-db63568dbd1de076
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 9
-rank: 48
+rank: 50
 season: fiw-26-27

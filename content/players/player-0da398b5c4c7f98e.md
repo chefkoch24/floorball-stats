@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Martin Bujaki
 Category: players
 Slug: player-0da398b5c4c7f98e
@@ -11,12 +11,12 @@ season_count: 2
 current_season: sk-26-27
 current_season_is_tournament: no
 previous_season: sk-25-26
-current_games: 11
+current_games: 12
 current_goals: 2
 current_assists: 1
 current_points: 3
 current_pim: 4
-regular_games: 11
+regular_games: 12
 regular_goals: 2
 regular_assists: 1
 regular_points: 3
@@ -36,14 +36,14 @@ previous_goals: 14
 previous_assists: 10
 previous_points: 24
 previous_pim: 24
-career_games: 35
+career_games: 36
 career_goals: 16
 career_assists: 11
 career_points: 27
 career_pim: 28
-history_rows_csv: sk-26-27|regular-season|Slovakia|ŠK LIDO Prírodovedec Ružinov|11|2|1|3|4||sk-25-26|regular-season|Slovakia|TEMPISH CAPITOL Floorball Club|24|14|10|24|24
+history_rows_csv: sk-26-27|regular-season|Slovakia|ŠK LIDO Prírodovedec Ružinov|12|2|1|3|4||sk-25-26|regular-season|Slovakia|TEMPISH CAPITOL Floorball Club|24|14|10|24|24
 assists: 1
-games: 11
+games: 12
 goals: 2
 penalties: 2
 phase: regular-season

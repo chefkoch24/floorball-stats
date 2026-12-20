@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Miisa Turunen
 Category: players
 Slug: player-0b7fd7c24f356d96
@@ -11,15 +11,15 @@ season_count: 1
 current_season: fiw-26-27
 current_season_is_tournament: no
 previous_season: n.a.
-current_games: 10
-current_goals: 15
-current_assists: 13
-current_points: 28
+current_games: 11
+current_goals: 20
+current_assists: 14
+current_points: 34
 current_pim: 0
-regular_games: 9
-regular_goals: 15
-regular_assists: 12
-regular_points: 27
+regular_games: 10
+regular_goals: 20
+regular_assists: 13
+regular_points: 33
 regular_pim: 0
 playoff_games: 0
 playoff_goals: 0
@@ -36,18 +36,18 @@ previous_goals: 0
 previous_assists: 0
 previous_points: 0
 previous_pim: 0
-career_games: 9
-career_goals: 15
-career_assists: 12
-career_points: 27
+career_games: 10
+career_goals: 20
+career_assists: 13
+career_points: 33
 career_pim: 0
-history_rows_csv: fiw-26-27|regular-season|Finland Women|TPS|9|15|12|27|0||fiw-26-27|cup|Finland Women|TPS|1|0|1|1|0
-assists: 12
-games: 9
-goals: 15
+history_rows_csv: fiw-26-27|regular-season|Finland Women|TPS|10|20|13|33|0||fiw-26-27|cup|Finland Women|TPS|1|0|1|1|0
+assists: 13
+games: 10
+goals: 20
 penalties: 0
 phase: regular-season
 pim: 0
-points: 27
-rank: 2
+points: 33
+rank: 1
 season: fiw-26-27

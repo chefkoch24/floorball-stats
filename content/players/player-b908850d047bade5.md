@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Samuel Savka
 Category: players
 Slug: player-b908850d047bade5
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 0
-rank: 305
+rank: 307
 season: sk-26-27

@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Vanessa Basler
 Category: players
 Slug: player-f5a86c7d0ea21842

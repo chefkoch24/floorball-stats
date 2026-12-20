@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Jael Fassler
 Category: players
 Slug: player-c3d81de1facc6523

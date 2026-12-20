@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Marian Thomas
 Category: players
 Slug: player-354f2cfab24c3b41
@@ -11,7 +11,7 @@ season_count: 2
 current_season: 26-27
 current_season_is_tournament: no
 previous_season: 25-26
-current_games: 2
+current_games: 3
 current_goals: 0
 current_assists: 0
 current_points: 0
@@ -26,7 +26,7 @@ playoff_goals: 0
 playoff_assists: 0
 playoff_points: 0
 playoff_pim: 0
-cup_games: 0
+cup_games: 1
 cup_goals: 0
 cup_assists: 0
 cup_points: 0
@@ -41,7 +41,7 @@ career_goals: 2
 career_assists: 1
 career_points: 3
 career_pim: 4
-history_rows_csv: 26-27|regular-season|Germany|UHC Sparkasse Weißenfels|2|0|0|0|0||25-26|playoffs|Germany|UHC Sparkasse Weißenfels|11|2|0|2|2||25-26|regular-season|Germany|UHC Sparkasse Weißenfels|17|0|1|1|2
+history_rows_csv: 26-27|regular-season|Germany|UHC Sparkasse Weißenfels|2|0|0|0|0||26-27|cup|Germany|UHC Sparkasse Weißenfels|1|0|0|0|0||25-26|playoffs|Germany|UHC Sparkasse Weißenfels|11|2|0|2|2||25-26|regular-season|Germany|UHC Sparkasse Weißenfels|17|0|1|1|2
 assists: 0
 games: 2
 goals: 0

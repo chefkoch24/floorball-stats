@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Leon Schweiger
 Category: players
 Slug: player-f252c2eb281c7eba
@@ -11,10 +11,10 @@ season_count: 4
 current_season: 26-27
 current_season_is_tournament: no
 previous_season: 25-26
-current_games: 9
-current_goals: 11
-current_assists: 4
-current_points: 15
+current_games: 10
+current_goals: 13
+current_assists: 5
+current_points: 18
 current_pim: 4
 regular_games: 8
 regular_goals: 8
@@ -26,10 +26,10 @@ playoff_goals: 0
 playoff_assists: 0
 playoff_points: 0
 playoff_pim: 0
-cup_games: 1
-cup_goals: 3
-cup_assists: 0
-cup_points: 3
+cup_games: 2
+cup_goals: 5
+cup_assists: 1
+cup_points: 6
 cup_pim: 0
 previous_games: 9
 previous_goals: 8
@@ -41,7 +41,7 @@ career_goals: 19
 career_assists: 11
 career_points: 30
 career_pim: 12
-history_rows_csv: 26-27|regular-season|Germany|Berlin Rockets|8|8|4|12|4||26-27|cup|Germany|Berlin Rockets|1|3|0|3|0||25-26|regular-season|Germany|Berlin Rockets|9|8|6|14|6||wfc-2026|tournament|IFF WFC|Estonia|2|2|0|2|2||wfc-2024|tournament|IFF WFC|Estonia|6|1|1|2|0
+history_rows_csv: 26-27|regular-season|Germany|Berlin Rockets|8|8|4|12|4||26-27|cup|Germany|Berlin Rockets|2|5|1|6|0||25-26|regular-season|Germany|Berlin Rockets|9|8|6|14|6||wfc-2026|tournament|IFF WFC|Estonia|2|2|0|2|2||wfc-2024|tournament|IFF WFC|Estonia|6|1|1|2|0
 assists: 4
 games: 8
 goals: 8

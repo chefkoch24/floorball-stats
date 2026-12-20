@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Tuomas Mattila
 Category: players
 Slug: player-f4365748edc5bf54
@@ -49,5 +49,5 @@ penalties: 1
 phase: regular-season
 pim: 2
 points: 4
-rank: 142
+rank: 144
 season: fi-26-27

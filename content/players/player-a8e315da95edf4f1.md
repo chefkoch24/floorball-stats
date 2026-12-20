@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Alan Fliegner
 Category: players
 Slug: player-a8e315da95edf4f1
@@ -11,7 +11,7 @@ season_count: 1
 current_season: 26-27
 current_season_is_tournament: no
 previous_season: n.a.
-current_games: 12
+current_games: 13
 current_goals: 1
 current_assists: 2
 current_points: 3
@@ -26,7 +26,7 @@ playoff_goals: 0
 playoff_assists: 0
 playoff_points: 0
 playoff_pim: 0
-cup_games: 1
+cup_games: 2
 cup_goals: 0
 cup_assists: 0
 cup_points: 0
@@ -41,7 +41,7 @@ career_goals: 1
 career_assists: 2
 career_points: 3
 career_pim: 0
-history_rows_csv: 26-27|regular-season|Germany|Berlin Rockets|11|1|2|3|0||26-27|cup|Germany|Berlin Rockets|1|0|0|0|0
+history_rows_csv: 26-27|regular-season|Germany|Berlin Rockets|11|1|2|3|0||26-27|cup|Germany|Berlin Rockets|2|0|0|0|0
 assists: 2
 games: 11
 goals: 1

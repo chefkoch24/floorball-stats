@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Rendl Andrej
 Category: players
 Slug: player-de8a13d29eb91d57
@@ -11,16 +11,16 @@ season_count: 2
 current_season: sk-26-27
 current_season_is_tournament: no
 previous_season: sk-25-26
-current_games: 4
+current_games: 5
 current_goals: 1
 current_assists: 2
 current_points: 3
-current_pim: 2
-regular_games: 4
+current_pim: 4
+regular_games: 5
 regular_goals: 1
 regular_assists: 2
 regular_points: 3
-regular_pim: 2
+regular_pim: 4
 playoff_games: 0
 playoff_goals: 0
 playoff_assists: 0
@@ -36,18 +36,18 @@ previous_goals: 7
 previous_assists: 11
 previous_points: 18
 previous_pim: 14
-career_games: 36
+career_games: 37
 career_goals: 8
 career_assists: 13
 career_points: 21
-career_pim: 16
-history_rows_csv: sk-26-27|regular-season|Slovakia|1. FBC Trenčín|4|1|2|3|2||sk-25-26|playoffs|Slovakia|1. FBC Trenčín|10|3|1|4|2||sk-25-26|regular-season|Slovakia|1. FBC Trenčín|22|4|10|14|12
+career_pim: 18
+history_rows_csv: sk-26-27|regular-season|Slovakia|1. FBC Trenčín|5|1|2|3|4||sk-25-26|playoffs|Slovakia|1. FBC Trenčín|10|3|1|4|2||sk-25-26|regular-season|Slovakia|1. FBC Trenčín|22|4|10|14|12
 assists: 2
-games: 4
+games: 5
 goals: 1
-penalties: 1
+penalties: 2
 phase: regular-season
-pim: 2
+pim: 4
 points: 3
-rank: 141
+rank: 144
 season: sk-26-27

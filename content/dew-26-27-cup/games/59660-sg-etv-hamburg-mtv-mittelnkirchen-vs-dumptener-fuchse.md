@@ -6,25 +6,25 @@ type: game
 game_id: 59660
 home_team: SG ETV Hamburg/ MTV Mittelnkirchen
 away_team: Dümptener Füchse
-attendance: None
-away_goal_diffs_csv: 
-away_goal_minutes_csv: 
+attendance: 67.0
+away_goal_diffs_csv: -1,-1,-1
+away_goal_minutes_csv: 3.2,38.55,56.07
 away_major_penalty_minutes_csv: 
 away_penalty_ends_csv: 
 away_penalty_goals_csv: 
 away_penalty_minutes_csv: 
 competition_name: FD-Pokal Damen
-game_events_b64: 
-game_events_count: 0
-game_state: scheduled
-game_status: Scheduled
-home_goal_diffs_csv: 
-home_goal_minutes_csv: 
+game_events_b64: W3sibWludXRlIjoiMDM6MTIiLCJwZXJpb2QiOjEsInRlYW0iOiJEw7xtcHRlbmVyIEbDvGNoc2UiLCJzaWRlIjoiYXdheSIsInNjb3JlIjoiMDoxIiwiZXZlbnRfa2luZCI6ImdvYWwiLCJ0aXRsZSI6Ik1hcmxhIExlaHJpbmdlciIsInRpdGxlX3VpZCI6InBsYXllci1jYjY2OGY0OTc3MjdkZDAxIiwiYXNzaXN0IjoiTGF1cmEgR8O2YmVsIiwiYXNzaXN0X3VpZCI6InBsYXllci02ZjBlYmJlZTBmNDkxYjY0IiwidGFnIjoicmVndWxhciJ9LHsibWludXRlIjoiMTI6MDciLCJwZXJpb2QiOjEsInRlYW0iOiJTRyBFVFYgSGFtYnVyZy8gTVRWIE1pdHRlbG5raXJjaGVuIiwic2lkZSI6ImhvbWUiLCJzY29yZSI6IjE6MSIsImV2ZW50X2tpbmQiOiJnb2FsIiwidGl0bGUiOiJKZXNzaWNhIFNjaHVseiIsInRpdGxlX3VpZCI6bnVsbCwiYXNzaXN0IjoiTHVpc2EgRGllc2VuZXIiLCJhc3Npc3RfdWlkIjpudWxsLCJ0YWciOiJyZWd1bGFyIn0seyJtaW51dGUiOiIyMDowMCIsInBlcmlvZCI6MSwidGVhbSI6bnVsbCwic2lkZSI6ImJyZWFrIiwic2NvcmUiOm51bGwsImV2ZW50X2tpbmQiOiJicmVhayIsInRpdGxlIjoiRW5kIDFzdCBwZXJpb2QiLCJhc3Npc3QiOm51bGwsInRhZyI6bnVsbH0seyJtaW51dGUiOiIxODozMyIsInBlcmlvZCI6MiwidGVhbSI6IkTDvG1wdGVuZXIgRsO8Y2hzZSIsInNpZGUiOiJhd2F5Iiwic2NvcmUiOiIxOjIiLCJldmVudF9raW5kIjoiZ29hbCIsInRpdGxlIjoiTWlsYSBTdHLDvG5nbWFubiIsInRpdGxlX3VpZCI6InBsYXllci03Zjg2NjMzOGFhYmNlZTY5IiwiYXNzaXN0IjoiSmFuaWthIFdpbGxpbmdtYW5uIiwiYXNzaXN0X3VpZCI6InBsYXllci0wOTQ5ZjU3ODdkZWMzNzgxIiwidGFnIjoicmVndWxhciJ9LHsibWludXRlIjoiNDA6MDAiLCJwZXJpb2QiOjIsInRlYW0iOm51bGwsInNpZGUiOiJicmVhayIsInNjb3JlIjpudWxsLCJldmVudF9raW5kIjoiYnJlYWsiLCJ0aXRsZSI6IkVuZCAybmQgcGVyaW9kIiwiYXNzaXN0IjpudWxsLCJ0YWciOm51bGx9LHsibWludXRlIjoiMTE6MzQiLCJwZXJpb2QiOjMsInRlYW0iOiJTRyBFVFYgSGFtYnVyZy8gTVRWIE1pdHRlbG5raXJjaGVuIiwic2lkZSI6ImhvbWUiLCJzY29yZSI6IjI6MiIsImV2ZW50X2tpbmQiOiJnb2FsIiwidGl0bGUiOiJMdWlzYSBEaWVzZW5lciIsInRpdGxlX3VpZCI6bnVsbCwiYXNzaXN0IjoiSmVzc2ljYSBTY2h1bHoiLCJhc3Npc3RfdWlkIjpudWxsLCJ0YWciOiJyZWd1bGFyIn0seyJtaW51dGUiOiIxNjowNCIsInBlcmlvZCI6MywidGVhbSI6IkTDvG1wdGVuZXIgRsO8Y2hzZSIsInNpZGUiOiJhd2F5Iiwic2NvcmUiOiIyOjMiLCJldmVudF9raW5kIjoiZ29hbCIsInRpdGxlIjoiSmFuaWthIFdpbGxpbmdtYW5uIiwidGl0bGVfdWlkIjoicGxheWVyLTA5NDlmNTc4N2RlYzM3ODEiLCJhc3Npc3QiOiJXaW5vbmEgSsO8cmdlbnMiLCJhc3Npc3RfdWlkIjoicGxheWVyLTMxZmExYjE5Zjc3YmNjODUiLCJ0YWciOiJyZWd1bGFyIn0seyJtaW51dGUiOiIxNzo1MCIsInBlcmlvZCI6MywidGVhbSI6IlNHIEVUViBIYW1idXJnLyBNVFYgTWl0dGVsbmtpcmNoZW4iLCJzaWRlIjoiaG9tZSIsInNjb3JlIjoiMzozIiwiZXZlbnRfa2luZCI6ImdvYWwiLCJ0aXRsZSI6Ik1hbGluIExvbmdhcmR0IiwidGl0bGVfdWlkIjpudWxsLCJhc3Npc3QiOiJLaXNhIHZvbiBTdMO8bHBuYWdlbCIsImFzc2lzdF91aWQiOm51bGwsInRhZyI6InJlZ3VsYXIifSx7Im1pbnV0ZSI6IjYwOjAwIiwicGVyaW9kIjozLCJ0ZWFtIjpudWxsLCJzaWRlIjoiYnJlYWsiLCJzY29yZSI6bnVsbCwiZXZlbnRfa2luZCI6ImJyZWFrIiwidGl0bGUiOiJFbmQgb2YgcmVndWxhdGlvbiIsImFzc2lzdCI6bnVsbCwidGFnIjpudWxsfSx7Im1pbnV0ZSI6Ik9UIDA3OjIzIiwicGVyaW9kIjo0LCJ0ZWFtIjoiU0cgRVRWIEhhbWJ1cmcvIE1UViBNaXR0ZWxua2lyY2hlbiIsInNpZGUiOiJob21lIiwic2NvcmUiOiI0OjMiLCJldmVudF9raW5kIjoiZ29hbCIsInRpdGxlIjoiTWFsaW4gTG9uZ2FyZHQiLCJ0aXRsZV91aWQiOm51bGwsImFzc2lzdCI6Ik1hcmlhIEthcHRlaW5hIiwiYXNzaXN0X3VpZCI6bnVsbCwidGFnIjoicmVndWxhciJ9XQ==
+game_events_count: 10
+game_state: played
+game_status: match_record_closed
+home_goal_diffs_csv: 0,0,0,1
+home_goal_minutes_csv: 12.12,51.57,57.83,67.38
 home_major_penalty_minutes_csv: 
 home_penalty_ends_csv: 
 home_penalty_goals_csv: 
 home_penalty_minutes_csv: 
-ingame_status: None
+ingame_status: extratime
 pregame_h2h_away_split_goal_diff_per_game: 0.0
 pregame_h2h_away_split_points_per_game: 0.0
 pregame_h2h_common_away_goal_diff_per_game: n.a.
@@ -72,13 +72,13 @@ pregame_h2h_special_away_pk_eff: n.a.
 pregame_h2h_special_away_pp_eff: n.a.
 pregame_h2h_special_home_pk_eff: n.a.
 pregame_h2h_special_home_pp_eff: n.a.
-result_string: None
+result_string: 4:3 n.V.
 start_time: 13:00
-timeline_away_goals_csv: 0
-timeline_diffs_csv: 0
-timeline_home_goals_csv: 0
-timeline_max_minute: 60.0
-timeline_minutes_csv: 0.0
+timeline_away_goals_csv: 0,1,1,2,2,3,3,3
+timeline_diffs_csv: 0,-1,0,-1,0,-1,0,1
+timeline_home_goals_csv: 0,0,1,1,2,2,3,4
+timeline_max_minute: 70.0
+timeline_minutes_csv: 0.0,3.2,12.12,38.55,51.57,56.07,57.83,67.38
 tournament_stage_label: Round 2
 tournament_stage_type: elimination
 home_away_points: 0
@@ -90,40 +90,40 @@ home_boxplay_second_period: 0
 home_boxplay_seconds: 0
 home_boxplay_third_period: 0
 home_close_game_loss: 0
-home_close_game_overtime: 0
-home_close_game_win: 0
-home_draws: 1
-home_equalizer_goals: 0
+home_close_game_overtime: 1
+home_close_game_win: 1
+home_draws: 0
+home_equalizer_goals: 3
 home_equalizer_goals_against: 0
 home_first_goal_of_match: 0
-home_first_goal_of_match_against: 0
-home_games: 0
-home_goal_difference: 0
-home_goals: 0
-home_goals_against: 0
+home_first_goal_of_match_against: 1
+home_games: 1
+home_goal_difference: 1
+home_goals: 4
+home_goals_against: 3
 home_goals_against_away: 0
-home_goals_against_home: 0
+home_goals_against_home: 3
 home_goals_against_in_boxplay: 0
 home_goals_against_in_powerplay: 0
 home_goals_away: 0
-home_goals_home: 0
+home_goals_home: 4
 home_goals_in_boxplay: 0
-home_goals_in_first_period: 0
-home_goals_in_first_period_against: 0
-home_goals_in_overtime: 0
+home_goals_in_first_period: 1
+home_goals_in_first_period_against: 1
+home_goals_in_overtime: 1
 home_goals_in_overtime_against: 0
 home_goals_in_penalty_shootout: 0
 home_goals_in_penalty_shootout_against: 0
 home_goals_in_powerplay: 0
 home_goals_in_second_period: 0
-home_goals_in_second_period_against: 0
-home_goals_in_third_period: 0
-home_goals_in_third_period_against: 0
-home_home_points: 1
+home_goals_in_second_period_against: 1
+home_goals_in_third_period: 2
+home_goals_in_third_period_against: 1
+home_home_points: 2
 home_loss_1: 0
 home_losses: 0
 home_over_time_losses: 0
-home_over_time_wins: 0
+home_over_time_wins: 1
 home_penalties: 0
 home_penalty_10: 0
 home_penalty_2: 0
@@ -137,14 +137,14 @@ home_penalty_shootout_wins: 0
 home_penalty_shot_goals: 0
 home_penalty_shot_goals_against: 0
 home_penalty_third_period: 0
-home_points: 1
-home_points_after_55_min: 0
-home_points_after_58_min: 0
-home_points_after_59_min: 0
-home_points_after_first_period: 0
+home_points: 2
+home_points_after_55_min: 2
+home_points_after_58_min: 2
+home_points_after_59_min: 2
+home_points_after_first_period: 1
 home_points_after_second_period: 0
-home_points_after_third_period: 0
-home_points_max_difference_2: 0
+home_points_after_third_period: 1
+home_points_max_difference_2: 2
 home_points_more_2_difference: 0
 home_powerplay: 0
 home_powerplay_efficiency: n.a.
@@ -153,9 +153,9 @@ home_powerplay_overtime: 0
 home_powerplay_second_period: 0
 home_powerplay_seconds: 0
 home_powerplay_third_period: 0
-home_take_the_lead_goals: 0
-home_take_the_lead_goals_against: 0
-home_win_1: 0
+home_take_the_lead_goals: 1
+home_take_the_lead_goals_against: 3
+home_win_1: 1
 home_wins: 0
 away_away_points: 1
 away_boxplay: 0
@@ -165,40 +165,40 @@ away_boxplay_overtime: 0
 away_boxplay_second_period: 0
 away_boxplay_seconds: 0
 away_boxplay_third_period: 0
-away_close_game_loss: 0
-away_close_game_overtime: 0
+away_close_game_loss: 1
+away_close_game_overtime: 1
 away_close_game_win: 0
-away_draws: 1
+away_draws: 0
 away_equalizer_goals: 0
-away_equalizer_goals_against: 0
-away_first_goal_of_match: 0
+away_equalizer_goals_against: 3
+away_first_goal_of_match: 1
 away_first_goal_of_match_against: 0
-away_games: 0
-away_goal_difference: 0
-away_goals: 0
-away_goals_against: 0
-away_goals_against_away: 0
+away_games: 1
+away_goal_difference: -1
+away_goals: 3
+away_goals_against: 4
+away_goals_against_away: 4
 away_goals_against_home: 0
 away_goals_against_in_boxplay: 0
 away_goals_against_in_powerplay: 0
-away_goals_away: 0
+away_goals_away: 3
 away_goals_home: 0
 away_goals_in_boxplay: 0
-away_goals_in_first_period: 0
-away_goals_in_first_period_against: 0
+away_goals_in_first_period: 1
+away_goals_in_first_period_against: 1
 away_goals_in_overtime: 0
-away_goals_in_overtime_against: 0
+away_goals_in_overtime_against: 1
 away_goals_in_penalty_shootout: 0
 away_goals_in_penalty_shootout_against: 0
 away_goals_in_powerplay: 0
-away_goals_in_second_period: 0
+away_goals_in_second_period: 1
 away_goals_in_second_period_against: 0
-away_goals_in_third_period: 0
-away_goals_in_third_period_against: 0
+away_goals_in_third_period: 1
+away_goals_in_third_period_against: 2
 away_home_points: 0
-away_loss_1: 0
+away_loss_1: 1
 away_losses: 0
-away_over_time_losses: 0
+away_over_time_losses: 1
 away_over_time_wins: 0
 away_penalties: 0
 away_penalty_10: 0
@@ -214,13 +214,13 @@ away_penalty_shot_goals: 0
 away_penalty_shot_goals_against: 0
 away_penalty_third_period: 0
 away_points: 1
-away_points_after_55_min: 0
-away_points_after_58_min: 0
-away_points_after_59_min: 0
-away_points_after_first_period: 0
-away_points_after_second_period: 0
-away_points_after_third_period: 0
-away_points_max_difference_2: 0
+away_points_after_55_min: 1
+away_points_after_58_min: 1
+away_points_after_59_min: 1
+away_points_after_first_period: 1
+away_points_after_second_period: 3
+away_points_after_third_period: 1
+away_points_max_difference_2: 1
 away_points_more_2_difference: 0
 away_powerplay: 0
 away_powerplay_efficiency: n.a.
@@ -229,8 +229,8 @@ away_powerplay_overtime: 0
 away_powerplay_second_period: 0
 away_powerplay_seconds: 0
 away_powerplay_third_period: 0
-away_take_the_lead_goals: 0
-away_take_the_lead_goals_against: 0
+away_take_the_lead_goals: 3
+away_take_the_lead_goals_against: 1
 away_win_1: 0
 away_wins: 0
 home_pregame_boxplay: 0

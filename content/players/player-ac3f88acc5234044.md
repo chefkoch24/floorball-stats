@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Streďanská Linda
 Category: players
 Slug: player-ac3f88acc5234044
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 1
-rank: 119
+rank: 124
 season: skw-26-27

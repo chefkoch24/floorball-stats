@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Iida Toikka
 Category: players
 Slug: player-c5ba0b0bf40e2fd7
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 1
-rank: 194
+rank: 195
 season: fiw-26-27

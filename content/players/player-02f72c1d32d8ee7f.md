@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: NO. Schnell
 Category: players
 Slug: player-02f72c1d32d8ee7f

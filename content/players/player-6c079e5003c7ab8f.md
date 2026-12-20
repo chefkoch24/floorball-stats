@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Petruš Branislav
 Category: players
 Slug: player-6c079e5003c7ab8f
@@ -49,5 +49,5 @@ penalties: 4
 phase: regular-season
 pim: 8
 points: 2
-rank: 149
+rank: 154
 season: sk-26-27

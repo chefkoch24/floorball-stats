@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Adam Forslöv
 Category: players
 Slug: player-d4b04477d816a3ca

@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Peter Hrabčák
 Category: players
 Slug: player-06a8bcabcf0924ba
@@ -11,15 +11,15 @@ season_count: 1
 current_season: sk-26-27
 current_season_is_tournament: no
 previous_season: n.a.
-current_games: 8
-current_goals: 4
+current_games: 9
+current_goals: 5
 current_assists: 6
-current_points: 10
+current_points: 11
 current_pim: 12
-regular_games: 8
-regular_goals: 4
+regular_games: 9
+regular_goals: 5
 regular_assists: 6
-regular_points: 10
+regular_points: 11
 regular_pim: 12
 playoff_games: 0
 playoff_goals: 0
@@ -36,18 +36,18 @@ previous_goals: 0
 previous_assists: 0
 previous_points: 0
 previous_pim: 0
-career_games: 8
-career_goals: 4
+career_games: 9
+career_goals: 5
 career_assists: 6
-career_points: 10
+career_points: 11
 career_pim: 12
-history_rows_csv: sk-26-27|regular-season|Slovakia|FBC Predator Sabinov|8|4|6|10|12
+history_rows_csv: sk-26-27|regular-season|Slovakia|FBC Predator Sabinov|9|5|6|11|12
 assists: 6
-games: 8
-goals: 4
+games: 9
+goals: 5
 penalties: 6
 phase: regular-season
 pim: 12
-points: 10
-rank: 58
+points: 11
+rank: 54
 season: sk-26-27

@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Nikola Kašparová
 Category: players
 Slug: player-c0f1b96e3c06123b

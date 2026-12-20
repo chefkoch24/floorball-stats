@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Lazor Alex
 Category: players
 Slug: player-a5c4e1bf6e98c6f3
@@ -11,15 +11,15 @@ season_count: 2
 current_season: sk-26-27
 current_season_is_tournament: no
 previous_season: sk-25-26
-current_games: 12
-current_goals: 13
-current_assists: 8
-current_points: 21
+current_games: 13
+current_goals: 14
+current_assists: 10
+current_points: 24
 current_pim: 6
-regular_games: 12
-regular_goals: 13
-regular_assists: 8
-regular_points: 21
+regular_games: 13
+regular_goals: 14
+regular_assists: 10
+regular_points: 24
 regular_pim: 6
 playoff_games: 0
 playoff_goals: 0
@@ -36,18 +36,18 @@ previous_goals: 23
 previous_assists: 12
 previous_points: 35
 previous_pim: 6
-career_games: 34
-career_goals: 36
-career_assists: 20
-career_points: 56
+career_games: 35
+career_goals: 37
+career_assists: 22
+career_points: 59
 career_pim: 12
-history_rows_csv: sk-26-27|regular-season|Slovakia|VŠK FTVŠ UK Hurikán Bratislava|12|13|8|21|6||sk-25-26|regular-season|Slovakia|TEMPISH CAPITOL Floorball Club|22|23|12|35|6
-assists: 8
-games: 12
-goals: 13
+history_rows_csv: sk-26-27|regular-season|Slovakia|VŠK FTVŠ UK Hurikán Bratislava|13|14|10|24|6||sk-25-26|regular-season|Slovakia|TEMPISH CAPITOL Floorball Club|22|23|12|35|6
+assists: 10
+games: 13
+goals: 14
 penalties: 3
 phase: regular-season
 pim: 6
-points: 21
-rank: 13
+points: 24
+rank: 11
 season: sk-26-27

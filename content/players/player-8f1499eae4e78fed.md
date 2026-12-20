@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Tuukka Korhonen
 Category: players
 Slug: player-8f1499eae4e78fed
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 8
-rank: 73
+rank: 84
 season: sk-26-27

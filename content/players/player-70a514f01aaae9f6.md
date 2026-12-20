@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Tomas Nushart
 Category: players
 Slug: player-70a514f01aaae9f6
@@ -11,7 +11,7 @@ season_count: 1
 current_season: 26-27
 current_season_is_tournament: no
 previous_season: n.a.
-current_games: 14
+current_games: 15
 current_goals: 13
 current_assists: 7
 current_points: 20
@@ -26,7 +26,7 @@ playoff_goals: 0
 playoff_assists: 0
 playoff_points: 0
 playoff_pim: 0
-cup_games: 1
+cup_games: 2
 cup_goals: 0
 cup_assists: 0
 cup_points: 0
@@ -41,7 +41,7 @@ career_goals: 13
 career_assists: 7
 career_points: 20
 career_pim: 0
-history_rows_csv: 26-27|regular-season|Germany|Unihockey Igels Dresden|13|13|7|20|0||26-27|cup|Germany|Unihockey Igels Dresden|1|0|0|0|0
+history_rows_csv: 26-27|regular-season|Germany|Unihockey Igels Dresden|13|13|7|20|0||26-27|cup|Germany|Unihockey Igels Dresden|2|0|0|0|0
 assists: 7
 games: 13
 goals: 13

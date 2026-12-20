@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Faktorová Alexandra
 Category: players
 Slug: player-406e545e7bfb4b00
@@ -11,15 +11,15 @@ season_count: 1
 current_season: skw-26-27
 current_season_is_tournament: no
 previous_season: n.a.
-current_games: 10
-current_goals: 7
-current_assists: 6
-current_points: 13
+current_games: 11
+current_goals: 9
+current_assists: 9
+current_points: 18
 current_pim: 0
-regular_games: 10
-regular_goals: 7
-regular_assists: 6
-regular_points: 13
+regular_games: 11
+regular_goals: 9
+regular_assists: 9
+regular_points: 18
 regular_pim: 0
 playoff_games: 0
 playoff_goals: 0
@@ -36,18 +36,18 @@ previous_goals: 0
 previous_assists: 0
 previous_points: 0
 previous_pim: 0
-career_games: 10
-career_goals: 7
-career_assists: 6
-career_points: 13
+career_games: 11
+career_goals: 9
+career_assists: 9
+career_points: 18
 career_pim: 0
-history_rows_csv: skw-26-27|regular-season|Slovakia Women|MKŠS FBK Kysucké Nové Mesto|10|7|6|13|0
-assists: 6
-games: 10
-goals: 7
+history_rows_csv: skw-26-27|regular-season|Slovakia Women|MKŠS FBK Kysucké Nové Mesto|11|9|9|18|0
+assists: 9
+games: 11
+goals: 9
 penalties: 0
 phase: regular-season
 pim: 0
-points: 13
-rank: 19
+points: 18
+rank: 13
 season: skw-26-27

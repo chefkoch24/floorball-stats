@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Martin Sulc
 Category: players
 Slug: player-9520c85c0df7d1b2
@@ -11,10 +11,10 @@ season_count: 2
 current_season: 26-27
 current_season_is_tournament: no
 previous_season: cz-25-26
-current_games: 14
-current_goals: 3
+current_games: 15
+current_goals: 4
 current_assists: 4
-current_points: 7
+current_points: 8
 current_pim: 4
 regular_games: 13
 regular_goals: 3
@@ -26,10 +26,10 @@ playoff_goals: 0
 playoff_assists: 0
 playoff_points: 0
 playoff_pim: 0
-cup_games: 1
-cup_goals: 0
+cup_games: 2
+cup_goals: 1
 cup_assists: 0
-cup_points: 0
+cup_points: 1
 cup_pim: 0
 previous_games: 22
 previous_goals: 2
@@ -41,7 +41,7 @@ career_goals: 5
 career_assists: 6
 career_points: 11
 career_pim: 10
-history_rows_csv: 26-27|regular-season|Germany|SSF Dragons Bonn|13|3|4|7|4||26-27|cup|Germany|SSF Dragons Bonn|1|0|0|0|0||cz-25-26|playoffs|Czech Republic|FBC ČPP Bystroň Group OSTRAVA|2|0|0|0|2||cz-25-26|regular-season|Czech Republic|FBC ČPP Bystroň Group OSTRAVA|20|2|2|4|4
+history_rows_csv: 26-27|regular-season|Germany|SSF Dragons Bonn|13|3|4|7|4||26-27|cup|Germany|SSF Dragons Bonn|2|1|0|1|0||cz-25-26|playoffs|Czech Republic|FBC ČPP Bystroň Group OSTRAVA|2|0|0|0|2||cz-25-26|regular-season|Czech Republic|FBC ČPP Bystroň Group OSTRAVA|20|2|2|4|4
 assists: 4
 games: 13
 goals: 3

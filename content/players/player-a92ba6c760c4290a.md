@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Matúš Gajdošík
 Category: players
 Slug: player-a92ba6c760c4290a
@@ -11,15 +11,15 @@ season_count: 2
 current_season: sk-26-27
 current_season_is_tournament: no
 previous_season: sk-25-26
-current_games: 11
-current_goals: 0
+current_games: 12
+current_goals: 1
 current_assists: 2
-current_points: 2
+current_points: 3
 current_pim: 4
-regular_games: 11
-regular_goals: 0
+regular_games: 12
+regular_goals: 1
 regular_assists: 2
-regular_points: 2
+regular_points: 3
 regular_pim: 4
 playoff_games: 0
 playoff_goals: 0
@@ -36,18 +36,18 @@ previous_goals: 0
 previous_assists: 2
 previous_points: 2
 previous_pim: 6
-career_games: 31
-career_goals: 0
+career_games: 32
+career_goals: 1
 career_assists: 4
-career_points: 4
+career_points: 5
 career_pim: 10
-history_rows_csv: sk-26-27|regular-season|Slovakia|FBK Nižná|11|0|2|2|4||sk-25-26|playoffs|Slovakia|FBK Nižná|3|0|0|0|0||sk-25-26|regular-season|Slovakia|FBK Nižná|17|0|2|2|6
+history_rows_csv: sk-26-27|regular-season|Slovakia|FBK Nižná|12|1|2|3|4||sk-25-26|playoffs|Slovakia|FBK Nižná|3|0|0|0|0||sk-25-26|regular-season|Slovakia|FBK Nižná|17|0|2|2|6
 assists: 2
-games: 11
-goals: 0
+games: 12
+goals: 1
 penalties: 2
 phase: regular-season
 pim: 4
-points: 2
-rank: 164
+points: 3
+rank: 140
 season: sk-26-27

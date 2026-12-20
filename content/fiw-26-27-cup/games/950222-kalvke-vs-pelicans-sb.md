@@ -6,7 +6,7 @@ type: game
 game_id: 950222
 home_team: KalvKe
 away_team: Pelicans SB
-attendance: 51.0
+attendance: 51
 away_goal_diffs_csv: 0,0,-1,-2,-3,-4
 away_goal_minutes_csv: 10.47,23.62,40.4,40.77,42.25,48.18
 away_major_penalty_minutes_csv: 

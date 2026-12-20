@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Olli Jokela
 Category: players
 Slug: player-7077dd3c5feda5d6
@@ -49,5 +49,5 @@ penalties: 1
 phase: regular-season
 pim: 2
 points: 5
-rank: 118
+rank: 122
 season: fi-26-27

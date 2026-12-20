@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Ilmari Saarinen
 Category: players
 Slug: player-38ca4d42ef74eb75
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 1
-rank: 199
+rank: 201
 season: fi-26-27

@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Julia Turunen
 Category: players
 Slug: player-c6c628920ba420df
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 4
-rank: 113
+rank: 115
 season: fiw-26-27

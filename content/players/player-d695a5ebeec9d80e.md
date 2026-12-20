@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Yvonne Rädler
 Category: players
 Slug: player-d695a5ebeec9d80e

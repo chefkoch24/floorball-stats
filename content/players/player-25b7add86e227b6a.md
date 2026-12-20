@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Liinu Koivisto
 Category: players
 Slug: player-25b7add86e227b6a
@@ -11,15 +11,15 @@ season_count: 1
 current_season: fiw-26-27
 current_season_is_tournament: no
 previous_season: n.a.
-current_games: 11
-current_goals: 13
+current_games: 12
+current_goals: 15
 current_assists: 8
-current_points: 21
+current_points: 23
 current_pim: 0
-regular_games: 11
-regular_goals: 13
+regular_games: 12
+regular_goals: 15
 regular_assists: 8
-regular_points: 21
+regular_points: 23
 regular_pim: 0
 playoff_games: 0
 playoff_goals: 0
@@ -36,18 +36,18 @@ previous_goals: 0
 previous_assists: 0
 previous_points: 0
 previous_pim: 0
-career_games: 11
-career_goals: 13
+career_games: 12
+career_goals: 15
 career_assists: 8
-career_points: 21
+career_points: 23
 career_pim: 0
-history_rows_csv: fiw-26-27|regular-season|Finland Women|SSRA|11|13|8|21|0
+history_rows_csv: fiw-26-27|regular-season|Finland Women|SSRA|12|15|8|23|0
 assists: 8
-games: 11
-goals: 13
+games: 12
+goals: 15
 penalties: 0
 phase: regular-season
 pim: 0
-points: 21
+points: 23
 rank: 7
 season: fiw-26-27

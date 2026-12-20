@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Mikael Kiukkonen
 Category: players
 Slug: player-7111eba0480c03ab
@@ -11,10 +11,10 @@ season_count: 2
 current_season: 26-27
 current_season_is_tournament: no
 previous_season: 25-26
-current_games: 13
-current_goals: 11
+current_games: 14
+current_goals: 13
 current_assists: 9
-current_points: 20
+current_points: 22
 current_pim: 2
 regular_games: 12
 regular_goals: 9
@@ -26,10 +26,10 @@ playoff_goals: 0
 playoff_assists: 0
 playoff_points: 0
 playoff_pim: 0
-cup_games: 1
-cup_goals: 2
+cup_games: 2
+cup_goals: 4
 cup_assists: 1
-cup_points: 3
+cup_points: 5
 cup_pim: 0
 previous_games: 23
 previous_goals: 23
@@ -41,7 +41,7 @@ career_goals: 32
 career_assists: 16
 career_points: 48
 career_pim: 2
-history_rows_csv: 26-27|regular-season|Germany|SSF Dragons Bonn|12|9|8|17|2||26-27|cup|Germany|SSF Dragons Bonn|1|2|1|3|0||25-26|playoffs|Germany|SSF Dragons Bonn|3|2|0|2|0||25-26|regular-season|Germany|SSF Dragons Bonn|20|21|8|29|0
+history_rows_csv: 26-27|regular-season|Germany|SSF Dragons Bonn|12|9|8|17|2||26-27|cup|Germany|SSF Dragons Bonn|2|4|1|5|0||25-26|playoffs|Germany|SSF Dragons Bonn|3|2|0|2|0||25-26|regular-season|Germany|SSF Dragons Bonn|20|21|8|29|0
 assists: 8
 games: 12
 goals: 9

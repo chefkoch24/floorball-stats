@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Filip Forman
 Category: players
 Slug: player-2cf4db881ec2143f

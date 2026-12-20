@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Sara Laaksonen
 Category: players
 Slug: player-04671b81ef18ebb4
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 11
-rank: 31
+rank: 34
 season: fiw-26-27

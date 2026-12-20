@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Daniel Baránek
 Category: players
 Slug: player-3c0f3693649ce6bb
@@ -11,15 +11,15 @@ season_count: 2
 current_season: sk-26-27
 current_season_is_tournament: no
 previous_season: sk-25-26
-current_games: 7
+current_games: 8
 current_goals: 3
-current_assists: 2
-current_points: 5
+current_assists: 3
+current_points: 6
 current_pim: 2
-regular_games: 7
+regular_games: 8
 regular_goals: 3
-regular_assists: 2
-regular_points: 5
+regular_assists: 3
+regular_points: 6
 regular_pim: 2
 playoff_games: 0
 playoff_goals: 0
@@ -36,18 +36,18 @@ previous_goals: 14
 previous_assists: 2
 previous_points: 16
 previous_pim: 4
-career_games: 35
+career_games: 36
 career_goals: 17
-career_assists: 4
-career_points: 21
+career_assists: 5
+career_points: 22
 career_pim: 6
-history_rows_csv: sk-26-27|regular-season|Slovakia|1. FBC Trenčín|7|3|2|5|2||sk-25-26|playoffs|Slovakia|1. FBC Trenčín|11|3|0|3|0||sk-25-26|regular-season|Slovakia|1. FBC Trenčín|17|11|2|13|4
-assists: 2
-games: 7
+history_rows_csv: sk-26-27|regular-season|Slovakia|1. FBC Trenčín|8|3|3|6|2||sk-25-26|playoffs|Slovakia|1. FBC Trenčín|11|3|0|3|0||sk-25-26|regular-season|Slovakia|1. FBC Trenčín|17|11|2|13|4
+assists: 3
+games: 8
 goals: 3
 penalties: 1
 phase: regular-season
 pim: 2
-points: 5
-rank: 103
+points: 6
+rank: 100
 season: sk-26-27

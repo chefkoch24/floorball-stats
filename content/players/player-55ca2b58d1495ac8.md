@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Michal Hložanka
 Category: players
 Slug: player-55ca2b58d1495ac8

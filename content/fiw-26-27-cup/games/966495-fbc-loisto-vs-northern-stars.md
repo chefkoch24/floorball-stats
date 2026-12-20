@@ -6,7 +6,7 @@ type: game
 game_id: 966495
 home_team: FBC Loisto
 away_team: Northern Stars
-attendance: None
+attendance: 1
 away_goal_diffs_csv: 
 away_goal_minutes_csv: 
 away_major_penalty_minutes_csv: 
@@ -16,8 +16,8 @@ away_penalty_minutes_csv:
 competition_name: Suomen Cup naiset
 game_events_b64: 
 game_events_count: 0
-game_state: scheduled
-game_status: Scheduled
+game_state: played
+game_status: Played
 home_goal_diffs_csv: 
 home_goal_minutes_csv: 
 home_major_penalty_minutes_csv: 
@@ -72,7 +72,7 @@ pregame_h2h_special_away_pk_eff: 100.0
 pregame_h2h_special_away_pp_eff: n.a.
 pregame_h2h_special_home_pk_eff: n.a.
 pregame_h2h_special_home_pp_eff: 100.0
-result_string: None
+result_string: 13:2
 start_time: 18:30
 timeline_away_goals_csv: 0
 timeline_diffs_csv: 0
@@ -93,21 +93,21 @@ home_boxplay_third_period: 0
 home_close_game_loss: 0
 home_close_game_overtime: 0
 home_close_game_win: 0
-home_draws: 1
+home_draws: 0
 home_equalizer_goals: 0
 home_equalizer_goals_against: 0
 home_first_goal_of_match: 0
 home_first_goal_of_match_against: 0
-home_games: 0
-home_goal_difference: 0
-home_goals: 0
-home_goals_against: 0
+home_games: 1
+home_goal_difference: 11
+home_goals: 13
+home_goals_against: 2
 home_goals_against_away: 0
-home_goals_against_home: 0
+home_goals_against_home: 2
 home_goals_against_in_boxplay: 0
 home_goals_against_in_powerplay: 0
 home_goals_away: 0
-home_goals_home: 0
+home_goals_home: 13
 home_goals_in_boxplay: 0
 home_goals_in_first_period: 0
 home_goals_in_first_period_against: 0
@@ -120,7 +120,7 @@ home_goals_in_second_period: 0
 home_goals_in_second_period_against: 0
 home_goals_in_third_period: 0
 home_goals_in_third_period_against: 0
-home_home_points: 1
+home_home_points: 3
 home_loss_1: 0
 home_losses: 0
 home_over_time_losses: 0
@@ -138,7 +138,7 @@ home_penalty_shootout_wins: 0
 home_penalty_shot_goals: 0
 home_penalty_shot_goals_against: 0
 home_penalty_third_period: 0
-home_points: 1
+home_points: 3
 home_points_after_55_min: 0
 home_points_after_58_min: 0
 home_points_after_59_min: 0
@@ -157,8 +157,8 @@ home_powerplay_third_period: 0
 home_take_the_lead_goals: 0
 home_take_the_lead_goals_against: 0
 home_win_1: 0
-home_wins: 0
-away_away_points: 1
+home_wins: 1
+away_away_points: 0
 away_boxplay: 0
 away_boxplay_efficiency: n.a.
 away_boxplay_first_period: 0
@@ -169,20 +169,20 @@ away_boxplay_third_period: 0
 away_close_game_loss: 0
 away_close_game_overtime: 0
 away_close_game_win: 0
-away_draws: 1
+away_draws: 0
 away_equalizer_goals: 0
 away_equalizer_goals_against: 0
 away_first_goal_of_match: 0
 away_first_goal_of_match_against: 0
-away_games: 0
-away_goal_difference: 0
-away_goals: 0
-away_goals_against: 0
-away_goals_against_away: 0
+away_games: 1
+away_goal_difference: -11
+away_goals: 2
+away_goals_against: 13
+away_goals_against_away: 13
 away_goals_against_home: 0
 away_goals_against_in_boxplay: 0
 away_goals_against_in_powerplay: 0
-away_goals_away: 0
+away_goals_away: 2
 away_goals_home: 0
 away_goals_in_boxplay: 0
 away_goals_in_first_period: 0
@@ -198,7 +198,7 @@ away_goals_in_third_period: 0
 away_goals_in_third_period_against: 0
 away_home_points: 0
 away_loss_1: 0
-away_losses: 0
+away_losses: 1
 away_over_time_losses: 0
 away_over_time_wins: 0
 away_penalties: 0
@@ -214,7 +214,7 @@ away_penalty_shootout_wins: 0
 away_penalty_shot_goals: 0
 away_penalty_shot_goals_against: 0
 away_penalty_third_period: 0
-away_points: 1
+away_points: 0
 away_points_after_55_min: 0
 away_points_after_58_min: 0
 away_points_after_59_min: 0

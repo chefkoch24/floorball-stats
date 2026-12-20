@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Matej Jendrisak
 Category: players
 Slug: player-23a654aa81ef253c

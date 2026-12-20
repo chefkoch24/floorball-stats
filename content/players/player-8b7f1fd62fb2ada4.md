@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Jozsef David Pirik
 Category: players
 Slug: player-8b7f1fd62fb2ada4
@@ -49,5 +49,5 @@ penalties: 1
 phase: regular-season
 pim: 2
 points: 0
-rank: 252
+rank: 256
 season: sk-26-27

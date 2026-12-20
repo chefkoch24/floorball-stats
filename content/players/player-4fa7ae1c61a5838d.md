@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Karo Kantola
 Category: players
 Slug: player-4fa7ae1c61a5838d
@@ -11,11 +11,11 @@ season_count: 1
 current_season: 26-27
 current_season_is_tournament: no
 previous_season: n.a.
-current_games: 11
-current_goals: 13
-current_assists: 7
-current_points: 20
-current_pim: 0
+current_games: 12
+current_goals: 14
+current_assists: 8
+current_points: 22
+current_pim: 2
 regular_games: 10
 regular_goals: 13
 regular_assists: 7
@@ -26,11 +26,11 @@ playoff_goals: 0
 playoff_assists: 0
 playoff_points: 0
 playoff_pim: 0
-cup_games: 1
-cup_goals: 0
-cup_assists: 0
-cup_points: 0
-cup_pim: 0
+cup_games: 2
+cup_goals: 1
+cup_assists: 1
+cup_points: 2
+cup_pim: 2
 previous_games: 0
 previous_goals: 0
 previous_assists: 0
@@ -41,7 +41,7 @@ career_goals: 13
 career_assists: 7
 career_points: 20
 career_pim: 0
-history_rows_csv: 26-27|regular-season|Germany|UHC Sparkasse Weißenfels|10|13|7|20|0||26-27|cup|Germany|UHC Sparkasse Weißenfels|1|0|0|0|0
+history_rows_csv: 26-27|regular-season|Germany|UHC Sparkasse Weißenfels|10|13|7|20|0||26-27|cup|Germany|UHC Sparkasse Weißenfels|2|1|1|2|2
 assists: 7
 games: 10
 goals: 13

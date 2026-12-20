@@ -328,6 +328,7 @@ home_pregame_points_against_nokian_krp: 1
 home_pregame_points_against_oilers: 0
 home_pregame_points_against_ols: 2
 home_pregame_points_against_spv: 0
+home_pregame_points_against_tps: 0
 home_pregame_points_max_difference_2: 5
 home_pregame_points_more_2_difference: 10
 home_pregame_points_per_game: 1.25

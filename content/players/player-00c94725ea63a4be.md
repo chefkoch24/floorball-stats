@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Luka Ainoa
 Category: players
 Slug: player-00c94725ea63a4be
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 4
-rank: 136
+rank: 137
 season: fi-26-27

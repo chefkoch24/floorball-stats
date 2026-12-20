@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Johannes Probst
 Category: players
 Slug: player-e78dda11616c03b8
@@ -11,7 +11,7 @@ season_count: 1
 current_season: 26-27
 current_season_is_tournament: no
 previous_season: n.a.
-current_games: 13
+current_games: 14
 current_goals: 7
 current_assists: 9
 current_points: 16
@@ -26,7 +26,7 @@ playoff_goals: 0
 playoff_assists: 0
 playoff_points: 0
 playoff_pim: 0
-cup_games: 1
+cup_games: 2
 cup_goals: 0
 cup_assists: 1
 cup_points: 1
@@ -41,7 +41,7 @@ career_goals: 7
 career_assists: 8
 career_points: 15
 career_pim: 6
-history_rows_csv: 26-27|regular-season|Germany|VfL Red Hocks Kaufering|12|7|8|15|6||26-27|cup|Germany|VfL Red Hocks Kaufering|1|0|1|1|2
+history_rows_csv: 26-27|regular-season|Germany|VfL Red Hocks Kaufering|12|7|8|15|6||26-27|cup|Germany|VfL Red Hocks Kaufering|2|0|1|1|2
 assists: 8
 games: 12
 goals: 7

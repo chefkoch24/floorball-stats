@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Klara Bachmann
 Category: players
 Slug: player-5bbf47c41a11aff2

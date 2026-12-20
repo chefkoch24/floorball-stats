@@ -442,6 +442,7 @@ away_pregame_points_against_nokian_krp: 1
 away_pregame_points_against_oilers: 0
 away_pregame_points_against_ols: 2
 away_pregame_points_against_spv: 0
+away_pregame_points_against_tps: 0
 away_pregame_points_max_difference_2: 2
 away_pregame_points_more_2_difference: 4
 away_pregame_points_per_game: 0.86

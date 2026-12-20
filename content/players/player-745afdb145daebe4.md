@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Miko Vaarimo
 Category: players
 Slug: player-745afdb145daebe4
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 9
-rank: 69
+rank: 70
 season: fi-26-27

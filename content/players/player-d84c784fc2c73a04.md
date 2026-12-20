@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Kriš Jozef
 Category: players
 Slug: player-d84c784fc2c73a04
@@ -11,15 +11,15 @@ season_count: 1
 current_season: sk-26-27
 current_season_is_tournament: no
 previous_season: n.a.
-current_games: 11
-current_goals: 6
+current_games: 12
+current_goals: 7
 current_assists: 4
-current_points: 10
+current_points: 11
 current_pim: 10
-regular_games: 11
-regular_goals: 6
+regular_games: 12
+regular_goals: 7
 regular_assists: 4
-regular_points: 10
+regular_points: 11
 regular_pim: 10
 playoff_games: 0
 playoff_goals: 0
@@ -36,18 +36,18 @@ previous_goals: 0
 previous_assists: 0
 previous_points: 0
 previous_pim: 0
-career_games: 11
-career_goals: 6
+career_games: 12
+career_goals: 7
 career_assists: 4
-career_points: 10
+career_points: 11
 career_pim: 10
-history_rows_csv: sk-26-27|regular-season|Slovakia|FBC Predator Sabinov|11|6|4|10|10
+history_rows_csv: sk-26-27|regular-season|Slovakia|FBC Predator Sabinov|12|7|4|11|10
 assists: 4
-games: 11
-goals: 6
+games: 12
+goals: 7
 penalties: 5
 phase: regular-season
 pim: 10
-points: 10
+points: 11
 rank: 52
 season: sk-26-27

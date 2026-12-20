@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Vendula Kasal
 Category: players
 Slug: player-609c9e78d11fd59d

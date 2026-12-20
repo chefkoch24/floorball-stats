@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Lucie Ema Navrátilová
 Category: players
 Slug: player-be12152283ad9ea4

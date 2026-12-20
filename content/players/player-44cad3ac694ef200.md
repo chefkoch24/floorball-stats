@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Richard Dluhoš
 Category: players
 Slug: player-44cad3ac694ef200
@@ -11,12 +11,12 @@ season_count: 3
 current_season: sk-26-27
 current_season_is_tournament: no
 previous_season: sk-25-26
-current_games: 10
+current_games: 11
 current_goals: 8
 current_assists: 4
 current_points: 12
 current_pim: 4
-regular_games: 10
+regular_games: 11
 regular_goals: 8
 regular_assists: 4
 regular_points: 12
@@ -36,18 +36,18 @@ previous_goals: 30
 previous_assists: 34
 previous_points: 64
 previous_pim: 0
-career_games: 33
+career_games: 34
 career_goals: 38
 career_assists: 38
 career_points: 76
 career_pim: 6
-history_rows_csv: sk-26-27|regular-season|Slovakia|ŠK LIDO Prírodovedec Ružinov|10|8|4|12|4||sk-25-26|regular-season|Slovakia|TEMPISH CAPITOL Floorball Club|22|30|34|64|0||wfc-2026|tournament|IFF WFC|Slovakia|1|0|0|0|2
+history_rows_csv: sk-26-27|regular-season|Slovakia|ŠK LIDO Prírodovedec Ružinov|11|8|4|12|4||sk-25-26|regular-season|Slovakia|TEMPISH CAPITOL Floorball Club|22|30|34|64|0||wfc-2026|tournament|IFF WFC|Slovakia|1|0|0|0|2
 assists: 4
-games: 10
+games: 11
 goals: 8
 penalties: 2
 phase: regular-season
 pim: 4
 points: 12
-rank: 45
+rank: 46
 season: sk-26-27

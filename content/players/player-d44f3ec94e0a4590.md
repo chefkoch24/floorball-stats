@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Marek Pallo
 Category: players
 Slug: player-d44f3ec94e0a4590

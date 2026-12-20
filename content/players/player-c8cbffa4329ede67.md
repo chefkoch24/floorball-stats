@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Grēta Berga
 Category: players
 Slug: player-c8cbffa4329ede67
@@ -49,5 +49,5 @@ penalties: 1
 phase: regular-season
 pim: 2
 points: 3
-rank: 30
+rank: 32
 season: lvw-26-27

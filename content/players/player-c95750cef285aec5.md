@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Jēkabs Jānis Balodis
 Category: players
 Slug: player-c95750cef285aec5
@@ -11,12 +11,12 @@ season_count: 2
 current_season: lv-26-27
 current_season_is_tournament: no
 previous_season: lv-25-26
-current_games: 14
+current_games: 15
 current_goals: 1
 current_assists: 0
 current_points: 1
 current_pim: 0
-regular_games: 14
+regular_games: 15
 regular_goals: 1
 regular_assists: 0
 regular_points: 1
@@ -36,18 +36,18 @@ previous_goals: 1
 previous_assists: 1
 previous_points: 2
 previous_pim: 2
-career_games: 24
+career_games: 25
 career_goals: 2
 career_assists: 1
 career_points: 3
 career_pim: 2
-history_rows_csv: lv-26-27|regular-season|Latvia|Lekrings|14|1|0|1|0||lv-25-26|playoffs|Latvia|Lekrings|1|0|0|0|0||lv-25-26|regular-season|Latvia|Lekrings|9|1|1|2|2
+history_rows_csv: lv-26-27|regular-season|Latvia|Lekrings|15|1|0|1|0||lv-25-26|playoffs|Latvia|Lekrings|1|0|0|0|0||lv-25-26|regular-season|Latvia|Lekrings|9|1|1|2|2
 assists: 0
-games: 14
+games: 15
 goals: 1
 penalties: 0
 phase: regular-season
 pim: 0
 points: 1
-rank: 145
+rank: 147
 season: lv-26-27

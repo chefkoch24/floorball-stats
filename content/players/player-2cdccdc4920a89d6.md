@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Medard Dutka
 Category: players
 Slug: player-2cdccdc4920a89d6

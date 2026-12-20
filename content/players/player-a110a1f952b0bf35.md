@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Hugo Norlund
 Category: players
 Slug: player-a110a1f952b0bf35

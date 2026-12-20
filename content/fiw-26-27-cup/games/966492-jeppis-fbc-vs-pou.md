@@ -6,7 +6,7 @@ type: game
 game_id: 966492
 home_team: Jeppis FBC
 away_team: PöU
-attendance: 50.0
+attendance: 50
 away_goal_diffs_csv: -1,-2,-1,-2,-3,-4
 away_goal_minutes_csv: 4.2,7.63,29.4,39.15,50.1,56.12
 away_major_penalty_minutes_csv: 

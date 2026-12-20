@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Marián Macák
 Category: players
 Slug: player-148cf646a4d96f7b
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 3
-rank: 126
+rank: 127
 season: sk-26-27

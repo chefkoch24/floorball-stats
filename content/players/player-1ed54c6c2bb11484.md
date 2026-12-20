@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Annija Dārta Dankfelde
 Category: players
 Slug: player-1ed54c6c2bb11484
@@ -11,15 +11,15 @@ season_count: 1
 current_season: lvw-26-27
 current_season_is_tournament: no
 previous_season: n.a.
-current_games: 10
-current_goals: 8
+current_games: 11
+current_goals: 9
 current_assists: 6
-current_points: 14
+current_points: 15
 current_pim: 2
-regular_games: 10
-regular_goals: 8
+regular_games: 11
+regular_goals: 9
 regular_assists: 6
-regular_points: 14
+regular_points: 15
 regular_pim: 2
 playoff_games: 0
 playoff_goals: 0
@@ -36,18 +36,18 @@ previous_goals: 0
 previous_assists: 0
 previous_points: 0
 previous_pim: 0
-career_games: 10
-career_goals: 8
+career_games: 11
+career_goals: 9
 career_assists: 6
-career_points: 14
+career_points: 15
 career_pim: 2
-history_rows_csv: lvw-26-27|regular-season|Latvia Women|Lekrings/CPSS|10|8|6|14|2
+history_rows_csv: lvw-26-27|regular-season|Latvia Women|Lekrings/CPSS|11|9|6|15|2
 assists: 6
-games: 10
-goals: 8
+games: 11
+goals: 9
 penalties: 1
 phase: regular-season
 pim: 2
-points: 14
+points: 15
 rank: 6
 season: lvw-26-27

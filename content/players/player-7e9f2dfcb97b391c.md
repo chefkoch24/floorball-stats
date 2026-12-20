@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Oskari Kauppila
 Category: players
 Slug: player-7e9f2dfcb97b391c
@@ -49,5 +49,5 @@ penalties: 1
 phase: regular-season
 pim: 2
 points: 3
-rank: 149
+rank: 151
 season: fi-26-27

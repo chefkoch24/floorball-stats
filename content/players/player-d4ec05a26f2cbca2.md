@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Adam Kohút
 Category: players
 Slug: player-d4ec05a26f2cbca2

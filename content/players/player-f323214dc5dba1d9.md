@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Jakub Hejzlar
 Category: players
 Slug: player-f323214dc5dba1d9

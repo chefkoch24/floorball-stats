@@ -6,7 +6,7 @@ type: game
 game_id: 966494
 home_team: FB Factor
 away_team: Blackbirds
-attendance: 239.0
+attendance: 239
 away_goal_diffs_csv: -1,-2,-2,-2
 away_goal_minutes_csv: 4.0,24.58,45.65,58.83
 away_major_penalty_minutes_csv: 

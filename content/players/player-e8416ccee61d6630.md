@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Mārcis Brīvulis
 Category: players
 Slug: player-e8416ccee61d6630
@@ -49,5 +49,5 @@ penalties: 6
 phase: regular-season
 pim: 12
 points: 5
-rank: 94
+rank: 95
 season: lv-26-27

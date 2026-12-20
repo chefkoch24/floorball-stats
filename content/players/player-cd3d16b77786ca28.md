@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Lacko Ján
 Category: players
 Slug: player-cd3d16b77786ca28
@@ -11,16 +11,16 @@ season_count: 2
 current_season: sk-26-27
 current_season_is_tournament: no
 previous_season: sk-25-26
-current_games: 10
+current_games: 11
 current_goals: 3
 current_assists: 1
 current_points: 4
-current_pim: 0
-regular_games: 10
+current_pim: 2
+regular_games: 11
 regular_goals: 3
 regular_assists: 1
 regular_points: 4
-regular_pim: 0
+regular_pim: 2
 playoff_games: 0
 playoff_goals: 0
 playoff_assists: 0
@@ -36,18 +36,18 @@ previous_goals: 22
 previous_assists: 14
 previous_points: 36
 previous_pim: 12
-career_games: 30
+career_games: 31
 career_goals: 25
 career_assists: 15
 career_points: 40
-career_pim: 12
-history_rows_csv: sk-26-27|regular-season|Slovakia|VŠK FTVŠ UK Hurikán Bratislava|10|3|1|4|0||sk-25-26|regular-season|Slovakia|VŠK FTVŠ UK Hurikán Bratislava|20|22|14|36|12
+career_pim: 14
+history_rows_csv: sk-26-27|regular-season|Slovakia|VŠK FTVŠ UK Hurikán Bratislava|11|3|1|4|2||sk-25-26|regular-season|Slovakia|VŠK FTVŠ UK Hurikán Bratislava|20|22|14|36|12
 assists: 1
-games: 10
+games: 11
 goals: 3
-penalties: 0
+penalties: 1
 phase: regular-season
-pim: 0
+pim: 2
 points: 4
-rank: 116
+rank: 119
 season: sk-26-27

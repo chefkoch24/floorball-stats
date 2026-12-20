@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Elizabete Malnača
 Category: players
 Slug: player-9d50bae6ecdd0de7
@@ -49,5 +49,5 @@ penalties: 3
 phase: regular-season
 pim: 6
 points: 2
-rank: 37
+rank: 39
 season: lvw-26-27

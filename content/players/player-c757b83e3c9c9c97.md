@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Sina Harbsmeier
 Category: players
 Slug: player-c757b83e3c9c9c97
@@ -11,7 +11,7 @@ season_count: 1
 current_season: dew-26-27
 current_season_is_tournament: no
 previous_season: n.a.
-current_games: 7
+current_games: 8
 current_goals: 0
 current_assists: 2
 current_points: 2
@@ -26,7 +26,7 @@ playoff_goals: 0
 playoff_assists: 0
 playoff_points: 0
 playoff_pim: 0
-cup_games: 1
+cup_games: 2
 cup_goals: 0
 cup_assists: 1
 cup_points: 1
@@ -41,7 +41,7 @@ career_goals: 0
 career_assists: 1
 career_points: 1
 career_pim: 0
-history_rows_csv: dew-26-27|regular-season|Germany Women|SSF Dragons Bonn|6|0|1|1|0||dew-26-27|cup|Germany Women|SSF Dragons Bonn|1|0|1|1|0
+history_rows_csv: dew-26-27|regular-season|Germany Women|SSF Dragons Bonn|6|0|1|1|0||dew-26-27|cup|Germany Women|SSF Dragons Bonn|2|0|1|1|0
 assists: 1
 games: 6
 goals: 0

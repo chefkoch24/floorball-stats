@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Maija Taitto
 Category: players
 Slug: player-7cb8b98bc8847b93
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 3
-rank: 128
+rank: 129
 season: fiw-26-27

@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Markuss Strazdiņš-Stradiņš
 Category: players
 Slug: player-e8abfe3dc3a4bd85
@@ -11,12 +11,12 @@ season_count: 2
 current_season: lv-26-27
 current_season_is_tournament: no
 previous_season: lv-25-26
-current_games: 12
+current_games: 13
 current_goals: 3
 current_assists: 1
 current_points: 4
 current_pim: 8
-regular_games: 12
+regular_games: 13
 regular_goals: 3
 regular_assists: 1
 regular_points: 4
@@ -36,18 +36,18 @@ previous_goals: 5
 previous_assists: 3
 previous_points: 8
 previous_pim: 8
-career_games: 42
+career_games: 43
 career_goals: 8
 career_assists: 4
 career_points: 12
 career_pim: 16
-history_rows_csv: lv-26-27|regular-season|Latvia|FBK Valmiera|12|3|1|4|8||lv-25-26|playoffs|Latvia|FBK Valmiera|4|0|0|0|0||lv-25-26|regular-season|Latvia|FBK Valmiera|26|5|3|8|8
+history_rows_csv: lv-26-27|regular-season|Latvia|FBK Valmiera|13|3|1|4|8||lv-25-26|playoffs|Latvia|FBK Valmiera|4|0|0|0|0||lv-25-26|regular-season|Latvia|FBK Valmiera|26|5|3|8|8
 assists: 1
-games: 12
+games: 13
 goals: 3
 penalties: 4
 phase: regular-season
 pim: 8
 points: 4
-rank: 96
+rank: 97
 season: lv-26-27

@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Čapistrák Martin
 Category: players
 Slug: player-c73d72232abe483d
@@ -49,5 +49,5 @@ penalties: 1
 phase: regular-season
 pim: 2
 points: 1
-rank: 216
+rank: 221
 season: sk-26-27

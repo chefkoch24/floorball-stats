@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Tim Böttcher
 Category: players
 Slug: player-c691eb6601e8cdf4
@@ -11,10 +11,10 @@ season_count: 3
 current_season: 26-27
 current_season_is_tournament: no
 previous_season: 25-26
-current_games: 14
-current_goals: 6
+current_games: 15
+current_goals: 7
 current_assists: 6
-current_points: 12
+current_points: 13
 current_pim: 0
 regular_games: 13
 regular_goals: 5
@@ -26,10 +26,10 @@ playoff_goals: 0
 playoff_assists: 0
 playoff_points: 0
 playoff_pim: 0
-cup_games: 1
-cup_goals: 1
+cup_games: 2
+cup_goals: 2
 cup_assists: 0
-cup_points: 1
+cup_points: 2
 cup_pim: 0
 previous_games: 31
 previous_goals: 6
@@ -41,7 +41,7 @@ career_goals: 11
 career_assists: 18
 career_points: 29
 career_pim: 2
-history_rows_csv: 26-27|regular-season|Germany|UHC Sparkasse Weißenfels|13|5|6|11|0||26-27|cup|Germany|UHC Sparkasse Weißenfels|1|1|0|1|0||25-26|playoffs|Germany|UHC Sparkasse Weißenfels|12|4|3|7|0||25-26|regular-season|Germany|UHC Sparkasse Weißenfels|19|2|9|11|2||wfc-2024|tournament|IFF WFC|Germany|7|0|0|0|0
+history_rows_csv: 26-27|regular-season|Germany|UHC Sparkasse Weißenfels|13|5|6|11|0||26-27|cup|Germany|UHC Sparkasse Weißenfels|2|2|0|2|0||25-26|playoffs|Germany|UHC Sparkasse Weißenfels|12|4|3|7|0||25-26|regular-season|Germany|UHC Sparkasse Weißenfels|19|2|9|11|2||wfc-2024|tournament|IFF WFC|Germany|7|0|0|0|0
 assists: 6
 games: 13
 goals: 5

@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Matejička Jakub
 Category: players
 Slug: player-26667bcbd3c26ed8
@@ -49,5 +49,5 @@ penalties: 1
 phase: regular-season
 pim: 2
 points: 12
-rank: 46
+rank: 48
 season: sk-26-27

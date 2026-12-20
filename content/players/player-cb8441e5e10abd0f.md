@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Martin Glončák
 Category: players
 Slug: player-cb8441e5e10abd0f
@@ -11,12 +11,12 @@ season_count: 2
 current_season: sk-26-27
 current_season_is_tournament: no
 previous_season: sk-25-26
-current_games: 9
+current_games: 10
 current_goals: 0
 current_assists: 1
 current_points: 1
 current_pim: 0
-regular_games: 9
+regular_games: 10
 regular_goals: 0
 regular_assists: 1
 regular_points: 1
@@ -36,18 +36,18 @@ previous_goals: 2
 previous_assists: 2
 previous_points: 4
 previous_pim: 2
-career_games: 28
+career_games: 29
 career_goals: 2
 career_assists: 3
 career_points: 5
 career_pim: 2
-history_rows_csv: sk-26-27|regular-season|Slovakia|DTF team Detva Joxers|9|0|1|1|0||sk-25-26|regular-season|Slovakia|DTF team Detva Joxers|19|2|2|4|2
+history_rows_csv: sk-26-27|regular-season|Slovakia|DTF team Detva Joxers|10|0|1|1|0||sk-25-26|regular-season|Slovakia|DTF team Detva Joxers|19|2|2|4|2
 assists: 1
-games: 9
+games: 10
 goals: 0
 penalties: 0
 phase: regular-season
 pim: 0
 points: 1
-rank: 193
+rank: 197
 season: sk-26-27

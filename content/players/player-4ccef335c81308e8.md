@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Lucas Orrmo
 Category: players
 Slug: player-4ccef335c81308e8

@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Bajtošová Anna
 Category: players
 Slug: player-f519e7d8a47cba49
@@ -49,5 +49,5 @@ penalties: 4
 phase: regular-season
 pim: 8
 points: 15
-rank: 15
+rank: 17
 season: skw-26-27

@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Matúš Machara
 Category: players
 Slug: player-17ae4a70bfc6e73f
@@ -11,15 +11,15 @@ season_count: 1
 current_season: sk-26-27
 current_season_is_tournament: no
 previous_season: n.a.
-current_games: 9
-current_goals: 1
+current_games: 10
+current_goals: 3
 current_assists: 6
-current_points: 7
+current_points: 9
 current_pim: 2
-regular_games: 9
-regular_goals: 1
+regular_games: 10
+regular_goals: 3
 regular_assists: 6
-regular_points: 7
+regular_points: 9
 regular_pim: 2
 playoff_games: 0
 playoff_goals: 0
@@ -36,18 +36,18 @@ previous_goals: 0
 previous_assists: 0
 previous_points: 0
 previous_pim: 0
-career_games: 9
-career_goals: 1
+career_games: 10
+career_goals: 3
 career_assists: 6
-career_points: 7
+career_points: 9
 career_pim: 2
-history_rows_csv: sk-26-27|regular-season|Slovakia|1. FBC Trenčín|9|1|6|7|2
+history_rows_csv: sk-26-27|regular-season|Slovakia|1. FBC Trenčín|10|3|6|9|2
 assists: 6
-games: 9
-goals: 1
+games: 10
+goals: 3
 penalties: 1
 phase: regular-season
 pim: 2
-points: 7
-rank: 90
+points: 9
+rank: 72
 season: sk-26-27

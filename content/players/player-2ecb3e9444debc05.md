@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Jáger Daniel
 Category: players
 Slug: player-2ecb3e9444debc05

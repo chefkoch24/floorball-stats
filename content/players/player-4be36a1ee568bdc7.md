@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Boran Jäger
 Category: players
 Slug: player-4be36a1ee568bdc7
@@ -11,7 +11,7 @@ season_count: 2
 current_season: 26-27
 current_season_is_tournament: no
 previous_season: 25-26
-current_games: 12
+current_games: 13
 current_goals: 1
 current_assists: 5
 current_points: 6
@@ -26,7 +26,7 @@ playoff_goals: 0
 playoff_assists: 0
 playoff_points: 0
 playoff_pim: 0
-cup_games: 1
+cup_games: 2
 cup_goals: 0
 cup_assists: 0
 cup_points: 0
@@ -41,7 +41,7 @@ career_goals: 4
 career_assists: 7
 career_points: 11
 career_pim: 2
-history_rows_csv: 26-27|regular-season|Germany|SSF Dragons Bonn|11|1|5|6|0||26-27|cup|Germany|SSF Dragons Bonn|1|0|0|0|0||25-26|playoffs|Germany|SSF Dragons Bonn|3|0|0|0|0||25-26|regular-season|Germany|SSF Dragons Bonn|16|3|2|5|2
+history_rows_csv: 26-27|regular-season|Germany|SSF Dragons Bonn|11|1|5|6|0||26-27|cup|Germany|SSF Dragons Bonn|2|0|0|0|0||25-26|playoffs|Germany|SSF Dragons Bonn|3|0|0|0|0||25-26|regular-season|Germany|SSF Dragons Bonn|16|3|2|5|2
 assists: 5
 games: 11
 goals: 1

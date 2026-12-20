@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Tomáš Máte
 Category: players
 Slug: player-2c65fd376a55a8fc
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 0
-rank: 316
+rank: 319
 season: sk-26-27

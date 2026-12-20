@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Levčíková Anna
 Category: players
 Slug: player-8a06b33f309af8a1
@@ -11,15 +11,15 @@ season_count: 1
 current_season: skw-26-27
 current_season_is_tournament: no
 previous_season: n.a.
-current_games: 12
-current_goals: 1
-current_assists: 2
-current_points: 3
+current_games: 13
+current_goals: 4
+current_assists: 3
+current_points: 7
 current_pim: 2
-regular_games: 12
-regular_goals: 1
-regular_assists: 2
-regular_points: 3
+regular_games: 13
+regular_goals: 4
+regular_assists: 3
+regular_points: 7
 regular_pim: 2
 playoff_games: 0
 playoff_goals: 0
@@ -36,18 +36,18 @@ previous_goals: 0
 previous_assists: 0
 previous_points: 0
 previous_pim: 0
-career_games: 12
-career_goals: 1
-career_assists: 2
-career_points: 3
+career_games: 13
+career_goals: 4
+career_assists: 3
+career_points: 7
 career_pim: 2
-history_rows_csv: skw-26-27|regular-season|Slovakia Women|ŠK 98 Pruské|12|1|2|3|2
-assists: 2
-games: 12
-goals: 1
+history_rows_csv: skw-26-27|regular-season|Slovakia Women|ŠK 98 Pruské|13|4|3|7|2
+assists: 3
+games: 13
+goals: 4
 penalties: 1
 phase: regular-season
 pim: 2
-points: 3
-rank: 80
+points: 7
+rank: 48
 season: skw-26-27

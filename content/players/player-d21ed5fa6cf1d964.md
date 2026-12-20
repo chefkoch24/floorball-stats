@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Kristers Orlovs
 Category: players
 Slug: player-d21ed5fa6cf1d964
@@ -11,15 +11,15 @@ season_count: 2
 current_season: lv-26-27
 current_season_is_tournament: no
 previous_season: lv-25-26
-current_games: 9
+current_games: 10
 current_goals: 13
-current_assists: 6
-current_points: 19
+current_assists: 7
+current_points: 20
 current_pim: 4
-regular_games: 9
+regular_games: 10
 regular_goals: 13
-regular_assists: 6
-regular_points: 19
+regular_assists: 7
+regular_points: 20
 regular_pim: 4
 playoff_games: 0
 playoff_goals: 0
@@ -36,18 +36,18 @@ previous_goals: 26
 previous_assists: 21
 previous_points: 47
 previous_pim: 16
-career_games: 37
+career_games: 38
 career_goals: 39
-career_assists: 27
-career_points: 66
+career_assists: 28
+career_points: 67
 career_pim: 20
-history_rows_csv: lv-26-27|regular-season|Latvia|FBK SĀC|9|13|6|19|4||lv-25-26|playoffs|Latvia|FBK SĀC|4|1|0|1|2||lv-25-26|regular-season|Latvia|FBK SĀC|24|25|21|46|14
-assists: 6
-games: 9
+history_rows_csv: lv-26-27|regular-season|Latvia|FBK SĀC|10|13|7|20|4||lv-25-26|playoffs|Latvia|FBK SĀC|4|1|0|1|2||lv-25-26|regular-season|Latvia|FBK SĀC|24|25|21|46|14
+assists: 7
+games: 10
 goals: 13
 penalties: 2
 phase: regular-season
 pim: 4
-points: 19
-rank: 10
+points: 20
+rank: 11
 season: lv-26-27

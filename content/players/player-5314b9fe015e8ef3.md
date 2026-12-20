@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Keno Volkmann
 Category: players
 Slug: player-5314b9fe015e8ef3
@@ -11,10 +11,10 @@ season_count: 2
 current_season: 26-27
 current_season_is_tournament: no
 previous_season: 25-26
-current_games: 13
-current_goals: 1
+current_games: 14
+current_goals: 2
 current_assists: 0
-current_points: 1
+current_points: 2
 current_pim: 0
 regular_games: 13
 regular_goals: 1
@@ -26,10 +26,10 @@ playoff_goals: 0
 playoff_assists: 0
 playoff_points: 0
 playoff_pim: 0
-cup_games: 0
-cup_goals: 0
+cup_games: 1
+cup_goals: 1
 cup_assists: 0
-cup_points: 0
+cup_points: 1
 cup_pim: 0
 previous_games: 18
 previous_goals: 3
@@ -41,7 +41,7 @@ career_goals: 4
 career_assists: 1
 career_points: 5
 career_pim: 4
-history_rows_csv: 26-27|regular-season|Germany|Blau-Weiß 96 Schenefeld|13|1|0|1|0||25-26|regular-season|Germany|Blau-Weiß 96 Schenefeld|18|3|1|4|4
+history_rows_csv: 26-27|regular-season|Germany|Blau-Weiß 96 Schenefeld|13|1|0|1|0||26-27|cup|Germany|Blau-Weiß 96 Schenefeld|1|1|0|1|0||25-26|regular-season|Germany|Blau-Weiß 96 Schenefeld|18|3|1|4|4
 assists: 0
 games: 13
 goals: 1

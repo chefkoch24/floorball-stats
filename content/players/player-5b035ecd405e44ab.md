@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Julius-Emil Huppunen
 Category: players
 Slug: player-5b035ecd405e44ab
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 2
-rank: 189
+rank: 191
 season: fi-26-27

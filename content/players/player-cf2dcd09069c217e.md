@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Řezáč Tomáš
 Category: players
 Slug: player-cf2dcd09069c217e
@@ -49,5 +49,5 @@ penalties: 1
 phase: regular-season
 pim: 2
 points: 3
-rank: 145
+rank: 149
 season: sk-26-27

@@ -6,7 +6,7 @@ type: game
 game_id: 966497
 home_team: SB-Pro
 away_team: PöU
-attendance: 104.0
+attendance: 104
 away_goal_diffs_csv: 3
 away_goal_minutes_csv: 40.95
 away_major_penalty_minutes_csv: 

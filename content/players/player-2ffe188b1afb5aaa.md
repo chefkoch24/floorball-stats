@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Veera Vilenius
 Category: players
 Slug: player-2ffe188b1afb5aaa
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 19
-rank: 11
+rank: 13
 season: fiw-26-27

@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Lukas Lippold
 Category: players
 Slug: player-cfad45f86cb6b2b7

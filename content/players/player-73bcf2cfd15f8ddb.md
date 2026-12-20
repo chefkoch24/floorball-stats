@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Dominik Pallo
 Category: players
 Slug: player-73bcf2cfd15f8ddb

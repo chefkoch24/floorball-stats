@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Lucie Cidlinská C
 Category: players
 Slug: player-f700bc0a126b636c

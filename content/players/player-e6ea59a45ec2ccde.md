@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Sophie Baruth
 Category: players
 Slug: player-e6ea59a45ec2ccde
@@ -11,7 +11,7 @@ season_count: 1
 current_season: dew-26-27
 current_season_is_tournament: no
 previous_season: n.a.
-current_games: 5
+current_games: 6
 current_goals: 0
 current_assists: 1
 current_points: 1
@@ -26,7 +26,7 @@ playoff_goals: 0
 playoff_assists: 0
 playoff_points: 0
 playoff_pim: 0
-cup_games: 1
+cup_games: 2
 cup_goals: 0
 cup_assists: 0
 cup_points: 0
@@ -41,7 +41,7 @@ career_goals: 0
 career_assists: 1
 career_points: 1
 career_pim: 0
-history_rows_csv: dew-26-27|regular-season|Germany Women|SSF Dragons Bonn|4|0|1|1|0||dew-26-27|cup|Germany Women|SSF Dragons Bonn|1|0|0|0|0
+history_rows_csv: dew-26-27|regular-season|Germany Women|SSF Dragons Bonn|4|0|1|1|0||dew-26-27|cup|Germany Women|SSF Dragons Bonn|2|0|0|0|0
 assists: 1
 games: 4
 goals: 0

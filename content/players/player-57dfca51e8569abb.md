@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Markus Sanders
 Category: players
 Slug: player-57dfca51e8569abb
@@ -49,5 +49,5 @@ penalties: 1
 phase: regular-season
 pim: 2
 points: 0
-rank: 196
+rank: 197
 season: lv-26-27

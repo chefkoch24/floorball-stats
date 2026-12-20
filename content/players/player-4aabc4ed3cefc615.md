@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Jesper Schmidt
 Category: players
 Slug: player-4aabc4ed3cefc615

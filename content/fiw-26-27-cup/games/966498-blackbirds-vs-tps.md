@@ -6,7 +6,7 @@ type: game
 game_id: 966498
 home_team: Blackbirds
 away_team: TPS
-attendance: 167.0
+attendance: 167
 away_goal_diffs_csv: -1,-2,-3,-4,-5,-6,-7,-8,-9,-10,-11,-12,-13,-14,-15,-16
 away_goal_minutes_csv: 1.92,4.2,6.52,11.85,14.2,23.57,26.37,26.85,27.32,28.53,35.0,35.82,36.48,39.93,52.85,55.18
 away_major_penalty_minutes_csv: 

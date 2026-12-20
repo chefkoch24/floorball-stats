@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Ludvig Kalldin
 Category: players
 Slug: player-9dad1b51caf94f59

@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Svenja Klingner
 Category: players
 Slug: player-dcee3c06cd280a6e
@@ -11,10 +11,10 @@ season_count: 1
 current_season: dew-26-27
 current_season_is_tournament: no
 previous_season: n.a.
-current_games: 7
-current_goals: 4
-current_assists: 3
-current_points: 7
+current_games: 8
+current_goals: 8
+current_assists: 4
+current_points: 12
 current_pim: 2
 regular_games: 7
 regular_goals: 4
@@ -26,10 +26,10 @@ playoff_goals: 0
 playoff_assists: 0
 playoff_points: 0
 playoff_pim: 0
-cup_games: 0
-cup_goals: 0
-cup_assists: 0
-cup_points: 0
+cup_games: 1
+cup_goals: 4
+cup_assists: 1
+cup_points: 5
 cup_pim: 0
 previous_games: 0
 previous_goals: 0
@@ -41,7 +41,7 @@ career_goals: 4
 career_assists: 3
 career_points: 7
 career_pim: 2
-history_rows_csv: dew-26-27|regular-season|Germany Women|MFBC Leipzig|7|4|3|7|2
+history_rows_csv: dew-26-27|regular-season|Germany Women|MFBC Leipzig|7|4|3|7|2||dew-26-27|cup|Germany Women|MFBC Leipzig|1|4|1|5|0
 assists: 3
 games: 7
 goals: 4

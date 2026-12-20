@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Ivo Sikora
 Category: players
 Slug: player-b68e33a076b6f01f
@@ -11,10 +11,10 @@ season_count: 2
 current_season: 26-27
 current_season_is_tournament: no
 previous_season: cz-25-26
-current_games: 12
+current_games: 13
 current_goals: 0
-current_assists: 1
-current_points: 1
+current_assists: 2
+current_points: 2
 current_pim: 0
 regular_games: 11
 regular_goals: 0
@@ -26,10 +26,10 @@ playoff_goals: 0
 playoff_assists: 0
 playoff_points: 0
 playoff_pim: 0
-cup_games: 1
+cup_games: 2
 cup_goals: 0
-cup_assists: 1
-cup_points: 1
+cup_assists: 2
+cup_points: 2
 cup_pim: 0
 previous_games: 15
 previous_goals: 0
@@ -41,7 +41,7 @@ career_goals: 0
 career_assists: 0
 career_points: 0
 career_pim: 0
-history_rows_csv: 26-27|regular-season|Germany|UHC Sparkasse Weißenfels|11|0|0|0|0||26-27|cup|Germany|UHC Sparkasse Weißenfels|1|0|1|1|0||cz-25-26|regular-season|Czech Republic|FBC ČPP Bystroň Group OSTRAVA|15|0|0|0|0
+history_rows_csv: 26-27|regular-season|Germany|UHC Sparkasse Weißenfels|11|0|0|0|0||26-27|cup|Germany|UHC Sparkasse Weißenfels|2|0|2|2|0||cz-25-26|regular-season|Czech Republic|FBC ČPP Bystroň Group OSTRAVA|15|0|0|0|0
 assists: 0
 games: 11
 goals: 0

@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Jakub Habrún
 Category: players
 Slug: player-ae24e5d3ad357384
@@ -49,5 +49,5 @@ penalties: 2
 phase: regular-season
 pim: 4
 points: 4
-rank: 121
+rank: 123
 season: sk-26-27

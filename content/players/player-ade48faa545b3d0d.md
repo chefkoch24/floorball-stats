@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Emily Zoé Tóthová
 Category: players
 Slug: player-ade48faa545b3d0d
@@ -11,16 +11,16 @@ season_count: 1
 current_season: skw-26-27
 current_season_is_tournament: no
 previous_season: n.a.
-current_games: 12
+current_games: 13
 current_goals: 0
 current_assists: 0
 current_points: 0
-current_pim: 4
-regular_games: 12
+current_pim: 6
+regular_games: 13
 regular_goals: 0
 regular_assists: 0
 regular_points: 0
-regular_pim: 4
+regular_pim: 6
 playoff_games: 0
 playoff_goals: 0
 playoff_assists: 0
@@ -36,18 +36,18 @@ previous_goals: 0
 previous_assists: 0
 previous_points: 0
 previous_pim: 0
-career_games: 12
+career_games: 13
 career_goals: 0
 career_assists: 0
 career_points: 0
-career_pim: 4
-history_rows_csv: skw-26-27|regular-season|Slovakia Women|FTC Bojkun Trucks Fiľakovo|12|0|0|0|4
+career_pim: 6
+history_rows_csv: skw-26-27|regular-season|Slovakia Women|FTC Bojkun Trucks Fiľakovo|13|0|0|0|6
 assists: 0
-games: 12
+games: 13
 goals: 0
-penalties: 2
+penalties: 3
 phase: regular-season
-pim: 4
+pim: 6
 points: 0
-rank: 139
+rank: 142
 season: skw-26-27

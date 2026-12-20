@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Richard Lelák
 Category: players
 Slug: player-226c79ca97ffeb31
@@ -11,15 +11,15 @@ season_count: 2
 current_season: sk-26-27
 current_season_is_tournament: no
 previous_season: sk-25-26
-current_games: 9
-current_goals: 3
+current_games: 10
+current_goals: 4
 current_assists: 4
-current_points: 7
+current_points: 8
 current_pim: 0
-regular_games: 9
-regular_goals: 3
+regular_games: 10
+regular_goals: 4
 regular_assists: 4
-regular_points: 7
+regular_points: 8
 regular_pim: 0
 playoff_games: 0
 playoff_goals: 0
@@ -36,18 +36,18 @@ previous_goals: 6
 previous_assists: 8
 previous_points: 14
 previous_pim: 12
-career_games: 34
-career_goals: 9
+career_games: 35
+career_goals: 10
 career_assists: 12
-career_points: 21
+career_points: 22
 career_pim: 12
-history_rows_csv: sk-26-27|regular-season|Slovakia|ŠK LIDO Prírodovedec Ružinov|9|3|4|7|0||sk-25-26|playoffs|Slovakia|ŠK Lido Prírodovedec Bratislava|11|2|5|7|4||sk-25-26|regular-season|Slovakia|ŠK Lido Prírodovedec Bratislava|14|4|3|7|8
+history_rows_csv: sk-26-27|regular-season|Slovakia|ŠK LIDO Prírodovedec Ružinov|10|4|4|8|0||sk-25-26|playoffs|Slovakia|ŠK Lido Prírodovedec Bratislava|11|2|5|7|4||sk-25-26|regular-season|Slovakia|ŠK Lido Prírodovedec Bratislava|14|4|3|7|8
 assists: 4
-games: 9
-goals: 3
+games: 10
+goals: 4
 penalties: 0
 phase: regular-season
 pim: 0
-points: 7
-rank: 89
+points: 8
+rank: 80
 season: sk-26-27

@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Kasper Lundén
 Category: players
 Slug: player-731e1065e3d1eb3c
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 1
-rank: 218
+rank: 219
 season: fi-26-27

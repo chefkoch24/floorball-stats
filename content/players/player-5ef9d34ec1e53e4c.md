@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Veronika Králová
 Category: players
 Slug: player-5ef9d34ec1e53e4c

@@ -6,7 +6,7 @@ type: game
 game_id: 950220
 home_team: MIG
 away_team: Jymy
-attendance: 20.0
+attendance: 20
 away_goal_diffs_csv: 
 away_goal_minutes_csv: 
 away_major_penalty_minutes_csv: 

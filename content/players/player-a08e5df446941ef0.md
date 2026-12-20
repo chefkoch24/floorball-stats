@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Adam Zubek
 Category: players
 Slug: player-a08e5df446941ef0
@@ -49,5 +49,5 @@ penalties: 2
 phase: regular-season
 pim: 4
 points: 19
-rank: 25
+rank: 26
 season: fi-26-27

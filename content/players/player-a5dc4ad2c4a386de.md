@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Georgs Māziņš
 Category: players
 Slug: player-a5dc4ad2c4a386de
@@ -11,15 +11,15 @@ season_count: 2
 current_season: lv-26-27
 current_season_is_tournament: no
 previous_season: lv-25-26
-current_games: 15
-current_goals: 9
-current_assists: 10
-current_points: 19
+current_games: 16
+current_goals: 11
+current_assists: 11
+current_points: 22
 current_pim: 6
-regular_games: 15
-regular_goals: 9
-regular_assists: 10
-regular_points: 19
+regular_games: 16
+regular_goals: 11
+regular_assists: 11
+regular_points: 22
 regular_pim: 6
 playoff_games: 0
 playoff_goals: 0
@@ -36,18 +36,18 @@ previous_goals: 12
 previous_assists: 14
 previous_points: 26
 previous_pim: 12
-career_games: 39
-career_goals: 21
-career_assists: 24
-career_points: 45
+career_games: 40
+career_goals: 23
+career_assists: 25
+career_points: 48
 career_pim: 18
-history_rows_csv: lv-26-27|regular-season|Latvia|FBK Valmiera|15|9|10|19|6||lv-25-26|playoffs|Latvia|FBK Valmiera|6|3|1|4|4||lv-25-26|regular-season|Latvia|FBK Valmiera|18|9|13|22|8
-assists: 10
-games: 15
-goals: 9
+history_rows_csv: lv-26-27|regular-season|Latvia|FBK Valmiera|16|11|11|22|6||lv-25-26|playoffs|Latvia|FBK Valmiera|6|3|1|4|4||lv-25-26|regular-season|Latvia|FBK Valmiera|18|9|13|22|8
+assists: 11
+games: 16
+goals: 11
 penalties: 3
 phase: regular-season
 pim: 6
-points: 19
-rank: 12
+points: 22
+rank: 8
 season: lv-26-27

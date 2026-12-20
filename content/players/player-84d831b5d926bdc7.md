@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Lauri Lahti
 Category: players
 Slug: player-84d831b5d926bdc7
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 4
-rank: 124
+rank: 127
 season: fi-26-27

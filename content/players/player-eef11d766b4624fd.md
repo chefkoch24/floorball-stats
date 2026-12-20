@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Martin Tormásy
 Category: players
 Slug: player-eef11d766b4624fd
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 0
-rank: 264
+rank: 268
 season: sk-26-27

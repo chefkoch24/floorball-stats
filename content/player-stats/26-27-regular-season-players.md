@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Germany Player Stats 26-27 Regular Season
 Category: 26-27-regular-season-players
 Slug: 26-27-regular-season-players

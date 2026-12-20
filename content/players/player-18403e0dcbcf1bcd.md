@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Isak Ålenius
 Category: players
 Slug: player-18403e0dcbcf1bcd

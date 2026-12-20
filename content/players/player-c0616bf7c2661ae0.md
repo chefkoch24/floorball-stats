@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Jánošík Jakub
 Category: players
 Slug: player-c0616bf7c2661ae0
@@ -11,16 +11,16 @@ season_count: 1
 current_season: sk-26-27
 current_season_is_tournament: no
 previous_season: n.a.
-current_games: 9
-current_goals: 2
-current_assists: 3
-current_points: 5
-current_pim: 4
-regular_games: 9
-regular_goals: 2
-regular_assists: 3
-regular_points: 5
-regular_pim: 4
+current_games: 10
+current_goals: 3
+current_assists: 6
+current_points: 9
+current_pim: 6
+regular_games: 10
+regular_goals: 3
+regular_assists: 6
+regular_points: 9
+regular_pim: 6
 playoff_games: 0
 playoff_goals: 0
 playoff_assists: 0
@@ -36,18 +36,18 @@ previous_goals: 0
 previous_assists: 0
 previous_points: 0
 previous_pim: 0
-career_games: 9
-career_goals: 2
-career_assists: 3
-career_points: 5
-career_pim: 4
-history_rows_csv: sk-26-27|regular-season|Slovakia|FBC Predator Sabinov|9|2|3|5|4
-assists: 3
-games: 9
-goals: 2
-penalties: 2
+career_games: 10
+career_goals: 3
+career_assists: 6
+career_points: 9
+career_pim: 6
+history_rows_csv: sk-26-27|regular-season|Slovakia|FBC Predator Sabinov|10|3|6|9|6
+assists: 6
+games: 10
+goals: 3
+penalties: 3
 phase: regular-season
-pim: 4
-points: 5
-rank: 106
+pim: 6
+points: 9
+rank: 71
 season: sk-26-27

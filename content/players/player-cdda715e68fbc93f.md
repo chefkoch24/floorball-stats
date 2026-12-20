@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Jasper Auvinen
 Category: players
 Slug: player-cdda715e68fbc93f

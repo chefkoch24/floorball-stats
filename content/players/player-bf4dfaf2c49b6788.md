@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Johanna Aine
 Category: players
 Slug: player-bf4dfaf2c49b6788
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 4
-rank: 101
+rank: 103
 season: fiw-26-27

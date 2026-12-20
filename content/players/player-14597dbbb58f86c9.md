@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Karljohan Ahlroth
 Category: players
 Slug: player-14597dbbb58f86c9

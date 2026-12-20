@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Ondruška Matúš
 Category: players
 Slug: player-90b1c0cb4edca8eb
@@ -11,16 +11,16 @@ season_count: 2
 current_season: sk-26-27
 current_season_is_tournament: no
 previous_season: sk-25-26
-current_games: 11
-current_goals: 5
+current_games: 12
+current_goals: 6
 current_assists: 3
-current_points: 8
-current_pim: 0
-regular_games: 11
-regular_goals: 5
+current_points: 9
+current_pim: 2
+regular_games: 12
+regular_goals: 6
 regular_assists: 3
-regular_points: 8
-regular_pim: 0
+regular_points: 9
+regular_pim: 2
 playoff_games: 0
 playoff_goals: 0
 playoff_assists: 0
@@ -36,18 +36,18 @@ previous_goals: 10
 previous_assists: 11
 previous_points: 21
 previous_pim: 4
-career_games: 37
-career_goals: 15
+career_games: 38
+career_goals: 16
 career_assists: 14
-career_points: 29
-career_pim: 4
-history_rows_csv: sk-26-27|regular-season|Slovakia|Oxdog Snipers Bratislava|11|5|3|8|0||sk-25-26|playoffs|Slovakia|Snipers Bratislava|5|4|1|5|0||sk-25-26|regular-season|Slovakia|Snipers Bratislava|21|6|10|16|4
+career_points: 30
+career_pim: 6
+history_rows_csv: sk-26-27|regular-season|Slovakia|Oxdog Snipers Bratislava|12|6|3|9|2||sk-25-26|playoffs|Slovakia|Snipers Bratislava|5|4|1|5|0||sk-25-26|regular-season|Slovakia|Snipers Bratislava|21|6|10|16|4
 assists: 3
-games: 11
-goals: 5
-penalties: 0
+games: 12
+goals: 6
+penalties: 1
 phase: regular-season
-pim: 0
-points: 8
-rank: 68
+pim: 2
+points: 9
+rank: 65
 season: sk-26-27

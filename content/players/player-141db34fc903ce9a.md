@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Oona Hirsimäki
 Category: players
 Slug: player-141db34fc903ce9a
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 15
-rank: 23
+rank: 24
 season: fiw-26-27

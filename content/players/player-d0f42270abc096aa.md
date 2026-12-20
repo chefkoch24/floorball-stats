@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Šustek Oliver
 Category: players
 Slug: player-d0f42270abc096aa
@@ -49,5 +49,5 @@ penalties: 1
 phase: regular-season
 pim: 2
 points: 2
-rank: 162
+rank: 166
 season: sk-26-27

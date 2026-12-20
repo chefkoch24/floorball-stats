@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Maija Justīne Jēkabsone
 Category: players
 Slug: player-52ec55dc426e41f6
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 2
-rank: 42
+rank: 44
 season: lvw-26-27

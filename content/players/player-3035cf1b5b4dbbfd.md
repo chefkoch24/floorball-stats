@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Jakub Boško
 Category: players
 Slug: player-3035cf1b5b4dbbfd
@@ -49,5 +49,5 @@ penalties: 1
 phase: regular-season
 pim: 2
 points: 0
-rank: 245
+rank: 249
 season: sk-26-27

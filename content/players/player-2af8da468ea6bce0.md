@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Sophie Reber
 Category: players
 Slug: player-2af8da468ea6bce0

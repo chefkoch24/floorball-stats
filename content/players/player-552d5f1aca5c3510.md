@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Everts Miezis
 Category: players
 Slug: player-552d5f1aca5c3510
@@ -49,5 +49,5 @@ penalties: 1
 phase: regular-season
 pim: 2
 points: 3
-rank: 114
+rank: 118
 season: lv-26-27

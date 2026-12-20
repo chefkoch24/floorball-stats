@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Nando Schmellentin
 Category: players
 Slug: player-4eb57a5a990772dd

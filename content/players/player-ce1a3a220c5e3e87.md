@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Marek Šmíd C
 Category: players
 Slug: player-ce1a3a220c5e3e87

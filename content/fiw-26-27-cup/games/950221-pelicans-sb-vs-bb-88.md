@@ -6,7 +6,7 @@ type: game
 game_id: 950221
 home_team: Pelicans SB
 away_team: BB-88
-attendance: 125.0
+attendance: 125
 away_goal_diffs_csv: -1,-2
 away_goal_minutes_csv: 10.88,43.85
 away_major_penalty_minutes_csv: 

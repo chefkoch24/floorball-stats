@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Vojtek Erik
 Category: players
 Slug: player-68af552aacdc9182
@@ -11,15 +11,15 @@ season_count: 2
 current_season: sk-26-27
 current_season_is_tournament: no
 previous_season: sk-25-26
-current_games: 11
-current_goals: 9
+current_games: 12
+current_goals: 10
 current_assists: 5
-current_points: 14
+current_points: 15
 current_pim: 4
-regular_games: 11
-regular_goals: 9
+regular_games: 12
+regular_goals: 10
 regular_assists: 5
-regular_points: 14
+regular_points: 15
 regular_pim: 4
 playoff_games: 0
 playoff_goals: 0
@@ -36,18 +36,18 @@ previous_goals: 5
 previous_assists: 7
 previous_points: 12
 previous_pim: 6
-career_games: 31
-career_goals: 14
+career_games: 32
+career_goals: 15
 career_assists: 12
-career_points: 26
+career_points: 27
 career_pim: 10
-history_rows_csv: sk-26-27|regular-season|Slovakia|Florbalový klub AS Trenčín|11|9|5|14|4||sk-25-26|regular-season|Slovakia|Florbalový klub AS Trenčín|20|5|7|12|6
+history_rows_csv: sk-26-27|regular-season|Slovakia|Florbalový klub AS Trenčín|12|10|5|15|4||sk-25-26|regular-season|Slovakia|Florbalový klub AS Trenčín|20|5|7|12|6
 assists: 5
-games: 11
-goals: 9
+games: 12
+goals: 10
 penalties: 2
 phase: regular-season
 pim: 4
-points: 14
-rank: 34
+points: 15
+rank: 36
 season: sk-26-27

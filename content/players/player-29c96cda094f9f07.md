@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Daniel Czapelka
 Category: players
 Slug: player-29c96cda094f9f07
@@ -11,10 +11,10 @@ season_count: 2
 current_season: 26-27
 current_season_is_tournament: no
 previous_season: 25-26
-current_games: 14
-current_goals: 3
+current_games: 15
+current_goals: 4
 current_assists: 6
-current_points: 9
+current_points: 10
 current_pim: 2
 regular_games: 13
 regular_goals: 3
@@ -26,10 +26,10 @@ playoff_goals: 0
 playoff_assists: 0
 playoff_points: 0
 playoff_pim: 0
-cup_games: 1
-cup_goals: 0
+cup_games: 2
+cup_goals: 1
 cup_assists: 1
-cup_points: 1
+cup_points: 2
 cup_pim: 0
 previous_games: 17
 previous_goals: 6
@@ -41,7 +41,7 @@ career_goals: 9
 career_assists: 7
 career_points: 16
 career_pim: 10
-history_rows_csv: 26-27|regular-season|Germany|Blau-Weiß 96 Schenefeld|13|3|5|8|2||26-27|cup|Germany|Blau-Weiß 96 Schenefeld|1|0|1|1|0||25-26|regular-season|Germany|Blau-Weiß 96 Schenefeld|17|6|2|8|8
+history_rows_csv: 26-27|regular-season|Germany|Blau-Weiß 96 Schenefeld|13|3|5|8|2||26-27|cup|Germany|Blau-Weiß 96 Schenefeld|2|1|1|2|0||25-26|regular-season|Germany|Blau-Weiß 96 Schenefeld|17|6|2|8|8
 assists: 5
 games: 13
 goals: 3

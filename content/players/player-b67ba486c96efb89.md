@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Victor Frejd
 Category: players
 Slug: player-b67ba486c96efb89

@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Arwid Per Makinen
 Category: players
 Slug: player-6d0be00ff5da3eaf

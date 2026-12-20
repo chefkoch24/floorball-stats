@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Kucej Jaroslav
 Category: players
 Slug: player-4aabc0cf56f68b4d
@@ -11,12 +11,12 @@ season_count: 2
 current_season: sk-26-27
 current_season_is_tournament: no
 previous_season: sk-25-26
-current_games: 10
+current_games: 11
 current_goals: 1
 current_assists: 1
 current_points: 2
 current_pim: 8
-regular_games: 10
+regular_games: 11
 regular_goals: 1
 regular_assists: 1
 regular_points: 2
@@ -36,18 +36,18 @@ previous_goals: 5
 previous_assists: 7
 previous_points: 12
 previous_pim: 8
-career_games: 32
+career_games: 33
 career_goals: 6
 career_assists: 8
 career_points: 14
 career_pim: 16
-history_rows_csv: sk-26-27|regular-season|Slovakia|DTF team Detva Joxers|10|1|1|2|8||sk-25-26|regular-season|Slovakia|DTF team Detva Joxers|22|5|7|12|8
+history_rows_csv: sk-26-27|regular-season|Slovakia|DTF team Detva Joxers|11|1|1|2|8||sk-25-26|regular-season|Slovakia|DTF team Detva Joxers|22|5|7|12|8
 assists: 1
-games: 10
+games: 11
 goals: 1
 penalties: 4
 phase: regular-season
 pim: 8
 points: 2
-rank: 153
+rank: 159
 season: sk-26-27

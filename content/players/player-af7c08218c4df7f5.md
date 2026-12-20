@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Peter Banga
 Category: players
 Slug: player-af7c08218c4df7f5
@@ -49,5 +49,5 @@ penalties: 3
 phase: regular-season
 pim: 6
 points: 26
-rank: 4
+rank: 7
 season: sk-26-27

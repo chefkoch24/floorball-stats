@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Nožina Kristián
 Category: players
 Slug: player-70ba459fbd65aa80

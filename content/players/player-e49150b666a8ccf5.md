@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Aleksi Elmeranta
 Category: players
 Slug: player-e49150b666a8ccf5
@@ -49,5 +49,5 @@ penalties: 1
 phase: regular-season
 pim: 2
 points: 2
-rank: 183
+rank: 185
 season: fi-26-27

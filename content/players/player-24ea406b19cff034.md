@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Jan Zaugg
 Category: players
 Slug: player-24ea406b19cff034

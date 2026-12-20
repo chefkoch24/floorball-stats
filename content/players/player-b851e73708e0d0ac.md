@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Jonas-Fynn Wende
 Category: players
 Slug: player-b851e73708e0d0ac

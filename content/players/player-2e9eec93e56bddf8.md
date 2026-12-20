@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Šebestová Eliška
 Category: players
 Slug: player-2e9eec93e56bddf8
@@ -11,12 +11,12 @@ season_count: 1
 current_season: skw-26-27
 current_season_is_tournament: no
 previous_season: n.a.
-current_games: 6
+current_games: 7
 current_goals: 0
 current_assists: 1
 current_points: 1
 current_pim: 0
-regular_games: 6
+regular_games: 7
 regular_goals: 0
 regular_assists: 1
 regular_points: 1
@@ -36,18 +36,18 @@ previous_goals: 0
 previous_assists: 0
 previous_points: 0
 previous_pim: 0
-career_games: 6
+career_games: 7
 career_goals: 0
 career_assists: 1
 career_points: 1
 career_pim: 0
-history_rows_csv: skw-26-27|regular-season|Slovakia Women|FTC Bojkun Trucks Fiľakovo|6|0|1|1|0
+history_rows_csv: skw-26-27|regular-season|Slovakia Women|FTC Bojkun Trucks Fiľakovo|7|0|1|1|0
 assists: 1
-games: 6
+games: 7
 goals: 0
 penalties: 0
 phase: regular-season
 pim: 0
 points: 1
-rank: 122
+rank: 127
 season: skw-26-27

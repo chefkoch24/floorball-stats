@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Edvards Egliens
 Category: players
 Slug: player-6b8b5f8d7d5f90f7
@@ -11,15 +11,15 @@ season_count: 1
 current_season: lv-26-27
 current_season_is_tournament: no
 previous_season: n.a.
-current_games: 13
+current_games: 14
 current_goals: 3
-current_assists: 7
-current_points: 10
+current_assists: 8
+current_points: 11
 current_pim: 0
-regular_games: 13
+regular_games: 14
 regular_goals: 3
-regular_assists: 7
-regular_points: 10
+regular_assists: 8
+regular_points: 11
 regular_pim: 0
 playoff_games: 0
 playoff_goals: 0
@@ -36,18 +36,18 @@ previous_goals: 0
 previous_assists: 0
 previous_points: 0
 previous_pim: 0
-career_games: 13
+career_games: 14
 career_goals: 3
-career_assists: 7
-career_points: 10
+career_assists: 8
+career_points: 11
 career_pim: 0
-history_rows_csv: lv-26-27|regular-season|Latvia|FK Kurši|13|3|7|10|0
-assists: 7
-games: 13
+history_rows_csv: lv-26-27|regular-season|Latvia|FK Kurši|14|3|8|11|0
+assists: 8
+games: 14
 goals: 3
 penalties: 0
 phase: regular-season
 pim: 0
-points: 10
-rank: 46
+points: 11
+rank: 42
 season: lv-26-27

@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Eetu Ijäs
 Category: players
 Slug: player-bff3d97f25d5257d
@@ -49,5 +49,5 @@ penalties: 1
 phase: regular-season
 pim: 2
 points: 1
-rank: 196
+rank: 198
 season: fi-26-27

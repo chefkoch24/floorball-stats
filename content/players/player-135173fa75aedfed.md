@@ -1,22 +1,22 @@
-Date: 2026-12-19
-Title: Bohdan Novák
+Date: 2026-12-20
+Title: Emma Farkas
 Category: players
-Slug: player-73bb2b6de738ef0c
+Slug: player-135173fa75aedfed
 type: player
-player: Bohdan Novák
-player_uid: player-73bb2b6de738ef0c
-team: VŠK FTVŠ UK Hurikán Bratislava
-league: Slovakia
+player: Emma Farkas
+player_uid: player-135173fa75aedfed
+team: FTC Bojkun Trucks Fiľakovo
+league: Slovakia Women
 season_count: 1
-current_season: sk-26-27
+current_season: skw-26-27
 current_season_is_tournament: no
 previous_season: n.a.
-current_games: 2
+current_games: 1
 current_goals: 0
 current_assists: 0
 current_points: 0
 current_pim: 0
-regular_games: 2
+regular_games: 1
 regular_goals: 0
 regular_assists: 0
 regular_points: 0
@@ -36,18 +36,18 @@ previous_goals: 0
 previous_assists: 0
 previous_points: 0
 previous_pim: 0
-career_games: 2
+career_games: 1
 career_goals: 0
 career_assists: 0
 career_points: 0
 career_pim: 0
-history_rows_csv: sk-26-27|regular-season|Slovakia|VŠK FTVŠ UK Hurikán Bratislava|2|0|0|0|0
+history_rows_csv: skw-26-27|regular-season|Slovakia Women|FTC Bojkun Trucks Fiľakovo|1|0|0|0|0
 assists: 0
-games: 2
+games: 1
 goals: 0
 penalties: 0
 phase: regular-season
 pim: 0
 points: 0
-rank: 226
-season: sk-26-27
+rank: 143
+season: skw-26-27

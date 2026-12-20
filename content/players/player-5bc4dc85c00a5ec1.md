@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Maleeq Abudu
 Category: players
 Slug: player-5bc4dc85c00a5ec1
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 3
-rank: 162
+rank: 165
 season: fi-26-27

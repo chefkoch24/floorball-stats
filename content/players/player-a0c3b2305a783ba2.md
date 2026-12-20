@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Leo Häfner
 Category: players
 Slug: player-a0c3b2305a783ba2

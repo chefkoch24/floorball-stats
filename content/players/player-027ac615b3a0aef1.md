@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Eduards Meisters
 Category: players
 Slug: player-027ac615b3a0aef1
@@ -11,12 +11,12 @@ season_count: 1
 current_season: lv-26-27
 current_season_is_tournament: no
 previous_season: n.a.
-current_games: 13
+current_games: 14
 current_goals: 3
 current_assists: 4
 current_points: 7
 current_pim: 2
-regular_games: 13
+regular_games: 14
 regular_goals: 3
 regular_assists: 4
 regular_points: 7
@@ -36,14 +36,14 @@ previous_goals: 0
 previous_assists: 0
 previous_points: 0
 previous_pim: 0
-career_games: 13
+career_games: 14
 career_goals: 3
 career_assists: 4
 career_points: 7
 career_pim: 2
-history_rows_csv: lv-26-27|regular-season|Latvia|FK Kurši|13|3|4|7|2
+history_rows_csv: lv-26-27|regular-season|Latvia|FK Kurši|14|3|4|7|2
 assists: 4
-games: 13
+games: 14
 goals: 3
 penalties: 1
 phase: regular-season

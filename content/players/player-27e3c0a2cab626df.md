@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Michal Korček
 Category: players
 Slug: player-27e3c0a2cab626df
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 2
-rank: 165
+rank: 168
 season: sk-26-27

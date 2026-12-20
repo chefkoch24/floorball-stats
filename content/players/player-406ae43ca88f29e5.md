@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Matěj Šmerda
 Category: players
 Slug: player-406ae43ca88f29e5

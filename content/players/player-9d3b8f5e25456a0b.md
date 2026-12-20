@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Matěj Vrátný
 Category: players
 Slug: player-9d3b8f5e25456a0b

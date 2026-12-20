@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Keita Zavadska
 Category: players
 Slug: player-c22b6a52fb9f357c
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 0
-rank: 68
+rank: 69
 season: lvw-26-27

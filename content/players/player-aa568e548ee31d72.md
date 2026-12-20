@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Neal Rychener
 Category: players
 Slug: player-aa568e548ee31d72

@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Michaela Sabolová
 Category: players
 Slug: player-5b1f7a398ab3fa91

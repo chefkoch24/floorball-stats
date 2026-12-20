@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Kalle Nilsson
 Category: players
 Slug: player-654bf032fc1c7ba3

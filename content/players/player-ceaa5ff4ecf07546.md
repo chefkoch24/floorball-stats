@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Šiša Damian
 Category: players
 Slug: player-ceaa5ff4ecf07546
@@ -11,16 +11,16 @@ season_count: 1
 current_season: sk-26-27
 current_season_is_tournament: no
 previous_season: n.a.
-current_games: 11
-current_goals: 11
-current_assists: 2
-current_points: 13
-current_pim: 4
-regular_games: 11
-regular_goals: 11
-regular_assists: 2
-regular_points: 13
-regular_pim: 4
+current_games: 13
+current_goals: 13
+current_assists: 3
+current_points: 16
+current_pim: 6
+regular_games: 13
+regular_goals: 13
+regular_assists: 3
+regular_points: 16
+regular_pim: 6
 playoff_games: 0
 playoff_goals: 0
 playoff_assists: 0
@@ -36,18 +36,18 @@ previous_goals: 0
 previous_assists: 0
 previous_points: 0
 previous_pim: 0
-career_games: 11
-career_goals: 11
-career_assists: 2
-career_points: 13
-career_pim: 4
-history_rows_csv: sk-26-27|regular-season|Slovakia|VŠK FTVŠ UK Hurikán Bratislava|11|11|2|13|4
-assists: 2
-games: 11
-goals: 11
-penalties: 2
+career_games: 13
+career_goals: 13
+career_assists: 3
+career_points: 16
+career_pim: 6
+history_rows_csv: sk-26-27|regular-season|Slovakia|VŠK FTVŠ UK Hurikán Bratislava|13|13|3|16|6
+assists: 3
+games: 13
+goals: 13
+penalties: 3
 phase: regular-season
-pim: 4
-points: 13
-rank: 39
+pim: 6
+points: 16
+rank: 26
 season: sk-26-27

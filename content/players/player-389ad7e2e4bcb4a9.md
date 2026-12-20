@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Yevheniya Tsaiber
 Category: players
 Slug: player-389ad7e2e4bcb4a9
@@ -11,12 +11,12 @@ season_count: 1
 current_season: skw-26-27
 current_season_is_tournament: no
 previous_season: n.a.
-current_games: 12
+current_games: 13
 current_goals: 0
 current_assists: 1
 current_points: 1
 current_pim: 2
-regular_games: 12
+regular_games: 13
 regular_goals: 0
 regular_assists: 1
 regular_points: 1
@@ -36,18 +36,18 @@ previous_goals: 0
 previous_assists: 0
 previous_points: 0
 previous_pim: 0
-career_games: 12
+career_games: 13
 career_goals: 0
 career_assists: 1
 career_points: 1
 career_pim: 2
-history_rows_csv: skw-26-27|regular-season|Slovakia Women|ŠK Florbal Modra|12|0|1|1|2
+history_rows_csv: skw-26-27|regular-season|Slovakia Women|ŠK Florbal Modra|13|0|1|1|2
 assists: 1
-games: 12
+games: 13
 goals: 0
 penalties: 1
 phase: regular-season
 pim: 2
 points: 1
-rank: 121
+rank: 126
 season: skw-26-27

@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Nuppu-Maria Saksa
 Category: players
 Slug: player-2c51babec74a6940
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 5
-rank: 87
+rank: 89
 season: fiw-26-27

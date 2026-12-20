@@ -1,4 +1,4 @@
-Date: 2026-12-19
+Date: 2026-12-20
 Title: Frīdrihs Feldmanis
 Category: players
 Slug: player-783dd90cf925feb0
