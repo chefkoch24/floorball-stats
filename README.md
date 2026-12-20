@@ -64,6 +64,11 @@ connection works (its robots.txt only disallows `/admin`). So the work is split:
 - `make install-czech-job` installs a macOS launchd agent that runs `scripts/czech_refresh_job.sh` daily at 22:00
   (a missed run starts when the Mac wakes up). Log: `~/Library/Logs/floorball-czech-refresh.log`.
   Remove it with `make uninstall-czech-job`.
+- After a wake-up the network is often not back yet. The job therefore waits up to 60 minutes until
+  ceskyflorbal.cz answers before each attempt (exit 75 if it never does). If the connection drops during the
+  sync (failed exit code or a `[WARN] Czech …` line while the site is unreachable), it waits again and
+  repeats the sync, up to 3 attempts. A failure while the site is reachable is not repeated.
+  The `CZECH_JOB_*` variables at the top of the script change these limits.
 
 If the Mac does not run, the site keeps the last synced Czech data.
 
