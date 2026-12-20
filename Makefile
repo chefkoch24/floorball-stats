@@ -441,6 +441,11 @@ refresh-wfc:
 		echo "Missing NEON_DATABASE_URL (or DATABASE_URL). The WFC pipeline syncs to Postgres."; \
 		exit 1; \
 	fi
+	@# Without a login src/scrape_wfc.py falls back to the retired public API, which answers 404.
+	@if [ -z "$${IFF_API_ACCESS_TOKEN:-}" ] || [ -z "$${IFF_API_REFRESH_TOKEN:-}" ]; then \
+		echo "Missing IFF_API_ACCESS_TOKEN/IFF_API_REFRESH_TOKEN. The WFC feed needs an IFF app login."; \
+		exit 1; \
+	fi
 	"$(PYTHON)" -m src.pipeline --league_config "$(WFC_REGULAR_SEASON_LEAGUE_CONFIG)" --database_url "$${NEON_DATABASE_URL:-$${DATABASE_URL}}"
 	@# The elimination round has no games in the feed until the group stage is over.
 	-"$(PYTHON)" -m src.pipeline --league_config "$(WFC_LEAGUE_CONFIG)" --database_url "$${NEON_DATABASE_URL:-$${DATABASE_URL}}"
