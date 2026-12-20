@@ -256,6 +256,36 @@ Operational rule:
 - use SQLite for local inspection
 - use CSV only for fallback, testing, and transitional compatibility
 
+## Sweden (ssl.se API since November 2026)
+
+The federation's StatsAppApi (`api.innebandy.se`) answers 503 since November 2026, and its successor
+`stats.innebandy.se` signs every request after a Cloudflare Turnstile check, which we do not work around.
+`src/scrape_sweden_ssl.py` reads the public JSON API of ssl.se instead, the site of the Svenska Superligan. It needs no
+browser and no login:
+
+- `/api/sports-v2/game-schedule?seasonUuid=…&seriesUuid=…&gameTypeUuid=…`: every game of a series with kick-off,
+  arena, score and the overtime and shootout flags (the score includes the deciding shootout goal)
+- `/api/sports-v2/game-info/<uuid>`: the `extId`, which is the federation game id our stored games already use;
+  cached in `.cache/ssl/ext_ids.json` (also cached in the daily workflow)
+
+A league config switches to this path with an `ssl` block:
+
+| Config | `series_uuid` | `game_type_uuid` |
+| --- | --- | --- |
+| `sweden-ssl-26-27.json` (SSL Herr) | `qRl-8B5kOFjKL` | `qQ9-af37Ti40B` (regular) |
+| `sweden-ssl-women-26-27.json` (SSL Dam) | `qRl-8B5wsw8lj` | `qQ9-af37Ti40B` |
+| `sweden-cup-26-27.json` (Svenska Cupen Herr) | `qZo-330EsKpZc` | `qQ9-7debq38kX` (playoff) |
+| `sweden-cup-women-26-27.json` (Svenska Cupen Dam) | `qZo-330Twnpf3` | `qQ9-7debq38kX` |
+
+All use `season_uuid` `vt4kt77vxk` (2026/27) and `season_start` `2026-07-01`, which drops games filed under the wrong
+season (the women's cup lists a Division 2 game from 2017). The uuids of other seasons come from
+`/api/sports-v2/season-series-game-types-filter?series=<series>&season=<season>`.
+
+Merging with Neon works by game id: games with stored goal events stay, stored schedule rows get the ssl.se result,
+new games are added under their `extId`. An unknown team name stops a league run. ssl.se has no goal or penalty events
+for finished games, so games from November 2026 on have results, table points and OT/PS flags but no scorers. The cups
+on ssl.se only list the rounds with SSL clubs. Playoffs still use the old path until they are configured.
+
 ## Switzerland (Sportswik web app since November 2026)
 
 swissunihockey.ch moved its results to the Sportswik app `myapp.swissunihockey.ch`; the old renderengine and the

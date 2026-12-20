@@ -24,6 +24,7 @@ from src.scrape_torneopal import scrape_cup as scrape_torneopal_cup
 from src.scrape_wfc import scrape_league_organizer_games as scrape_wfc_league_organizer_games
 from src.scrape_champions_cup import scrape_competition as scrape_champions_cup_competition
 from src.scrape_switzerland_sportswik import scrape_league as scrape_sportswik_league
+from src.scrape_sweden_ssl import scrape_series as scrape_ssl_series
 from src.scrape_switzerland import (
     fetch_cup_game_ids,
     fetch_game_ids_by_rounds,
@@ -75,6 +76,17 @@ def _load_events_from_db(database_url: str, season: str, phase: str) -> pd.DataF
     return frame.dropna(axis=1, how="all")
 
 
+def _ssl_series_kwargs(ssl_series: dict) -> dict[str, str]:
+    """The ``ssl`` block of a league config as arguments of ``scrape_ssl_series``."""
+    missing = [key for key in ("season_uuid", "series_uuid", "game_type_uuid") if not ssl_series.get(key)]
+    if missing:
+        raise ValueError(f"ssl config block is missing {missing}")
+    kwargs = {key: str(ssl_series[key]) for key in ("season_uuid", "series_uuid", "game_type_uuid")}
+    if ssl_series.get("season_start"):
+        kwargs["season_start"] = str(ssl_series["season_start"])
+    return kwargs
+
+
 def _write_events_from_db(database_url: str, season: str, phase: str, output_path: Path) -> int:
     """Materialize the events stored in Postgres as the raw CSV the scrapers would write."""
     frame = _load_events_from_db(database_url, season, phase)
@@ -106,9 +118,13 @@ def _scrape_cup(
     cup_sportswik_league_id: int | None = None,
     season: str | None = None,
     database_url: str | None = None,
+    ssl_series: dict | None = None,
 ) -> None:
     """Scrape one national cup into ``raw_csv``. Backends without a cup source raise."""
-    if backend == "sweden":
+    if backend == "sweden" and ssl_series:
+        stored = _load_events_from_db(database_url, season, "cup") if database_url and season else None
+        scrape_ssl_series(str(raw_csv), stored=stored, cup=True, **_ssl_series_kwargs(ssl_series))
+    elif backend == "sweden":
         if not cup_sweden_category_id:
             raise ValueError("cup.sweden_category_id is required for the Sweden cup (Svenska Cupen Herrar 7012, Damer 7013)")
         cup_competition_ids = fetch_cup_competition_ids(cup_sweden_category_id)
@@ -192,6 +208,7 @@ def run_pipeline(
     cup_swiss_tournament_ids: list[int] | None = None,
     cup_sportswik_league_id: int | None = None,
     swiss_sportswik_league_id: int | None = None,
+    ssl_series: dict | None = None,
     cup_torneopal_category_id: int | None = None,
     cup_torneopal_competition_id: str | None = None,
     champions_cup_league_organizer_id: int | None = None,
@@ -242,8 +259,13 @@ def run_pipeline(
                 cup_sportswik_league_id=cup_sportswik_league_id,
                 season=season,
                 database_url=database_url,
+                ssl_series=ssl_series,
             )
             tag_cup_csv(raw_csv, cup_name)
+        elif backend == "sweden" and ssl_series:
+            # Since November 2026 the games come from the ssl.se API (src/scrape_sweden_ssl.py).
+            stored = _load_events_from_db(database_url, season, phase) if database_url else None
+            scrape_ssl_series(str(raw_csv), stored=stored, **_ssl_series_kwargs(ssl_series))
         elif backend == "sweden":
             sweden_competition_ids = competition_ids or ([competition_id] if competition_id is not None else [])
             if not sweden_competition_ids:
@@ -558,6 +580,7 @@ def main():
         cup_swiss_tournament_ids=cup_swiss_tournament_ids,
         cup_sportswik_league_id=args.cup_sportswik_league_id,
         swiss_sportswik_league_id=args.swiss_sportswik_league_id,
+        ssl_series=getattr(args, "ssl_series", None),
         cup_torneopal_category_id=args.cup_torneopal_category_id,
         cup_torneopal_competition_id=args.cup_torneopal_competition_id,
         champions_cup_league_organizer_id=args.champions_cup_league_organizer_id,

@@ -46,6 +46,9 @@ def apply_league_config(args: Any, config: dict[str, Any]) -> None:
     args.cup_torneopal_category_id = cup.get("torneopal_category_id", getattr(args, "cup_torneopal_category_id", None))
     args.cup_torneopal_competition_id = cup.get("torneopal_competition_id", getattr(args, "cup_torneopal_competition_id", None))
 
+    # ssl.se API (src/scrape_sweden_ssl.py): season, series and game type uuids, for league and cup configs.
+    args.ssl_series = config.get("ssl", getattr(args, "ssl_series", None))
+
     swiss = config.get("swiss", {}) or {}
     args.swiss_game_ids = swiss.get("game_ids", args.swiss_game_ids)
     args.swiss_schedule_url = swiss.get("schedule_urls", args.swiss_schedule_url)
