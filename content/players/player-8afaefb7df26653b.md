@@ -1,4 +1,4 @@
-Date: 2026-12-20
+Date: 2026-12-21
 Title: Šimon Ruber
 Category: players
 Slug: player-8afaefb7df26653b

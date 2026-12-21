@@ -1,4 +1,4 @@
-Date: 2026-12-20
+Date: 2026-12-21
 Title: Tomáš Púpala
 Category: players
 Slug: player-03af3e01f4909e8f

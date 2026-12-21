@@ -1,4 +1,4 @@
-Date: 2026-12-20
+Date: 2026-12-21
 Title: Samuel Hurajt
 Category: players
 Slug: player-31bd0b7c57b65e49

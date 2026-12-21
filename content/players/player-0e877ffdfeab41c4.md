@@ -1,4 +1,4 @@
-Date: 2026-12-20
+Date: 2026-12-21
 Title: Aapo Rantaniemi
 Category: players
 Slug: player-0e877ffdfeab41c4

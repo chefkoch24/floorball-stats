@@ -1,4 +1,4 @@
-Date: 2026-12-20
+Date: 2026-12-21
 Title: Lucie Seifertová
 Category: players
 Slug: player-4900b57c5fa1c4c5

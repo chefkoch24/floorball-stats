@@ -1,4 +1,4 @@
-Date: 2026-12-20
+Date: 2026-12-21
 Title: Ellen Lundin
 Category: players
 Slug: player-505fedee4fe1709b

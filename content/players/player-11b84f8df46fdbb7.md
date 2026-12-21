@@ -1,4 +1,4 @@
-Date: 2026-12-20
+Date: 2026-12-21
 Title: Lucas Lindberg
 Category: players
 Slug: player-11b84f8df46fdbb7

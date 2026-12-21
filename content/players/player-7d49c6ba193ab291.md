@@ -1,4 +1,4 @@
-Date: 2026-12-20
+Date: 2026-12-21
 Title: Peetu Rantala
 Category: players
 Slug: player-7d49c6ba193ab291

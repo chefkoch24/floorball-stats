@@ -1,4 +1,4 @@
-Date: 2026-12-20
+Date: 2026-12-21
 Title: Ludvig Linell
 Category: players
 Slug: player-c819bcc8a93315e1

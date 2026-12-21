@@ -1,4 +1,4 @@
-Date: 2026-12-20
+Date: 2026-12-21
 Title: Atte Ronkanen
 Category: players
 Slug: player-64f1eebb4e5267e0

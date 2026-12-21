@@ -1,4 +1,4 @@
-Date: 2026-12-20
+Date: 2026-12-21
 Title: Eiji Takizawa
 Category: players
 Slug: player-f0acf4e0aa453ee2

@@ -1,4 +1,4 @@
-Date: 2026-12-20
+Date: 2026-12-21
 Title: Elīna Dīce
 Category: players
 Slug: player-d44158df6fa45a91

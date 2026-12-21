@@ -1,4 +1,4 @@
-Date: 2026-12-20
+Date: 2026-12-21
 Title: Filip Karlsson
 Category: players
 Slug: player-2cf8eecdd0b072f4

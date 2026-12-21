@@ -1,4 +1,4 @@
-Date: 2026-12-20
+Date: 2026-12-21
 Title: Alex Field
 Category: players
 Slug: player-e4d6e99f278f27ab

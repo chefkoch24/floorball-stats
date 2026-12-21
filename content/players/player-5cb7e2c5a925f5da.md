@@ -1,4 +1,4 @@
-Date: 2026-12-20
+Date: 2026-12-21
 Title: Anežka Platilová
 Category: players
 Slug: player-5cb7e2c5a925f5da

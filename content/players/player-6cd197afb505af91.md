@@ -1,4 +1,4 @@
-Date: 2026-12-20
+Date: 2026-12-21
 Title: Kristers Tīsiņš
 Category: players
 Slug: player-6cd197afb505af91

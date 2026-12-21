@@ -15,8 +15,8 @@ away_penalty_goals_csv:
 away_penalty_minutes_csv: 
 game_events_b64: 
 game_events_count: 0
-game_state: scheduled
-game_status: Scheduled
+game_state: played
+game_status: Final
 home_goal_diffs_csv: 
 home_goal_minutes_csv: 
 home_major_penalty_minutes_csv: 
@@ -71,7 +71,7 @@ pregame_h2h_special_away_pk_eff: 83.33
 pregame_h2h_special_away_pp_eff: 33.33
 pregame_h2h_special_home_pk_eff: 80.0
 pregame_h2h_special_home_pp_eff: 20.0
-result_string: None
+result_string: 7:9
 start_time: 20:00
 timeline_away_goals_csv: 0
 timeline_diffs_csv: 0
@@ -90,21 +90,21 @@ home_boxplay_third_period: 0
 home_close_game_loss: 0
 home_close_game_overtime: 0
 home_close_game_win: 0
-home_draws: 1
+home_draws: 0
 home_equalizer_goals: 0
 home_equalizer_goals_against: 0
 home_first_goal_of_match: 0
 home_first_goal_of_match_against: 0
-home_games: 0
-home_goal_difference: 0
-home_goals: 0
-home_goals_against: 0
+home_games: 1
+home_goal_difference: -2
+home_goals: 7
+home_goals_against: 9
 home_goals_against_away: 0
-home_goals_against_home: 0
+home_goals_against_home: 9
 home_goals_against_in_boxplay: 0
 home_goals_against_in_powerplay: 0
 home_goals_away: 0
-home_goals_home: 0
+home_goals_home: 7
 home_goals_in_boxplay: 0
 home_goals_in_first_period: 0
 home_goals_in_first_period_against: 0
@@ -117,9 +117,9 @@ home_goals_in_second_period: 0
 home_goals_in_second_period_against: 0
 home_goals_in_third_period: 0
 home_goals_in_third_period_against: 0
-home_home_points: 1
+home_home_points: 0
 home_loss_1: 0
-home_losses: 0
+home_losses: 1
 home_over_time_losses: 0
 home_over_time_wins: 0
 home_penalties: 0
@@ -135,13 +135,14 @@ home_penalty_shootout_wins: 0
 home_penalty_shot_goals: 0
 home_penalty_shot_goals_against: 0
 home_penalty_third_period: 0
-home_points: 1
+home_points: 0
 home_points_after_55_min: 0
 home_points_after_58_min: 0
 home_points_after_59_min: 0
 home_points_after_first_period: 0
 home_points_after_second_period: 0
 home_points_after_third_period: 0
+home_points_against_tigers_langnau: 0
 home_points_max_difference_2: 0
 home_points_more_2_difference: 0
 home_powerplay: 0
@@ -155,7 +156,7 @@ home_take_the_lead_goals: 0
 home_take_the_lead_goals_against: 0
 home_win_1: 0
 home_wins: 0
-away_away_points: 1
+away_away_points: 3
 away_boxplay: 0
 away_boxplay_efficiency: n.a.
 away_boxplay_first_period: 0
@@ -166,20 +167,20 @@ away_boxplay_third_period: 0
 away_close_game_loss: 0
 away_close_game_overtime: 0
 away_close_game_win: 0
-away_draws: 1
+away_draws: 0
 away_equalizer_goals: 0
 away_equalizer_goals_against: 0
 away_first_goal_of_match: 0
 away_first_goal_of_match_against: 0
-away_games: 0
-away_goal_difference: 0
-away_goals: 0
-away_goals_against: 0
-away_goals_against_away: 0
+away_games: 1
+away_goal_difference: 2
+away_goals: 9
+away_goals_against: 7
+away_goals_against_away: 7
 away_goals_against_home: 0
 away_goals_against_in_boxplay: 0
 away_goals_against_in_powerplay: 0
-away_goals_away: 0
+away_goals_away: 9
 away_goals_home: 0
 away_goals_in_boxplay: 0
 away_goals_in_first_period: 0
@@ -211,13 +212,14 @@ away_penalty_shootout_wins: 0
 away_penalty_shot_goals: 0
 away_penalty_shot_goals_against: 0
 away_penalty_third_period: 0
-away_points: 1
+away_points: 3
 away_points_after_55_min: 0
 away_points_after_58_min: 0
 away_points_after_59_min: 0
 away_points_after_first_period: 0
 away_points_after_second_period: 0
 away_points_after_third_period: 0
+away_points_against_wasa_st_gallen: 0
 away_points_max_difference_2: 0
 away_points_more_2_difference: 0
 away_powerplay: 0
@@ -230,7 +232,7 @@ away_powerplay_third_period: 0
 away_take_the_lead_goals: 0
 away_take_the_lead_goals_against: 0
 away_win_1: 0
-away_wins: 0
+away_wins: 1
 home_pregame_away_points: 7
 home_pregame_boxplay: 19
 home_pregame_boxplay_efficiency: 47.370000000000005
@@ -326,6 +328,7 @@ home_pregame_points_against_grasshopper_club_zurich: 0
 home_pregame_points_against_hc_rychenberg_winterthur: 1
 home_pregame_points_against_kloten_dietlikon_jets: 4
 home_pregame_points_against_sv_wiler_ersigen: 0
+home_pregame_points_against_tigers_langnau: 0
 home_pregame_points_against_uhc_alligator_malans: 0
 home_pregame_points_against_uhc_uster: 0
 home_pregame_points_against_zug_united: 0
@@ -444,6 +447,7 @@ away_pregame_points_against_kloten_dietlikon_jets: 3
 away_pregame_points_against_sv_wiler_ersigen: 0
 away_pregame_points_against_uhc_alligator_malans: 3
 away_pregame_points_against_uhc_uster: 3
+away_pregame_points_against_wasa_st_gallen: 0
 away_pregame_points_against_zug_united: 2
 away_pregame_points_max_difference_2: 5
 away_pregame_points_more_2_difference: 17

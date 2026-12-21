@@ -1,4 +1,4 @@
-Date: 2026-12-20
+Date: 2026-12-21
 Title: Jānis Škutāns
 Category: players
 Slug: player-1bdb0935c327f12b

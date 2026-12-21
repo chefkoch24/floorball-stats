@@ -1,4 +1,4 @@
-Date: 2026-12-20
+Date: 2026-12-21
 Title: Meinert Wardetzki
 Category: players
 Slug: player-af59cdb16f005147

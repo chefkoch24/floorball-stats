@@ -1,4 +1,4 @@
-Date: 2026-12-20
+Date: 2026-12-21
 Title: Isac Olsson Ferm
 Category: players
 Slug: player-3593069bddcfd366

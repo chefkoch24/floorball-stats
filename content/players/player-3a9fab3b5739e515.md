@@ -1,4 +1,4 @@
-Date: 2026-12-20
+Date: 2026-12-21
 Title: Jaroslav David
 Category: players
 Slug: player-3a9fab3b5739e515

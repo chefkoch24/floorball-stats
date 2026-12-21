@@ -1,4 +1,4 @@
-Date: 2026-12-20
+Date: 2026-12-21
 Title: Tadeáš Gryc
 Category: players
 Slug: player-b4da01a8873cdd04

@@ -1,4 +1,4 @@
-Date: 2026-12-20
+Date: 2026-12-21
 Title: Lukáš Vlach
 Category: players
 Slug: player-00c4ef6de6e8cdb9

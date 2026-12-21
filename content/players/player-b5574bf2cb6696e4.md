@@ -1,4 +1,4 @@
-Date: 2026-12-20
+Date: 2026-12-21
 Title: Karolína Priknerová
 Category: players
 Slug: player-b5574bf2cb6696e4

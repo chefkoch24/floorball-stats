@@ -1,4 +1,4 @@
-Date: 2026-12-20
+Date: 2026-12-21
 Title: Yanik Castelberg
 Category: players
 Slug: player-e054b7b8a3ceeeec

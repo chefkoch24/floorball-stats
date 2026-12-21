@@ -1,4 +1,4 @@
-Date: 2026-12-20
+Date: 2026-12-21
 Title: Leopold Neugebauer
 Category: players
 Slug: player-ff3dff8cce4bcbcb

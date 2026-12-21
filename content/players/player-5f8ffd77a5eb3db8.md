@@ -1,4 +1,4 @@
-Date: 2026-12-20
+Date: 2026-12-21
 Title: Jan Procházka
 Category: players
 Slug: player-5f8ffd77a5eb3db8

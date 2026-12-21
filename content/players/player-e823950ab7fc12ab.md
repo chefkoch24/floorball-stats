@@ -1,4 +1,4 @@
-Date: 2026-12-20
+Date: 2026-12-21
 Title: Andris Jēkabsons
 Category: players
 Slug: player-e823950ab7fc12ab

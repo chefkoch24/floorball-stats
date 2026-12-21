@@ -1,4 +1,4 @@
-Date: 2026-12-20
+Date: 2026-12-21
 Title: Paul Neubert
 Category: players
 Slug: player-a14a0f49115baad2

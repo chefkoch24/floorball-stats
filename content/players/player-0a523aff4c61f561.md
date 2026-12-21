@@ -1,4 +1,4 @@
-Date: 2026-12-20
+Date: 2026-12-21
 Title: Záhorský Adam
 Category: players
 Slug: player-0a523aff4c61f561

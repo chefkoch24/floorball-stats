@@ -1,4 +1,4 @@
-Date: 2026-12-20
+Date: 2026-12-21
 Title: Mutňanová Ema
 Category: players
 Slug: player-bf31cd89ba4066ba

@@ -1,4 +1,4 @@
-Date: 2026-12-20
+Date: 2026-12-21
 Title: Mattias Lövenfors
 Category: players
 Slug: player-e8bdd5e11bcfb262

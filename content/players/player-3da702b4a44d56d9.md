@@ -1,4 +1,4 @@
-Date: 2026-12-20
+Date: 2026-12-21
 Title: Matyáš Velc
 Category: players
 Slug: player-3da702b4a44d56d9

@@ -1,4 +1,4 @@
-Date: 2026-12-20
+Date: 2026-12-21
 Title: Kaspars Klamers
 Category: players
 Slug: player-99a2c783c586e7ec

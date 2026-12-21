@@ -1,4 +1,4 @@
-Date: 2026-12-20
+Date: 2026-12-21
 Title: Lucas Grünewald
 Category: players
 Slug: player-b8b7752e55add606

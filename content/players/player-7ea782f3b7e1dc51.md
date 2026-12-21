@@ -1,4 +1,4 @@
-Date: 2026-12-20
+Date: 2026-12-21
 Title: Daniel Pravec
 Category: players
 Slug: player-7ea782f3b7e1dc51

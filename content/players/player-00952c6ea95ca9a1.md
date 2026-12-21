@@ -1,4 +1,4 @@
-Date: 2026-12-20
+Date: 2026-12-21
 Title: Patriks Zvejnieks
 Category: players
 Slug: player-00952c6ea95ca9a1

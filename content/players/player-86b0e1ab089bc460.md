@@ -1,4 +1,4 @@
-Date: 2026-12-20
+Date: 2026-12-21
 Title: Nela Fojtíková
 Category: players
 Slug: player-86b0e1ab089bc460

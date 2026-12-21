@@ -1,4 +1,4 @@
-Date: 2026-12-20
+Date: 2026-12-21
 Title: Amálie Balíková
 Category: players
 Slug: player-6b8cfed0f217ad49

@@ -1,4 +1,4 @@
-Date: 2026-12-20
+Date: 2026-12-21
 Title: Rasmus Bolander
 Category: players
 Slug: player-65acd2ea3a1e0c92

@@ -1,4 +1,4 @@
-Date: 2026-12-20
+Date: 2026-12-21
 Title: Theo Genesener
 Category: players
 Slug: player-0ce2bd6abbe39aba
