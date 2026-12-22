@@ -1,4 +1,4 @@
-Date: 2026-12-21
+Date: 2026-12-22
 Title: Axel Veress
 Category: players
 Slug: player-84ad430ab64f74e1

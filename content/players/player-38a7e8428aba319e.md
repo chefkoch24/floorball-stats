@@ -1,4 +1,4 @@
-Date: 2026-12-21
+Date: 2026-12-22
 Title: Lukáš Pešat
 Category: players
 Slug: player-38a7e8428aba319e
@@ -49,5 +49,5 @@ penalties: 1
 phase: regular-season
 pim: 2
 points: 7
-rank: 114
+rank: 115
 season: cz-26-27

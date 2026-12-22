@@ -1,4 +1,4 @@
-Date: 2026-12-21
+Date: 2026-12-22
 Title: Magda Jansová
 Category: players
 Slug: player-dc13e09794f50d8b

@@ -1,4 +1,4 @@
-Date: 2026-12-21
+Date: 2026-12-22
 Title: Vendula Štolbová
 Category: players
 Slug: player-4c847aeb3edd0e1e

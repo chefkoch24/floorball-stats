@@ -1,4 +1,4 @@
-Date: 2026-12-21
+Date: 2026-12-22
 Title: Adam Bařtipán
 Category: players
 Slug: player-c59ea810cf89639b
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 2
-rank: 206
+rank: 207
 season: cz-26-27

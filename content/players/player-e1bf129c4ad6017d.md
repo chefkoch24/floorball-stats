@@ -1,4 +1,4 @@
-Date: 2026-12-21
+Date: 2026-12-22
 Title: Tomas Novotny
 Category: players
 Slug: player-e1bf129c4ad6017d
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 5
-rank: 151
+rank: 152
 season: cz-26-27

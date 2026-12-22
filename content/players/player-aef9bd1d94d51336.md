@@ -1,4 +1,4 @@
-Date: 2026-12-21
+Date: 2026-12-22
 Title: Klāvs Araks
 Category: players
 Slug: player-aef9bd1d94d51336

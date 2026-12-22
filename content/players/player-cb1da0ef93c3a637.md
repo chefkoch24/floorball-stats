@@ -1,4 +1,4 @@
-Date: 2026-12-21
+Date: 2026-12-22
 Title: Filip Smutný
 Category: players
 Slug: player-cb1da0ef93c3a637
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 17
-rank: 33
+rank: 34
 season: cz-26-27

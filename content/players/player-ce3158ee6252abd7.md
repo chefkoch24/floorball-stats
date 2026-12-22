@@ -1,4 +1,4 @@
-Date: 2026-12-21
+Date: 2026-12-22
 Title: Michal Franek
 Category: players
 Slug: player-ce3158ee6252abd7

@@ -1,4 +1,4 @@
-Date: 2026-12-21
+Date: 2026-12-22
 Title: Elias Nyman
 Category: players
 Slug: player-fb81d154e35d4cc4

@@ -1,4 +1,4 @@
-Date: 2026-12-21
+Date: 2026-12-22
 Title: Michal Fišera
 Category: players
 Slug: player-58c4abb11bb03b6e
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 3
-rank: 185
+rank: 186
 season: cz-26-27

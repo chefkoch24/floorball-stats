@@ -1,4 +1,4 @@
-Date: 2026-12-21
+Date: 2026-12-22
 Title: Oskars Siliņš
 Category: players
 Slug: player-a63320ba3ce130b0

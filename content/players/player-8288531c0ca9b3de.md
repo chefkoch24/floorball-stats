@@ -1,4 +1,4 @@
-Date: 2026-12-21
+Date: 2026-12-22
 Title: Sebastian Arnlund
 Category: players
 Slug: player-8288531c0ca9b3de

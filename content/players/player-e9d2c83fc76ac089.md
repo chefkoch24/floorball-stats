@@ -1,4 +1,4 @@
-Date: 2026-12-21
+Date: 2026-12-22
 Title: Minka Rönnberg
 Category: players
 Slug: player-e9d2c83fc76ac089

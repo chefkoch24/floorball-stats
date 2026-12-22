@@ -1,4 +1,4 @@
-Date: 2026-12-21
+Date: 2026-12-22
 Title: Daniel Gartner
 Category: players
 Slug: player-cbf72f9b954d1647

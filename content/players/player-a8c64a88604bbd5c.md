@@ -1,4 +1,4 @@
-Date: 2026-12-21
+Date: 2026-12-22
 Title: Emeli Falkman
 Category: players
 Slug: player-a8c64a88604bbd5c

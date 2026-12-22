@@ -1,4 +1,4 @@
-Date: 2026-12-21
+Date: 2026-12-22
 Title: Samuel Belovič
 Category: players
 Slug: player-2ffb7b4114aa8479

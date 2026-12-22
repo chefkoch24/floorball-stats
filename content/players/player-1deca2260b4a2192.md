@@ -1,4 +1,4 @@
-Date: 2026-12-21
+Date: 2026-12-22
 Title: Antonín Stárek
 Category: players
 Slug: player-1deca2260b4a2192
@@ -49,5 +49,5 @@ penalties: 1
 phase: regular-season
 pim: 2
 points: 2
-rank: 208
+rank: 209
 season: cz-26-27

@@ -1,4 +1,4 @@
-Date: 2026-12-21
+Date: 2026-12-22
 Title: Jakub Fuchsig
 Category: players
 Slug: player-e1d2d6c81deeb2e0

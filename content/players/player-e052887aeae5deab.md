@@ -1,4 +1,4 @@
-Date: 2026-12-21
+Date: 2026-12-22
 Title: Markus Sipronen
 Category: players
 Slug: player-e052887aeae5deab

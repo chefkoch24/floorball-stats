@@ -1,4 +1,4 @@
-Date: 2026-12-21
+Date: 2026-12-22
 Title: Latvia Player Stats 26/27 Regular Season
 Category: lv-26-27-regular-season-players
 Slug: lv-26-27-regular-season-players

@@ -1,4 +1,4 @@
-Date: 2027-01-23
+Date: 2027-02-25
 Title: 1693132-fbc-kalmarsund-vs-thorengruppen-ibk
 Category: sew-26-27-regular-season, game
 Slug: 1693132-fbc-kalmarsund-vs-thorengruppen-ibk-sew-26-27-regular-season
@@ -72,7 +72,7 @@ pregame_h2h_special_away_pp_eff: 0.0
 pregame_h2h_special_home_pk_eff: 0.0
 pregame_h2h_special_home_pp_eff: 100.0
 result_string: None
-start_time: 17:30
+start_time: 19:00
 timeline_away_goals_csv: 0
 timeline_diffs_csv: 0
 timeline_home_goals_csv: 0

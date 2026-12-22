@@ -1,4 +1,4 @@
-Date: 2026-12-21
+Date: 2026-12-22
 Title: Samuli Markus Kolho
 Category: players
 Slug: player-4fde366f92b0fa52
@@ -11,12 +11,12 @@ season_count: 2
 current_season: cz-26-27
 current_season_is_tournament: no
 previous_season: cz-25-26
-current_games: 20
+current_games: 21
 current_goals: 12
 current_assists: 7
 current_points: 19
 current_pim: 2
-regular_games: 14
+regular_games: 15
 regular_goals: 7
 regular_assists: 4
 regular_points: 11
@@ -36,14 +36,14 @@ previous_goals: 9
 previous_assists: 8
 previous_points: 17
 previous_pim: 4
-career_games: 43
+career_games: 44
 career_goals: 16
 career_assists: 12
 career_points: 28
 career_pim: 6
-history_rows_csv: cz-26-27|regular-season|Czech Republic|Florbal Ústí|14|7|4|11|2||cz-26-27|cup|Czech Republic|Florbal Ústí|6|5|3|8|0||cz-25-26|regular-season|Czech Republic|Florbal Ústí|29|9|8|17|4
+history_rows_csv: cz-26-27|regular-season|Czech Republic|Florbal Ústí|15|7|4|11|2||cz-26-27|cup|Czech Republic|Florbal Ústí|6|5|3|8|0||cz-25-26|regular-season|Czech Republic|Florbal Ústí|29|9|8|17|4
 assists: 4
-games: 14
+games: 15
 goals: 7
 penalties: 1
 phase: regular-season

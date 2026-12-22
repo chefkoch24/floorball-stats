@@ -1,4 +1,4 @@
-Date: 2026-12-21
+Date: 2026-12-22
 Title: Simon Aemmer
 Category: players
 Slug: player-5b0fc43862cf05b8

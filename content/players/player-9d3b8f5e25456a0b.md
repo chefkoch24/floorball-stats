@@ -1,4 +1,4 @@
-Date: 2026-12-21
+Date: 2026-12-22
 Title: Matěj Vrátný
 Category: players
 Slug: player-9d3b8f5e25456a0b
@@ -49,5 +49,5 @@ penalties: 1
 phase: regular-season
 pim: 2
 points: 1
-rank: 237
+rank: 238
 season: cz-26-27

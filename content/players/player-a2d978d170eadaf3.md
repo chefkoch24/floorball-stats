@@ -1,4 +1,4 @@
-Date: 2026-12-21
+Date: 2026-12-22
 Title: Jan Samuel Polák
 Category: players
 Slug: player-a2d978d170eadaf3

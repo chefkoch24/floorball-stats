@@ -1,4 +1,4 @@
-Date: 2026-12-21
+Date: 2026-12-22
 Title: Laura Göbel
 Category: players
 Slug: player-6f0ebbee0f491b64

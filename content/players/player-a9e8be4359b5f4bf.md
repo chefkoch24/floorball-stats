@@ -1,4 +1,4 @@
-Date: 2026-12-21
+Date: 2026-12-22
 Title: Livia Kurz
 Category: players
 Slug: player-a9e8be4359b5f4bf

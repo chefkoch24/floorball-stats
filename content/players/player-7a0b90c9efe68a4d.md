@@ -1,4 +1,4 @@
-Date: 2026-12-21
+Date: 2026-12-22
 Title: Nelson Hegge
 Category: players
 Slug: player-7a0b90c9efe68a4d

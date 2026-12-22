@@ -1,4 +1,4 @@
-Date: 2026-12-21
+Date: 2026-12-22
 Title: Cédric Buri
 Category: players
 Slug: player-3d7e3eff55417f61

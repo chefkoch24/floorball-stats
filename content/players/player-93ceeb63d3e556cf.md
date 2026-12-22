@@ -1,4 +1,4 @@
-Date: 2026-12-21
+Date: 2026-12-22
 Title: Treneris Andris Pīlups
 Category: players
 Slug: player-93ceeb63d3e556cf

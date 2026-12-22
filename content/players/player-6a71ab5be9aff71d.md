@@ -1,4 +1,4 @@
-Date: 2026-12-21
+Date: 2026-12-22
 Title: Albert Haasz
 Category: players
 Slug: player-6a71ab5be9aff71d
@@ -11,12 +11,12 @@ season_count: 2
 current_season: cz-26-27
 current_season_is_tournament: no
 previous_season: cz-25-26
-current_games: 10
+current_games: 11
 current_goals: 1
 current_assists: 1
 current_points: 2
 current_pim: 0
-regular_games: 9
+regular_games: 10
 regular_goals: 1
 regular_assists: 1
 regular_points: 2
@@ -36,18 +36,18 @@ previous_goals: 3
 previous_assists: 1
 previous_points: 4
 previous_pim: 2
-career_games: 28
+career_games: 29
 career_goals: 4
 career_assists: 2
 career_points: 6
 career_pim: 2
-history_rows_csv: cz-26-27|regular-season|Czech Republic|Tatran Střešovice|9|1|1|2|0||cz-26-27|cup|Czech Republic|Tatran Střešovice|1|0|0|0|0||cz-25-26|playoffs|Czech Republic|ESA logistika Tatran Střešovice|9|1|0|1|0||cz-25-26|regular-season|Czech Republic|ESA logistika Tatran Střešovice|10|2|1|3|2
+history_rows_csv: cz-26-27|regular-season|Czech Republic|Tatran Střešovice|10|1|1|2|0||cz-26-27|cup|Czech Republic|Tatran Střešovice|1|0|0|0|0||cz-25-26|playoffs|Czech Republic|ESA logistika Tatran Střešovice|9|1|0|1|0||cz-25-26|regular-season|Czech Republic|ESA logistika Tatran Střešovice|10|2|1|3|2
 assists: 1
-games: 9
+games: 10
 goals: 1
 penalties: 0
 phase: regular-season
 pim: 0
 points: 2
-rank: 207
+rank: 208
 season: cz-26-27

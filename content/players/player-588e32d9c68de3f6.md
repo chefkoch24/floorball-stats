@@ -1,4 +1,4 @@
-Date: 2026-12-21
+Date: 2026-12-22
 Title: Kārlis Spilbergs
 Category: players
 Slug: player-588e32d9c68de3f6

@@ -1,4 +1,4 @@
-Date: 2026-12-21
+Date: 2026-12-22
 Title: Victor Regalado
 Category: players
 Slug: player-a1d967f74d5f5f22

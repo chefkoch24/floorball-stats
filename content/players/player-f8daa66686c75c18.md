@@ -1,4 +1,4 @@
-Date: 2026-12-21
+Date: 2026-12-22
 Title: Tomáš Kvasnica
 Category: players
 Slug: player-f8daa66686c75c18

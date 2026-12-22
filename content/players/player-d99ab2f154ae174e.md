@@ -1,4 +1,4 @@
-Date: 2026-12-21
+Date: 2026-12-22
 Title: Lea Králiková
 Category: players
 Slug: player-d99ab2f154ae174e

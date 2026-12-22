@@ -1,4 +1,4 @@
-Date: 2026-12-21
+Date: 2026-12-22
 Title: Karolína Mezerová
 Category: players
 Slug: player-371b4ba43b52a08a

@@ -1,4 +1,4 @@
-Date: 2026-12-21
+Date: 2026-12-22
 Title: Martin Hriško
 Category: players
 Slug: player-4cbea637a60a67f1
@@ -49,5 +49,5 @@ penalties: 1
 phase: regular-season
 pim: 2
 points: 7
-rank: 115
+rank: 116
 season: cz-26-27

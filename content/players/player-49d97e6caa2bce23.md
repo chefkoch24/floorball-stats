@@ -1,4 +1,4 @@
-Date: 2026-12-21
+Date: 2026-12-22
 Title: Marek Korych C
 Category: players
 Slug: player-49d97e6caa2bce23

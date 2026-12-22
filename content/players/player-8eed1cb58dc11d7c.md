@@ -1,4 +1,4 @@
-Date: 2026-12-21
+Date: 2026-12-22
 Title: Patrik Neterder
 Category: players
 Slug: player-8eed1cb58dc11d7c
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 3
-rank: 187
+rank: 188
 season: cz-26-27

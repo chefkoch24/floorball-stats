@@ -1,4 +1,4 @@
-Date: 2026-12-21
+Date: 2026-12-22
 Title: Albert Švindrych
 Category: players
 Slug: player-6936e3b9eb0b6b63
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 2
-rank: 222
+rank: 223
 season: cz-26-27

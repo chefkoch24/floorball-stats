@@ -1,4 +1,4 @@
-Date: 2026-12-21
+Date: 2026-12-22
 Title: Hanna Liisa Sulg
 Category: players
 Slug: player-4e91dc1ca4ddf2a3
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 3
-rank: 37
+rank: 38
 season: lvw-26-27

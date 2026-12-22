@@ -1,4 +1,4 @@
-Date: 2026-12-21
+Date: 2026-12-22
 Title: Mateusz Sadolewski
 Category: players
 Slug: player-4adbb2c803215c0a

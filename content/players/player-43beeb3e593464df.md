@@ -1,4 +1,4 @@
-Date: 2026-12-21
+Date: 2026-12-22
 Title: Nooa Laurila
 Category: players
 Slug: player-43beeb3e593464df

@@ -1,4 +1,4 @@
-Date: 2026-12-21
+Date: 2026-12-22
 Title: Petr Majer
 Category: players
 Slug: player-bda1d67da20b966b
@@ -11,15 +11,15 @@ season_count: 2
 current_season: cz-26-27
 current_season_is_tournament: no
 previous_season: cz-25-26
-current_games: 14
+current_games: 15
 current_goals: 5
-current_assists: 17
-current_points: 22
+current_assists: 18
+current_points: 23
 current_pim: 6
-regular_games: 13
+regular_games: 14
 regular_goals: 5
-regular_assists: 16
-regular_points: 21
+regular_assists: 17
+regular_points: 22
 regular_pim: 6
 playoff_games: 0
 playoff_goals: 0
@@ -36,18 +36,18 @@ previous_goals: 31
 previous_assists: 19
 previous_points: 50
 previous_pim: 4
-career_games: 51
+career_games: 52
 career_goals: 37
-career_assists: 38
-career_points: 75
+career_assists: 39
+career_points: 76
 career_pim: 10
-history_rows_csv: cz-26-27|regular-season|Czech Republic|Tatran Střešovice|13|5|16|21|6||cz-26-27|cup|Czech Republic|Tatran Střešovice|1|0|1|1|0||cc-26-27|tournament|IFF Champions Cup|Tatran Střešovice|3|1|3|4|0||cz-25-26|playoffs|Czech Republic|ESA logistika Tatran Střešovice|9|5|2|7|2||cz-25-26|regular-season|Czech Republic|ESA logistika Tatran Střešovice|26|26|17|43|2
-assists: 16
-games: 13
+history_rows_csv: cz-26-27|regular-season|Czech Republic|Tatran Střešovice|14|5|17|22|6||cz-26-27|cup|Czech Republic|Tatran Střešovice|1|0|1|1|0||cc-26-27|tournament|IFF Champions Cup|Tatran Střešovice|3|1|3|4|0||cz-25-26|playoffs|Czech Republic|ESA logistika Tatran Střešovice|9|5|2|7|2||cz-25-26|regular-season|Czech Republic|ESA logistika Tatran Střešovice|26|26|17|43|2
+assists: 17
+games: 14
 goals: 5
 penalties: 3
 phase: regular-season
 pim: 6
-points: 21
-rank: 23
+points: 22
+rank: 22
 season: cz-26-27

@@ -1,4 +1,4 @@
-Date: 2026-12-21
+Date: 2026-12-22
 Title: Ema Varošová
 Category: players
 Slug: player-50f9c69aa7fcdd5e

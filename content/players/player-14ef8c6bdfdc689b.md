@@ -1,4 +1,4 @@
-Date: 2026-12-21
+Date: 2026-12-22
 Title: Kevins Šmits
 Category: players
 Slug: player-14ef8c6bdfdc689b

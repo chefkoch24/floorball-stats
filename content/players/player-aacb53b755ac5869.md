@@ -1,4 +1,4 @@
-Date: 2026-12-21
+Date: 2026-12-22
 Title: Ilvis Pētersons
 Category: players
 Slug: player-aacb53b755ac5869

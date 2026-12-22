@@ -1,4 +1,4 @@
-Date: 2026-12-21
+Date: 2026-12-22
 Title: Štěpán Doubek
 Category: players
 Slug: player-e00f384a8df3ee1a

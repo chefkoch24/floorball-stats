@@ -1,4 +1,4 @@
-Date: 2026-12-21
+Date: 2026-12-22
 Title: Bohumil Piskáček
 Category: players
 Slug: player-c28baa23b12dbb79
@@ -49,5 +49,5 @@ penalties: 2
 phase: regular-season
 pim: 4
 points: 12
-rank: 76
+rank: 77
 season: cz-26-27

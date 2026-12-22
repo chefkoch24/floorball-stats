@@ -1,4 +1,4 @@
-Date: 2026-12-21
+Date: 2026-12-22
 Title: Jakub Mikula
 Category: players
 Slug: player-ced4e8b1d715b67d

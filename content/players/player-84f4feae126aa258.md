@@ -1,4 +1,4 @@
-Date: 2026-12-21
+Date: 2026-12-22
 Title: Nils Bohlin
 Category: players
 Slug: player-84f4feae126aa258

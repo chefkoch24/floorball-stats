@@ -1,4 +1,4 @@
-Date: 2026-12-21
+Date: 2026-12-22
 Title: Sophia Mangs
 Category: players
 Slug: player-3aabd723eac807fb

@@ -1,4 +1,4 @@
-Date: 2026-12-21
+Date: 2026-12-22
 Title: Josef Linke
 Category: players
 Slug: player-bb067693e03df1b2

@@ -1,4 +1,4 @@
-Date: 2026-12-21
+Date: 2026-12-22
 Title: Rovin Thalmann
 Category: players
 Slug: player-d6224e9fdbd09349

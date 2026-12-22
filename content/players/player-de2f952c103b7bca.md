@@ -1,4 +1,4 @@
-Date: 2026-12-21
+Date: 2026-12-22
 Title: Fabian Walther
 Category: players
 Slug: player-de2f952c103b7bca

@@ -1,4 +1,4 @@
-Date: 2026-12-21
+Date: 2026-12-22
 Title: Rūta Apine
 Category: players
 Slug: player-a012b8eb57c2e114

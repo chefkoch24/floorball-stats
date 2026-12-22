@@ -1,4 +1,4 @@
-Date: 2026-12-21
+Date: 2026-12-22
 Title: Patrik Sebek
 Category: players
 Slug: player-9f55b1126beb44e8
@@ -11,12 +11,12 @@ season_count: 2
 current_season: cz-26-27
 current_season_is_tournament: no
 previous_season: cz-25-26
-current_games: 14
+current_games: 15
 current_goals: 6
 current_assists: 2
 current_points: 8
 current_pim: 2
-regular_games: 13
+regular_games: 14
 regular_goals: 6
 regular_assists: 2
 regular_points: 8
@@ -36,18 +36,18 @@ previous_goals: 24
 previous_assists: 14
 previous_points: 38
 previous_pim: 4
-career_games: 50
+career_games: 51
 career_goals: 32
 career_assists: 17
 career_points: 49
 career_pim: 6
-history_rows_csv: cz-26-27|regular-season|Czech Republic|Tatran Střešovice|13|6|2|8|2||cz-26-27|cup|Czech Republic|Tatran Střešovice|1|0|0|0|0||cc-26-27|tournament|IFF Champions Cup|Tatran Střešovice|2|2|1|3|0||cz-25-26|playoffs|Czech Republic|ESA logistika Tatran Střešovice|9|6|4|10|2||cz-25-26|regular-season|Czech Republic|ESA logistika Tatran Střešovice|26|18|10|28|2
+history_rows_csv: cz-26-27|regular-season|Czech Republic|Tatran Střešovice|14|6|2|8|2||cz-26-27|cup|Czech Republic|Tatran Střešovice|1|0|0|0|0||cc-26-27|tournament|IFF Champions Cup|Tatran Střešovice|2|2|1|3|0||cz-25-26|playoffs|Czech Republic|ESA logistika Tatran Střešovice|9|6|4|10|2||cz-25-26|regular-season|Czech Republic|ESA logistika Tatran Střešovice|26|18|10|28|2
 assists: 2
-games: 13
+games: 14
 goals: 6
 penalties: 1
 phase: regular-season
 pim: 2
 points: 8
-rank: 105
+rank: 107
 season: cz-26-27

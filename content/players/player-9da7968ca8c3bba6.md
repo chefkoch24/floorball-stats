@@ -1,4 +1,4 @@
-Date: 2026-12-21
+Date: 2026-12-22
 Title: Emmi Palonen
 Category: players
 Slug: player-9da7968ca8c3bba6

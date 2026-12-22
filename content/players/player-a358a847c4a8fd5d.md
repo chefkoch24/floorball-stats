@@ -1,4 +1,4 @@
-Date: 2026-12-21
+Date: 2026-12-22
 Title: Nela Gugová
 Category: players
 Slug: player-a358a847c4a8fd5d

@@ -1,4 +1,4 @@
-Date: 2026-12-21
+Date: 2026-12-22
 Title: Kristers Sīlis
 Category: players
 Slug: player-469f0e6ebae618b2

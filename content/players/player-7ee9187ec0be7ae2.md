@@ -1,4 +1,4 @@
-Date: 2026-12-21
+Date: 2026-12-22
 Title: Tomáš Týc
 Category: players
 Slug: player-7ee9187ec0be7ae2

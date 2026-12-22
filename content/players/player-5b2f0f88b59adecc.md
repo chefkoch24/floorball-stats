@@ -1,4 +1,4 @@
-Date: 2026-12-21
+Date: 2026-12-22
 Title: Emilia Mukkala
 Category: players
 Slug: player-5b2f0f88b59adecc

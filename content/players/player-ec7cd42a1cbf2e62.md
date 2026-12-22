@@ -1,4 +1,4 @@
-Date: 2026-12-21
+Date: 2026-12-22
 Title: Isa Mattsson
 Category: players
 Slug: player-ec7cd42a1cbf2e62

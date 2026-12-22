@@ -1,4 +1,4 @@
-Date: 2026-12-21
+Date: 2026-12-22
 Title: Birger Dethlefsen
 Category: players
 Slug: player-febd74b391e09c0e

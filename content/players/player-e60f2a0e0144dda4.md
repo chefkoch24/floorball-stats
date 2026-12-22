@@ -1,4 +1,4 @@
-Date: 2026-12-21
+Date: 2026-12-22
 Title: Daniel Kellermann
 Category: players
 Slug: player-e60f2a0e0144dda4

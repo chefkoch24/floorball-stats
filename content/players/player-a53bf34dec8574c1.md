@@ -1,4 +1,4 @@
-Date: 2026-12-21
+Date: 2026-12-22
 Title: Joonatan Lindholm
 Category: players
 Slug: player-a53bf34dec8574c1

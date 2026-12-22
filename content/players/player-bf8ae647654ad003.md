@@ -1,4 +1,4 @@
-Date: 2026-12-21
+Date: 2026-12-22
 Title: Robert Rüdrich
 Category: players
 Slug: player-bf8ae647654ad003

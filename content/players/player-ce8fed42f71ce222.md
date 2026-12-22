@@ -1,4 +1,4 @@
-Date: 2026-12-21
+Date: 2026-12-22
 Title: Evelīna Drozdova
 Category: players
 Slug: player-ce8fed42f71ce222
@@ -13,13 +13,13 @@ current_season_is_tournament: no
 previous_season: n.a.
 current_games: 8
 current_goals: 5
-current_assists: 5
-current_points: 10
+current_assists: 4
+current_points: 9
 current_pim: 0
 regular_games: 8
 regular_goals: 5
-regular_assists: 5
-regular_points: 10
+regular_assists: 4
+regular_points: 9
 regular_pim: 0
 playoff_games: 0
 playoff_goals: 0
@@ -38,16 +38,16 @@ previous_points: 0
 previous_pim: 0
 career_games: 8
 career_goals: 5
-career_assists: 5
-career_points: 10
+career_assists: 4
+career_points: 9
 career_pim: 0
-history_rows_csv: lvw-26-27|regular-season|Latvia Women|NND/RJTC|8|5|5|10|0
-assists: 5
+history_rows_csv: lvw-26-27|regular-season|Latvia Women|NND/RJTC|8|5|4|9|0
+assists: 4
 games: 8
 goals: 5
 penalties: 0
 phase: regular-season
 pim: 0
-points: 10
+points: 9
 rank: 13
 season: lvw-26-27

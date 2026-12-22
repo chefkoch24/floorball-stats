@@ -1,4 +1,4 @@
-Date: 2026-12-21
+Date: 2026-12-22
 Title: Lucie Blažková
 Category: players
 Slug: player-0ea09addcde8f6f8

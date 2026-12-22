@@ -1,4 +1,4 @@
-Date: 2026-12-21
+Date: 2026-12-22
 Title: Adrians Bukšs
 Category: players
 Slug: player-0ed5a8b2d67fb8fa

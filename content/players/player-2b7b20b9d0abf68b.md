@@ -1,4 +1,4 @@
-Date: 2026-12-21
+Date: 2026-12-22
 Title: Tobias Studer
 Category: players
 Slug: player-2b7b20b9d0abf68b

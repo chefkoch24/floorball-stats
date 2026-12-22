@@ -1,4 +1,4 @@
-Date: 2026-12-21
+Date: 2026-12-22
 Title: Luca Winter
 Category: players
 Slug: player-eacfe45e98267cdf

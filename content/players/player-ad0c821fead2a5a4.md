@@ -1,4 +1,4 @@
-Date: 2026-12-21
+Date: 2026-12-22
 Title: Artūrs Jansons
 Category: players
 Slug: player-ad0c821fead2a5a4

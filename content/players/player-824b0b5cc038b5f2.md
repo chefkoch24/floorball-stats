@@ -1,4 +1,4 @@
-Date: 2026-12-21
+Date: 2026-12-22
 Title: Maximilian Schrick
 Category: players
 Slug: player-824b0b5cc038b5f2

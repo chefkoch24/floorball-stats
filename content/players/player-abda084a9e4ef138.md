@@ -1,4 +1,4 @@
-Date: 2026-12-21
+Date: 2026-12-22
 Title: Tobias Schaffner
 Category: players
 Slug: player-abda084a9e4ef138

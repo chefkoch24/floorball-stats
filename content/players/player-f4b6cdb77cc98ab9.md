@@ -1,4 +1,4 @@
-Date: 2026-12-21
+Date: 2026-12-22
 Title: Hugo Prahl
 Category: players
 Slug: player-f4b6cdb77cc98ab9

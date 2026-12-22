@@ -1,4 +1,4 @@
-Date: 2026-12-21
+Date: 2026-12-22
 Title: David Henningsson
 Category: players
 Slug: player-b37daf1eaef29961

@@ -1,4 +1,4 @@
-Date: 2026-12-21
+Date: 2026-12-22
 Title: Dennis Schiffer
 Category: players
 Slug: player-ba09a7cb982b9370

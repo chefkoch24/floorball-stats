@@ -1,4 +1,4 @@
-Date: 2026-12-21
+Date: 2026-12-22
 Title: Michael Hedblom Pana
 Category: players
 Slug: player-0cab78a7c563403d

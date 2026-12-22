@@ -1,4 +1,4 @@
-Date: 2026-12-21
+Date: 2026-12-22
 Title: Daniel Czapelka
 Category: players
 Slug: player-29c96cda094f9f07

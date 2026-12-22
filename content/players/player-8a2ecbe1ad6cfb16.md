@@ -1,4 +1,4 @@
-Date: 2026-12-21
+Date: 2026-12-22
 Title: Šimon Forman
 Category: players
 Slug: player-8a2ecbe1ad6cfb16

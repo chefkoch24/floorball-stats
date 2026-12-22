@@ -1,4 +1,4 @@
-Date: 2026-12-21
+Date: 2026-12-22
 Title: Franka Bindernagel
 Category: players
 Slug: player-a4dd3f7c12425aa0

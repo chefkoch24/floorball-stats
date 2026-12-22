@@ -1,4 +1,4 @@
-Date: 2026-12-21
+Date: 2026-12-22
 Title: Philipp Kopp
 Category: players
 Slug: player-f4aa397f212ea65b

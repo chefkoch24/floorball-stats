@@ -1,4 +1,4 @@
-Date: 2026-12-21
+Date: 2026-12-22
 Title: Niks Nagliņš
 Category: players
 Slug: player-d0dfebf76b1398d6

@@ -1,4 +1,4 @@
-Date: 2026-12-21
+Date: 2026-12-22
 Title: Victor Schedin-Huisman
 Category: players
 Slug: player-de631658d178e2eb

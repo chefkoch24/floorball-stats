@@ -1,4 +1,4 @@
-Date: 2026-12-21
+Date: 2026-12-22
 Title: Ondřej Sidunov
 Category: players
 Slug: player-07df3cc476bdcd95
@@ -49,5 +49,5 @@ penalties: 1
 phase: regular-season
 pim: 2
 points: 7
-rank: 121
+rank: 122
 season: cz-26-27

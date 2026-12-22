@@ -1,4 +1,4 @@
-Date: 2026-12-21
+Date: 2026-12-22
 Title: Katerina Seemannova
 Category: players
 Slug: player-7b7448c581df8c2b

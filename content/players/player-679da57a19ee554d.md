@@ -1,4 +1,4 @@
-Date: 2026-12-21
+Date: 2026-12-22
 Title: Adrija Krieviņa
 Category: players
 Slug: player-679da57a19ee554d
@@ -49,5 +49,5 @@ penalties: 1
 phase: regular-season
 pim: 2
 points: 3
-rank: 35
+rank: 36
 season: lvw-26-27

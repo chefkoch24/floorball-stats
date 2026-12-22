@@ -1,4 +1,4 @@
-Date: 2026-12-21
+Date: 2026-12-22
 Title: Rina Rautala
 Category: players
 Slug: player-87c32d667bc49bf3
