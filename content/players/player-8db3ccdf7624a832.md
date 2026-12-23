@@ -1,4 +1,4 @@
-Date: 2026-12-22
+Date: 2026-12-23
 Title: Anežka Műllerová
 Category: players
 Slug: player-8db3ccdf7624a832

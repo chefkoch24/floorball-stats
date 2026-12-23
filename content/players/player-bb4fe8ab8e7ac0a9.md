@@ -1,4 +1,4 @@
-Date: 2026-12-22
+Date: 2026-12-23
 Title: Jakub Šimák
 Category: players
 Slug: player-bb4fe8ab8e7ac0a9
@@ -49,5 +49,5 @@ penalties: 1
 phase: regular-season
 pim: 2
 points: 1
-rank: 247
+rank: 248
 season: cz-26-27

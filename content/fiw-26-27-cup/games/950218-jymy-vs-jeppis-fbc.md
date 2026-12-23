@@ -6,7 +6,7 @@ type: game
 game_id: 950218
 home_team: Jymy
 away_team: Jeppis FBC
-attendance: 24
+attendance: 24.0
 away_goal_diffs_csv: -1,-2,-3,-4,-5
 away_goal_minutes_csv: 11.78,20.27,22.82,30.17,30.78
 away_major_penalty_minutes_csv: 

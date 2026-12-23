@@ -1,4 +1,4 @@
-Date: 2026-12-22
+Date: 2026-12-23
 Title: Marek Kadlec
 Category: players
 Slug: player-f90adfba310781f5
@@ -49,5 +49,5 @@ penalties: 3
 phase: regular-season
 pim: 6
 points: 16
-rank: 44
+rank: 45
 season: cz-26-27

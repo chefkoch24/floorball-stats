@@ -1,4 +1,4 @@
-Date: 2026-12-22
+Date: 2026-12-23
 Title: Aaro Tammiranta
 Category: players
 Slug: player-c06dfe7d8ec58654

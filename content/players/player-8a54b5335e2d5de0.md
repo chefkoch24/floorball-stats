@@ -1,4 +1,4 @@
-Date: 2026-12-22
+Date: 2026-12-23
 Title: Simona Chinotti
 Category: players
 Slug: player-8a54b5335e2d5de0

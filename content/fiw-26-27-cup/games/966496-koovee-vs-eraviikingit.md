@@ -6,7 +6,7 @@ type: game
 game_id: 966496
 home_team: Koovee
 away_team: EräViikingit
-attendance: 83
+attendance: 83.0
 away_goal_diffs_csv: 1,0,0
 away_goal_minutes_csv: 16.53,29.02,59.93
 away_major_penalty_minutes_csv: 

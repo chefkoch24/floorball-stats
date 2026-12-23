@@ -1,4 +1,4 @@
-Date: 2026-12-22
+Date: 2026-12-23
 Title: Kristián Šáda
 Category: players
 Slug: player-ccdab2d3e321f3a5

@@ -1,4 +1,4 @@
-Date: 2026-12-22
+Date: 2026-12-23
 Title: Martin Fuchsig
 Category: players
 Slug: player-7defe66bb489633c

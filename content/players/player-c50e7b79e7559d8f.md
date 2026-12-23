@@ -1,4 +1,4 @@
-Date: 2026-12-22
+Date: 2026-12-23
 Title: Tilde Adman
 Category: players
 Slug: player-c50e7b79e7559d8f

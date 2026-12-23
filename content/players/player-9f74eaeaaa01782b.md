@@ -1,4 +1,4 @@
-Date: 2026-12-22
+Date: 2026-12-23
 Title: Tomáš Čáslava
 Category: players
 Slug: player-9f74eaeaaa01782b
@@ -49,5 +49,5 @@ penalties: 1
 phase: regular-season
 pim: 2
 points: 3
-rank: 195
+rank: 196
 season: cz-26-27

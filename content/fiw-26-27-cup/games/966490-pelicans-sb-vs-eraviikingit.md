@@ -6,7 +6,7 @@ type: game
 game_id: 966490
 home_team: Pelicans SB
 away_team: EräViikingit
-attendance: 125
+attendance: 125.0
 away_goal_diffs_csv: 0,-1,-2,-3,-4,-5,-6,-7,-8
 away_goal_minutes_csv: 9.62,11.78,21.5,32.42,41.1,43.88,48.28,56.13,56.82
 away_major_penalty_minutes_csv: 

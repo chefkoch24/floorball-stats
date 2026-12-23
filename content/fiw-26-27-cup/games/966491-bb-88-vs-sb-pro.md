@@ -6,7 +6,7 @@ type: game
 game_id: 966491
 home_team: BB-88
 away_team: SB-Pro
-attendance: 321
+attendance: 321.0
 away_goal_diffs_csv: -1,-2,-3,-4,-5,-6,-7,-7,-8,-9,-10,-11,-12,-13,-14,-15
 away_goal_minutes_csv: 5.43,17.37,17.98,24.13,26.88,32.7,33.45,36.48,38.78,42.23,48.37,49.1,54.82,56.87,57.37,59.4
 away_major_penalty_minutes_csv: 

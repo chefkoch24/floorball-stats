@@ -1,4 +1,4 @@
-Date: 2026-12-22
+Date: 2026-12-23
 Title: Petr Majer
 Category: players
 Slug: player-bda1d67da20b966b
@@ -49,5 +49,5 @@ penalties: 3
 phase: regular-season
 pim: 6
 points: 22
-rank: 22
+rank: 23
 season: cz-26-27

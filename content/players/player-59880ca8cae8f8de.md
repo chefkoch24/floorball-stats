@@ -1,4 +1,4 @@
-Date: 2026-12-22
+Date: 2026-12-23
 Title: Petrašovič Daniel
 Category: players
 Slug: player-59880ca8cae8f8de

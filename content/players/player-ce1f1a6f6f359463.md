@@ -1,4 +1,4 @@
-Date: 2026-12-22
+Date: 2026-12-23
 Title: Antonín Votava
 Category: players
 Slug: player-ce1f1a6f6f359463
@@ -11,15 +11,15 @@ season_count: 2
 current_season: cz-26-27
 current_season_is_tournament: no
 previous_season: cz-25-26
-current_games: 9
-current_goals: 7
+current_games: 10
+current_goals: 8
 current_assists: 5
-current_points: 12
+current_points: 13
 current_pim: 2
-regular_games: 9
-regular_goals: 7
+regular_games: 10
+regular_goals: 8
 regular_assists: 5
-regular_points: 12
+regular_points: 13
 regular_pim: 2
 playoff_games: 0
 playoff_goals: 0
@@ -36,18 +36,18 @@ previous_goals: 27
 previous_assists: 13
 previous_points: 40
 previous_pim: 6
-career_games: 31
-career_goals: 34
+career_games: 32
+career_goals: 35
 career_assists: 18
-career_points: 52
+career_points: 53
 career_pim: 8
-history_rows_csv: cz-26-27|regular-season|Czech Republic|FAT PIPE FLORBAL CHODOV|9|7|5|12|2||cz-25-26|regular-season|Czech Republic|FAT PIPE FLORBAL CHODOV|22|27|13|40|6
+history_rows_csv: cz-26-27|regular-season|Czech Republic|FAT PIPE FLORBAL CHODOV|10|8|5|13|2||cz-25-26|regular-season|Czech Republic|FAT PIPE FLORBAL CHODOV|22|27|13|40|6
 assists: 5
-games: 9
-goals: 7
+games: 10
+goals: 8
 penalties: 1
 phase: regular-season
 pim: 2
-points: 12
-rank: 71
+points: 13
+rank: 64
 season: cz-26-27

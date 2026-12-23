@@ -1,4 +1,4 @@
-Date: 2026-12-22
+Date: 2026-12-23
 Title: Jesper Hasselstrom
 Category: players
 Slug: player-c96630df5c34ceac

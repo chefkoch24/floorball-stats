@@ -1,4 +1,4 @@
-Date: 2026-12-22
+Date: 2026-12-23
 Title: Vojtěch Murín
 Category: players
 Slug: player-41ec610df9e1bb8e
@@ -49,5 +49,5 @@ penalties: 2
 phase: regular-season
 pim: 4
 points: 12
-rank: 70
+rank: 72
 season: cz-26-27

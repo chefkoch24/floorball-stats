@@ -1,4 +1,4 @@
-Date: 2026-12-22
+Date: 2026-12-23
 Title: Pārstāvis Jorens Malkavs
 Category: players
 Slug: player-cd3c53c94a3fe4a0

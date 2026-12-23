@@ -1,4 +1,4 @@
-Date: 2026-12-22
+Date: 2026-12-23
 Title: Jakub Gruber
 Category: players
 Slug: player-07d82d9e7dc5b1d8
@@ -49,5 +49,5 @@ penalties: 1
 phase: regular-season
 pim: 2
 points: 9
-rank: 94
+rank: 95
 season: cz-26-27

@@ -1,4 +1,4 @@
-Date: 2026-12-22
+Date: 2026-12-23
 Title: Sebastian Palmqvist
 Category: players
 Slug: player-4ca75028258b0ffc

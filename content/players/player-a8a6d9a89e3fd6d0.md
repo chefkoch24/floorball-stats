@@ -1,4 +1,4 @@
-Date: 2026-12-22
+Date: 2026-12-23
 Title: Daniel Vik
 Category: players
 Slug: player-a8a6d9a89e3fd6d0
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 17
-rank: 36
+rank: 37
 season: cz-26-27

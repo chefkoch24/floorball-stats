@@ -6,7 +6,7 @@ type: game
 game_id: 950219
 home_team: Jeppis FBC
 away_team: MIG
-attendance: 12
+attendance: 12.0
 away_goal_diffs_csv: -1,-2,-2,-3,-4,-5,-6
 away_goal_minutes_csv: 7.4,13.8,32.07,32.47,34.58,46.13,51.9
 away_major_penalty_minutes_csv: 

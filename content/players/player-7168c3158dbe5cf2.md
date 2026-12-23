@@ -1,4 +1,4 @@
-Date: 2026-12-22
+Date: 2026-12-23
 Title: Arttu Äijälä
 Category: players
 Slug: player-7168c3158dbe5cf2

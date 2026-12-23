@@ -1,4 +1,4 @@
-Date: 2026-12-22
+Date: 2026-12-23
 Title: Tomáš Sýkora
 Category: players
 Slug: player-cec1f03c0707a4f6
@@ -11,15 +11,15 @@ season_count: 2
 current_season: cz-26-27
 current_season_is_tournament: no
 previous_season: cz-25-26
-current_games: 6
+current_games: 7
 current_goals: 0
-current_assists: 0
-current_points: 0
+current_assists: 1
+current_points: 1
 current_pim: 0
-regular_games: 6
+regular_games: 7
 regular_goals: 0
-regular_assists: 0
-regular_points: 0
+regular_assists: 1
+regular_points: 1
 regular_pim: 0
 playoff_games: 0
 playoff_goals: 0
@@ -36,18 +36,18 @@ previous_goals: 5
 previous_assists: 19
 previous_points: 24
 previous_pim: 6
-career_games: 34
+career_games: 35
 career_goals: 5
-career_assists: 19
-career_points: 24
+career_assists: 20
+career_points: 25
 career_pim: 6
-history_rows_csv: cz-26-27|regular-season|Czech Republic|FAT PIPE FLORBAL CHODOV|6|0|0|0|0||cz-25-26|playoffs|Czech Republic|FAT PIPE FLORBAL CHODOV|3|2|2|4|0||cz-25-26|regular-season|Czech Republic|FAT PIPE FLORBAL CHODOV|25|3|17|20|6
-assists: 0
-games: 6
+history_rows_csv: cz-26-27|regular-season|Czech Republic|FAT PIPE FLORBAL CHODOV|7|0|1|1|0||cz-25-26|playoffs|Czech Republic|FAT PIPE FLORBAL CHODOV|3|2|2|4|0||cz-25-26|regular-season|Czech Republic|FAT PIPE FLORBAL CHODOV|25|3|17|20|6
+assists: 1
+games: 7
 goals: 0
 penalties: 0
 phase: regular-season
 pim: 0
-points: 0
-rank: 381
+points: 1
+rank: 265
 season: cz-26-27

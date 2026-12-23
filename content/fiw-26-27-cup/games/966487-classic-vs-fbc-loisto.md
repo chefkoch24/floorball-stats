@@ -6,7 +6,7 @@ type: game
 game_id: 966487
 home_team: Classic
 away_team: FBC Loisto
-attendance: 158
+attendance: 158.0
 away_goal_diffs_csv: 1,0,-1
 away_goal_minutes_csv: 35.6,44.68,65.1
 away_major_penalty_minutes_csv: 

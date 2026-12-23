@@ -1,4 +1,4 @@
-Date: 2026-12-22
+Date: 2026-12-23
 Title: Martin Hoffmann
 Category: players
 Slug: player-cb6ae0cbb34686b1

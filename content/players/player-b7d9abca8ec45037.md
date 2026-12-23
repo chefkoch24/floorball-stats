@@ -1,4 +1,4 @@
-Date: 2026-12-22
+Date: 2026-12-23
 Title: Matěj Šmétka
 Category: players
 Slug: player-b7d9abca8ec45037
@@ -49,5 +49,5 @@ penalties: 1
 phase: regular-season
 pim: 2
 points: 15
-rank: 48
+rank: 49
 season: cz-26-27

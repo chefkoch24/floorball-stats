@@ -6,7 +6,7 @@ type: game
 game_id: 947620
 home_team: KalvKe U18
 away_team: Häme Stars
-attendance: 168
+attendance: 168.0
 away_goal_diffs_csv: -1,-2,-3
 away_goal_minutes_csv: 0.55,30.6,53.12
 away_major_penalty_minutes_csv: 

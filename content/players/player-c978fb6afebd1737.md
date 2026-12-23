@@ -1,4 +1,4 @@
-Date: 2026-12-22
+Date: 2026-12-23
 Title: Leevi Auranen
 Category: players
 Slug: player-c978fb6afebd1737

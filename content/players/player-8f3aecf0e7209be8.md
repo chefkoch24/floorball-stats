@@ -1,4 +1,4 @@
-Date: 2026-12-22
+Date: 2026-12-23
 Title: Noé Siegfried
 Category: players
 Slug: player-8f3aecf0e7209be8

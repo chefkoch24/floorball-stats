@@ -1,4 +1,4 @@
-Date: 2026-12-22
+Date: 2026-12-23
 Title: Timo Muggli
 Category: players
 Slug: player-2fcd9236a8867ab8

@@ -1,4 +1,4 @@
-Date: 2026-12-22
+Date: 2026-12-23
 Title: Jere Mattila
 Category: players
 Slug: player-f668a72c65f0aa33

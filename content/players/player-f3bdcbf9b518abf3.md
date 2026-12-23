@@ -1,4 +1,4 @@
-Date: 2026-12-22
+Date: 2026-12-23
 Title: Kevin Mähler
 Category: players
 Slug: player-f3bdcbf9b518abf3

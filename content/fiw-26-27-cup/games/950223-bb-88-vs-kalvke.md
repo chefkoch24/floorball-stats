@@ -6,7 +6,7 @@ type: game
 game_id: 950223
 home_team: BB-88
 away_team: KalvKe
-attendance: 90
+attendance: 90.0
 away_goal_diffs_csv: 0,0,1
 away_goal_minutes_csv: 9.22,13.35,53.97
 away_major_penalty_minutes_csv: 

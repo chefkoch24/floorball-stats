@@ -1,4 +1,4 @@
-Date: 2026-12-22
+Date: 2026-12-23
 Title: Yannis Wyss
 Category: players
 Slug: player-d1e067e67dc31bda

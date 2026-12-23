@@ -1,4 +1,4 @@
-Date: 2026-12-22
+Date: 2026-12-23
 Title: Karolína Nováková
 Category: players
 Slug: player-fdd67bebd73988b6

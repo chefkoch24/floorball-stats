@@ -1,4 +1,4 @@
-Date: 2026-12-22
+Date: 2026-12-23
 Title: Kristýna Pospíšilová
 Category: players
 Slug: player-af7556726e2ea2da

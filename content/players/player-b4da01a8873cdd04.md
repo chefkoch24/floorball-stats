@@ -1,4 +1,4 @@
-Date: 2026-12-22
+Date: 2026-12-23
 Title: Tadeáš Gryc
 Category: players
 Slug: player-b4da01a8873cdd04
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 0
-rank: 375
+rank: 376
 season: cz-26-27

@@ -1,4 +1,4 @@
-Date: 2026-12-22
+Date: 2026-12-23
 Title: Theresa Beppler-Alt
 Category: players
 Slug: player-1e6a8f9de7dac21b

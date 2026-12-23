@@ -1,4 +1,4 @@
-Date: 2026-12-22
+Date: 2026-12-23
 Title: Karel Petrák
 Category: players
 Slug: player-9ced8eb0c77fc40b
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 29
-rank: 9
+rank: 10
 season: cz-26-27

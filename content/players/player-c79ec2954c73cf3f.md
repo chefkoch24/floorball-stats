@@ -1,4 +1,4 @@
-Date: 2026-12-22
+Date: 2026-12-23
 Title: Hampus Nelson
 Category: players
 Slug: player-c79ec2954c73cf3f

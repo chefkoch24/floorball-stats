@@ -1,4 +1,4 @@
-Date: 2026-12-22
+Date: 2026-12-23
 Title: Juuso Forsman
 Category: players
 Slug: player-f01fc8caf10f6000

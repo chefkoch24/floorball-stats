@@ -6,7 +6,7 @@ type: game
 game_id: 947618
 home_team: KalvKe U18
 away_team: SBS Littoinen
-attendance: 115
+attendance: 115.0
 away_goal_diffs_csv: -1,-2,-3,-4,-5
 away_goal_minutes_csv: 0.37,10.9,47.3,48.12,53.9
 away_major_penalty_minutes_csv: 

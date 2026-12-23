@@ -6,7 +6,7 @@ type: game
 game_id: 947617
 home_team: Häme Stars
 away_team: PöU
-attendance: 39
+attendance: 39.0
 away_goal_diffs_csv: -1,-2,-2,-3
 away_goal_minutes_csv: 3.03,25.3,44.5,49.12
 away_major_penalty_minutes_csv: 

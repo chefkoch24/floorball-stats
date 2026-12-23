@@ -1,4 +1,4 @@
-Date: 2026-12-22
+Date: 2026-12-23
 Title: Anton Grönlund
 Category: players
 Slug: player-0cb5f9f363c8ff9f

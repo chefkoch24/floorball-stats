@@ -1,4 +1,4 @@
-Date: 2026-12-22
+Date: 2026-12-23
 Title: Martin Haleš
 Category: players
 Slug: player-b5c9fe02333111ce
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 1
-rank: 254
+rank: 255
 season: cz-26-27

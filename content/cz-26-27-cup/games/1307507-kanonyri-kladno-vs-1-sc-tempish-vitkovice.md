@@ -1,4 +1,4 @@
-Date: 2027-01-13
+Date: 2027-01-12
 Title: 1307507-kanonyri-kladno-vs-1-sc-tempish-vitkovice
 Category: cz-26-27-cup, game
 Slug: 1307507-kanonyri-kladno-vs-1-sc-tempish-vitkovice-cz-26-27-cup
@@ -81,6 +81,8 @@ timeline_max_minute: 60.0
 timeline_minutes_csv: 0.0
 tournament_stage_label: čtvrtfinále
 tournament_stage_type: elimination
+venue: Kategorie I SH BIOS Kladno
+venue_address: Hokejových legend 3368 Kladno
 home_away_points: 0
 home_boxplay: 0
 home_boxplay_efficiency: n.a.

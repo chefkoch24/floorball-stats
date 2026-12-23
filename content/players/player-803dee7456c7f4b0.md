@@ -1,4 +1,4 @@
-Date: 2026-12-22
+Date: 2026-12-23
 Title: Matěj Kulhavý
 Category: players
 Slug: player-803dee7456c7f4b0
@@ -11,15 +11,15 @@ season_count: 2
 current_season: cz-26-27
 current_season_is_tournament: no
 previous_season: cz-25-26
-current_games: 13
-current_goals: 9
-current_assists: 7
-current_points: 16
+current_games: 14
+current_goals: 10
+current_assists: 10
+current_points: 20
 current_pim: 0
-regular_games: 13
-regular_goals: 9
-regular_assists: 7
-regular_points: 16
+regular_games: 14
+regular_goals: 10
+regular_assists: 10
+regular_points: 20
 regular_pim: 0
 playoff_games: 0
 playoff_goals: 0
@@ -36,18 +36,18 @@ previous_goals: 13
 previous_assists: 12
 previous_points: 25
 previous_pim: 4
-career_games: 43
-career_goals: 22
-career_assists: 19
-career_points: 41
+career_games: 44
+career_goals: 23
+career_assists: 22
+career_points: 45
 career_pim: 4
-history_rows_csv: cz-26-27|regular-season|Czech Republic|FAT PIPE FLORBAL CHODOV|13|9|7|16|0||cz-25-26|playoffs|Czech Republic|FAT PIPE FLORBAL CHODOV|5|4|3|7|0||cz-25-26|regular-season|Czech Republic|FAT PIPE FLORBAL CHODOV|25|9|9|18|4
-assists: 7
-games: 13
-goals: 9
+history_rows_csv: cz-26-27|regular-season|Czech Republic|FAT PIPE FLORBAL CHODOV|14|10|10|20|0||cz-25-26|playoffs|Czech Republic|FAT PIPE FLORBAL CHODOV|5|4|3|7|0||cz-25-26|regular-season|Czech Republic|FAT PIPE FLORBAL CHODOV|25|9|9|18|4
+assists: 10
+games: 14
+goals: 10
 penalties: 0
 phase: regular-season
 pim: 0
-points: 16
-rank: 42
+points: 20
+rank: 27
 season: cz-26-27

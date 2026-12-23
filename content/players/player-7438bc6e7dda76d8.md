@@ -1,4 +1,4 @@
-Date: 2026-12-22
+Date: 2026-12-23
 Title: Fredrik Frafjord
 Category: players
 Slug: player-7438bc6e7dda76d8

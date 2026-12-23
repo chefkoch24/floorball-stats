@@ -1,4 +1,4 @@
-Date: 2026-12-22
+Date: 2026-12-23
 Title: Andrej Bálint
 Category: players
 Slug: player-df854e06d6f3c93c

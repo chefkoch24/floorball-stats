@@ -1,4 +1,4 @@
-Date: 2026-12-22
+Date: 2026-12-23
 Title: Krišs Jančuks
 Category: players
 Slug: player-cea68d65dd716771

@@ -1,4 +1,4 @@
-Date: 2026-12-22
+Date: 2026-12-23
 Title: Jakub Varecha
 Category: players
 Slug: player-c4bdc19953c12c81
@@ -49,5 +49,5 @@ penalties: 3
 phase: regular-season
 pim: 6
 points: 32
-rank: 6
+rank: 7
 season: cz-26-27

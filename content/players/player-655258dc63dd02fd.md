@@ -1,4 +1,4 @@
-Date: 2026-12-22
+Date: 2026-12-23
 Title: Jenna Kangas
 Category: players
 Slug: player-655258dc63dd02fd

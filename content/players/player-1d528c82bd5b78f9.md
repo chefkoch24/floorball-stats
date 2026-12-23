@@ -1,4 +1,4 @@
-Date: 2026-12-22
+Date: 2026-12-23
 Title: Yves Klöti
 Category: players
 Slug: player-1d528c82bd5b78f9

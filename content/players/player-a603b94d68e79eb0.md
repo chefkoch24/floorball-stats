@@ -1,4 +1,4 @@
-Date: 2026-12-22
+Date: 2026-12-23
 Title: Daniel Štěrba
 Category: players
 Slug: player-a603b94d68e79eb0
@@ -49,5 +49,5 @@ penalties: 2
 phase: regular-season
 pim: 4
 points: 10
-rank: 93
+rank: 94
 season: cz-26-27

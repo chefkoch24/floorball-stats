@@ -1,4 +1,4 @@
-Date: 2026-12-22
+Date: 2026-12-23
 Title: Petri Niemelä
 Category: players
 Slug: player-1e2c225ff81b46ec

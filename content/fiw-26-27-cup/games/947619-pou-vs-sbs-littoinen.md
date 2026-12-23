@@ -6,7 +6,7 @@ type: game
 game_id: 947619
 home_team: PöU
 away_team: SBS Littoinen
-attendance: 49
+attendance: 49.0
 away_goal_diffs_csv: -1,-1,-1
 away_goal_minutes_csv: 11.98,30.87,67.12
 away_major_penalty_minutes_csv: 

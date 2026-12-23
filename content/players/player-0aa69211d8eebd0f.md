@@ -1,4 +1,4 @@
-Date: 2026-12-22
+Date: 2026-12-23
 Title: Emelie Lindberg
 Category: players
 Slug: player-0aa69211d8eebd0f

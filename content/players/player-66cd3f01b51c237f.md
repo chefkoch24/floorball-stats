@@ -1,4 +1,4 @@
-Date: 2026-12-22
+Date: 2026-12-23
 Title: Linus Möckli
 Category: players
 Slug: player-66cd3f01b51c237f

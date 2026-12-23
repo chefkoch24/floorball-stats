@@ -6,7 +6,7 @@ type: game
 game_id: 966495
 home_team: FBC Loisto
 away_team: Northern Stars
-attendance: 1
+attendance: 1.0
 away_goal_diffs_csv: 
 away_goal_minutes_csv: 
 away_major_penalty_minutes_csv: 

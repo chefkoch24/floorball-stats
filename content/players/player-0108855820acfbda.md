@@ -1,4 +1,4 @@
-Date: 2026-12-22
+Date: 2026-12-23
 Title: Anders Skoog
 Category: players
 Slug: player-0108855820acfbda

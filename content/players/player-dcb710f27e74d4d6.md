@@ -1,40 +1,40 @@
-Date: 2026-12-22
+Date: 2026-12-23
 Title: Martin Čermák
 Category: players
 Slug: player-dcb710f27e74d4d6
 type: player
 player: Martin Čermák
 player_uid: player-dcb710f27e74d4d6
-team: Kanonýři Kladno
-league: Czech Republic
+team: Jönköpings IK
+league: Sweden
 season_count: 4
-current_season: cz-26-27
+current_season: se-26-27
 current_season_is_tournament: no
-previous_season: se-26-27
-current_games: 14
-current_goals: 0
-current_assists: 2
-current_points: 2
+previous_season: cz-26-27
+current_games: 10
+current_goals: 4
+current_assists: 4
+current_points: 8
 current_pim: 2
-regular_games: 10
-regular_goals: 0
-regular_assists: 0
-regular_points: 0
-regular_pim: 0
+regular_games: 7
+regular_goals: 3
+regular_assists: 3
+regular_points: 6
+regular_pim: 2
 playoff_games: 0
 playoff_goals: 0
 playoff_assists: 0
 playoff_points: 0
 playoff_pim: 0
-cup_games: 4
-cup_goals: 0
-cup_assists: 2
+cup_games: 3
+cup_goals: 1
+cup_assists: 1
 cup_points: 2
-cup_pim: 2
-previous_games: 10
-previous_goals: 4
-previous_assists: 4
-previous_points: 8
+cup_pim: 0
+previous_games: 14
+previous_goals: 0
+previous_assists: 2
+previous_points: 2
 previous_pim: 2
 career_games: 76
 career_goals: 16
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 0
-rank: 328
+rank: 329
 season: cz-26-27

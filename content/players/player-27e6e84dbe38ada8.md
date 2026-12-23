@@ -1,4 +1,4 @@
-Date: 2026-12-22
+Date: 2026-12-23
 Title: Jan Buzík
 Category: players
 Slug: player-27e6e84dbe38ada8
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 0
-rank: 298
+rank: 300
 season: cz-26-27

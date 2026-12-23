@@ -1,4 +1,4 @@
-Date: 2026-12-22
+Date: 2026-12-23
 Title: Eero Jalo
 Category: players
 Slug: player-d7d8f2bc29e0e09e

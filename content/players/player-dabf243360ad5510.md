@@ -1,4 +1,4 @@
-Date: 2026-12-22
+Date: 2026-12-23
 Title: Linda Fuchsova
 Category: players
 Slug: player-dabf243360ad5510

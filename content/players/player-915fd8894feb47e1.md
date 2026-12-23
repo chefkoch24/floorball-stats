@@ -1,4 +1,4 @@
-Date: 2026-12-22
+Date: 2026-12-23
 Title: Mauro Hartmann
 Category: players
 Slug: player-915fd8894feb47e1

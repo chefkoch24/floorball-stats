@@ -1,4 +1,4 @@
-Date: 2026-12-22
+Date: 2026-12-23
 Title: Milan Koubek
 Category: players
 Slug: player-56aa784b2a8a866c
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 0
-rank: 342
+rank: 343
 season: cz-26-27

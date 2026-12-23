@@ -1,4 +1,4 @@
-Date: 2026-12-22
+Date: 2026-12-23
 Title: Kārlis Dūmiņš
 Category: players
 Slug: player-04de3e6c320cbf20

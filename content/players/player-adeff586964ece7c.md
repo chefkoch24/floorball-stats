@@ -1,4 +1,4 @@
-Date: 2026-12-22
+Date: 2026-12-23
 Title: Matyáš Bláha
 Category: players
 Slug: player-adeff586964ece7c
@@ -49,5 +49,5 @@ penalties: 2
 phase: regular-season
 pim: 4
 points: 6
-rank: 137
+rank: 139
 season: cz-26-27

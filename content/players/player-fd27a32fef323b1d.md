@@ -1,4 +1,4 @@
-Date: 2026-12-22
+Date: 2026-12-23
 Title: Gustav Hansen
 Category: players
 Slug: player-fd27a32fef323b1d

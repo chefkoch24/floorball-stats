@@ -1,4 +1,4 @@
-Date: 2026-12-22
+Date: 2026-12-23
 Title: Martin Bútora
 Category: players
 Slug: player-d57d497e5ac0856d

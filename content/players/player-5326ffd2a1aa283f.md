@@ -1,4 +1,4 @@
-Date: 2026-12-22
+Date: 2026-12-23
 Title: Pit Seifert
 Category: players
 Slug: player-5326ffd2a1aa283f

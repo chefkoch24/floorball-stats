@@ -1,4 +1,4 @@
-Date: 2026-12-22
+Date: 2026-12-23
 Title: Jakub Mádlo
 Category: players
 Slug: player-217e9714bb969dcf

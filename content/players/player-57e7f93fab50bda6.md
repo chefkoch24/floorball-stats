@@ -1,4 +1,4 @@
-Date: 2026-12-22
+Date: 2026-12-23
 Title: Nikol Kovárníková
 Category: players
 Slug: player-57e7f93fab50bda6

@@ -1,4 +1,4 @@
-Date: 2026-12-22
+Date: 2026-12-23
 Title: Kim Varga Rosello
 Category: players
 Slug: player-4f55a936b4eef69a

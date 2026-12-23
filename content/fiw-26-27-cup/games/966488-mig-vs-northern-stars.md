@@ -6,7 +6,7 @@ type: game
 game_id: 966488
 home_team: MIG
 away_team: Northern Stars
-attendance: 100
+attendance: 100.0
 away_goal_diffs_csv: -1,-2,-3,-4
 away_goal_minutes_csv: 28.62,31.57,50.1,55.5
 away_major_penalty_minutes_csv: 

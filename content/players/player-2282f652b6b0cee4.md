@@ -1,4 +1,4 @@
-Date: 2026-12-22
+Date: 2026-12-23
 Title: Jiří Jogl
 Category: players
 Slug: player-2282f652b6b0cee4
@@ -49,5 +49,5 @@ penalties: 1
 phase: regular-season
 pim: 2
 points: 11
-rank: 81
+rank: 82
 season: cz-26-27

@@ -6,7 +6,7 @@ type: game
 game_id: 966493
 home_team: Pirkat
 away_team: TPS
-attendance: 104
+attendance: 104.0
 away_goal_diffs_csv: -1,-2,-3,-4,-5,-6,-7,-8,-9,-10,-11,-12
 away_goal_minutes_csv: 1.02,6.13,6.8,14.62,14.97,23.15,24.25,37.6,41.65,43.45,51.62,56.6
 away_major_penalty_minutes_csv: 

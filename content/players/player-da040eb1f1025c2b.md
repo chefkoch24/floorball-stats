@@ -1,4 +1,4 @@
-Date: 2026-12-22
+Date: 2026-12-23
 Title: Tadeáš Weber
 Category: players
 Slug: player-da040eb1f1025c2b
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 0
-rank: 376
+rank: 377
 season: cz-26-27

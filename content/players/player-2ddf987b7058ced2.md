@@ -1,4 +1,4 @@
-Date: 2026-12-22
+Date: 2026-12-23
 Title: Aapo Kilpelainen
 Category: players
 Slug: player-2ddf987b7058ced2

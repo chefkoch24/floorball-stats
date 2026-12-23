@@ -1,4 +1,4 @@
-Date: 2026-12-22
+Date: 2026-12-23
 Title: My Kippilä
 Category: players
 Slug: player-75b227f2a1ce3f86

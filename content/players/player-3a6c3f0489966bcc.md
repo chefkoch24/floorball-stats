@@ -1,4 +1,4 @@
-Date: 2026-12-22
+Date: 2026-12-23
 Title: Matej Stančík
 Category: players
 Slug: player-3a6c3f0489966bcc

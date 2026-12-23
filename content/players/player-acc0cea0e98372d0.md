@@ -1,4 +1,4 @@
-Date: 2026-12-22
+Date: 2026-12-23
 Title: Fredi Petersson
 Category: players
 Slug: player-acc0cea0e98372d0

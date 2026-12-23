@@ -1,4 +1,4 @@
-Date: 2026-12-22
+Date: 2026-12-23
 Title: Vendula Řeřichová
 Category: players
 Slug: player-0fbd8fee74532bcf

@@ -1,4 +1,4 @@
-Date: 2026-12-22
+Date: 2026-12-23
 Title: Josef Sedláček
 Category: players
 Slug: player-c1bed112085f9eaa

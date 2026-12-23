@@ -1,4 +1,4 @@
-Date: 2026-12-22
+Date: 2026-12-23
 Title: Justus Lerchl
 Category: players
 Slug: player-f9a96358ed8df450

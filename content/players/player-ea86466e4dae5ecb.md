@@ -1,4 +1,4 @@
-Date: 2026-12-22
+Date: 2026-12-23
 Title: Emīls Dzalbs
 Category: players
 Slug: player-ea86466e4dae5ecb

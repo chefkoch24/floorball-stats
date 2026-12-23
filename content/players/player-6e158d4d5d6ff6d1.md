@@ -1,4 +1,4 @@
-Date: 2026-12-22
+Date: 2026-12-23
 Title: Markus Schäfer
 Category: players
 Slug: player-6e158d4d5d6ff6d1

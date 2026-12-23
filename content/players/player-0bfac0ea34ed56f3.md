@@ -1,4 +1,4 @@
-Date: 2026-12-22
+Date: 2026-12-23
 Title: Wilmer Jansson
 Category: players
 Slug: player-0bfac0ea34ed56f3

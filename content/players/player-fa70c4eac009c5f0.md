@@ -1,4 +1,4 @@
-Date: 2026-12-22
+Date: 2026-12-23
 Title: Samuli Junnila
 Category: players
 Slug: player-fa70c4eac009c5f0

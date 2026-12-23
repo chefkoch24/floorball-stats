@@ -1,4 +1,4 @@
-Date: 2026-12-22
+Date: 2026-12-23
 Title: Matěj Bednář
 Category: players
 Slug: player-be684cad3acbe9c8
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 1
-rank: 256
+rank: 257
 season: cz-26-27

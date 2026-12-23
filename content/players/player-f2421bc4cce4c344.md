@@ -1,4 +1,4 @@
-Date: 2026-12-22
+Date: 2026-12-23
 Title: Isabella Holdt
 Category: players
 Slug: player-f2421bc4cce4c344

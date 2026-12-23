@@ -1,4 +1,4 @@
-Date: 2026-12-22
+Date: 2026-12-23
 Title: Tomas Novotny
 Category: players
 Slug: player-e1bf129c4ad6017d
@@ -10,7 +10,7 @@ league: Czech Republic
 season_count: 3
 current_season: cz-26-27
 current_season_is_tournament: no
-previous_season: cz-25-26
+previous_season: 25-26
 current_games: 20
 current_goals: 5
 current_assists: 9
@@ -31,11 +31,11 @@ cup_goals: 2
 cup_assists: 7
 cup_points: 9
 cup_pim: 2
-previous_games: 27
-previous_goals: 11
-previous_assists: 8
-previous_points: 19
-previous_pim: 2
+previous_games: 23
+previous_goals: 5
+previous_assists: 6
+previous_points: 11
+previous_pim: 8
 career_games: 61
 career_goals: 19
 career_assists: 16

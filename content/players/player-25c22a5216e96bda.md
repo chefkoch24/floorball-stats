@@ -1,4 +1,4 @@
-Date: 2026-12-22
+Date: 2026-12-23
 Title: Treneris Normunds Jansons
 Category: players
 Slug: player-25c22a5216e96bda

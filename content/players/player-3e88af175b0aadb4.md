@@ -1,4 +1,4 @@
-Date: 2026-12-22
+Date: 2026-12-23
 Title: Adam Bures
 Category: players
 Slug: player-3e88af175b0aadb4
@@ -49,5 +49,5 @@ penalties: 1
 phase: regular-season
 pim: 2
 points: 10
-rank: 87
+rank: 89
 season: cz-26-27

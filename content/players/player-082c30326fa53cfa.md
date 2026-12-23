@@ -1,4 +1,4 @@
-Date: 2026-12-22
+Date: 2026-12-23
 Title: Aaro Astala
 Category: players
 Slug: player-082c30326fa53cfa
