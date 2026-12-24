@@ -1,4 +1,4 @@
-Date: 2026-12-23
+Date: 2026-12-24
 Title: John Pettersson
 Category: players
 Slug: player-1422b13f1df6accb

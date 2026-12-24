@@ -1,4 +1,4 @@
-Date: 2026-12-23
+Date: 2026-12-24
 Title: Lukáš Rada
 Category: players
 Slug: player-41733fe396f71eff

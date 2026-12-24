@@ -1,4 +1,4 @@
-Date: 2026-12-23
+Date: 2026-12-24
 Title: Emmi Pölönen
 Category: players
 Slug: player-aa0759df41b74d81

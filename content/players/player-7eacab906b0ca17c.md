@@ -1,4 +1,4 @@
-Date: 2026-12-23
+Date: 2026-12-24
 Title: Ralfs Celmiņš
 Category: players
 Slug: player-7eacab906b0ca17c

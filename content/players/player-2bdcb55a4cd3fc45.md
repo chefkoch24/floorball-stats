@@ -1,4 +1,4 @@
-Date: 2026-12-23
+Date: 2026-12-24
 Title: Johannes Ventz
 Category: players
 Slug: player-2bdcb55a4cd3fc45

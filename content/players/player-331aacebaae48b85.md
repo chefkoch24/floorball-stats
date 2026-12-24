@@ -1,4 +1,4 @@
-Date: 2026-12-23
+Date: 2026-12-24
 Title: Veit Bammel
 Category: players
 Slug: player-331aacebaae48b85

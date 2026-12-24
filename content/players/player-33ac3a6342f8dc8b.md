@@ -1,4 +1,4 @@
-Date: 2026-12-23
+Date: 2026-12-24
 Title: Alex Kubala
 Category: players
 Slug: player-33ac3a6342f8dc8b

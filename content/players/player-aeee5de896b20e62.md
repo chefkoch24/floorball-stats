@@ -1,4 +1,4 @@
-Date: 2026-12-23
+Date: 2026-12-24
 Title: Pontus Bäckman
 Category: players
 Slug: player-aeee5de896b20e62

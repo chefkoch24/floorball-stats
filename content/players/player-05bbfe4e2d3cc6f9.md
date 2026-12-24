@@ -1,4 +1,4 @@
-Date: 2026-12-23
+Date: 2026-12-24
 Title: Daniel Johansson
 Category: players
 Slug: player-05bbfe4e2d3cc6f9

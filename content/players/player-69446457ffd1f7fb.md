@@ -1,4 +1,4 @@
-Date: 2026-12-23
+Date: 2026-12-24
 Title: Joel Lundell
 Category: players
 Slug: player-69446457ffd1f7fb

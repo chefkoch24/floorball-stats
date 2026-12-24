@@ -1,4 +1,4 @@
-Date: 2026-12-23
+Date: 2026-12-24
 Title: Jakub Latka
 Category: players
 Slug: player-a5bd129220da6da3

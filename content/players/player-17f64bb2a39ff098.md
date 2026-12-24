@@ -1,4 +1,4 @@
-Date: 2026-12-23
+Date: 2026-12-24
 Title: Stefanie Schwendener
 Category: players
 Slug: player-17f64bb2a39ff098

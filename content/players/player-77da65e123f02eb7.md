@@ -1,4 +1,4 @@
-Date: 2026-12-23
+Date: 2026-12-24
 Title: Adam Šmíd
 Category: players
 Slug: player-77da65e123f02eb7

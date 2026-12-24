@@ -1,4 +1,4 @@
-Date: 2026-12-23
+Date: 2026-12-24
 Title: Daniel Dobrovodský
 Category: players
 Slug: player-06117a95e04fce7f

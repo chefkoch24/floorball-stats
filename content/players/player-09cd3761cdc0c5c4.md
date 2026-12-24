@@ -1,4 +1,4 @@
-Date: 2026-12-23
+Date: 2026-12-24
 Title: Paľo Lukáš
 Category: players
 Slug: player-09cd3761cdc0c5c4

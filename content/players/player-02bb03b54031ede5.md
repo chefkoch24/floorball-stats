@@ -1,4 +1,4 @@
-Date: 2026-12-23
+Date: 2026-12-24
 Title: Ayla Naide Aydin
 Category: players
 Slug: player-02bb03b54031ede5

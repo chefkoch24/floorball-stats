@@ -1,4 +1,4 @@
-Date: 2026-12-23
+Date: 2026-12-24
 Title: Maciej Jastrzebski
 Category: players
 Slug: player-bda2d8728554fe9c

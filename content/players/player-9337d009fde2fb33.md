@@ -1,4 +1,4 @@
-Date: 2026-12-23
+Date: 2026-12-24
 Title: Jolana Konečná
 Category: players
 Slug: player-9337d009fde2fb33

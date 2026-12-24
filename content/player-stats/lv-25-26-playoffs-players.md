@@ -1,4 +1,4 @@
-Date: 2026-12-23
+Date: 2026-12-24
 Title: Latvia Player Stats 25/26 Playoffs
 Category: lv-25-26-playoffs-players
 Slug: lv-25-26-playoffs-players

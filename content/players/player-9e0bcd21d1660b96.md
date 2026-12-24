@@ -1,4 +1,4 @@
-Date: 2026-12-23
+Date: 2026-12-24
 Title: Mariss Bergmanis
 Category: players
 Slug: player-9e0bcd21d1660b96

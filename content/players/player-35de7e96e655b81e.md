@@ -1,4 +1,4 @@
-Date: 2026-12-23
+Date: 2026-12-24
 Title: Michal Amrich
 Category: players
 Slug: player-35de7e96e655b81e

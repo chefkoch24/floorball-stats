@@ -1,4 +1,4 @@
-Date: 2026-12-23
+Date: 2026-12-24
 Title: Anton Kidell
 Category: players
 Slug: player-bbd271a70ae43d0b

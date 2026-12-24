@@ -1,4 +1,4 @@
-Date: 2026-12-23
+Date: 2026-12-24
 Title: Emil Ruud
 Category: players
 Slug: player-e12012fab374a61e

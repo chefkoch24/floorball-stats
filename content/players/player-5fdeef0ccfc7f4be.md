@@ -1,4 +1,4 @@
-Date: 2026-12-23
+Date: 2026-12-24
 Title: Tuomas Markkula
 Category: players
 Slug: player-5fdeef0ccfc7f4be

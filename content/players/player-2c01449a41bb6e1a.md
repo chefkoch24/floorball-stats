@@ -1,4 +1,4 @@
-Date: 2026-12-23
+Date: 2026-12-24
 Title: Martins Traubergs
 Category: players
 Slug: player-2c01449a41bb6e1a

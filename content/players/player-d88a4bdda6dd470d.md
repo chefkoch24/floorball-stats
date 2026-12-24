@@ -1,4 +1,4 @@
-Date: 2026-12-23
+Date: 2026-12-24
 Title: Yannic Hüppi
 Category: players
 Slug: player-d88a4bdda6dd470d

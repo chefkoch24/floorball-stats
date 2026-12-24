@@ -1,4 +1,4 @@
-Date: 2026-12-23
+Date: 2026-12-24
 Title: Lukáš Bauer
 Category: players
 Slug: player-b85fd0b063e39fc2

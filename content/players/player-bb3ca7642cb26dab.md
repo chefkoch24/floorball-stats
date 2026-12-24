@@ -1,4 +1,4 @@
-Date: 2026-12-23
+Date: 2026-12-24
 Title: Aleksi Rannikko
 Category: players
 Slug: player-bb3ca7642cb26dab

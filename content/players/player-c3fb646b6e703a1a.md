@@ -1,4 +1,4 @@
-Date: 2026-12-23
+Date: 2026-12-24
 Title: Victor Frisch
 Category: players
 Slug: player-c3fb646b6e703a1a

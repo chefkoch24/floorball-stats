@@ -1,4 +1,4 @@
-Date: 2026-12-23
+Date: 2026-12-24
 Title: Elisa Virtanen
 Category: players
 Slug: player-60ef821b2ca36b61

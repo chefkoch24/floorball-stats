@@ -1,4 +1,4 @@
-Date: 2026-12-23
+Date: 2026-12-24
 Title: Jooa Höglund
 Category: players
 Slug: player-73be87155acfdcbd

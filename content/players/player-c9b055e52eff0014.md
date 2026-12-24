@@ -1,4 +1,4 @@
-Date: 2026-12-23
+Date: 2026-12-24
 Title: Jarno Pensikkala
 Category: players
 Slug: player-c9b055e52eff0014

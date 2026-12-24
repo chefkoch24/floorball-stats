@@ -1,40 +1,40 @@
-Date: 2026-12-23
+Date: 2026-12-24
 Title: Linda Pudišová
 Category: players
 Slug: player-6b884727bcdef4b5
 type: player
 player: Linda Pudišová
 player_uid: player-6b884727bcdef4b5
-team: FBC ČPP MPL STAVEBNINY OSTRAVA
-league: Czech Republic Women
+team: IBK Lund Elit
+league: Sweden Women
 season_count: 2
-current_season: czw-26-27
+current_season: sew-26-27
 current_season_is_tournament: no
-previous_season: sew-26-27
-current_games: 3
-current_goals: 0
-current_assists: 0
-current_points: 0
+previous_season: czw-26-27
+current_games: 9
+current_goals: 3
+current_assists: 5
+current_points: 8
 current_pim: 0
-regular_games: 2
-regular_goals: 0
-regular_assists: 0
-regular_points: 0
+regular_games: 7
+regular_goals: 3
+regular_assists: 3
+regular_points: 6
 regular_pim: 0
 playoff_games: 0
 playoff_goals: 0
 playoff_assists: 0
 playoff_points: 0
 playoff_pim: 0
-cup_games: 1
+cup_games: 2
 cup_goals: 0
-cup_assists: 0
-cup_points: 0
+cup_assists: 2
+cup_points: 2
 cup_pim: 0
-previous_games: 9
-previous_goals: 3
-previous_assists: 5
-previous_points: 8
+previous_games: 3
+previous_goals: 0
+previous_assists: 0
+previous_points: 0
 previous_pim: 0
 career_games: 9
 career_goals: 3

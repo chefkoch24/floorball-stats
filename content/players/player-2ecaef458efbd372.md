@@ -1,4 +1,4 @@
-Date: 2026-12-23
+Date: 2026-12-24
 Title: Gustav Franzon
 Category: players
 Slug: player-2ecaef458efbd372

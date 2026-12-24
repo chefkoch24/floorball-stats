@@ -1,4 +1,4 @@
-Date: 2026-12-23
+Date: 2026-12-24
 Title: Tomáš Daněk
 Category: players
 Slug: player-e3e5199fde46e705

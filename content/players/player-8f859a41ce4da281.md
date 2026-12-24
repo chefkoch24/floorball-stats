@@ -1,4 +1,4 @@
-Date: 2026-12-23
+Date: 2026-12-24
 Title: Lova Edwall
 Category: players
 Slug: player-8f859a41ce4da281

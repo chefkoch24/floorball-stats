@@ -1,4 +1,4 @@
-Date: 2026-12-23
+Date: 2026-12-24
 Title: Lauris Šterns
 Category: players
 Slug: player-53c98fa3b88f8f1f

@@ -1,4 +1,4 @@
-Date: 2026-12-23
+Date: 2026-12-24
 Title: Řezáč Tomáš
 Category: players
 Slug: player-cf2dcd09069c217e

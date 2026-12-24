@@ -1,4 +1,4 @@
-Date: 2026-12-23
+Date: 2026-12-24
 Title: Casper Karlsson
 Category: players
 Slug: player-afa07e9f4ebf38e4

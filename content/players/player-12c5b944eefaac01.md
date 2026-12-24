@@ -1,4 +1,4 @@
-Date: 2026-12-23
+Date: 2026-12-24
 Title: Daniel Hoth
 Category: players
 Slug: player-12c5b944eefaac01

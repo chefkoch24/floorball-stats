@@ -1,4 +1,4 @@
-Date: 2026-12-23
+Date: 2026-12-24
 Title: Marcel Jakubec
 Category: players
 Slug: player-e944c6b1c9b8e6d2

@@ -1,4 +1,4 @@
-Date: 2026-12-23
+Date: 2026-12-24
 Title: Eetu Loponen
 Category: players
 Slug: player-97fe4fe9d562d7c5

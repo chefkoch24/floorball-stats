@@ -1,4 +1,4 @@
-Date: 2026-12-23
+Date: 2026-12-24
 Title: Jakub Jirsa C
 Category: players
 Slug: player-046cdfa11ae1a93c

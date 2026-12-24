@@ -1,4 +1,4 @@
-Date: 2026-12-23
+Date: 2026-12-24
 Title: Ida Eliasson
 Category: players
 Slug: player-adfcdf8f52f6fe7a

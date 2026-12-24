@@ -1,4 +1,4 @@
-Date: 2026-12-23
+Date: 2026-12-24
 Title: Martin Latka
 Category: players
 Slug: player-bcb37eee18865c70

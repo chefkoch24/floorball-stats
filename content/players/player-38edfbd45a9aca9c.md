@@ -1,4 +1,4 @@
-Date: 2026-12-23
+Date: 2026-12-24
 Title: Yuichi Yanagita
 Category: players
 Slug: player-38edfbd45a9aca9c

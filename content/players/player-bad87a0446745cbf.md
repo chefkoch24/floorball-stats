@@ -1,4 +1,4 @@
-Date: 2026-12-23
+Date: 2026-12-24
 Title: Matěj Klímek
 Category: players
 Slug: player-bad87a0446745cbf

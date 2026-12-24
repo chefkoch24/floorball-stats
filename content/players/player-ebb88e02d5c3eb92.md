@@ -1,4 +1,4 @@
-Date: 2026-12-23
+Date: 2026-12-24
 Title: Luka Podobnik
 Category: players
 Slug: player-ebb88e02d5c3eb92

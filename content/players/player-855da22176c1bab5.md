@@ -1,4 +1,4 @@
-Date: 2026-12-23
+Date: 2026-12-24
 Title: Václav Bajko
 Category: players
 Slug: player-855da22176c1bab5

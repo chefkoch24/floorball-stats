@@ -1,4 +1,4 @@
-Date: 2026-12-23
+Date: 2026-12-24
 Title: Samuel Jančo
 Category: players
 Slug: player-ddc6d68df803c354

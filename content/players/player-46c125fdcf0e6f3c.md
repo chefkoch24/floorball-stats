@@ -1,4 +1,4 @@
-Date: 2026-12-23
+Date: 2026-12-24
 Title: Endijs Kleistrovs
 Category: players
 Slug: player-46c125fdcf0e6f3c

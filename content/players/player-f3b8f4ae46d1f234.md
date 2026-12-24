@@ -1,4 +1,4 @@
-Date: 2026-12-23
+Date: 2026-12-24
 Title: Jiří Trojan
 Category: players
 Slug: player-f3b8f4ae46d1f234

@@ -1,4 +1,4 @@
-Date: 2026-12-23
+Date: 2026-12-24
 Title: Simon Janiszewski
 Category: players
 Slug: player-0ae567b4a1cd6784

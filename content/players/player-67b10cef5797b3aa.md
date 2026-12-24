@@ -1,4 +1,4 @@
-Date: 2026-12-23
+Date: 2026-12-24
 Title: Daniel Grézl
 Category: players
 Slug: player-67b10cef5797b3aa

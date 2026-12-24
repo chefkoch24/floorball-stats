@@ -1,4 +1,4 @@
-Date: 2026-12-23
+Date: 2026-12-24
 Title: Veronika Novotná
 Category: players
 Slug: player-bbbf83d8e2c6d396

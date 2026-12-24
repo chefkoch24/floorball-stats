@@ -1,4 +1,4 @@
-Date: 2026-12-23
+Date: 2026-12-24
 Title: David Surý
 Category: players
 Slug: player-20b61f1c090ef5f3

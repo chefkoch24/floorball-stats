@@ -1,4 +1,4 @@
-Date: 2026-12-23
+Date: 2026-12-24
 Title: Krister Savonen
 Category: players
 Slug: player-58120e2afba8f996

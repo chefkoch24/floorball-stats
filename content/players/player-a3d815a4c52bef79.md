@@ -1,4 +1,4 @@
-Date: 2026-12-23
+Date: 2026-12-24
 Title: Juuso Suotula
 Category: players
 Slug: player-a3d815a4c52bef79

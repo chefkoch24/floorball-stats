@@ -1,4 +1,4 @@
-Date: 2026-12-23
+Date: 2026-12-24
 Title: Joël Nadler
 Category: players
 Slug: player-bc46719fa3dd5aa5

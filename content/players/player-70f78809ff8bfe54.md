@@ -1,4 +1,4 @@
-Date: 2026-12-23
+Date: 2026-12-24
 Title: William Sjöqvist
 Category: players
 Slug: player-70f78809ff8bfe54
