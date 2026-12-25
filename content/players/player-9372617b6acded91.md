@@ -1,4 +1,4 @@
-Date: 2026-12-24
+Date: 2026-12-25
 Title: Maja Smidner
 Category: players
 Slug: player-9372617b6acded91

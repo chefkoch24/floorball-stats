@@ -1,4 +1,4 @@
-Date: 2026-12-24
+Date: 2026-12-25
 Title: Valērija Kauliņa
 Category: players
 Slug: player-12bd3ccd7036b8fb

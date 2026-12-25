@@ -1,4 +1,4 @@
-Date: 2026-12-24
+Date: 2026-12-25
 Title: Maximilian Schröder
 Category: players
 Slug: player-3f9dfa7659a66ccf

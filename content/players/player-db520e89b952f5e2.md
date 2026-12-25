@@ -1,4 +1,4 @@
-Date: 2026-12-24
+Date: 2026-12-25
 Title: Lovisa Hedin
 Category: players
 Slug: player-db520e89b952f5e2

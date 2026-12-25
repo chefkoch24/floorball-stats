@@ -1,4 +1,4 @@
-Date: 2026-12-24
+Date: 2026-12-25
 Title: Šimon Jandák
 Category: players
 Slug: player-5196a453bc0a8de3

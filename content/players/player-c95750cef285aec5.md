@@ -1,4 +1,4 @@
-Date: 2026-12-24
+Date: 2026-12-25
 Title: Jēkabs Jānis Balodis
 Category: players
 Slug: player-c95750cef285aec5

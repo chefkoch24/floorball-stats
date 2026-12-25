@@ -1,4 +1,4 @@
-Date: 2026-12-24
+Date: 2026-12-25
 Title: Kristiāns Kociņš
 Category: players
 Slug: player-bba747b54b1456e7

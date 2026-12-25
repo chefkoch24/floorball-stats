@@ -1,4 +1,4 @@
-Date: 2026-12-24
+Date: 2026-12-25
 Title: Linus Holmgren
 Category: players
 Slug: player-93e2e6b0a1e98b40

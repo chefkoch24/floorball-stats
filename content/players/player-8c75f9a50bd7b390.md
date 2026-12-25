@@ -1,4 +1,4 @@
-Date: 2026-12-24
+Date: 2026-12-25
 Title: Lukas Eldholm
 Category: players
 Slug: player-8c75f9a50bd7b390

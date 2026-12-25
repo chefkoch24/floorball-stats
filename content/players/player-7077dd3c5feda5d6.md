@@ -1,4 +1,4 @@
-Date: 2026-12-24
+Date: 2026-12-25
 Title: Olli Jokela
 Category: players
 Slug: player-7077dd3c5feda5d6

@@ -1,4 +1,4 @@
-Date: 2026-12-24
+Date: 2026-12-25
 Title: Christina Schröder
 Category: players
 Slug: player-93470eebc58c09cd

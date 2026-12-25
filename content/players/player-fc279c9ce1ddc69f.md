@@ -1,4 +1,4 @@
-Date: 2026-12-24
+Date: 2026-12-25
 Title: Venla Kumpumäki
 Category: players
 Slug: player-fc279c9ce1ddc69f

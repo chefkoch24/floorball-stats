@@ -1,4 +1,4 @@
-Date: 2026-12-24
+Date: 2026-12-25
 Title: Anrijs Strazdiņš
 Category: players
 Slug: player-3dfbe4b8d475525d

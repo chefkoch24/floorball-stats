@@ -1,4 +1,4 @@
-Date: 2026-12-24
+Date: 2026-12-25
 Title: Jan Malič
 Category: players
 Slug: player-a61fe37265a5b1b0

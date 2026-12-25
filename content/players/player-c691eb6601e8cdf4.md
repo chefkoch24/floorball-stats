@@ -1,4 +1,4 @@
-Date: 2026-12-24
+Date: 2026-12-25
 Title: Tim Böttcher
 Category: players
 Slug: player-c691eb6601e8cdf4

@@ -6,15 +6,15 @@ type: team
 team:BA SOKOLI Pardubice
 platzierungsverlauf:cz-26-27-regular-season/teams/ba-sokoli-pardubice-cz-26-27-regular-season_platzierungsverlauf.png
 away_points: 11
-boxplay: 17
-boxplay_efficiency: 58.82
+boxplay: 18
+boxplay_efficiency: 55.559999999999995
 boxplay_first_period: 4
 boxplay_overtime: 0
-boxplay_per_game: 1.13
+boxplay_per_game: 1.2
 boxplay_second_period: 7
-boxplay_seconds: 1424
-boxplay_third_period: 6
-boxplay_time: 23:44
+boxplay_seconds: 1514
+boxplay_third_period: 7
+boxplay_time: 25:14
 close_game_loss: 2
 close_game_overtime: 2
 close_game_points_per_game: 1.44
@@ -39,8 +39,8 @@ goals: 69
 goals_against: 82
 goals_against_away: 28
 goals_against_home: 54
-goals_against_in_boxplay: 7
-goals_against_in_boxplay_per_game: 0.47
+goals_against_in_boxplay: 8
+goals_against_in_boxplay_per_game: 0.53
 goals_against_in_powerplay: 0
 goals_against_per_game: 5.47
 goals_away: 25
@@ -63,10 +63,10 @@ loss_1: 2
 losses: 6
 over_time_losses: 1
 over_time_wins: 3
-penalties: 18
-penalties_per_game: 1.2
+penalties: 19
+penalties_per_game: 1.27
 penalty_10: 0
-penalty_2: 18
+penalty_2: 19
 penalty_2and2: 0
 penalty_first_period: 4
 penalty_ms: 0
@@ -76,7 +76,7 @@ penalty_shootout_losses: 0
 penalty_shootout_wins: 0
 penalty_shot_goals: 4
 penalty_shot_goals_against: 3
-penalty_third_period: 7
+penalty_third_period: 8
 percent_goals_first_period: 21.740000000000002
 percent_goals_first_period_against: 25.61
 percent_goals_overtime: 1.4500000000000002

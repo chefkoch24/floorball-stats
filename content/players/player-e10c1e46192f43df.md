@@ -1,4 +1,4 @@
-Date: 2026-12-24
+Date: 2026-12-25
 Title: Markuss Plūdums
 Category: players
 Slug: player-e10c1e46192f43df

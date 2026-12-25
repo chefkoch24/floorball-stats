@@ -1,4 +1,4 @@
-Date: 2026-12-24
+Date: 2026-12-25
 Title: Amanda Carlsson
 Category: players
 Slug: player-6e24dc9c921babc4

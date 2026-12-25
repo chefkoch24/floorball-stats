@@ -1,4 +1,4 @@
-Date: 2026-12-24
+Date: 2026-12-25
 Title: Tobias Solheim
 Category: players
 Slug: player-d715cdab6642914c

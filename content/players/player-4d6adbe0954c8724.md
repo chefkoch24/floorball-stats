@@ -1,4 +1,4 @@
-Date: 2026-12-24
+Date: 2026-12-25
 Title: Oliver Söderman
 Category: players
 Slug: player-4d6adbe0954c8724

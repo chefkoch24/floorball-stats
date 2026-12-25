@@ -1,4 +1,4 @@
-Date: 2026-12-24
+Date: 2026-12-25
 Title: Oliver Staiger
 Category: players
 Slug: player-b71abbbebb8dbd50

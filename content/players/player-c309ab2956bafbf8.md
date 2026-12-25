@@ -1,4 +1,4 @@
-Date: 2026-12-24
+Date: 2026-12-25
 Title: Ľubomír Ďurik
 Category: players
 Slug: player-c309ab2956bafbf8

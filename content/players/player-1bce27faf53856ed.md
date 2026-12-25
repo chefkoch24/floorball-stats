@@ -1,4 +1,4 @@
-Date: 2026-12-24
+Date: 2026-12-25
 Title: Anton Klinth
 Category: players
 Slug: player-1bce27faf53856ed

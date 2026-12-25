@@ -1,4 +1,4 @@
-Date: 2026-12-24
+Date: 2026-12-25
 Title: Markus Sandberg-Pedersen
 Category: players
 Slug: player-179d9ac26eacc0f4

@@ -1,4 +1,4 @@
-Date: 2026-12-24
+Date: 2026-12-25
 Title: Ville Harjunalanen
 Category: players
 Slug: player-2d42ba5b3d9bf353

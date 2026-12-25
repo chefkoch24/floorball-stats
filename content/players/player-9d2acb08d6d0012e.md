@@ -1,4 +1,4 @@
-Date: 2026-12-24
+Date: 2026-12-25
 Title: Kristýna Gajdečková
 Category: players
 Slug: player-9d2acb08d6d0012e

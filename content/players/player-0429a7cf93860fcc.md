@@ -1,4 +1,4 @@
-Date: 2026-12-24
+Date: 2026-12-25
 Title: Ville Hirvisuo
 Category: players
 Slug: player-0429a7cf93860fcc

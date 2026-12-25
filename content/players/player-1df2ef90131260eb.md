@@ -1,4 +1,4 @@
-Date: 2026-12-24
+Date: 2026-12-25
 Title: Vojtěch Novotný
 Category: players
 Slug: player-1df2ef90131260eb
