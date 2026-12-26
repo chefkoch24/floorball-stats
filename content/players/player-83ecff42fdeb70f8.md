@@ -1,4 +1,4 @@
-Date: 2026-12-25
+Date: 2026-12-26
 Title: Martin Horn
 Category: players
 Slug: player-83ecff42fdeb70f8

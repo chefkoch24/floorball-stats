@@ -1,4 +1,4 @@
-Date: 2026-12-25
+Date: 2026-12-26
 Title: Hampus Morelius
 Category: players
 Slug: player-3263eedb3d6971dd

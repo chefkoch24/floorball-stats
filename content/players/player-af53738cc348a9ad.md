@@ -1,4 +1,4 @@
-Date: 2026-12-25
+Date: 2026-12-26
 Title: Elia Seiler
 Category: players
 Slug: player-af53738cc348a9ad

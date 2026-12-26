@@ -1,4 +1,4 @@
-Date: 2026-12-25
+Date: 2026-12-26
 Title: Sven Gebert
 Category: players
 Slug: player-ddfb983910be2c9d

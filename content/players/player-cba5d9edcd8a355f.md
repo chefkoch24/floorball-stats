@@ -1,4 +1,4 @@
-Date: 2026-12-25
+Date: 2026-12-26
 Title: Emīls Eglītis
 Category: players
 Slug: player-cba5d9edcd8a355f

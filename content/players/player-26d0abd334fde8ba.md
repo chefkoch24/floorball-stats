@@ -1,4 +1,4 @@
-Date: 2026-12-25
+Date: 2026-12-26
 Title: Marcus Hamrin
 Category: players
 Slug: player-26d0abd334fde8ba

@@ -1,4 +1,4 @@
-Date: 2026-12-25
+Date: 2026-12-26
 Title: Elizabete Bērziņa
 Category: players
 Slug: player-91bd9b11a36f8ee7

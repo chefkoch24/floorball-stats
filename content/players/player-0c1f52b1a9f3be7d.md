@@ -1,4 +1,4 @@
-Date: 2026-12-25
+Date: 2026-12-26
 Title: Linnea Stenqvist
 Category: players
 Slug: player-0c1f52b1a9f3be7d

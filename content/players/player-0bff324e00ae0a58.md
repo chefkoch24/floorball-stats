@@ -1,4 +1,4 @@
-Date: 2026-12-25
+Date: 2026-12-26
 Title: Liam Juhlin
 Category: players
 Slug: player-0bff324e00ae0a58

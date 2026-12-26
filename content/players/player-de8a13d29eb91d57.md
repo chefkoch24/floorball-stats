@@ -1,4 +1,4 @@
-Date: 2026-12-25
+Date: 2026-12-26
 Title: Rendl Andrej
 Category: players
 Slug: player-de8a13d29eb91d57

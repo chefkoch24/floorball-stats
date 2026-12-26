@@ -1,4 +1,4 @@
-Date: 2026-12-25
+Date: 2026-12-26
 Title: Andrejs Šķerbergs
 Category: players
 Slug: player-0a2ec65de8602b71

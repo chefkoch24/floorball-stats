@@ -1,4 +1,4 @@
-Date: 2026-12-25
+Date: 2026-12-26
 Title: Marek Navrátil
 Category: players
 Slug: player-42f73d2505ba2a8b

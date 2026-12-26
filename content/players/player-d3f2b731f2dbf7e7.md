@@ -1,4 +1,4 @@
-Date: 2026-12-25
+Date: 2026-12-26
 Title: Jette Fallei
 Category: players
 Slug: player-d3f2b731f2dbf7e7

@@ -1,4 +1,4 @@
-Date: 2026-12-25
+Date: 2026-12-26
 Title: Marcel Arnet
 Category: players
 Slug: player-8732c79adf0dbf06

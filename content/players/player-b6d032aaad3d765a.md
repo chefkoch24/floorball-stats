@@ -1,4 +1,4 @@
-Date: 2026-12-25
+Date: 2026-12-26
 Title: Viktor Steinz
 Category: players
 Slug: player-b6d032aaad3d765a

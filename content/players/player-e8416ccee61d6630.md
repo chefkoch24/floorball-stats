@@ -1,4 +1,4 @@
-Date: 2026-12-25
+Date: 2026-12-26
 Title: Mārcis Brīvulis
 Category: players
 Slug: player-e8416ccee61d6630

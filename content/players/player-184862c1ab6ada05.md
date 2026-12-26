@@ -1,4 +1,4 @@
-Date: 2026-12-25
+Date: 2026-12-26
 Title: Jakub Kurečko
 Category: players
 Slug: player-184862c1ab6ada05

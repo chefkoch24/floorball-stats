@@ -1,4 +1,4 @@
-Date: 2026-12-25
+Date: 2026-12-26
 Title: Matyáš Malkus
 Category: players
 Slug: player-454fb190c81e8bda

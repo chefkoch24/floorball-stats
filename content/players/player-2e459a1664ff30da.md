@@ -1,4 +1,4 @@
-Date: 2026-12-25
+Date: 2026-12-26
 Title: Tiitus Salokangas
 Category: players
 Slug: player-2e459a1664ff30da

@@ -1,4 +1,4 @@
-Date: 2026-12-25
+Date: 2026-12-26
 Title: Vyšňan Matej
 Category: players
 Slug: player-ed95e8861fbdda3b

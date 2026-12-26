@@ -1,4 +1,4 @@
-Date: 2026-12-25
+Date: 2026-12-26
 Title: Jarábková Barbora
 Category: players
 Slug: player-dfb0bcf00d9d04e5

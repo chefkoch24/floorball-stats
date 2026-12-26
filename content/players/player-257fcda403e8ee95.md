@@ -1,4 +1,4 @@
-Date: 2026-12-25
+Date: 2026-12-26
 Title: Sofia Mittentag
 Category: players
 Slug: player-257fcda403e8ee95

@@ -1,4 +1,4 @@
-Date: 2026-12-25
+Date: 2026-12-26
 Title: Emma Farkas
 Category: players
 Slug: player-135173fa75aedfed

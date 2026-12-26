@@ -1,4 +1,4 @@
-Date: 2026-12-25
+Date: 2026-12-26
 Title: Miia-Lota Joots
 Category: players
 Slug: player-e8dc5c5a7171855a

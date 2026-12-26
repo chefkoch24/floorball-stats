@@ -1,4 +1,4 @@
-Date: 2026-12-25
+Date: 2026-12-26
 Title: Branislav Matkuliak
 Category: players
 Slug: player-8d4fc06b38c3832d

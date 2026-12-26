@@ -1,4 +1,4 @@
-Date: 2026-12-25
+Date: 2026-12-26
 Title: Rostislav Gattnar
 Category: players
 Slug: player-ae02c97bf9ef7235

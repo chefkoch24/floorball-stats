@@ -1,4 +1,4 @@
-Date: 2026-12-25
+Date: 2026-12-26
 Title: Vojta Čapek
 Category: players
 Slug: player-f39dac5c9c8b42e7

@@ -1,4 +1,4 @@
-Date: 2026-12-25
+Date: 2026-12-26
 Title: Martin Östholm
 Category: players
 Slug: player-f3abf10e394de550

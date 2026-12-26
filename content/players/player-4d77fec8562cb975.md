@@ -1,4 +1,4 @@
-Date: 2026-12-25
+Date: 2026-12-26
 Title: Jan Remec
 Category: players
 Slug: player-4d77fec8562cb975

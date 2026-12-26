@@ -1,4 +1,4 @@
-Date: 2026-12-25
+Date: 2026-12-26
 Title: Massimo Petris
 Category: players
 Slug: player-ab11a8b234149e5f

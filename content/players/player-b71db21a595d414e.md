@@ -1,4 +1,4 @@
-Date: 2026-12-25
+Date: 2026-12-26
 Title: Lilly-Frances Tropschug
 Category: players
 Slug: player-b71db21a595d414e

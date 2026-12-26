@@ -1,4 +1,4 @@
-Date: 2026-12-25
+Date: 2026-12-26
 Title: Jayve Beterbo
 Category: players
 Slug: player-fe5e1b82aa69fc39

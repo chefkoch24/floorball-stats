@@ -1,4 +1,4 @@
-Date: 2026-12-25
+Date: 2026-12-26
 Title: Iida Sinkko
 Category: players
 Slug: player-6bce3ffadcab5a95

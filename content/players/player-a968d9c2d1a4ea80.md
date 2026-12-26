@@ -1,4 +1,4 @@
-Date: 2026-12-25
+Date: 2026-12-26
 Title: Matyáš Devátý
 Category: players
 Slug: player-a968d9c2d1a4ea80
