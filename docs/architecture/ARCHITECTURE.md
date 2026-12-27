@@ -137,6 +137,12 @@ Season-specific source IDs/URLs live in `config/leagues/<league>-<season>[-playo
 The Makefile selects them via `CURRENT_SEASON`; `pelicanconf.py::SEASONS` drives navigation,
 home page and article paths. A season rollover touches only those three places (see README).
 
+Season guard (`src/season_guard.py`): fliiga.com always shows the current season at the same address, so a run
+of an old config fetches the new schedule. Before anything is built or stored, all game dates must lie between
+1 July and 30 June of the season label (cups: from 1 May). One game outside raises `ForeignSeasonError` and the
+stored data stays as it is. The pipeline renames a rejected scrape to `<csv>.rejected`. The Finland scraper checks
+before it writes its CSV, and `sync_pipeline_outputs` checks again before it connects to Postgres.
+
 
 ### 4.6 Player Stats Pipeline
 

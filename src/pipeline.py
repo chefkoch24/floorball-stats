@@ -9,6 +9,7 @@ from src.competitions import is_cup_phase, tag_cup_csv
 from src.generate_markdown import generate_markdown_files
 from src.league_config import apply_league_config, load_league_config
 from src.run_stats_engine import run_stats_pipeline
+from src.season_guard import ForeignSeasonError, assert_games_in_season
 from src.scrape import scrape_events
 from src.scrape_sweden import (
     expand_competition_ids_by_category,
@@ -101,6 +102,23 @@ def _has_data_rows(csv_path: Path) -> bool:
     with csv_path.open("r", encoding="utf-8") as handle:
         handle.readline()
         return bool(handle.readline().strip())
+
+
+def _reject_foreign_season(raw_csv: Path, season: str, phase: str, *, scraped: bool) -> None:
+    """Stop before anything is built or stored if the CSV holds games of another season.
+
+    A scraped file is set aside: ``smart_refresh`` in the Makefile takes a filled
+    playoffs CSV as proof that the playoffs have started.
+    """
+    frame = pd.read_csv(raw_csv, dtype=str)
+    if "game_date" not in frame.columns:
+        return
+    try:
+        assert_games_in_season(frame["game_date"], season, phase)
+    except ForeignSeasonError:
+        if scraped:
+            raw_csv.replace(raw_csv.with_name(f"{raw_csv.name}.rejected"))
+        raise
 
 
 def _scrape_cup(
@@ -342,6 +360,7 @@ def run_pipeline(
                 include_unplayed=True,
                 phase=phase,
                 playoff_start_date=finland_playoff_start_date,
+                season=season,
             )
         elif backend == "slovakia":
             if not slovakia_schedule_urls:
@@ -404,6 +423,8 @@ def run_pipeline(
         raise FileNotFoundError(f"Expected input CSV at {raw_csv} but file does not exist.")
     elif not _has_data_rows(raw_csv):
         raise ValueError(f"No {phase} games found for season {season} ({raw_csv}); nothing to build yet.")
+    else:
+        _reject_foreign_season(raw_csv, season, phase, scraped=not skip_scrape)
 
     pregame_history_csv_paths: list[str] = []
     if phase == "playoffs":
