@@ -1,4 +1,4 @@
-Date: 2026-12-26
+Date: 2026-12-27
 Title: Simon Möller
 Category: players
 Slug: player-b6b45ec7015ff707

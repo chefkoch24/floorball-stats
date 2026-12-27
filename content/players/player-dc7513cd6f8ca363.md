@@ -1,4 +1,4 @@
-Date: 2026-12-26
+Date: 2026-12-27
 Title: Jakub Krajňák
 Category: players
 Slug: player-dc7513cd6f8ca363

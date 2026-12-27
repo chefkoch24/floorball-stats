@@ -449,6 +449,7 @@ away_pregame_points_against_nykvarns_ibf: 2
 away_pregame_points_against_pixbo_ibk: 3
 away_pregame_points_against_storvreta_ibk: 0
 away_pregame_points_against_vaxjo_ibk: 0
+away_pregame_points_against_warberg_ic: 0
 away_pregame_points_max_difference_2: 5
 away_pregame_points_more_2_difference: 3
 away_pregame_points_per_game: 1.0

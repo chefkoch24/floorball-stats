@@ -1,4 +1,4 @@
-Date: 2026-12-26
+Date: 2026-12-27
 Title: Nellie Öhgren
 Category: players
 Slug: player-62c6ee32dbf514ab

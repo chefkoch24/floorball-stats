@@ -1,4 +1,4 @@
-Date: 2026-12-26
+Date: 2026-12-27
 Title: Jakub Renčín
 Category: players
 Slug: player-a6fe9c480192be7c
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 11
-rank: 84
+rank: 82
 season: cz-26-27

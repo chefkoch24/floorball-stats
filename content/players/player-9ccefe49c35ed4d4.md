@@ -1,4 +1,4 @@
-Date: 2026-12-26
+Date: 2026-12-27
 Title: Daniel Widurski
 Category: players
 Slug: player-9ccefe49c35ed4d4

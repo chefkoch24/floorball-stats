@@ -1,4 +1,4 @@
-Date: 2026-12-26
+Date: 2026-12-27
 Title: Ella Johannesson
 Category: players
 Slug: player-e734c38a58d2c3ce

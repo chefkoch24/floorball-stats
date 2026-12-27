@@ -1,4 +1,4 @@
-Date: 2026-12-26
+Date: 2026-12-27
 Title: Tomáš Pavlík
 Category: players
 Slug: player-81ea3def6b0f859a

@@ -1,4 +1,4 @@
-Date: 2026-12-26
+Date: 2026-12-27
 Title: Jere Hiironen
 Category: players
 Slug: player-219aabedfe02549b

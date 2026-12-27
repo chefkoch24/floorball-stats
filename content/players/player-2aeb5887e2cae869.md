@@ -1,4 +1,4 @@
-Date: 2026-12-26
+Date: 2026-12-27
 Title: Ondřej Trčka
 Category: players
 Slug: player-2aeb5887e2cae869
@@ -49,5 +49,5 @@ penalties: 2
 phase: regular-season
 pim: 4
 points: 5
-rank: 151
+rank: 150
 season: cz-26-27

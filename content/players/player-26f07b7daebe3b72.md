@@ -1,4 +1,4 @@
-Date: 2026-12-26
+Date: 2026-12-27
 Title: Effi Johanna Bauer
 Category: players
 Slug: player-26f07b7daebe3b72

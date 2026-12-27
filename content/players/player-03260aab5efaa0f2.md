@@ -1,4 +1,4 @@
-Date: 2026-12-26
+Date: 2026-12-27
 Title: Filip Neklan
 Category: players
 Slug: player-03260aab5efaa0f2
@@ -49,5 +49,5 @@ penalties: 2
 phase: regular-season
 pim: 4
 points: 7
-rank: 127
+rank: 125
 season: cz-26-27

@@ -1,4 +1,4 @@
-Date: 2026-12-26
+Date: 2026-12-27
 Title: Lukas Karlsson
 Category: players
 Slug: player-0cf4762ac9a7ae21

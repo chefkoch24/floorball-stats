@@ -1,4 +1,4 @@
-Date: 2026-12-26
+Date: 2026-12-27
 Title: Josef Juha
 Category: players
 Slug: player-deca383f5b35bc1b
@@ -49,5 +49,5 @@ penalties: 1
 phase: regular-season
 pim: 2
 points: 2
-rank: 225
+rank: 224
 season: cz-26-27

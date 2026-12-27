@@ -1,4 +1,4 @@
-Date: 2026-12-26
+Date: 2026-12-27
 Title: Hugo Hellgren
 Category: players
 Slug: player-e7ea75a668b55b92

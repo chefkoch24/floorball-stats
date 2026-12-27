@@ -1,4 +1,4 @@
-Date: 2026-12-26
+Date: 2026-12-27
 Title: Emil Mattsson
 Category: players
 Slug: player-4f8a2d65936f24fd

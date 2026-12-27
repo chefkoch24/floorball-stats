@@ -1,4 +1,4 @@
-Date: 2026-12-26
+Date: 2026-12-27
 Title: Nela Sikorova
 Category: players
 Slug: player-3be3ac10a6be0476

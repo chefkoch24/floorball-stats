@@ -1,4 +1,4 @@
-Date: 2026-12-26
+Date: 2026-12-27
 Title: Mea Stigell
 Category: players
 Slug: player-426ec0ea10d4d66b

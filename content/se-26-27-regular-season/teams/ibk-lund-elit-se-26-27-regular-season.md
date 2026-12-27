@@ -107,7 +107,7 @@ powerplay_seconds: 983
 powerplay_third_period: 4
 powerplay_time: 16:23
 powerplay_time_per_goal: 4:06
-rank: 11
+rank: 12
 scoring_ratio: 0.83
 take_the_lead_goals: 8
 take_the_lead_goals_against: 7

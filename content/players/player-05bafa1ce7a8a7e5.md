@@ -1,4 +1,4 @@
-Date: 2026-12-26
+Date: 2026-12-27
 Title: Jan Krejča
 Category: players
 Slug: player-05bafa1ce7a8a7e5
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 6
-rank: 141
+rank: 140
 season: cz-26-27

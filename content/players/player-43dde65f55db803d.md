@@ -1,4 +1,4 @@
-Date: 2026-12-26
+Date: 2026-12-27
 Title: Hans Richter
 Category: players
 Slug: player-43dde65f55db803d

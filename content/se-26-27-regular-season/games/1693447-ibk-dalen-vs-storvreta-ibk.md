@@ -446,6 +446,7 @@ away_pregame_points_against_linkoping_ibk: 3
 away_pregame_points_against_mullsjo_ais: 0
 away_pregame_points_against_nykvarns_ibf: 0
 away_pregame_points_against_pixbo_ibk: 2
+away_pregame_points_against_vaxjo_ibk: 0
 away_pregame_points_against_visby_ibk: 0
 away_pregame_points_against_warberg_ic: 3
 away_pregame_points_max_difference_2: 2

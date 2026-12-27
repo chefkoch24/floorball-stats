@@ -1,4 +1,4 @@
-Date: 2026-12-26
+Date: 2026-12-27
 Title: Karolína Sovadinová
 Category: players
 Slug: player-043b32daffaf426a

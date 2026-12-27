@@ -1,4 +1,4 @@
-Date: 2026-12-26
+Date: 2026-12-27
 Title: Martin Horn
 Category: players
 Slug: player-83ecff42fdeb70f8
@@ -49,5 +49,5 @@ penalties: 1
 phase: regular-season
 pim: 2
 points: 12
-rank: 71
+rank: 70
 season: cz-26-27

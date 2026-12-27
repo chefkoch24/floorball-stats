@@ -1,4 +1,4 @@
-Date: 2026-12-26
+Date: 2026-12-27
 Title: Brčák Adam
 Category: players
 Slug: player-605d40cd1ba2d680

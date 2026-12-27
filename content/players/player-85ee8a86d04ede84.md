@@ -1,4 +1,4 @@
-Date: 2026-12-26
+Date: 2026-12-27
 Title: Dominika Kubaliaková
 Category: players
 Slug: player-85ee8a86d04ede84

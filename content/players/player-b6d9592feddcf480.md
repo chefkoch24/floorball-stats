@@ -1,4 +1,4 @@
-Date: 2026-12-26
+Date: 2026-12-27
 Title: Jan Hruška
 Category: players
 Slug: player-b6d9592feddcf480
@@ -49,5 +49,5 @@ penalties: 1
 phase: regular-season
 pim: 2
 points: 4
-rank: 167
+rank: 166
 season: cz-26-27

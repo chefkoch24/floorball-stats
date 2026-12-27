@@ -1,4 +1,4 @@
-Date: 2026-12-26
+Date: 2026-12-27
 Title: Ella Carlén
 Category: players
 Slug: player-66b0f6ba562e7eb2

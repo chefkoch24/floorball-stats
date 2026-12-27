@@ -1,4 +1,4 @@
-Date: 2026-12-26
+Date: 2026-12-27
 Title: Alexander Hedlund
 Category: players
 Slug: player-1acaf7997a73682b

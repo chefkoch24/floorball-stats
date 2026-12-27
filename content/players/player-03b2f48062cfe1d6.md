@@ -1,4 +1,4 @@
-Date: 2026-12-26
+Date: 2026-12-27
 Title: Essi Ronkainen
 Category: players
 Slug: player-03b2f48062cfe1d6

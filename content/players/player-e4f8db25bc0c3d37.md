@@ -1,4 +1,4 @@
-Date: 2026-12-26
+Date: 2026-12-27
 Title: Luca Steiner
 Category: players
 Slug: player-e4f8db25bc0c3d37

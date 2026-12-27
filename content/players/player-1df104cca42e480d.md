@@ -1,4 +1,4 @@
-Date: 2026-12-26
+Date: 2026-12-27
 Title: Jēkabs Skrīveris
 Category: players
 Slug: player-1df104cca42e480d

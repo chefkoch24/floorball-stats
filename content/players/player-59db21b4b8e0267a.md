@@ -1,4 +1,4 @@
-Date: 2026-12-26
+Date: 2026-12-27
 Title: Daniel Hajník
 Category: players
 Slug: player-59db21b4b8e0267a

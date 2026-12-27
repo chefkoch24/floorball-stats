@@ -1,4 +1,4 @@
-Date: 2026-12-26
+Date: 2026-12-27
 Title: Jakub Hromada
 Category: players
 Slug: player-77dc95773d12fba8
@@ -49,5 +49,5 @@ penalties: 1
 phase: regular-season
 pim: 2
 points: 12
-rank: 73
+rank: 71
 season: cz-26-27

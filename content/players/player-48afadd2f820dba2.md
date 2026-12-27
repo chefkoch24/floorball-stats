@@ -1,4 +1,4 @@
-Date: 2026-12-26
+Date: 2026-12-27
 Title: Itthikorn Yod-On
 Category: players
 Slug: player-48afadd2f820dba2

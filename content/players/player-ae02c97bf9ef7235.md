@@ -1,4 +1,4 @@
-Date: 2026-12-26
+Date: 2026-12-27
 Title: Rostislav Gattnar
 Category: players
 Slug: player-ae02c97bf9ef7235
@@ -49,5 +49,5 @@ penalties: 1
 phase: regular-season
 pim: 2
 points: 6
-rank: 136
+rank: 134
 season: cz-26-27

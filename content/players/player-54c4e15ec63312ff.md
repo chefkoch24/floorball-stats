@@ -1,4 +1,4 @@
-Date: 2026-12-26
+Date: 2026-12-27
 Title: Leon Lormis
 Category: players
 Slug: player-54c4e15ec63312ff

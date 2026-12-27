@@ -1,4 +1,4 @@
-Date: 2026-12-26
+Date: 2026-12-27
 Title: Roman Thommen
 Category: players
 Slug: player-733e4cfc25e3226b

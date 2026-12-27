@@ -1,4 +1,4 @@
-Date: 2026-12-26
+Date: 2026-12-27
 Title: Jesper Roland
 Category: players
 Slug: player-bc56e14f2ad81526

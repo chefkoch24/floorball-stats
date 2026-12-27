@@ -1,4 +1,4 @@
-Date: 2026-12-26
+Date: 2026-12-27
 Title: Kevin Haglund
 Category: players
 Slug: player-01b45400b195ffed

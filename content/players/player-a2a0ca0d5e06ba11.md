@@ -1,4 +1,4 @@
-Date: 2026-12-26
+Date: 2026-12-27
 Title: Julian Kappler
 Category: players
 Slug: player-a2a0ca0d5e06ba11

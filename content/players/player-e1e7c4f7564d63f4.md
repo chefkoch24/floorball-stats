@@ -1,4 +1,4 @@
-Date: 2026-12-26
+Date: 2026-12-27
 Title: Stuart Bowden
 Category: players
 Slug: player-e1e7c4f7564d63f4

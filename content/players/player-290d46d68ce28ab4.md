@@ -1,4 +1,4 @@
-Date: 2026-12-26
+Date: 2026-12-27
 Title: Edgars Taube
 Category: players
 Slug: player-290d46d68ce28ab4

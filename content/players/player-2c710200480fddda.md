@@ -1,4 +1,4 @@
-Date: 2026-12-26
+Date: 2026-12-27
 Title: Filip Vrana
 Category: players
 Slug: player-2c710200480fddda

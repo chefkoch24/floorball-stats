@@ -1,4 +1,4 @@
-Date: 2026-12-26
+Date: 2026-12-27
 Title: Milan Tichy
 Category: players
 Slug: player-adbac880f22d930e

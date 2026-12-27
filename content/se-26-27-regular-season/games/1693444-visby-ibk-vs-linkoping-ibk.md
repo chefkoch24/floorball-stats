@@ -331,6 +331,7 @@ home_pregame_points_against_nykvarns_ibf: 2
 home_pregame_points_against_pixbo_ibk: 3
 home_pregame_points_against_storvreta_ibk: 0
 home_pregame_points_against_vaxjo_ibk: 0
+home_pregame_points_against_warberg_ic: 0
 home_pregame_points_max_difference_2: 5
 home_pregame_points_more_2_difference: 3
 home_pregame_points_per_game: 1.33

@@ -1,4 +1,4 @@
-Date: 2026-12-26
+Date: 2026-12-27
 Title: Šimon Hatala
 Category: players
 Slug: player-5b8900aea6b0085e

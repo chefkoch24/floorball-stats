@@ -15,8 +15,8 @@ away_penalty_goals_csv:
 away_penalty_minutes_csv: 
 game_events_b64: 
 game_events_count: 0
-game_state: scheduled
-game_status: Scheduled
+game_state: played
+game_status: Final
 home_goal_diffs_csv: 
 home_goal_minutes_csv: 
 home_major_penalty_minutes_csv: 
@@ -71,12 +71,12 @@ pregame_h2h_special_away_pk_eff: 0.0
 pregame_h2h_special_away_pp_eff: 50.0
 pregame_h2h_special_home_pk_eff: 0.0
 pregame_h2h_special_home_pp_eff: 100.0
-result_string: None
+result_string: 4-3 (penalty shootout)
 start_time: 15:00
 timeline_away_goals_csv: 0
 timeline_diffs_csv: 0
 timeline_home_goals_csv: 0
-timeline_max_minute: 60.0
+timeline_max_minute: 70.0
 timeline_minutes_csv: 0.0
 venue: Nyhemshallen - Mullsjö
 home_away_points: 0
@@ -90,21 +90,21 @@ home_boxplay_third_period: 0
 home_close_game_loss: 0
 home_close_game_overtime: 0
 home_close_game_win: 0
-home_draws: 1
+home_draws: 0
 home_equalizer_goals: 0
 home_equalizer_goals_against: 0
 home_first_goal_of_match: 0
 home_first_goal_of_match_against: 0
-home_games: 0
-home_goal_difference: 0
-home_goals: 0
-home_goals_against: 0
+home_games: 1
+home_goal_difference: 1
+home_goals: 4
+home_goals_against: 3
 home_goals_against_away: 0
-home_goals_against_home: 0
+home_goals_against_home: 3
 home_goals_against_in_boxplay: 0
 home_goals_against_in_powerplay: 0
 home_goals_away: 0
-home_goals_home: 0
+home_goals_home: 4
 home_goals_in_boxplay: 0
 home_goals_in_first_period: 0
 home_goals_in_first_period_against: 0
@@ -117,11 +117,11 @@ home_goals_in_second_period: 0
 home_goals_in_second_period_against: 0
 home_goals_in_third_period: 0
 home_goals_in_third_period_against: 0
-home_home_points: 1
+home_home_points: 2
 home_loss_1: 0
 home_losses: 0
 home_over_time_losses: 0
-home_over_time_wins: 0
+home_over_time_wins: 1
 home_penalties: 0
 home_penalty_10: 0
 home_penalty_2: 0
@@ -135,13 +135,14 @@ home_penalty_shootout_wins: 0
 home_penalty_shot_goals: 0
 home_penalty_shot_goals_against: 0
 home_penalty_third_period: 0
-home_points: 1
+home_points: 2
 home_points_after_55_min: 0
 home_points_after_58_min: 0
 home_points_after_59_min: 0
 home_points_after_first_period: 0
 home_points_after_second_period: 0
 home_points_after_third_period: 0
+home_points_against_fbc_kalmarsund: 0
 home_points_max_difference_2: 0
 home_points_more_2_difference: 0
 home_powerplay: 0
@@ -166,20 +167,20 @@ away_boxplay_third_period: 0
 away_close_game_loss: 0
 away_close_game_overtime: 0
 away_close_game_win: 0
-away_draws: 1
+away_draws: 0
 away_equalizer_goals: 0
 away_equalizer_goals_against: 0
 away_first_goal_of_match: 0
 away_first_goal_of_match_against: 0
-away_games: 0
-away_goal_difference: 0
-away_goals: 0
-away_goals_against: 0
-away_goals_against_away: 0
+away_games: 1
+away_goal_difference: -1
+away_goals: 3
+away_goals_against: 4
+away_goals_against_away: 4
 away_goals_against_home: 0
 away_goals_against_in_boxplay: 0
 away_goals_against_in_powerplay: 0
-away_goals_away: 0
+away_goals_away: 3
 away_goals_home: 0
 away_goals_in_boxplay: 0
 away_goals_in_first_period: 0
@@ -196,7 +197,7 @@ away_goals_in_third_period_against: 0
 away_home_points: 0
 away_loss_1: 0
 away_losses: 0
-away_over_time_losses: 0
+away_over_time_losses: 1
 away_over_time_wins: 0
 away_penalties: 0
 away_penalty_10: 0
@@ -218,6 +219,7 @@ away_points_after_59_min: 0
 away_points_after_first_period: 0
 away_points_after_second_period: 0
 away_points_after_third_period: 0
+away_points_against_mullsjo_ais: 0
 away_points_max_difference_2: 0
 away_points_more_2_difference: 0
 away_powerplay: 0
@@ -320,6 +322,7 @@ home_pregame_points_after_first_period_per_game: 0.82
 home_pregame_points_after_second_period: 8
 home_pregame_points_after_third_period: 9
 home_pregame_points_against_aik_ibf: 3
+home_pregame_points_against_fbc_kalmarsund: 0
 home_pregame_points_against_ibf_falun: 1
 home_pregame_points_against_ibk_dalen: 0
 home_pregame_points_against_ibk_lund_elit: 0
@@ -442,6 +445,7 @@ away_pregame_points_against_ibk_dalen: 3
 away_pregame_points_against_ibk_lund_elit: 0
 away_pregame_points_against_jonkopings_ik: 0
 away_pregame_points_against_linkoping_ibk: 2
+away_pregame_points_against_mullsjo_ais: 0
 away_pregame_points_against_nykvarns_ibf: 0
 away_pregame_points_against_pixbo_ibk: 3
 away_pregame_points_against_storvreta_ibk: 0

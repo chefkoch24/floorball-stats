@@ -1,4 +1,4 @@
-Date: 2026-12-26
+Date: 2026-12-27
 Title: Radek Drba
 Category: players
 Slug: player-1b073211faafbe4f
@@ -49,5 +49,5 @@ penalties: 3
 phase: regular-season
 pim: 6
 points: 9
-rank: 101
+rank: 100
 season: cz-26-27

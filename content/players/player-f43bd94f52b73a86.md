@@ -1,4 +1,4 @@
-Date: 2026-12-26
+Date: 2026-12-27
 Title: Noah Norlander
 Category: players
 Slug: player-f43bd94f52b73a86

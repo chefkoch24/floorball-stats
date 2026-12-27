@@ -1,4 +1,4 @@
-Date: 2026-12-26
+Date: 2026-12-27
 Title: Veronika Kyšková
 Category: players
 Slug: player-0702fef3a686b9bd

@@ -1,4 +1,4 @@
-Date: 2026-12-26
+Date: 2026-12-27
 Title: Iliev Mina Rosi
 Category: players
 Slug: player-fe02ffdd19f79603

@@ -1,4 +1,4 @@
-Date: 2026-12-26
+Date: 2026-12-27
 Title: Samuli Markus Kolho
 Category: players
 Slug: player-4fde366f92b0fa52
@@ -49,5 +49,5 @@ penalties: 1
 phase: regular-season
 pim: 2
 points: 11
-rank: 80
+rank: 76
 season: cz-26-27

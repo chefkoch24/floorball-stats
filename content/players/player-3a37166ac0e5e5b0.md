@@ -1,4 +1,4 @@
-Date: 2026-12-26
+Date: 2026-12-27
 Title: Kristína Hajasová
 Category: players
 Slug: player-3a37166ac0e5e5b0

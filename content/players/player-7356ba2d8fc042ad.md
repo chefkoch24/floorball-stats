@@ -1,4 +1,4 @@
-Date: 2026-12-26
+Date: 2026-12-27
 Title: Ella Henningsson
 Category: players
 Slug: player-7356ba2d8fc042ad

@@ -1,4 +1,4 @@
-Date: 2026-12-26
+Date: 2026-12-27
 Title: Filip Singovszki
 Category: players
 Slug: player-5ce415cc4d29482a
