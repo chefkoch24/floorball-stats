@@ -22,6 +22,7 @@ Reach work that Claude can do alone. Details: [SEO plan](docs/features/seo.md). 
 
 ### P2: next
 
+- [ ] Rebuild `game_stats` in Neon without the per-opponent columns: new opponents add no columns any more, but the table still holds 1598 of 1600. Script and steps are ready, the run needs Felix's go-ahead · S · [runbook](docs/operations/postgres-column-limit.md)
 - [ ] Mobile layout leftovers: league pages are about 20,000 px long on a phone (decide which sections to collapse), the player career table and the playoff bracket scroll sideways. Schedules, crests, game events, player list and WFC hub are done, see Done · M · [concept](docs/features/mobile-layout.md)
 - [ ] Search for games: players, teams and leagues/cups are searchable in scopes; games are not (search by team pair or date). Decide first whether people look for games by name · S to M
 - [ ] Share images for past seasons and for players without a club logo: today only current-season games, teams, leagues and players with a logo have their own `og:image`, the rest gets `og/default.png` · S, low reach
