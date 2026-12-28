@@ -1,4 +1,4 @@
-Date: 2026-12-27
+Date: 2026-12-28
 Title: Lauri Eloluoto
 Category: players
 Slug: player-e4d57426eb13aa29
@@ -31,17 +31,17 @@ cup_goals: 0
 cup_assists: 1
 cup_points: 1
 cup_pim: 0
-previous_games: 16
-previous_goals: 11
-previous_assists: 12
-previous_points: 23
-previous_pim: 2
-career_games: 25
-career_goals: 18
-career_assists: 15
-career_points: 33
-career_pim: 8
-history_rows_csv: fi-26-27|regular-season|Finland|Oilers|9|7|3|10|6||fi-26-27|cup|Finland|Oilers|1|0|1|1|0||fi-25-26|regular-season|Finland|Oilers|16|11|12|23|2
+previous_games: 23
+previous_goals: 19
+previous_assists: 15
+previous_points: 34
+previous_pim: 4
+career_games: 32
+career_goals: 26
+career_assists: 18
+career_points: 44
+career_pim: 10
+history_rows_csv: fi-26-27|regular-season|Finland|Oilers|9|7|3|10|6||fi-26-27|cup|Finland|Oilers|1|0|1|1|0||fi-25-26|playoffs|Finland|Oilers|7|8|3|11|2||fi-25-26|regular-season|Finland|Oilers|16|11|12|23|2
 assists: 3
 games: 9
 goals: 7

@@ -1,4 +1,4 @@
-Date: 2026-12-27
+Date: 2026-12-28
 Title: Pārstāvis Evelīna Kasjaņenko
 Category: players
 Slug: player-eb1ca744ea2a28e5

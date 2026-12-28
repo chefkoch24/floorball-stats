@@ -1,4 +1,4 @@
-Date: 2026-12-27
+Date: 2026-12-28
 Title: Aapo Rantaniemi
 Category: players
 Slug: player-0e877ffdfeab41c4
@@ -31,17 +31,17 @@ cup_goals: 0
 cup_assists: 0
 cup_points: 0
 cup_pim: 0
-previous_games: 5
-previous_goals: 2
-previous_assists: 2
-previous_points: 4
+previous_games: 6
+previous_goals: 3
+previous_assists: 3
+previous_points: 6
 previous_pim: 2
-career_games: 6
-career_goals: 2
-career_assists: 3
-career_points: 5
+career_games: 7
+career_goals: 3
+career_assists: 4
+career_points: 7
 career_pim: 2
-history_rows_csv: fi-26-27|regular-season|Finland|OLS|1|0|1|1|0||fi-25-26|regular-season|Finland|OLS|5|2|2|4|2
+history_rows_csv: fi-26-27|regular-season|Finland|OLS|1|0|1|1|0||fi-25-26|playoffs|Finland|OLS|1|1|1|2|0||fi-25-26|regular-season|Finland|OLS|5|2|2|4|2
 assists: 1
 games: 1
 goals: 0
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 1
-rank: 212
+rank: 213
 season: fi-26-27

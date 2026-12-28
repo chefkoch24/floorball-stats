@@ -1,4 +1,4 @@
-Date: 2026-12-27
+Date: 2026-12-28
 Title: Eemil Ukkonen
 Category: players
 Slug: player-aadd4285dfe3186b
@@ -31,17 +31,17 @@ cup_goals: 1
 cup_assists: 1
 cup_points: 2
 cup_pim: 2
-previous_games: 12
+previous_games: 13
 previous_goals: 5
-previous_assists: 7
-previous_points: 12
+previous_assists: 8
+previous_points: 13
 previous_pim: 2
-career_games: 19
+career_games: 20
 career_goals: 10
-career_assists: 12
-career_points: 22
+career_assists: 13
+career_points: 23
 career_pim: 2
-history_rows_csv: ch-26-27|regular-season|Switzerland|UHC Alligator Malans|7|5|5|10|0||ch-26-27|cup|Switzerland|UHC Alligator Malans|3|1|1|2|2||fi-25-26|regular-season|Finland|Nokian KrP|12|5|7|12|2
+history_rows_csv: ch-26-27|regular-season|Switzerland|UHC Alligator Malans|7|5|5|10|0||ch-26-27|cup|Switzerland|UHC Alligator Malans|3|1|1|2|2||fi-25-26|playoffs|Finland|Nokian KrP|1|0|1|1|0||fi-25-26|regular-season|Finland|Nokian KrP|12|5|7|12|2
 assists: 5
 games: 7
 goals: 5

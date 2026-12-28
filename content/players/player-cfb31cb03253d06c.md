@@ -1,4 +1,4 @@
-Date: 2026-12-27
+Date: 2026-12-28
 Title: Tomass Freiverts
 Category: players
 Slug: player-cfb31cb03253d06c

@@ -1,4 +1,4 @@
-Date: 2026-12-27
+Date: 2026-12-28
 Title: Santeri Uusi-Laitila
 Category: players
 Slug: player-8cb684d5eda1f4c3
@@ -31,17 +31,17 @@ cup_goals: 0
 cup_assists: 0
 cup_points: 0
 cup_pim: 0
-previous_games: 7
+previous_games: 8
 previous_goals: 6
-previous_assists: 5
-previous_points: 11
+previous_assists: 6
+previous_points: 12
 previous_pim: 0
-career_games: 16
+career_games: 17
 career_goals: 12
-career_assists: 13
-career_points: 25
+career_assists: 14
+career_points: 26
 career_pim: 0
-history_rows_csv: fi-26-27|regular-season|Finland|SPV|9|6|8|14|0||fi-25-26|regular-season|Finland|SPV|7|6|5|11|0
+history_rows_csv: fi-26-27|regular-season|Finland|SPV|9|6|8|14|0||fi-25-26|playoffs|Finland|SPV|1|0|1|1|0||fi-25-26|regular-season|Finland|SPV|7|6|5|11|0
 assists: 8
 games: 9
 goals: 6
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 14
-rank: 44
+rank: 45
 season: fi-26-27

@@ -1,4 +1,4 @@
-Date: 2026-12-27
+Date: 2026-12-28
 Title: Markus Salmi
 Category: players
 Slug: player-c42ec7051909ba9b
@@ -31,17 +31,17 @@ cup_goals: 0
 cup_assists: 0
 cup_points: 0
 cup_pim: 0
-previous_games: 25
-previous_goals: 33
-previous_assists: 16
-previous_points: 49
-previous_pim: 2
-career_games: 38
-career_goals: 48
-career_assists: 32
-career_points: 80
-career_pim: 2
-history_rows_csv: fi-26-27|regular-season|Finland|Oilers|13|15|16|31|0||fi-25-26|regular-season|Finland|Oilers|25|33|16|49|2
+previous_games: 33
+previous_goals: 40
+previous_assists: 20
+previous_points: 60
+previous_pim: 6
+career_games: 46
+career_goals: 55
+career_assists: 36
+career_points: 91
+career_pim: 6
+history_rows_csv: fi-26-27|regular-season|Finland|Oilers|13|15|16|31|0||fi-25-26|playoffs|Finland|Oilers|8|7|4|11|4||fi-25-26|regular-season|Finland|Oilers|25|33|16|49|2
 assists: 16
 games: 13
 goals: 15

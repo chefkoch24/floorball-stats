@@ -1,4 +1,4 @@
-Date: 2026-12-27
+Date: 2026-12-28
 Title: Andreas Wisén
 Category: players
 Slug: player-af8a0ad1178615d9

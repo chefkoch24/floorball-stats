@@ -325,7 +325,7 @@ home_pregame_points_against_jymy: 6
 home_pregame_points_against_lasb: 6
 home_pregame_points_against_nokian_krp: 3
 home_pregame_points_against_ols: 2
-home_pregame_points_against_tps: 9
+home_pregame_points_against_tps: 11
 home_pregame_points_max_difference_2: 0
 home_pregame_points_more_2_difference: 0
 home_pregame_points_per_game: 0.0
@@ -432,7 +432,7 @@ away_pregame_points_after_first_period: 1
 away_pregame_points_after_first_period_per_game: 0.33
 away_pregame_points_after_second_period: 3
 away_pregame_points_after_third_period: 3
-away_pregame_points_against_classic: 0
+away_pregame_points_against_classic: 1
 away_pregame_points_against_eraviikingit: 2
 away_pregame_points_against_hawks: 3
 away_pregame_points_against_indians: 0

@@ -1,4 +1,4 @@
-Date: 2026-12-27
+Date: 2026-12-28
 Title: Eppu Suhanto
 Category: players
 Slug: player-000fec7aa4d259e1
@@ -31,17 +31,17 @@ cup_goals: 0
 cup_assists: 0
 cup_points: 0
 cup_pim: 0
-previous_games: 4
+previous_games: 7
 previous_goals: 3
-previous_assists: 1
-previous_points: 4
-previous_pim: 0
-career_games: 10
+previous_assists: 3
+previous_points: 6
+previous_pim: 2
+career_games: 13
 career_goals: 5
-career_assists: 5
-career_points: 10
-career_pim: 4
-history_rows_csv: fi-26-27|regular-season|Finland|Oilers|6|2|4|6|4||fi-25-26|regular-season|Finland|Oilers|4|3|1|4|0
+career_assists: 7
+career_points: 12
+career_pim: 6
+history_rows_csv: fi-26-27|regular-season|Finland|Oilers|6|2|4|6|4||fi-25-26|playoffs|Finland|Oilers|3|0|2|2|2||fi-25-26|regular-season|Finland|Oilers|4|3|1|4|0
 assists: 4
 games: 6
 goals: 2
@@ -49,5 +49,5 @@ penalties: 2
 phase: regular-season
 pim: 4
 points: 6
-rank: 112
+rank: 116
 season: fi-26-27

@@ -1,4 +1,4 @@
-Date: 2026-12-27
+Date: 2026-12-28
 Title: Olli Wikstedt
 Category: players
 Slug: player-bc55ac8d2dbb2bc2
@@ -31,17 +31,17 @@ cup_goals: 0
 cup_assists: 0
 cup_points: 0
 cup_pim: 0
-previous_games: 13
+previous_games: 18
 previous_goals: 9
-previous_assists: 8
-previous_points: 17
-previous_pim: 0
-career_games: 19
+previous_assists: 12
+previous_points: 21
+previous_pim: 2
+career_games: 24
 career_goals: 12
-career_assists: 14
-career_points: 26
-career_pim: 2
-history_rows_csv: fi-26-27|regular-season|Finland|Oilers|6|3|6|9|2||fi-25-26|regular-season|Finland|Oilers|13|9|8|17|0
+career_assists: 18
+career_points: 30
+career_pim: 4
+history_rows_csv: fi-26-27|regular-season|Finland|Oilers|6|3|6|9|2||fi-25-26|playoffs|Finland|Oilers|5|0|4|4|2||fi-25-26|regular-season|Finland|Oilers|13|9|8|17|0
 assists: 6
 games: 6
 goals: 3
@@ -49,5 +49,5 @@ penalties: 1
 phase: regular-season
 pim: 2
 points: 9
-rank: 84
+rank: 86
 season: fi-26-27

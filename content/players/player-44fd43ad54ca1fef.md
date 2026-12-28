@@ -1,4 +1,4 @@
-Date: 2026-12-27
+Date: 2026-12-28
 Title: Antti Suomela
 Category: players
 Slug: player-44fd43ad54ca1fef
@@ -31,17 +31,17 @@ cup_goals: 0
 cup_assists: 0
 cup_points: 0
 cup_pim: 0
-previous_games: 17
-previous_goals: 15
-previous_assists: 18
-previous_points: 33
+previous_games: 20
+previous_goals: 16
+previous_assists: 20
+previous_points: 36
 previous_pim: 4
-career_games: 28
-career_goals: 17
-career_assists: 29
-career_points: 46
+career_games: 31
+career_goals: 18
+career_assists: 31
+career_points: 49
 career_pim: 8
-history_rows_csv: fi-26-27|regular-season|Finland|Oilers|8|2|10|12|4||fi-25-26|regular-season|Finland|Oilers|17|15|18|33|4||wfc-2026|tournament|IFF WFC|Finland|3|0|1|1|0
+history_rows_csv: fi-26-27|regular-season|Finland|Oilers|8|2|10|12|4||fi-25-26|playoffs|Finland|Oilers|3|1|2|3|0||fi-25-26|regular-season|Finland|Oilers|17|15|18|33|4||wfc-2026|tournament|IFF WFC|Finland|3|0|1|1|0
 assists: 10
 games: 8
 goals: 2

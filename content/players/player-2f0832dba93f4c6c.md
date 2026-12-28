@@ -1,4 +1,4 @@
-Date: 2026-12-27
+Date: 2026-12-28
 Title: Radek Kužel
 Category: players
 Slug: player-2f0832dba93f4c6c
@@ -49,5 +49,5 @@ penalties: 3
 phase: regular-season
 pim: 6
 points: 8
-rank: 110
+rank: 111
 season: cz-26-27

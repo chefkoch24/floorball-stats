@@ -1,4 +1,4 @@
-Date: 2026-12-27
+Date: 2026-12-28
 Title: Valte Karvonen
 Category: players
 Slug: player-225b860c50b5de5a
@@ -31,17 +31,17 @@ cup_goals: 1
 cup_assists: 1
 cup_points: 2
 cup_pim: 0
-previous_games: 9
-previous_goals: 6
-previous_assists: 7
-previous_points: 13
+previous_games: 13
+previous_goals: 7
+previous_assists: 10
+previous_points: 17
 previous_pim: 2
-career_games: 17
-career_goals: 10
-career_assists: 12
-career_points: 22
+career_games: 21
+career_goals: 11
+career_assists: 15
+career_points: 26
 career_pim: 4
-history_rows_csv: fi-26-27|regular-season|Finland|OLS|8|4|5|9|2||fi-26-27|cup|Finland|OLS|1|1|1|2|0||fi-25-26|regular-season|Finland|Nokian KrP|9|6|7|13|2
+history_rows_csv: fi-26-27|regular-season|Finland|OLS|8|4|5|9|2||fi-26-27|cup|Finland|OLS|1|1|1|2|0||fi-25-26|playoffs|Finland|Nokian KrP|4|1|3|4|0||fi-25-26|regular-season|Finland|Nokian KrP|9|6|7|13|2
 assists: 5
 games: 8
 goals: 4
@@ -49,5 +49,5 @@ penalties: 1
 phase: regular-season
 pim: 2
 points: 9
-rank: 82
+rank: 85
 season: fi-26-27

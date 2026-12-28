@@ -1,4 +1,4 @@
-Date: 2026-12-27
+Date: 2026-12-28
 Title: Eetu Ijäs
 Category: players
 Slug: player-bff3d97f25d5257d
@@ -31,17 +31,17 @@ cup_goals: 0
 cup_assists: 0
 cup_points: 0
 cup_pim: 0
-previous_games: 13
-previous_goals: 5
-previous_assists: 13
-previous_points: 18
-previous_pim: 0
-career_games: 14
-career_goals: 6
-career_assists: 13
-career_points: 19
-career_pim: 2
-history_rows_csv: fi-26-27|regular-season|Finland|OLS|1|1|0|1|2||fi-25-26|regular-season|Finland|OLS|13|5|13|18|0
+previous_games: 17
+previous_goals: 7
+previous_assists: 16
+previous_points: 23
+previous_pim: 2
+career_games: 18
+career_goals: 8
+career_assists: 16
+career_points: 24
+career_pim: 4
+history_rows_csv: fi-26-27|regular-season|Finland|OLS|1|1|0|1|2||fi-25-26|playoffs|Finland|OLS|4|2|3|5|2||fi-25-26|regular-season|Finland|OLS|13|5|13|18|0
 assists: 0
 games: 1
 goals: 1
@@ -49,5 +49,5 @@ penalties: 1
 phase: regular-season
 pim: 2
 points: 1
-rank: 201
+rank: 202
 season: fi-26-27

@@ -1,4 +1,4 @@
-Date: 2026-12-27
+Date: 2026-12-28
 Title: Yoram Wolbold
 Category: players
 Slug: player-bda0cea38aac42e0

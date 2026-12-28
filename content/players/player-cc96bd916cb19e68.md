@@ -1,4 +1,4 @@
-Date: 2026-12-27
+Date: 2026-12-28
 Title: Elias Haataja
 Category: players
 Slug: player-cc96bd916cb19e68
@@ -31,17 +31,17 @@ cup_goals: 0
 cup_assists: 0
 cup_points: 0
 cup_pim: 0
-previous_games: 16
-previous_goals: 8
-previous_assists: 14
-previous_points: 22
+previous_games: 18
+previous_goals: 9
+previous_assists: 15
+previous_points: 24
 previous_pim: 2
-career_games: 24
-career_goals: 13
-career_assists: 19
-career_points: 32
+career_games: 26
+career_goals: 14
+career_assists: 20
+career_points: 34
 career_pim: 2
-history_rows_csv: fi-26-27|regular-season|Finland|TPS|8|5|5|10|0||fi-25-26|regular-season|Finland|TPS|16|8|14|22|2
+history_rows_csv: fi-26-27|regular-season|Finland|TPS|8|5|5|10|0||fi-25-26|playoffs|Finland|TPS|2|1|1|2|0||fi-25-26|regular-season|Finland|TPS|16|8|14|22|2
 assists: 5
 games: 8
 goals: 5
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 10
-rank: 72
+rank: 73
 season: fi-26-27

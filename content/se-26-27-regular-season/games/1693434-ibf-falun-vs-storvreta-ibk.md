@@ -322,6 +322,7 @@ home_pregame_points_after_second_period: 8
 home_pregame_points_after_third_period: 10
 home_pregame_points_against_fbc_kalmarsund: 2
 home_pregame_points_against_ibk_dalen: 0
+home_pregame_points_against_ibk_lund_elit: 0
 home_pregame_points_against_jonkopings_ik: 0
 home_pregame_points_against_linkoping_ibk: 1
 home_pregame_points_against_mullsjo_ais: 2

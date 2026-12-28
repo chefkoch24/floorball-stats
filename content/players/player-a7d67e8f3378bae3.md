@@ -1,4 +1,4 @@
-Date: 2026-12-27
+Date: 2026-12-28
 Title: Jesse-Samuli Huppunen
 Category: players
 Slug: player-a7d67e8f3378bae3
@@ -31,17 +31,17 @@ cup_goals: 0
 cup_assists: 1
 cup_points: 1
 cup_pim: 0
-previous_games: 16
-previous_goals: 7
-previous_assists: 15
-previous_points: 22
+previous_games: 22
+previous_goals: 13
+previous_assists: 18
+previous_points: 31
 previous_pim: 0
-career_games: 24
-career_goals: 15
-career_assists: 18
-career_points: 33
+career_games: 30
+career_goals: 21
+career_assists: 21
+career_points: 42
 career_pim: 0
-history_rows_csv: fi-26-27|regular-season|Finland|Indians|8|8|3|11|0||fi-26-27|cup|Finland|Indians|1|0|1|1|0||fi-25-26|regular-season|Finland|Indians|16|7|15|22|0
+history_rows_csv: fi-26-27|regular-season|Finland|Indians|8|8|3|11|0||fi-26-27|cup|Finland|Indians|1|0|1|1|0||fi-25-26|playoffs|Finland|Indians|6|6|3|9|0||fi-25-26|regular-season|Finland|Indians|16|7|15|22|0
 assists: 3
 games: 8
 goals: 8

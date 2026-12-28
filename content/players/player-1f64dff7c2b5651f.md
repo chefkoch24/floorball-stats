@@ -1,4 +1,4 @@
-Date: 2026-12-27
+Date: 2026-12-28
 Title: Juuso Kekki
 Category: players
 Slug: player-1f64dff7c2b5651f
@@ -31,17 +31,17 @@ cup_goals: 1
 cup_assists: 0
 cup_points: 1
 cup_pim: 0
-previous_games: 16
-previous_goals: 16
-previous_assists: 7
-previous_points: 23
+previous_games: 23
+previous_goals: 20
+previous_assists: 13
+previous_points: 33
 previous_pim: 6
-career_games: 23
-career_goals: 22
-career_assists: 12
-career_points: 34
+career_games: 30
+career_goals: 26
+career_assists: 18
+career_points: 44
 career_pim: 6
-history_rows_csv: fi-26-27|regular-season|Finland|Indians|7|6|5|11|0||fi-26-27|cup|Finland|Indians|1|1|0|1|0||fi-25-26|regular-season|Finland|Indians|16|16|7|23|6
+history_rows_csv: fi-26-27|regular-season|Finland|Indians|7|6|5|11|0||fi-26-27|cup|Finland|Indians|1|1|0|1|0||fi-25-26|playoffs|Finland|Indians|7|4|6|10|0||fi-25-26|regular-season|Finland|Indians|16|16|7|23|6
 assists: 5
 games: 7
 goals: 6

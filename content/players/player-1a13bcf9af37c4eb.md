@@ -1,4 +1,4 @@
-Date: 2026-12-27
+Date: 2026-12-28
 Title: Linda Hrnčířová
 Category: players
 Slug: player-1a13bcf9af37c4eb

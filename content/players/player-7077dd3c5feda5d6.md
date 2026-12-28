@@ -1,4 +1,4 @@
-Date: 2026-12-27
+Date: 2026-12-28
 Title: Olli Jokela
 Category: players
 Slug: player-7077dd3c5feda5d6
@@ -31,17 +31,17 @@ cup_goals: 0
 cup_assists: 0
 cup_points: 0
 cup_pim: 0
-previous_games: 11
-previous_goals: 5
-previous_assists: 9
-previous_points: 14
+previous_games: 14
+previous_goals: 6
+previous_assists: 11
+previous_points: 17
 previous_pim: 0
-career_games: 16
-career_goals: 8
-career_assists: 13
-career_points: 21
+career_games: 19
+career_goals: 9
+career_assists: 15
+career_points: 24
 career_pim: 2
-history_rows_csv: fi-26-27|regular-season|Finland|Oilers|5|3|4|7|2||fi-25-26|regular-season|Finland|Oilers|11|5|9|14|0
+history_rows_csv: fi-26-27|regular-season|Finland|Oilers|5|3|4|7|2||fi-25-26|playoffs|Finland|Oilers|3|1|2|3|0||fi-25-26|regular-season|Finland|Oilers|11|5|9|14|0
 assists: 4
 games: 5
 goals: 3
@@ -49,5 +49,5 @@ penalties: 1
 phase: regular-season
 pim: 2
 points: 7
-rank: 105
+rank: 109
 season: fi-26-27

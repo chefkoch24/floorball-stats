@@ -1,4 +1,4 @@
-Date: 2026-12-27
+Date: 2026-12-28
 Title: Michálek Andrej
 Category: players
 Slug: player-3e8b11a685cd5ae2

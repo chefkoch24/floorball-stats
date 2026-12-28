@@ -1,4 +1,4 @@
-Date: 2026-12-27
+Date: 2026-12-28
 Title: Lukas Wahl
 Category: players
 Slug: player-af6decd677ddb180

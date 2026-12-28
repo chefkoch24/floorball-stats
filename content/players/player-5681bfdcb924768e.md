@@ -1,4 +1,4 @@
-Date: 2026-12-27
+Date: 2026-12-28
 Title: Kuráň Filip
 Category: players
 Slug: player-5681bfdcb924768e

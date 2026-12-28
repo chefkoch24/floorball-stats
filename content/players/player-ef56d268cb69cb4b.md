@@ -1,4 +1,4 @@
-Date: 2026-12-27
+Date: 2026-12-28
 Title: Erik Peter Gavlák
 Category: players
 Slug: player-ef56d268cb69cb4b

@@ -107,7 +107,7 @@ powerplay_seconds: 2012
 powerplay_third_period: 12
 powerplay_time: 33:32
 powerplay_time_per_goal: 4:12
-rank: 7
+rank: 8
 scoring_ratio: 0.59
 take_the_lead_goals: 16
 take_the_lead_goals_against: 19

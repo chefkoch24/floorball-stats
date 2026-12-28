@@ -1,4 +1,4 @@
-Date: 2026-12-27
+Date: 2026-12-28
 Title: Eetu Lehtonen
 Category: players
 Slug: player-1bb0d0f099b273c2
@@ -49,5 +49,5 @@ penalties: 1
 phase: regular-season
 pim: 2
 points: 4
-rank: 135
+rank: 136
 season: fi-26-27

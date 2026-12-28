@@ -1,4 +1,4 @@
-Date: 2026-12-27
+Date: 2026-12-28
 Title: Eero Harjula
 Category: players
 Slug: player-fe73bd9b8fa1ceb4
@@ -31,17 +31,17 @@ cup_goals: 0
 cup_assists: 1
 cup_points: 1
 cup_pim: 2
-previous_games: 12
-previous_goals: 11
-previous_assists: 8
-previous_points: 19
+previous_games: 17
+previous_goals: 13
+previous_assists: 12
+previous_points: 25
 previous_pim: 0
-career_games: 16
-career_goals: 12
-career_assists: 11
-career_points: 23
+career_games: 21
+career_goals: 14
+career_assists: 15
+career_points: 29
 career_pim: 2
-history_rows_csv: fi-26-27|regular-season|Finland|Indians|4|1|3|4|2||fi-26-27|cup|Finland|Indians|1|0|1|1|2||fi-25-26|regular-season|Finland|Indians|12|11|8|19|0
+history_rows_csv: fi-26-27|regular-season|Finland|Indians|4|1|3|4|2||fi-26-27|cup|Finland|Indians|1|0|1|1|2||fi-25-26|playoffs|Finland|Indians|5|2|4|6|0||fi-25-26|regular-season|Finland|Indians|12|11|8|19|0
 assists: 3
 games: 4
 goals: 1
@@ -49,5 +49,5 @@ penalties: 1
 phase: regular-season
 pim: 2
 points: 4
-rank: 143
+rank: 144
 season: fi-26-27

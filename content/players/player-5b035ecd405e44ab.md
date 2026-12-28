@@ -1,4 +1,4 @@
-Date: 2026-12-27
+Date: 2026-12-28
 Title: Julius-Emil Huppunen
 Category: players
 Slug: player-5b035ecd405e44ab
@@ -31,17 +31,17 @@ cup_goals: 0
 cup_assists: 0
 cup_points: 0
 cup_pim: 0
-previous_games: 8
-previous_goals: 4
-previous_assists: 6
-previous_points: 10
-previous_pim: 0
-career_games: 9
-career_goals: 4
-career_assists: 8
-career_points: 12
-career_pim: 0
-history_rows_csv: fi-26-27|regular-season|Finland|EräViikingit|1|0|2|2|0||fi-25-26|regular-season|Finland|EräViikingit|8|4|6|10|0
+previous_games: 10
+previous_goals: 5
+previous_assists: 7
+previous_points: 12
+previous_pim: 2
+career_games: 11
+career_goals: 5
+career_assists: 9
+career_points: 14
+career_pim: 2
+history_rows_csv: fi-26-27|regular-season|Finland|EräViikingit|1|0|2|2|0||fi-25-26|playoffs|Finland|EräViikingit|2|1|1|2|2||fi-25-26|regular-season|Finland|EräViikingit|8|4|6|10|0
 assists: 2
 games: 1
 goals: 0
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 2
-rank: 193
+rank: 194
 season: fi-26-27

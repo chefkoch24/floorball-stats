@@ -1,4 +1,4 @@
-Date: 2026-12-27
+Date: 2026-12-28
 Title: Jonatan Lie
 Category: players
 Slug: player-cbca72a4e6c77158

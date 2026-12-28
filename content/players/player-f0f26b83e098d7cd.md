@@ -1,4 +1,4 @@
-Date: 2026-12-27
+Date: 2026-12-28
 Title: Oliver Sillanpää
 Category: players
 Slug: player-f0f26b83e098d7cd
@@ -31,17 +31,17 @@ cup_goals: 1
 cup_assists: 0
 cup_points: 1
 cup_pim: 0
-previous_games: 10
-previous_goals: 8
-previous_assists: 6
-previous_points: 14
-previous_pim: 8
-career_games: 18
-career_goals: 22
-career_assists: 10
-career_points: 32
-career_pim: 10
-history_rows_csv: fi-26-27|regular-season|Finland|Oilers|8|14|4|18|2||fi-26-27|cup|Finland|Oilers|1|1|0|1|0||fi-25-26|regular-season|Finland|Oilers|10|8|6|14|8
+previous_games: 15
+previous_goals: 12
+previous_assists: 9
+previous_points: 21
+previous_pim: 10
+career_games: 23
+career_goals: 26
+career_assists: 13
+career_points: 39
+career_pim: 12
+history_rows_csv: fi-26-27|regular-season|Finland|Oilers|8|14|4|18|2||fi-26-27|cup|Finland|Oilers|1|1|0|1|0||fi-25-26|playoffs|Finland|Oilers|5|4|3|7|2||fi-25-26|regular-season|Finland|Oilers|10|8|6|14|8
 assists: 4
 games: 8
 goals: 14

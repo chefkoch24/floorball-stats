@@ -1,4 +1,4 @@
-Date: 2026-12-27
+Date: 2026-12-28
 Title: Samuli Leppäniemi
 Category: players
 Slug: player-ff4c0be735a18845
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 3
-rank: 170
+rank: 174
 season: fi-26-27

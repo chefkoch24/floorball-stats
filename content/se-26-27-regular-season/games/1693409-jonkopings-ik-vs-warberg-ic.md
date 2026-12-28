@@ -320,6 +320,7 @@ home_pregame_points_after_first_period: 1
 home_pregame_points_after_first_period_per_game: 1.0
 home_pregame_points_after_second_period: 0
 home_pregame_points_after_third_period: 0
+home_pregame_points_against_aik_ibf: 0
 home_pregame_points_against_fbc_kalmarsund: 0
 home_pregame_points_against_ibf_falun: 0
 home_pregame_points_against_ibk_dalen: 0

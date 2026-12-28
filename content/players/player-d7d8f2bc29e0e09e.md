@@ -1,4 +1,4 @@
-Date: 2026-12-27
+Date: 2026-12-28
 Title: Eero Jalo
 Category: players
 Slug: player-d7d8f2bc29e0e09e
@@ -31,17 +31,17 @@ cup_goals: 0
 cup_assists: 0
 cup_points: 0
 cup_pim: 0
-previous_games: 21
-previous_goals: 14
-previous_assists: 21
-previous_points: 35
+previous_games: 24
+previous_goals: 16
+previous_assists: 25
+previous_points: 41
 previous_pim: 8
-career_games: 32
-career_goals: 19
-career_assists: 36
-career_points: 55
+career_games: 35
+career_goals: 21
+career_assists: 40
+career_points: 61
 career_pim: 14
-history_rows_csv: fi-26-27|regular-season|Finland|TPS|11|5|15|20|6||fi-25-26|regular-season|Finland|TPS|21|14|21|35|8
+history_rows_csv: fi-26-27|regular-season|Finland|TPS|11|5|15|20|6||fi-25-26|playoffs|Finland|TPS|3|2|4|6|0||fi-25-26|regular-season|Finland|TPS|21|14|21|35|8
 assists: 15
 games: 11
 goals: 5

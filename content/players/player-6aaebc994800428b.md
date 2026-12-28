@@ -1,4 +1,4 @@
-Date: 2026-12-27
+Date: 2026-12-28
 Title: Daniel Dias
 Category: players
 Slug: player-6aaebc994800428b

@@ -1,4 +1,4 @@
-Date: 2026-12-27
+Date: 2026-12-28
 Title: Jere Mattila
 Category: players
 Slug: player-f668a72c65f0aa33
@@ -31,17 +31,17 @@ cup_goals: 0
 cup_assists: 1
 cup_points: 1
 cup_pim: 0
-previous_games: 8
+previous_games: 9
 previous_goals: 6
-previous_assists: 4
-previous_points: 10
+previous_assists: 5
+previous_points: 11
 previous_pim: 0
-career_games: 18
+career_games: 19
 career_goals: 6
-career_assists: 8
-career_points: 14
+career_assists: 9
+career_points: 15
 career_pim: 2
-history_rows_csv: ch-26-27|regular-season|Switzerland|Kloten-Dietlikon Jets|10|0|4|4|2||ch-26-27|cup|Switzerland|Kloten-Dietlikon Jets|2|0|1|1|0||fi-25-26|regular-season|Finland|Nokian KrP|8|6|4|10|0
+history_rows_csv: ch-26-27|regular-season|Switzerland|Kloten-Dietlikon Jets|10|0|4|4|2||ch-26-27|cup|Switzerland|Kloten-Dietlikon Jets|2|0|1|1|0||fi-25-26|playoffs|Finland|Nokian KrP|1|0|1|1|0||fi-25-26|regular-season|Finland|Nokian KrP|8|6|4|10|0
 assists: 4
 games: 10
 goals: 0

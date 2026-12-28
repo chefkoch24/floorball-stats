@@ -1,4 +1,4 @@
-Date: 2026-12-27
+Date: 2026-12-28
 Title: Santtu Rehu
 Category: players
 Slug: player-b55105fddf68ac10
@@ -31,17 +31,17 @@ cup_goals: 0
 cup_assists: 0
 cup_points: 0
 cup_pim: 0
-previous_games: 7
+previous_games: 8
 previous_goals: 2
-previous_assists: 3
-previous_points: 5
+previous_assists: 4
+previous_points: 6
 previous_pim: 8
-career_games: 9
+career_games: 10
 career_goals: 3
-career_assists: 4
-career_points: 7
+career_assists: 5
+career_points: 8
 career_pim: 10
-history_rows_csv: fi-26-27|regular-season|Finland|OLS|2|1|1|2|2||fi-25-26|regular-season|Finland|OLS|7|2|3|5|8
+history_rows_csv: fi-26-27|regular-season|Finland|OLS|2|1|1|2|2||fi-25-26|playoffs|Finland|OLS|1|0|1|1|0||fi-25-26|regular-season|Finland|OLS|7|2|3|5|8
 assists: 1
 games: 2
 goals: 1
@@ -49,5 +49,5 @@ penalties: 1
 phase: regular-season
 pim: 2
 points: 2
-rank: 186
+rank: 187
 season: fi-26-27

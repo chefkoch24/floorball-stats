@@ -1,4 +1,4 @@
-Date: 2026-12-27
+Date: 2026-12-28
 Title: Miika Latvala
 Category: players
 Slug: player-17c825e881d8ae7f
@@ -31,17 +31,17 @@ cup_goals: 0
 cup_assists: 0
 cup_points: 0
 cup_pim: 0
-previous_games: 15
+previous_games: 16
 previous_goals: 6
-previous_assists: 11
-previous_points: 17
+previous_assists: 12
+previous_points: 18
 previous_pim: 6
-career_games: 20
+career_games: 21
 career_goals: 7
-career_assists: 15
-career_points: 22
+career_assists: 16
+career_points: 23
 career_pim: 6
-history_rows_csv: fi-26-27|regular-season|Finland|SPV|5|1|4|5|0||fi-25-26|regular-season|Finland|SPV|15|6|11|17|6
+history_rows_csv: fi-26-27|regular-season|Finland|SPV|5|1|4|5|0||fi-25-26|playoffs|Finland|SPV|1|0|1|1|0||fi-25-26|regular-season|Finland|SPV|15|6|11|17|6
 assists: 4
 games: 5
 goals: 1
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 5
-rank: 125
+rank: 127
 season: fi-26-27

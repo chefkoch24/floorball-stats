@@ -1,4 +1,4 @@
-Date: 2026-12-27
+Date: 2026-12-28
 Title: Samuli Junnila
 Category: players
 Slug: player-fa70c4eac009c5f0
@@ -31,17 +31,17 @@ cup_goals: 1
 cup_assists: 4
 cup_points: 5
 cup_pim: 2
-previous_games: 18
-previous_goals: 19
-previous_assists: 16
-previous_points: 35
+previous_games: 26
+previous_goals: 28
+previous_assists: 21
+previous_points: 49
 previous_pim: 0
-career_games: 28
-career_goals: 33
-career_assists: 20
-career_points: 53
+career_games: 36
+career_goals: 42
+career_assists: 25
+career_points: 67
 career_pim: 0
-history_rows_csv: fi-26-27|regular-season|Finland|Indians|10|14|4|18|0||fi-26-27|cup|Finland|Indians|1|1|4|5|2||fi-25-26|regular-season|Finland|Indians|18|19|16|35|0
+history_rows_csv: fi-26-27|regular-season|Finland|Indians|10|14|4|18|0||fi-26-27|cup|Finland|Indians|1|1|4|5|2||fi-25-26|playoffs|Finland|Indians|8|9|5|14|0||fi-25-26|regular-season|Finland|Indians|18|19|16|35|0
 assists: 4
 games: 10
 goals: 14

@@ -1,4 +1,4 @@
-Date: 2026-12-27
+Date: 2026-12-28
 Title: Aaro Haverinen
 Category: players
 Slug: player-dfad0c1c21da522c
@@ -31,17 +31,17 @@ cup_goals: 1
 cup_assists: 0
 cup_points: 1
 cup_pim: 0
-previous_games: 20
-previous_goals: 11
-previous_assists: 19
-previous_points: 30
+previous_games: 23
+previous_goals: 12
+previous_assists: 21
+previous_points: 33
 previous_pim: 0
-career_games: 22
-career_goals: 12
-career_assists: 21
-career_points: 33
+career_games: 25
+career_goals: 13
+career_assists: 23
+career_points: 36
 career_pim: 0
-history_rows_csv: fi-26-27|regular-season|Finland|OLS|2|1|2|3|0||fi-26-27|cup|Finland|OLS|1|1|0|1|0||fi-25-26|regular-season|Finland|OLS|20|11|19|30|0
+history_rows_csv: fi-26-27|regular-season|Finland|OLS|2|1|2|3|0||fi-26-27|cup|Finland|OLS|1|1|0|1|0||fi-25-26|playoffs|Finland|OLS|3|1|2|3|0||fi-25-26|regular-season|Finland|OLS|20|11|19|30|0
 assists: 2
 games: 2
 goals: 1
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 3
-rank: 160
+rank: 164
 season: fi-26-27

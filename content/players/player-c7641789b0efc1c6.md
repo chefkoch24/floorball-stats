@@ -1,4 +1,4 @@
-Date: 2026-12-27
+Date: 2026-12-28
 Title: Alpo Laitila
 Category: players
 Slug: player-c7641789b0efc1c6
@@ -31,17 +31,17 @@ cup_goals: 1
 cup_assists: 0
 cup_points: 1
 cup_pim: 0
-previous_games: 19
-previous_goals: 15
-previous_assists: 20
-previous_points: 35
-previous_pim: 0
-career_games: 41
-career_goals: 29
-career_assists: 33
-career_points: 62
-career_pim: 2
-history_rows_csv: fi-26-27|regular-season|Finland|SPV|12|14|10|24|0||fi-26-27|cup|Finland|SPV|1|1|0|1|0||fi-25-26|regular-season|Finland|Classic|19|15|20|35|0||wfc-2026|tournament|IFF WFC|Finland|4|0|3|3|0||wfc-2024|tournament|IFF WFC|Finland|6|0|0|0|2
+previous_games: 30
+previous_goals: 20
+previous_assists: 29
+previous_points: 49
+previous_pim: 4
+career_games: 52
+career_goals: 34
+career_assists: 42
+career_points: 76
+career_pim: 6
+history_rows_csv: fi-26-27|regular-season|Finland|SPV|12|14|10|24|0||fi-26-27|cup|Finland|SPV|1|1|0|1|0||fi-25-26|playoffs|Finland|Classic|11|5|9|14|4||fi-25-26|regular-season|Finland|Classic|19|15|20|35|0||wfc-2026|tournament|IFF WFC|Finland|4|0|3|3|0||wfc-2024|tournament|IFF WFC|Finland|6|0|0|0|2
 assists: 10
 games: 12
 goals: 14

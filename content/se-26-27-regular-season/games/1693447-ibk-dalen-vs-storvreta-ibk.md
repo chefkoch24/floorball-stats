@@ -327,6 +327,7 @@ home_pregame_points_against_jonkopings_ik: 3
 home_pregame_points_against_linkoping_ibk: 0
 home_pregame_points_against_mullsjo_ais: 3
 home_pregame_points_against_nykvarns_ibf: 2
+home_pregame_points_against_pixbo_ibk: 0
 home_pregame_points_against_storvreta_ibk: 1
 home_pregame_points_against_vaxjo_ibk: 0
 home_pregame_points_against_visby_ibk: 0

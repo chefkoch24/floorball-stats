@@ -1,4 +1,4 @@
-Date: 2026-12-27
+Date: 2026-12-28
 Title: Jonáš Kůra
 Category: players
 Slug: player-77f463ee5aca9263
@@ -49,5 +49,5 @@ penalties: 2
 phase: regular-season
 pim: 4
 points: 4
-rank: 175
+rank: 176
 season: cz-26-27

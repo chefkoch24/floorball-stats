@@ -1,4 +1,4 @@
-Date: 2026-12-27
+Date: 2026-12-28
 Title: Niko Einiö
 Category: players
 Slug: player-fa0d728c64584a3c
@@ -31,17 +31,17 @@ cup_goals: 0
 cup_assists: 2
 cup_points: 2
 cup_pim: 0
-previous_games: 20
-previous_goals: 23
-previous_assists: 8
-previous_points: 31
+previous_games: 28
+previous_goals: 31
+previous_assists: 10
+previous_points: 41
 previous_pim: 0
-career_games: 29
-career_goals: 34
-career_assists: 13
-career_points: 47
+career_games: 37
+career_goals: 42
+career_assists: 15
+career_points: 57
 career_pim: 4
-history_rows_csv: fi-26-27|regular-season|Finland|Indians|9|11|5|16|4||fi-26-27|cup|Finland|Indians|1|0|2|2|0||fi-25-26|regular-season|Finland|Indians|20|23|8|31|0
+history_rows_csv: fi-26-27|regular-season|Finland|Indians|9|11|5|16|4||fi-26-27|cup|Finland|Indians|1|0|2|2|0||fi-25-26|playoffs|Finland|Indians|8|8|2|10|0||fi-25-26|regular-season|Finland|Indians|20|23|8|31|0
 assists: 5
 games: 9
 goals: 11
@@ -49,5 +49,5 @@ penalties: 2
 phase: regular-season
 pim: 4
 points: 16
-rank: 36
+rank: 37
 season: fi-26-27

@@ -1,4 +1,4 @@
-Date: 2026-12-27
+Date: 2026-12-28
 Title: Teemu Karppanen
 Category: players
 Slug: player-962aad18b33c7aff
@@ -31,17 +31,17 @@ cup_goals: 2
 cup_assists: 4
 cup_points: 6
 cup_pim: 0
-previous_games: 21
-previous_goals: 17
-previous_assists: 25
-previous_points: 42
-previous_pim: 0
-career_games: 29
-career_goals: 23
-career_assists: 32
-career_points: 55
-career_pim: 0
-history_rows_csv: fi-26-27|regular-season|Finland|Classic / Jymy|8|6|7|13|0||fi-26-27|cup|Finland|Classic|1|2|4|6|0||fi-25-26|regular-season|Finland|Classic|21|17|25|42|0
+previous_games: 28
+previous_goals: 22
+previous_assists: 30
+previous_points: 52
+previous_pim: 2
+career_games: 36
+career_goals: 28
+career_assists: 37
+career_points: 65
+career_pim: 2
+history_rows_csv: fi-26-27|regular-season|Finland|Classic / Jymy|8|6|7|13|0||fi-26-27|cup|Finland|Classic|1|2|4|6|0||fi-25-26|playoffs|Finland|Classic|7|5|5|10|2||fi-25-26|regular-season|Finland|Classic|21|17|25|42|0
 assists: 7
 games: 8
 goals: 6

@@ -1,4 +1,4 @@
-Date: 2026-12-27
+Date: 2026-12-28
 Title: Mikus Edvards Ķikuts
 Category: players
 Slug: player-228764cb9be16e4c

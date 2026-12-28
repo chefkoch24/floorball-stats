@@ -1,4 +1,4 @@
-Date: 2026-12-27
+Date: 2026-12-28
 Title: Jeri Heikkilä
 Category: players
 Slug: player-6b3fd4e52cf57d53
@@ -31,17 +31,17 @@ cup_goals: 1
 cup_assists: 0
 cup_points: 1
 cup_pim: 0
-previous_games: 19
+previous_games: 21
 previous_goals: 8
-previous_assists: 14
-previous_points: 22
+previous_assists: 16
+previous_points: 24
 previous_pim: 0
-career_games: 23
+career_games: 25
 career_goals: 9
-career_assists: 19
-career_points: 28
+career_assists: 21
+career_points: 30
 career_pim: 0
-history_rows_csv: fi-26-27|regular-season|Finland|SPV|4|1|5|6|0||fi-26-27|cup|Finland|SPV|1|1|0|1|0||fi-25-26|regular-season|Finland|SPV|19|8|14|22|0
+history_rows_csv: fi-26-27|regular-season|Finland|SPV|4|1|5|6|0||fi-26-27|cup|Finland|SPV|1|1|0|1|0||fi-25-26|playoffs|Finland|SPV|2|0|2|2|0||fi-25-26|regular-season|Finland|SPV|19|8|14|22|0
 assists: 5
 games: 4
 goals: 1
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 6
-rank: 115
+rank: 119
 season: fi-26-27

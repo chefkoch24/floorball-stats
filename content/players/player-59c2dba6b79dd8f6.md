@@ -1,4 +1,4 @@
-Date: 2026-12-27
+Date: 2026-12-28
 Title: Jakub Boček
 Category: players
 Slug: player-59c2dba6b79dd8f6
@@ -49,5 +49,5 @@ penalties: 1
 phase: regular-season
 pim: 2
 points: 26
-rank: 15
+rank: 16
 season: cz-26-27

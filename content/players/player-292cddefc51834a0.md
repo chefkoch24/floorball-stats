@@ -1,4 +1,4 @@
-Date: 2026-12-27
+Date: 2026-12-28
 Title: Timo Rahkola
 Category: players
 Slug: player-292cddefc51834a0
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 1
-rank: 211
+rank: 212
 season: fi-26-27

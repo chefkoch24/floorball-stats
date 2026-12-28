@@ -1,4 +1,4 @@
-Date: 2026-12-27
+Date: 2026-12-28
 Title: Dominik Novák
 Category: players
 Slug: player-508dc8c6fb79a6c6
@@ -49,5 +49,5 @@ penalties: 2
 phase: regular-season
 pim: 4
 points: 6
-rank: 132
+rank: 135
 season: cz-26-27

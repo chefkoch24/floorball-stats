@@ -1,4 +1,4 @@
-Date: 2026-12-27
+Date: 2026-12-28
 Title: Mikko Laakso
 Category: players
 Slug: player-ab0d946c817b4ec3
@@ -31,17 +31,17 @@ cup_goals: 0
 cup_assists: 0
 cup_points: 0
 cup_pim: 0
-previous_games: 24
-previous_goals: 31
-previous_assists: 22
-previous_points: 53
+previous_games: 34
+previous_goals: 45
+previous_assists: 28
+previous_points: 73
 previous_pim: 0
-career_games: 43
-career_goals: 56
-career_assists: 33
-career_points: 89
+career_games: 53
+career_goals: 70
+career_assists: 39
+career_points: 109
 career_pim: 6
-history_rows_csv: fi-26-27|regular-season|Finland|Nokian KrP|14|24|10|34|4||cc-26-27|tournament|IFF Champions Cup|Nokian KrP|3|1|1|2|2||fi-25-26|regular-season|Finland|Nokian KrP|24|31|22|53|0||wfc-2026|tournament|IFF WFC|Finland|2|0|0|0|0
+history_rows_csv: fi-26-27|regular-season|Finland|Nokian KrP|14|24|10|34|4||cc-26-27|tournament|IFF Champions Cup|Nokian KrP|3|1|1|2|2||fi-25-26|playoffs|Finland|Nokian KrP|10|14|6|20|0||fi-25-26|regular-season|Finland|Nokian KrP|24|31|22|53|0||wfc-2026|tournament|IFF WFC|Finland|2|0|0|0|0
 assists: 10
 games: 14
 goals: 24

@@ -1,4 +1,4 @@
-Date: 2026-12-27
+Date: 2026-12-28
 Title: Paul Stempfle
 Category: players
 Slug: player-51bff55ee15fedfa

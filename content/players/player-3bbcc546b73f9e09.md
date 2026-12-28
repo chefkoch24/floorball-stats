@@ -1,4 +1,4 @@
-Date: 2026-12-27
+Date: 2026-12-28
 Title: Filip Zakonov
 Category: players
 Slug: player-3bbcc546b73f9e09
@@ -49,5 +49,5 @@ penalties: 1
 phase: regular-season
 pim: 2
 points: 14
-rank: 57
+rank: 60
 season: cz-26-27

@@ -1,4 +1,4 @@
-Date: 2026-12-27
+Date: 2026-12-28
 Title: Eetu Loponen
 Category: players
 Slug: player-97fe4fe9d562d7c5
@@ -31,17 +31,17 @@ cup_goals: 2
 cup_assists: 0
 cup_points: 2
 cup_pim: 0
-previous_games: 4
+previous_games: 5
 previous_goals: 0
-previous_assists: 3
-previous_points: 3
+previous_assists: 4
+previous_points: 4
 previous_pim: 2
-career_games: 8
+career_games: 9
 career_goals: 0
-career_assists: 4
-career_points: 4
+career_assists: 5
+career_points: 5
 career_pim: 8
-history_rows_csv: fi-26-27|regular-season|Finland|TPS|4|0|1|1|6||fi-26-27|cup|Finland|TPS|1|2|0|2|0||fi-25-26|regular-season|Finland|TPS|4|0|3|3|2
+history_rows_csv: fi-26-27|regular-season|Finland|TPS|4|0|1|1|6||fi-26-27|cup|Finland|TPS|1|2|0|2|0||fi-25-26|playoffs|Finland|TPS|1|0|1|1|0||fi-25-26|regular-season|Finland|TPS|4|0|3|3|2
 assists: 1
 games: 4
 goals: 0

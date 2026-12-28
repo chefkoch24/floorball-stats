@@ -1,4 +1,4 @@
-Date: 2026-12-27
+Date: 2026-12-28
 Title: Sindy Rüegger
 Category: players
 Slug: player-e3e416d1a129ba0f

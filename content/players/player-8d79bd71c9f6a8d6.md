@@ -1,4 +1,4 @@
-Date: 2026-12-27
+Date: 2026-12-28
 Title: Michaela Cendelínová
 Category: players
 Slug: player-8d79bd71c9f6a8d6

@@ -1,4 +1,4 @@
-Date: 2026-12-27
+Date: 2026-12-28
 Title: Nubya Schir
 Category: players
 Slug: player-edb261d9bf264abc

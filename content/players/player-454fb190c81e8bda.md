@@ -1,4 +1,4 @@
-Date: 2026-12-27
+Date: 2026-12-28
 Title: Matyáš Malkus
 Category: players
 Slug: player-454fb190c81e8bda
@@ -49,5 +49,5 @@ penalties: 1
 phase: regular-season
 pim: 2
 points: 3
-rank: 194
+rank: 195
 season: cz-26-27

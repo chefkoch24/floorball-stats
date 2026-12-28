@@ -1,4 +1,4 @@
-Date: 2026-12-27
+Date: 2026-12-28
 Title: Klára Horčičková
 Category: players
 Slug: player-d2515e85eefaa4a5

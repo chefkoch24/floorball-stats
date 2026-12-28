@@ -1,4 +1,4 @@
-Date: 2026-12-27
+Date: 2026-12-28
 Title: Jasper Auvinen
 Category: players
 Slug: player-cdda715e68fbc93f
@@ -31,17 +31,17 @@ cup_goals: 2
 cup_assists: 0
 cup_points: 2
 cup_pim: 0
-previous_games: 24
-previous_goals: 29
-previous_assists: 23
-previous_points: 52
-previous_pim: 2
-career_games: 37
-career_goals: 50
-career_assists: 38
-career_points: 88
-career_pim: 4
-history_rows_csv: fi-26-27|regular-season|Finland|Oilers|13|21|15|36|2||fi-26-27|cup|Finland|Oilers|1|2|0|2|0||fi-25-26|regular-season|Finland|Oilers|24|29|23|52|2
+previous_games: 35
+previous_goals: 42
+previous_assists: 24
+previous_points: 66
+previous_pim: 4
+career_games: 48
+career_goals: 63
+career_assists: 39
+career_points: 102
+career_pim: 6
+history_rows_csv: fi-26-27|regular-season|Finland|Oilers|13|21|15|36|2||fi-26-27|cup|Finland|Oilers|1|2|0|2|0||fi-25-26|playoffs|Finland|Oilers|11|13|1|14|2||fi-25-26|regular-season|Finland|Oilers|24|29|23|52|2
 assists: 15
 games: 13
 goals: 21

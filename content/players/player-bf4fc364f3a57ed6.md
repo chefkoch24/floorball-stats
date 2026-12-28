@@ -1,4 +1,4 @@
-Date: 2026-12-27
+Date: 2026-12-28
 Title: Petteri Hanski
 Category: players
 Slug: player-bf4fc364f3a57ed6
@@ -31,17 +31,17 @@ cup_goals: 0
 cup_assists: 1
 cup_points: 1
 cup_pim: 2
-previous_games: 9
+previous_games: 11
 previous_goals: 6
-previous_assists: 5
-previous_points: 11
-previous_pim: 2
-career_games: 13
+previous_assists: 6
+previous_points: 12
+previous_pim: 4
+career_games: 15
 career_goals: 8
-career_assists: 10
-career_points: 18
-career_pim: 6
-history_rows_csv: fi-26-27|regular-season|Finland|OLS|4|2|5|7|4||fi-26-27|cup|Finland|OLS|1|0|1|1|2||fi-25-26|regular-season|Finland|OLS|9|6|5|11|2
+career_assists: 11
+career_points: 19
+career_pim: 8
+history_rows_csv: fi-26-27|regular-season|Finland|OLS|4|2|5|7|4||fi-26-27|cup|Finland|OLS|1|0|1|1|2||fi-25-26|playoffs|Finland|OLS|2|0|1|1|2||fi-25-26|regular-season|Finland|OLS|9|6|5|11|2
 assists: 5
 games: 4
 goals: 2
@@ -49,5 +49,5 @@ penalties: 2
 phase: regular-season
 pim: 4
 points: 7
-rank: 106
+rank: 110
 season: fi-26-27

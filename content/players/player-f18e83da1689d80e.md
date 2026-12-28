@@ -1,4 +1,4 @@
-Date: 2026-12-27
+Date: 2026-12-28
 Title: Jesper Eliasson
 Category: players
 Slug: player-f18e83da1689d80e

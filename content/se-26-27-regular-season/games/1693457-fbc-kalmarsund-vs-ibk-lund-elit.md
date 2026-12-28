@@ -441,6 +441,7 @@ away_pregame_points_after_second_period: 6
 away_pregame_points_after_third_period: 5
 away_pregame_points_against_aik_ibf: 3
 away_pregame_points_against_fbc_kalmarsund: 0
+away_pregame_points_against_ibf_falun: 0
 away_pregame_points_against_jonkopings_ik: 0
 away_pregame_points_against_linkoping_ibk: 0
 away_pregame_points_against_mullsjo_ais: 0

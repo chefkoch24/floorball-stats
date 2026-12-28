@@ -1,4 +1,4 @@
-Date: 2026-12-27
+Date: 2026-12-28
 Title: Riku Ruonakangas
 Category: players
 Slug: player-361a351ca6accd12
@@ -31,17 +31,17 @@ cup_goals: 0
 cup_assists: 0
 cup_points: 0
 cup_pim: 0
-previous_games: 18
-previous_goals: 18
-previous_assists: 9
-previous_points: 27
+previous_games: 24
+previous_goals: 24
+previous_assists: 11
+previous_points: 35
 previous_pim: 0
-career_games: 27
-career_goals: 22
-career_assists: 19
-career_points: 41
+career_games: 33
+career_goals: 28
+career_assists: 21
+career_points: 49
 career_pim: 2
-history_rows_csv: fi-26-27|regular-season|Finland|OLS|9|4|10|14|2||fi-25-26|regular-season|Finland|OLS|18|18|9|27|0
+history_rows_csv: fi-26-27|regular-season|Finland|OLS|9|4|10|14|2||fi-25-26|playoffs|Finland|OLS|6|6|2|8|0||fi-25-26|regular-season|Finland|OLS|18|18|9|27|0
 assists: 10
 games: 9
 goals: 4
@@ -49,5 +49,5 @@ penalties: 1
 phase: regular-season
 pim: 2
 points: 14
-rank: 45
+rank: 46
 season: fi-26-27

@@ -1,4 +1,4 @@
-Date: 2026-12-27
+Date: 2026-12-28
 Title: Adela Casteckova
 Category: players
 Slug: player-c2304c6c22b0fd34

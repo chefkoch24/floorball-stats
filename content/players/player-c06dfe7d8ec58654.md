@@ -1,4 +1,4 @@
-Date: 2026-12-27
+Date: 2026-12-28
 Title: Aaro Tammiranta
 Category: players
 Slug: player-c06dfe7d8ec58654
@@ -31,17 +31,17 @@ cup_goals: 0
 cup_assists: 0
 cup_points: 0
 cup_pim: 0
-previous_games: 27
-previous_goals: 17
+previous_games: 30
+previous_goals: 20
 previous_assists: 27
-previous_points: 44
+previous_points: 47
 previous_pim: 6
-career_games: 37
-career_goals: 24
+career_games: 40
+career_goals: 27
 career_assists: 36
-career_points: 60
+career_points: 63
 career_pim: 6
-history_rows_csv: fi-26-27|regular-season|Finland|SPV|9|6|9|15|0||cc-26-27|tournament|IFF Champions Cup|SPV|1|1|0|1|0||fi-25-26|regular-season|Finland|SPV|27|17|27|44|6
+history_rows_csv: fi-26-27|regular-season|Finland|SPV|9|6|9|15|0||cc-26-27|tournament|IFF Champions Cup|SPV|1|1|0|1|0||fi-25-26|playoffs|Finland|SPV|3|3|0|3|0||fi-25-26|regular-season|Finland|SPV|27|17|27|44|6
 assists: 9
 games: 9
 goals: 6
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 15
-rank: 38
+rank: 41
 season: fi-26-27

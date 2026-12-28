@@ -1,4 +1,4 @@
-Date: 2026-12-27
+Date: 2026-12-28
 Title: Eemeli Karjanlahti
 Category: players
 Slug: player-8d18a963eaee6974
@@ -31,17 +31,17 @@ cup_goals: 0
 cup_assists: 1
 cup_points: 1
 cup_pim: 0
-previous_games: 24
-previous_goals: 24
-previous_assists: 14
-previous_points: 38
+previous_games: 27
+previous_goals: 26
+previous_assists: 15
+previous_points: 41
 previous_pim: 2
-career_games: 32
-career_goals: 32
-career_assists: 16
-career_points: 48
+career_games: 35
+career_goals: 34
+career_assists: 17
+career_points: 51
 career_pim: 4
-history_rows_csv: fi-26-27|regular-season|Finland|SPV|8|8|2|10|2||fi-26-27|cup|Finland|SPV|1|0|1|1|0||fi-25-26|regular-season|Finland|SPV|24|24|14|38|2
+history_rows_csv: fi-26-27|regular-season|Finland|SPV|8|8|2|10|2||fi-26-27|cup|Finland|SPV|1|0|1|1|0||fi-25-26|playoffs|Finland|SPV|3|2|1|3|0||fi-25-26|regular-season|Finland|SPV|24|24|14|38|2
 assists: 2
 games: 8
 goals: 8

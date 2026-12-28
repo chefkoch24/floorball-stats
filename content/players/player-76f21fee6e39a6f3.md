@@ -1,4 +1,4 @@
-Date: 2026-12-27
+Date: 2026-12-28
 Title: Pēteris Trekše
 Category: players
 Slug: player-76f21fee6e39a6f3
@@ -31,17 +31,17 @@ cup_goals: 3
 cup_assists: 1
 cup_points: 4
 cup_pim: 0
-previous_games: 22
-previous_goals: 11
-previous_assists: 17
-previous_points: 28
-previous_pim: 8
-career_games: 44
-career_goals: 29
-career_assists: 33
-career_points: 62
-career_pim: 10
-history_rows_csv: ch-26-27|regular-season|Switzerland|SV Wiler-Ersigen|9|10|6|16|0||ch-26-27|cup|Switzerland|SV Wiler-Ersigen|3|3|1|4|0||fi-25-26|regular-season|Finland|Classic|22|11|17|28|8||wfc-2026|tournament|IFF WFC|Latvia|6|6|8|14|0||wfc-2024|tournament|IFF WFC|Latvia|7|2|2|4|2
+previous_games: 33
+previous_goals: 23
+previous_assists: 26
+previous_points: 49
+previous_pim: 10
+career_games: 55
+career_goals: 41
+career_assists: 42
+career_points: 83
+career_pim: 12
+history_rows_csv: ch-26-27|regular-season|Switzerland|SV Wiler-Ersigen|9|10|6|16|0||ch-26-27|cup|Switzerland|SV Wiler-Ersigen|3|3|1|4|0||fi-25-26|playoffs|Finland|Classic|11|12|9|21|2||fi-25-26|regular-season|Finland|Classic|22|11|17|28|8||wfc-2026|tournament|IFF WFC|Latvia|6|6|8|14|0||wfc-2024|tournament|IFF WFC|Latvia|7|2|2|4|2
 assists: 6
 games: 9
 goals: 10

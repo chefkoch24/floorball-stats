@@ -1,4 +1,4 @@
-Date: 2026-12-27
+Date: 2026-12-28
 Title: Aapo Kilpelainen
 Category: players
 Slug: player-2ddf987b7058ced2
@@ -31,17 +31,17 @@ cup_goals: 0
 cup_assists: 0
 cup_points: 0
 cup_pim: 0
-previous_games: 13
-previous_goals: 9
+previous_games: 14
+previous_goals: 10
 previous_assists: 7
-previous_points: 16
+previous_points: 17
 previous_pim: 2
-career_games: 25
-career_goals: 24
+career_games: 26
+career_goals: 25
 career_assists: 14
-career_points: 38
+career_points: 39
 career_pim: 4
-history_rows_csv: fi-26-27|regular-season|Finland|Nokian KrP|11|14|6|20|2||cc-26-27|tournament|IFF Champions Cup|Nokian KrP|1|1|1|2|0||fi-25-26|regular-season|Finland|Nokian KrP|13|9|7|16|2
+history_rows_csv: fi-26-27|regular-season|Finland|Nokian KrP|11|14|6|20|2||cc-26-27|tournament|IFF Champions Cup|Nokian KrP|1|1|1|2|0||fi-25-26|playoffs|Finland|Nokian KrP|1|1|0|1|0||fi-25-26|regular-season|Finland|Nokian KrP|13|9|7|16|2
 assists: 6
 games: 11
 goals: 14

@@ -436,7 +436,7 @@ away_pregame_points_after_first_period_per_game: 1.08
 away_pregame_points_after_second_period: 15
 away_pregame_points_after_third_period: 16
 away_pregame_points_against_classic: 0
-away_pregame_points_against_hawks: 3
+away_pregame_points_against_hawks: 6
 away_pregame_points_against_indians: 3
 away_pregame_points_against_jymy: 6
 away_pregame_points_against_lasb: 3

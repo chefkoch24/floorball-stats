@@ -328,6 +328,7 @@ home_pregame_points_against_ibk_dalen: 3
 home_pregame_points_against_ibk_lund_elit: 3
 home_pregame_points_against_jonkopings_ik: 3
 home_pregame_points_against_mullsjo_ais: 0
+home_pregame_points_against_nykvarns_ibf: 0
 home_pregame_points_against_storvreta_ibk: 0
 home_pregame_points_against_vaxjo_ibk: 0
 home_pregame_points_against_visby_ibk: 3
@@ -441,6 +442,7 @@ away_pregame_points_after_third_period: 3
 away_pregame_points_against_fbc_kalmarsund: 0
 away_pregame_points_against_ibk_dalen: 0
 away_pregame_points_against_ibk_lund_elit: 0
+away_pregame_points_against_jonkopings_ik: 0
 away_pregame_points_against_linkoping_ibk: 0
 away_pregame_points_against_mullsjo_ais: 0
 away_pregame_points_against_nykvarns_ibf: 0

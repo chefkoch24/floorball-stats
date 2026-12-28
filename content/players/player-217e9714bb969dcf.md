@@ -1,4 +1,4 @@
-Date: 2026-12-27
+Date: 2026-12-28
 Title: Jakub Mádlo
 Category: players
 Slug: player-217e9714bb969dcf
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 14
-rank: 55
+rank: 57
 season: cz-26-27

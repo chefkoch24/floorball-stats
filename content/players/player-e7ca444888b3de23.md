@@ -1,4 +1,4 @@
-Date: 2026-12-27
+Date: 2026-12-28
 Title: Matias Vaajala
 Category: players
 Slug: player-e7ca444888b3de23

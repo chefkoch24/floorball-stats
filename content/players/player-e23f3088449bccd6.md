@@ -1,4 +1,4 @@
-Date: 2026-12-27
+Date: 2026-12-28
 Title: Nicolas Ciurea
 Category: players
 Slug: player-e23f3088449bccd6

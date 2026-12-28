@@ -1,4 +1,4 @@
-Date: 2026-12-27
+Date: 2026-12-28
 Title: Veikko Paajanen
 Category: players
 Slug: player-8673cba05b2d2a1a
@@ -31,17 +31,17 @@ cup_goals: 0
 cup_assists: 0
 cup_points: 0
 cup_pim: 0
-previous_games: 21
-previous_goals: 19
-previous_assists: 14
-previous_points: 33
+previous_games: 24
+previous_goals: 22
+previous_assists: 16
+previous_points: 38
 previous_pim: 4
-career_games: 33
-career_goals: 29
-career_assists: 21
-career_points: 50
+career_games: 36
+career_goals: 32
+career_assists: 23
+career_points: 55
 career_pim: 8
-history_rows_csv: fi-26-27|regular-season|Finland|TPS|12|10|7|17|4||fi-25-26|regular-season|Finland|TPS|21|19|14|33|4
+history_rows_csv: fi-26-27|regular-season|Finland|TPS|12|10|7|17|4||fi-25-26|playoffs|Finland|TPS|3|3|2|5|0||fi-25-26|regular-season|Finland|TPS|21|19|14|33|4
 assists: 7
 games: 12
 goals: 10
@@ -49,5 +49,5 @@ penalties: 2
 phase: regular-season
 pim: 4
 points: 17
-rank: 34
+rank: 36
 season: fi-26-27

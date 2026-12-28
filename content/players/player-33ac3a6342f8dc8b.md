@@ -1,4 +1,4 @@
-Date: 2026-12-27
+Date: 2026-12-28
 Title: Alex Kubala
 Category: players
 Slug: player-33ac3a6342f8dc8b
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 6
-rank: 128
+rank: 133
 season: cz-26-27

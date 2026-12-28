@@ -1,4 +1,4 @@
-Date: 2026-12-27
+Date: 2026-12-28
 Title: Veeti Koivisto
 Category: players
 Slug: player-eeadc69928b43650
@@ -31,17 +31,17 @@ cup_goals: 2
 cup_assists: 2
 cup_points: 4
 cup_pim: 0
-previous_games: 12
-previous_goals: 10
+previous_games: 16
+previous_goals: 16
 previous_assists: 5
-previous_points: 15
-previous_pim: 0
-career_games: 15
-career_goals: 12
+previous_points: 21
+previous_pim: 2
+career_games: 19
+career_goals: 18
 career_assists: 6
-career_points: 18
-career_pim: 0
-history_rows_csv: fi-26-27|regular-season|Finland|OLS|3|2|1|3|0||fi-26-27|cup|Finland|OLS|1|2|2|4|0||fi-25-26|regular-season|Finland|OLS|12|10|5|15|0
+career_points: 24
+career_pim: 2
+history_rows_csv: fi-26-27|regular-season|Finland|OLS|3|2|1|3|0||fi-26-27|cup|Finland|OLS|1|2|2|4|0||fi-25-26|playoffs|Finland|OLS|4|6|0|6|2||fi-25-26|regular-season|Finland|OLS|12|10|5|15|0
 assists: 1
 games: 3
 goals: 2
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 3
-rank: 158
+rank: 160
 season: fi-26-27

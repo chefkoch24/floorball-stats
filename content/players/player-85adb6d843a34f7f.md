@@ -1,4 +1,4 @@
-Date: 2026-12-27
+Date: 2026-12-28
 Title: Joona Hokkanen
 Category: players
 Slug: player-85adb6d843a34f7f
@@ -31,17 +31,17 @@ cup_goals: 1
 cup_assists: 1
 cup_points: 2
 cup_pim: 2
-previous_games: 18
-previous_goals: 22
-previous_assists: 10
-previous_points: 32
-previous_pim: 0
-career_games: 28
-career_goals: 28
-career_assists: 15
-career_points: 43
-career_pim: 2
-history_rows_csv: fi-26-27|regular-season|Finland|EräViikingit|10|6|5|11|2||fi-26-27|cup|Finland|EräViikingit|1|1|1|2|2||fi-25-26|regular-season|Finland|Oilers|18|22|10|32|0
+previous_games: 25
+previous_goals: 24
+previous_assists: 16
+previous_points: 40
+previous_pim: 2
+career_games: 35
+career_goals: 30
+career_assists: 21
+career_points: 51
+career_pim: 4
+history_rows_csv: fi-26-27|regular-season|Finland|EräViikingit|10|6|5|11|2||fi-26-27|cup|Finland|EräViikingit|1|1|1|2|2||fi-25-26|playoffs|Finland|Oilers|7|2|6|8|2||fi-25-26|regular-season|Finland|Oilers|18|22|10|32|0
 assists: 5
 games: 10
 goals: 6

@@ -1,4 +1,4 @@
-Date: 2026-12-27
+Date: 2026-12-28
 Title: Luukas Jokiaho
 Category: players
 Slug: player-2574cdb99e3d977d
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 2
-rank: 174
+rank: 177
 season: fi-26-27

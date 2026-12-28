@@ -1,4 +1,4 @@
-Date: 2026-12-27
+Date: 2026-12-28
 Title: Ivan Čekan
 Category: players
 Slug: player-f3f613faf543575a
