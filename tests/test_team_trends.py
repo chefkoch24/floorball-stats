@@ -85,3 +85,13 @@ def test_penalties_count_per_team_and_player_by_kind():
     anna, team, line = players["p-anna"]
     assert (anna.name, team, line.total, dict(line.kinds)) == ("Anna", "A", 2, {"2 min": 1, "10 min": 1})
     assert players["p-cara"][1] == "A"
+
+
+def test_games_with_only_a_final_score_do_not_dilute_event_stats():
+    games = [
+        tt.Game("1", "g1.html", date(2026, 10, 1), "A", "B", 1, 0, False, (tt.Goal(5, "home", ANNA),), penalties=(tt.Penalty(5, "home", "2 min"),)),
+        _game(2, "B", "A", 2, 6, day=8),
+    ]
+    teams, _ = tt.penalty_totals(games)
+    assert (teams["A"].games, teams["A"].per_game) == (1, 1.0)
+    assert tt.team_goals(games) == {"A": 1}

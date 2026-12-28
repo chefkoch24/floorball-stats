@@ -187,13 +187,16 @@ def versus(duels: list[Duel], teams: tuple[str, str], player_url: PlayerUrl = la
     """Everything the comparison page shows for two teams; ``duels`` holds only their games."""
     ordered = sorted(duels, key=lambda duel: (duel.game.day, duel.game.game_id), reverse=True)
     first, second = teams
+    # Games with only a final score say nothing about scorers, penalties and special teams.
+    detailed = [duel for duel in ordered if duel.game.has_events]
     return {
+        "event_games": len(detailed),
         "results": [_result_row(duel) for duel in ordered],
         "record": {first: _record(ordered, first), second: _record(ordered, second)},
-        "scorers": {team: _scorers(ordered, team, player_url) for team in teams},
-        "penalties": {team: _penalties(ordered, team, player_url) for team in teams},
-        "timing": _timing(ordered, teams),
-        "special": {team: _special_teams(ordered, team) for team in teams},
+        "scorers": {team: _scorers(detailed, team, player_url) for team in teams},
+        "penalties": {team: _penalties(detailed, team, player_url) for team in teams},
+        "timing": _timing(detailed, teams),
+        "special": {team: _special_teams(detailed, team) for team in teams},
     }
 
 

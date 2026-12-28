@@ -250,6 +250,8 @@
         </details>
     </section>
 
+{{ insights.event_coverage(league_insights.event_coverage, 'Special teams, penalties, clutch figures, goal shares and comebacks') }}
+
 {% if is_competition %}
 {{ bracket.markup(played_desc|length) }}
 {% endif %}

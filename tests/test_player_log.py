@@ -58,3 +58,13 @@ def test_special_totals_add_up_over_the_rows():
     games = [_game(1, "g1.html", [_goal("home", "p-anna", None, "pp")]), _game(2, "g2.html", [_goal("home", "p-anna", None, "pp"), _goal("home", "p-anna", None, "sh")])]
     rows = pl.build_game_logs(games)["p-anna"]
     assert pl.special_totals(rows) == {"pp": 2, "sh": 1, "games": 2}
+
+
+def test_special_totals_of_one_season_leave_out_the_others():
+    from dataclasses import replace
+
+    old = replace(_game(1, "g1.html", [_goal("home", "p-anna", None, "pp")]), season="25/26")
+    new = _game(2, "g2.html", [_goal("home", "p-anna", None, "pp"), _goal("home", "p-anna", None, "sh")])
+    rows = pl.build_game_logs([old, new])["p-anna"]
+    assert pl.special_totals(rows, "26/27") == {"pp": 1, "sh": 1, "games": 1}
+    assert pl.special_totals(rows, "24/25")["games"] == 0

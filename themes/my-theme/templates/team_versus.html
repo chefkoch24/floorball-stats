@@ -153,7 +153,7 @@
     chart.setAttribute('role', 'img');
     chart.setAttribute('aria-label', 'Goals of both teams in 5-minute blocks of regulation');
     const totals = (name) => timing.goals[name].reduce((sum, value) => sum + value, 0);
-    const shootoutGoals = names.some((name) => totals(name) + timing.overtime[name] !== pair.record[name].goals_for);
+    const shootoutGoals = pair.event_games === pair.results.length && names.some((name) => totals(name) + timing.overtime[name] !== pair.record[name].goals_for);
     return panel('Goals by minute', [
       chart,
       el('div', 'flex justify-between text-xs text-ink-muted tabular-nums', ['0', '20', '40', '60'].map((label) => el('span', '', label))),
@@ -194,9 +194,16 @@
       output.replaceChildren(el('p', 'm-0 rounded-lg border border-line bg-surface-raised p-4 text-ink-muted', a === b ? 'Choose two different teams.' : `${names[0]} and ${names[1]} have not played each other in the games on this site.`));
       return;
     }
+    const games = pair.results.length;
+    const note = (text) => el('p', 'm-0 rounded-md border border-line bg-surface-raised px-4 py-3 text-sm text-ink-muted', text);
+    if (!pair.event_games) {
+      output.replaceChildren(renderHeader(names, pair), renderResults(pair), note('The league published only the final scores of these games. Scorers, penalties and special teams are not available.'));
+      return;
+    }
     output.replaceChildren(
       renderHeader(names, pair),
       renderResults(pair),
+      ...(pair.event_games < games ? [note(`Goal and penalty details exist for ${pair.event_games} of ${games} games. The figures below count only those.`)] : []),
       el('div', 'grid gap-4 md:grid-cols-2', renderScorers(names, pair)),
       el('div', 'grid gap-4 md:grid-cols-2', renderPenalties(names, pair)),
       renderTiming(names, pair),

@@ -73,6 +73,11 @@ class Game:
     away_points: int | None = None
     penalties: tuple[Penalty, ...] = ()
 
+    @property
+    def has_events(self) -> bool:
+        """False when the source published only the final score."""
+        return bool(self.goals or self.penalties)
+
     def side_of(self, team: str) -> str:
         return "home" if team == self.home else "away"
 
@@ -363,15 +368,15 @@ def crowds(games: list[Game]) -> dict[str, tuple[float, int]]:
 
 
 def team_goals(games: list[Game]) -> dict[str, int]:
-    """Goals per team from the goal events (no shootout goals); the final score for games without events."""
+    """Goals per team from the goal events (no shootout goals).
+
+    Games without events count nothing: their scorers are unknown, so their goals would lower
+    every player's share of the team's goals.
+    """
     totals: dict[str, int] = defaultdict(int)
     for game in games:
-        if game.goals:
-            for goal in game.goals:
-                totals[game.home if goal.side == "home" else game.away] += 1
-        else:
-            totals[game.home] += game.home_goals
-            totals[game.away] += game.away_goals
+        for goal in game.goals:
+            totals[game.home if goal.side == "home" else game.away] += 1
     return dict(totals)
 
 
@@ -387,10 +392,12 @@ class PenaltyLine:
 
 
 def penalty_totals(games: list[Game]) -> tuple[dict[str, PenaltyLine], dict[str, tuple[PlayerRef, str, PenaltyLine]]]:
-    """Penalties per team (with games played) and per penalised player (with the player's team)."""
+    """Penalties per team (with the games that have events) and per penalised player (with the player's team)."""
     teams: dict[str, PenaltyLine] = defaultdict(PenaltyLine)
     players: dict[str, tuple[PlayerRef, str, PenaltyLine]] = {}
     for game in games:
+        if not game.has_events:
+            continue
         teams[game.home].games += 1
         teams[game.away].games += 1
         for penalty in game.penalties:

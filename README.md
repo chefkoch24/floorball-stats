@@ -293,6 +293,18 @@ new games are added under their `extId`. An unknown team name stops a league run
 for finished games, so games from November 2026 on have results, table points and OT/PS flags but no scorers. The cups
 on ssl.se only list the rounds with SSL clubs. Playoffs still use the old path until they are configured.
 
+Games with only a final score (`game_events_count: 0`, also in Switzerland and some cups) have no event stats at all:
+the engine leaves the keys out instead of writing 0, and averages such as penalties per game divide by `event_games`.
+Pages show a notice or a dash. `game_stats` in Neon holds 1598 of at most 1600 columns, so add no new keys per game.
+
+Player stats of the two leagues come from the season totals of ssl.se
+(`/api/statistics-v2/stats-info/players_summary?ssgtUuid=…&count=2000&provider=ibis`: games, goals, assists, penalty
+minutes), read by `make refresh-player-stats` for every Swedish league config with an `ssl` block. They replace the
+rows built from events and lineups. If ssl.se fails, names an unknown team or covers less than 90 % of the goals in the
+finished games, the stored rows stay. Player pages hang on the name: when ssl.se spells a player differently, the run
+prints `stored players missing from the ssl.se totals`; add the pair to `PLAYER_NAME_ALIASES` in
+`src/scrape_sweden_ssl.py`. Per-game scorers, clutch stats, duos and goals by period still end in November 2026.
+
 ## Switzerland (Sportswik web app since November 2026)
 
 swissunihockey.ch moved its results to the Sportswik app `myapp.swissunihockey.ch`; the old renderengine and the

@@ -144,6 +144,62 @@ def _sparkline(points: list[float]) -> str:
     )
 
 
+def _season_label(season: str) -> str:
+    """``26/27`` for ``se-26-27``, ``2024`` for ``wfc-2024``: the season of a game log row."""
+    match = re.search(r"(\d{2}-\d{2}|\d{4})$", season)
+    return match.group(1).replace("-", "/") if match else season
+
+
+def _event_coverage(games: list) -> dict | None:
+    """How many played games have goal and penalty events; None when all of them do."""
+    played = [article for article in games if _meta(article, "game_state") == "played"]
+    covered = [article for article in played if _int(article, "game_events_count")]
+    if len(covered) == len(played):
+        return None
+    latest = max((pr.to_date(article.date) for article in covered), default=None)
+    return {"covered": len(covered), "games": len(played), "latest": f"{latest.day} {latest:%B %Y}" if latest else ""}
+
+
+def _season_total_leagues() -> set[str]:
+    """Seasons (``se-26-27``) whose player totals come from the league and not from the events."""
+    seasons = set()
+    for path in CONFIG_DIR.glob("*.json"):
+        config = json.loads(path.read_text(encoding="utf-8"))
+        if config.get("ssl") and config.get("phase") == "regular-season":
+            seasons.add(config["season"])
+    return seasons
+
+
+def _attach_event_coverage(articles, games_by_category, teams_by_category, league_context) -> None:
+    """``event_coverage`` for leagues, teams and players with games that only have a final score."""
+    by_team: dict[tuple[str, str], list] = defaultdict(list)
+    for category, games in games_by_category.items():
+        for article in games:
+            for side in ("home_team", "away_team"):
+                by_team[(category, _meta(article, side))].append(article)
+        if category in teams_by_category:
+            league_context[category]["event_coverage"] = _event_coverage(games)
+    for category, team_articles in teams_by_category.items():
+        for article in team_articles:
+            article.event_coverage = _event_coverage(by_team[(category, _meta(article, "team") or _meta(article, "title"))])
+    categories = list(games_by_category)
+    with_totals = _season_total_leagues()
+    cache: dict[tuple[str, str], dict | None] = {}
+    for article in articles:
+        season, team = _meta(article, "current_season"), _meta(article, "team")
+        if _meta(article, "type") != "player" or not season or not team:
+            continue
+        key = (season, team)
+        if key not in cache:
+            # All competitions of the season, like the boxes at the top of the player page.
+            cache[key] = _event_coverage([game for category in categories if category.startswith(f"{season}-") for game in by_team.get((category, team), [])])
+        article.event_coverage = cache[key]
+        article.event_coverage_figures = (
+            "PP and SH goals, clutch figures and the game log" if season in with_totals
+            else "Goals, assists, PP and SH goals, clutch figures and the game log"
+        )
+
+
 def _clutch_rows(leaders, player_slugs: set[str]) -> list[dict]:
     return [{**_player_link(player, player_slugs), "team": team, **line.as_dict()} for player, team, line in leaders]
 
@@ -179,6 +235,7 @@ def collect(generator) -> None:
 
     league_context: dict[str, dict] = defaultdict(dict)
     _attach_player_insights(articles, games_by_category, teams_by_category, player_slugs, league_context, settings["JINJA_FILTERS"]["league_context"])
+    _attach_event_coverage(articles, games_by_category, teams_by_category, league_context)
     _attach_power(games_by_category, teams_by_category, current_season, league_context)
     _attach_tournament_power(games_by_category, teams_by_category, league_context)
     _attach_cup_stories(games_by_category, settings["JINJA_FILTERS"]["league_context"])
@@ -242,7 +299,9 @@ def _attach_player_insights(articles, games_by_category, teams_by_category, play
             rows = game_logs.get(uid)
             if rows:
                 article.game_log = rows
-                article.special_goals = plog.special_totals(rows)
+                totals = plog.special_totals(rows, _season_label(season))
+                if totals["games"]:
+                    article.special_goals = totals
             season_line = insights.clutch.get(season, {}).get(uid)
             total_line = insights.clutch.get("all", {}).get(uid)
             if total_line is None:
@@ -276,7 +335,7 @@ def _attach_special_teams(teams_by_category, league_context) -> None:
             sp.TeamSpecials(
                 team=_meta(article, "team") or _meta(article, "title"),
                 url=article.url,
-                games=_int(article, "games") or 0,
+                games=(_int(article, "event_games") if _meta(article, "event_games") else _int(article, "games")) or 0,
                 pp_goals=_int(article, "goals_in_powerplay") or 0,
                 pp_opportunities=_int(article, "powerplay") or 0,
                 bp_goals_against=_int(article, "goals_against_in_boxplay") or 0,

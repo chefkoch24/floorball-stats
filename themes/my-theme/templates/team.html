@@ -82,6 +82,14 @@
     {% if article.roster %}<a class="fs-chip shrink-0" href="#roster">Players</a>{% endif %}
 </nav>
 
+{# No game of this team has goal and penalty events: event stats are missing, not zero. #}
+{# Count from the events. While games are missing, a 0 only means "none in the games we have": shown as a dash. #}
+{% macro event_count(value) -%}
+{{ '–' if value is not defined or (article.event_coverage and value|string in ('0', '0.0', '0:00')) else value }}
+{%- endmacro %}
+{% set no_events = article.games|default(0)|int > 0 and article.event_games|default(article.games)|int == 0 %}
+{{ insights.event_coverage(article.event_coverage, 'Special teams, penalties, periods, close games, clutch figures and comebacks') }}
+
 {% if article.power or article.duos or article.clutch_players %}
 <div class="mb-8 grid gap-4 lg:grid-cols-3 lg:items-start">
     {{ insights.team_power(article.power, category_url_override) }}
@@ -181,11 +189,11 @@
             <div class="tile"><p class="tile-title">Shootout Wins (PS)</p><p class="tile-value">{{ article.penalty_shootout_wins|default('0') }}</p></div>
             <div class="tile"><p class="tile-title">Shootout Losses (PS)</p><p class="tile-value">{{ article.penalty_shootout_losses|default('0') }}</p></div>
             <div class="tile"><p class="tile-title">Scoring Ratio</p><p class="tile-value">{{ article.scoring_ratio|default('–') }}</p></div>
-            <div class="tile"><p class="tile-title">Close game wins</p><p class="tile-value">{{ article.close_game_win|default('–') }}</p></div>
-            <div class="tile"><p class="tile-title">Close game losses</p><p class="tile-value">{{ article.close_game_loss|default('–') }}</p></div>
-            <div class="tile"><p class="tile-title">Points after 55 min</p><p class="tile-value">{{ article.points_after_55_min|default('–') }}</p></div>
-            <div class="tile"><p class="tile-title">Points in games <=2 goal diff</p><p class="tile-value">{{ article.points_max_difference_2|default('–') }}</p></div>
-            <div class="tile"><p class="tile-title">Points in games >2 goal diff</p><p class="tile-value">{{ article.points_more_2_difference|default('–') }}</p></div>
+            <div class="tile"><p class="tile-title">Close game wins</p><p class="tile-value">{{ event_count(article.close_game_win) }}</p></div>
+            <div class="tile"><p class="tile-title">Close game losses</p><p class="tile-value">{{ event_count(article.close_game_loss) }}</p></div>
+            <div class="tile"><p class="tile-title">Points after 55 min</p><p class="tile-value">{{ event_count(article.points_after_55_min) }}</p></div>
+            <div class="tile"><p class="tile-title">Points in games <=2 goal diff</p><p class="tile-value">{{ event_count(article.points_max_difference_2) }}</p></div>
+            <div class="tile"><p class="tile-title">Points in games >2 goal diff</p><p class="tile-value">{{ event_count(article.points_more_2_difference) }}</p></div>
         </div>
     </article>
 
@@ -201,42 +209,46 @@
             <div class="tile"><p class="tile-title">Goal diff, {{ label }}</p><p class="tile-value">{{ '%+d'|format(period_diff|int) }}</p></div>
             {% endif %}
             {% endfor %}
-            <div class="tile"><p class="tile-title">Take the lead goals</p><p class="tile-value">{{ article.take_the_lead_goals|default('–') }}</p></div>
-            <div class="tile"><p class="tile-title">Take the lead goals against</p><p class="tile-value">{{ article.take_the_lead_goals_against|default('–') }}</p></div>
-            <div class="tile"><p class="tile-title">Equalizer goals</p><p class="tile-value">{{ article.equalizer_goals|default('–') }}</p></div>
-            <div class="tile"><p class="tile-title">Equalizer goals against</p><p class="tile-value">{{ article.equalizer_goals_against|default('–') }}</p></div>
-            <div class="tile"><p class="tile-title">First goal</p><p class="tile-value">{{ article.first_goal_of_match|default('–') }}</p></div>
-            <div class="tile"><p class="tile-title">First goal against</p><p class="tile-value">{{ article.first_goal_of_match_against|default('–') }}</p></div>
+            <div class="tile"><p class="tile-title">Take the lead goals</p><p class="tile-value">{{ event_count(article.take_the_lead_goals) }}</p></div>
+            <div class="tile"><p class="tile-title">Take the lead goals against</p><p class="tile-value">{{ event_count(article.take_the_lead_goals_against) }}</p></div>
+            <div class="tile"><p class="tile-title">Equalizer goals</p><p class="tile-value">{{ event_count(article.equalizer_goals) }}</p></div>
+            <div class="tile"><p class="tile-title">Equalizer goals against</p><p class="tile-value">{{ event_count(article.equalizer_goals_against) }}</p></div>
+            <div class="tile"><p class="tile-title">First goal</p><p class="tile-value">{{ event_count(article.first_goal_of_match) }}</p></div>
+            <div class="tile"><p class="tile-title">First goal against</p><p class="tile-value">{{ event_count(article.first_goal_of_match_against) }}</p></div>
             <div class="tile"><p class="tile-title">Home points</p><p class="tile-value">{{ article.home_points|default('–') }}</p></div>
             <div class="tile"><p class="tile-title">Away points</p><p class="tile-value">{{ article.away_points|default('–') }}</p></div>
         </div>
+        {% if not no_events %}
         <div class="chart-card">
             <p class="chart-card-title">Period Profile</p>
             <canvas id="periodGoalsChart" height="130"></canvas>
         </div>
+        {% endif %}
     </article>
 
     <article class="panel">
         <h2 class="panel-title">Special Teams</h2>
         <div class="tile-grid">
-            <div class="tile"><p class="tile-title">Power plays</p><p class="tile-value">{{ article.powerplay|default('–') }}</p></div>
-            <div class="tile"><p class="tile-title">Power play goals</p><p class="tile-value">{{ article.goals_in_powerplay|default('–') }}</p></div>
-            <div class="tile"><p class="tile-title">Box plays</p><p class="tile-value">{{ article.boxplay|default('–') }}</p></div>
-            <div class="tile"><p class="tile-title">Goals against on PK</p><p class="tile-value">{{ article.goals_against_in_boxplay|default('–') }}</p></div>
+            <div class="tile"><p class="tile-title">Power plays</p><p class="tile-value">{{ event_count(article.powerplay) }}</p></div>
+            <div class="tile"><p class="tile-title">Power play goals</p><p class="tile-value">{{ event_count(article.goals_in_powerplay) }}</p></div>
+            <div class="tile"><p class="tile-title">Box plays</p><p class="tile-value">{{ event_count(article.boxplay) }}</p></div>
+            <div class="tile"><p class="tile-title">Goals against on PK</p><p class="tile-value">{{ event_count(article.goals_against_in_boxplay) }}</p></div>
             <div class="tile"><p class="tile-title">Power plays/game</p><p class="tile-value">{{ article.powerplay_per_game|default('–') }}</p></div>
             <div class="tile"><p class="tile-title">Box plays/game</p><p class="tile-value">{{ article.boxplay_per_game|default('–') }}</p></div>
-            <div class="tile"><p class="tile-title">PP goals against</p><p class="tile-value">{{ article.goals_against_in_powerplay|default('–') }}</p></div>
-            <div class="tile"><p class="tile-title">Shorthanded goals</p><p class="tile-value">{{ article.goals_in_boxplay|default('–') }}</p></div>
+            <div class="tile"><p class="tile-title">PP goals against</p><p class="tile-value">{{ event_count(article.goals_against_in_powerplay) }}</p></div>
+            <div class="tile"><p class="tile-title">Shorthanded goals</p><p class="tile-value">{{ event_count(article.goals_in_boxplay) }}</p></div>
             {% if article.powerplay_time|default('n.a.') != 'n.a.' %}
             <div class="tile"><p class="tile-title">Time a man up</p><p class="tile-value">{{ article.powerplay_time }}</p></div>
             <div class="tile"><p class="tile-title">Time a man down</p><p class="tile-value">{{ article.boxplay_time|default('–') }}</p></div>
             <div class="tile"><p class="tile-title">Power play time per goal</p><p class="tile-value">{{ article.powerplay_time_per_goal|default('–') }}</p></div>
             {% endif %}
         </div>
+        {% if not no_events %}
         <div class="chart-card">
             <p class="chart-card-title">Special Teams Efficiency</p>
             <canvas id="specialTeamsChart" height="120"></canvas>
         </div>
+        {% endif %}
     </article>
 
     <article class="panel">
@@ -247,22 +259,24 @@
         {% set pms = article.penalty_ms|default(0)|int %}
         {% set ptotal = p2 + p22 + p10 + pms %}
         <div class="tile-grid">
-            <div class="tile"><p class="tile-title">Total penalties</p><p class="tile-value">{{ article.penalties|default('–') }}</p></div>
-            <div class="tile"><p class="tile-title">2 min</p><p class="tile-value">{{ article.penalty_2|default('–') }}</p></div>
-            <div class="tile"><p class="tile-title">2+2 min</p><p class="tile-value">{{ article.penalty_2and2|default('–') }}</p></div>
-            <div class="tile"><p class="tile-title">10 min</p><p class="tile-value">{{ article.penalty_10|default('–') }}</p></div>
-            <div class="tile"><p class="tile-title">Match penalty</p><p class="tile-value">{{ article.penalty_ms|default('–') }}</p></div>
-            <div class="tile"><p class="tile-title">Penalty shot goals</p><p class="tile-value">{{ article.penalty_shot_goals|default('–') }}</p></div>
-            <div class="tile"><p class="tile-title">Penalty shot goals against</p><p class="tile-value">{{ article.penalty_shot_goals_against|default('–') }}</p></div>
-            <div class="tile"><p class="tile-title">Penalties 1st period</p><p class="tile-value">{{ article.penalty_first_period|default('–') }}</p></div>
-            <div class="tile"><p class="tile-title">Penalties 2nd period</p><p class="tile-value">{{ article.penalty_second_period|default('–') }}</p></div>
-            <div class="tile"><p class="tile-title">Penalties 3rd period</p><p class="tile-value">{{ article.penalty_third_period|default('–') }}</p></div>
-            <div class="tile"><p class="tile-title">Penalties in Overtime (OT)</p><p class="tile-value">{{ article.penalty_overtime|default('–') }}</p></div>
+            <div class="tile"><p class="tile-title">Total penalties</p><p class="tile-value">{{ event_count(article.penalties) }}</p></div>
+            <div class="tile"><p class="tile-title">2 min</p><p class="tile-value">{{ event_count(article.penalty_2) }}</p></div>
+            <div class="tile"><p class="tile-title">2+2 min</p><p class="tile-value">{{ event_count(article.penalty_2and2) }}</p></div>
+            <div class="tile"><p class="tile-title">10 min</p><p class="tile-value">{{ event_count(article.penalty_10) }}</p></div>
+            <div class="tile"><p class="tile-title">Match penalty</p><p class="tile-value">{{ event_count(article.penalty_ms) }}</p></div>
+            <div class="tile"><p class="tile-title">Penalty shot goals</p><p class="tile-value">{{ event_count(article.penalty_shot_goals) }}</p></div>
+            <div class="tile"><p class="tile-title">Penalty shot goals against</p><p class="tile-value">{{ event_count(article.penalty_shot_goals_against) }}</p></div>
+            <div class="tile"><p class="tile-title">Penalties 1st period</p><p class="tile-value">{{ event_count(article.penalty_first_period) }}</p></div>
+            <div class="tile"><p class="tile-title">Penalties 2nd period</p><p class="tile-value">{{ event_count(article.penalty_second_period) }}</p></div>
+            <div class="tile"><p class="tile-title">Penalties 3rd period</p><p class="tile-value">{{ event_count(article.penalty_third_period) }}</p></div>
+            <div class="tile"><p class="tile-title">Penalties in Overtime (OT)</p><p class="tile-value">{{ event_count(article.penalty_overtime) }}</p></div>
         </div>
+        {% if ptotal %}
         <div class="chart-card">
             <p class="chart-card-title">Penalty Type Share</p>
             <canvas id="penaltyShareChart" height="130"></canvas>
         </div>
+        {% endif %}
     </article>
 
 </section>

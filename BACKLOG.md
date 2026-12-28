@@ -30,6 +30,7 @@ Reach work that Claude can do alone. Details: [SEO plan](docs/features/seo.md). 
 - [ ] Women's leagues: playoff configs (series formats) for CH, FI, CZ, SK, LV, DE. Not needed before the playoffs start in March 2027; they are added once the regular fetches show the playoff phase (SSL Damer is done) · trigger: March 2027
 - [ ] Collect missing product reviews and improve priority product comparisons (main site) · closest to the first euro, needs real review data
 - [ ] Recheck streaming prices and deal validity against original sources; show verified update/expiry dates · trust, and affiliate-relevant · S
+- [ ] Goal and penalty events for Sweden and Switzerland since November 2026 (men and women): both leagues only have results, so game pages, clutch stats, duos and goals by period stop there. Needs API access from the federations (Swiss API v2: consumer key from it@swissunihockey.ch); the Swiss player rankings stop there too · trigger: Felix asks the federations
 - [ ] Cup switch on team pages ("include cup" for goals by minute, penalties, power play, goal difference): needs per-team cup aggregates built from the `cup` phase games next to the league aggregates; filter default off · M
 - [ ] Cups with no source yet: Slovakia (no 2026/27 cup in the SZFB stats), Latvia (no senior cup); first approved run of `make refresh-cups`, then hook it into the nightly refresh · S
 - [ ] Club logos instead of monogram crests: current-season logos and share graphics are done under Felix’s confirmed permission; historical seasons and new-team maintenance remain · M · [concept](docs/features/club-logos/plan.md)
@@ -94,6 +95,8 @@ Not yet planned. Move an idea into **Open** (with a concept doc if it is bigger 
 - [x] Offense and defense ratings: goals for and against per game against an average opponent, from a Poisson goal model (Maher) per league season with two prior games per team, shootout goals left out (`src/team_ratings.py`, `tests/test_team_ratings.py`); league pages show a scatter and table (Off, Def, Net with ranks), team pages two KPIs, explained on the stats page (`#team-ratings`)
 - [x] Player page: powerplay and shorthanded goals as KPIs, game log (result, own goals/assists/points per game) with filter by league/cup and season
 - [x] Search for Players in the player list
+- [x] Swedish player rankings (SSL men and women) from the season totals of ssl.se, since goal events are missing from November 2026 on (`fetch_player_totals` in `src/scrape_sweden_ssl.py`, see README "Sweden (ssl.se API)")
+- [x] No false zeros for games with only a final score: game reports show a notice, averages count only games with events, league, team, player and head-to-head pages say how many games have details, and PP/SH goals on player pages count the current season only
 
 ### Map and travel
 

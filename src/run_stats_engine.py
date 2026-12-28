@@ -631,6 +631,33 @@ def _played_events_only(game_df: pd.DataFrame) -> pd.DataFrame:
     return game_df[game_df["event_type"].isin([EVENT_GOAL, EVENT_PENALTY, EVENT_RESULT])].copy()
 
 
+# Stats a final score is enough for. Everything else needs the goal and penalty events.
+RESULT_STATS = frozenset({
+    "points", "wins", "over_time_wins", "penalty_shootout_wins", "draws", "losses", "over_time_losses",
+    "penalty_shootout_losses", "goals", "goals_against", "games", "goal_difference", "goals_home", "goals_away",
+    "goals_against_home", "goals_against_away", "home_points", "away_points", "points_against",
+})
+
+
+# Season counters behind the averages. They stay out of the game stats, whose Postgres table
+# is close to the limit of 1600 columns; ``game_events_count`` says the same for one game.
+EVENT_COVERAGE_KEYS = ("event_games", "event_goals", "event_goals_against")
+
+
+def _has_event_data(played_df: pd.DataFrame) -> bool:
+    """False for games the source only publishes a final score for."""
+    return bool(played_df["event_type"].isin([EVENT_GOAL, EVENT_PENALTY]).any()) if "event_type" in played_df.columns else not played_df.empty
+
+
+def _apply_event_coverage(stats: dict[str, Any], has_events: bool, opponent: str) -> dict[str, Any]:
+    """Mark whether the game counts for event stats; without events drop them, a 0 would be wrong."""
+    if has_events:
+        return {**stats, "event_games": 1, "event_goals": stats["goals"], "event_goals_against": stats["goals_against"]}
+    kept = {key: value for key, value in stats.items() if key in RESULT_STATS}
+    kept["points_against"] = {str(opponent): stats["points"]}
+    return {**kept, "event_games": 0, "event_goals": 0, "event_goals_against": 0}
+
+
 def _apply_result_summary(
     stats: dict[str, Any],
     *,
@@ -1752,9 +1779,12 @@ def _enhance_team_stats(stats: dict):
     enhanced = stats.copy()
     
     # Ensure basic keys exist
-    for key in ["games", "goals", "goals_against", "points", "wins", "losses", "draws", "powerplay", "boxplay"]:
+    for key in ["games", "goals", "goals_against", "points", "wins", "losses", "draws"]:
         if key not in enhanced:
             enhanced[key] = 0
+    if not enhanced["games"]:
+        enhanced.setdefault("powerplay", 0)
+        enhanced.setdefault("boxplay", 0)
             
     enhanced["powerplay_efficiency"] = _powerplay_efficiency(enhanced.get("goals_in_powerplay", 0), enhanced.get("powerplay", 0))
     enhanced["boxplay_efficiency"] = _penalty_kill_efficiency(enhanced.get("goals_against_in_boxplay", 0), enhanced.get("boxplay", 0))
@@ -1762,23 +1792,27 @@ def _enhance_team_stats(stats: dict):
     games = enhanced.get("games", 0)
     goals = enhanced.get("goals", 0)
     goals_against = enhanced.get("goals_against", 0)
+    # Averages of event stats only count the games that have events.
+    event_games = enhanced.get("event_games", games)
+    event_goals = enhanced.get("event_goals", goals)
+    event_goals_against = enhanced.get("event_goals_against", goals_against)
 
-    enhanced["percent_goals_first_period"] = safe_div(enhanced.get("goals_in_first_period", 0), goals, 4, True, "n.a.")
-    enhanced["percent_goals_second_period"] = safe_div(enhanced.get("goals_in_second_period", 0), goals, 4, True, "n.a.")
-    enhanced["percent_goals_third_period"] = safe_div(enhanced.get("goals_in_third_period", 0), goals, 4, True, "n.a.")
-    enhanced["percent_goals_overtime"] = safe_div(enhanced.get("goals_in_overtime", 0), goals, 4, True, "n.a.")
+    enhanced["percent_goals_first_period"] = safe_div(enhanced.get("goals_in_first_period", 0), event_goals, 4, True, "n.a.")
+    enhanced["percent_goals_second_period"] = safe_div(enhanced.get("goals_in_second_period", 0), event_goals, 4, True, "n.a.")
+    enhanced["percent_goals_third_period"] = safe_div(enhanced.get("goals_in_third_period", 0), event_goals, 4, True, "n.a.")
+    enhanced["percent_goals_overtime"] = safe_div(enhanced.get("goals_in_overtime", 0), event_goals, 4, True, "n.a.")
 
     enhanced["percent_goals_first_period_against"] = safe_div(
-        enhanced.get("goals_in_first_period_against", 0), goals_against, 4, True, "n.a."
+        enhanced.get("goals_in_first_period_against", 0), event_goals_against, 4, True, "n.a."
     )
     enhanced["percent_goals_second_period_against"] = safe_div(
-        enhanced.get("goals_in_second_period_against", 0), goals_against, 4, True, "n.a."
+        enhanced.get("goals_in_second_period_against", 0), event_goals_against, 4, True, "n.a."
     )
     enhanced["percent_goals_third_period_against"] = safe_div(
-        enhanced.get("goals_in_third_period_against", 0), goals_against, 4, True, "n.a."
+        enhanced.get("goals_in_third_period_against", 0), event_goals_against, 4, True, "n.a."
     )
     enhanced["percent_goals_overtime_against"] = safe_div(
-        enhanced.get("goals_in_overtime_against", 0), goals_against, 4, True, "n.a."
+        enhanced.get("goals_in_overtime_against", 0), event_goals_against, 4, True, "n.a."
     )
     enhanced["points_per_game"] = safe_div(enhanced.get("points", 0), games)
     enhanced["goal_difference"] = goals - goals_against
@@ -1787,8 +1821,8 @@ def _enhance_team_stats(stats: dict):
     enhanced["scoring_ratio"] = safe_div(goals, goals_against, 2, False, "n.a.")
     enhanced["goals_per_game"] = safe_div(goals, games, 2)
     enhanced["goals_against_per_game"] = safe_div(goals_against, games, 2)
-    enhanced["boxplay_per_game"] = safe_div(enhanced.get("boxplay", 0), games, 2)
-    enhanced["powerplay_per_game"] = safe_div(enhanced.get("powerplay", 0), games, 2)
+    enhanced["boxplay_per_game"] = safe_div(enhanced.get("boxplay", 0), event_games, 2, False, "n.a.")
+    enhanced["powerplay_per_game"] = safe_div(enhanced.get("powerplay", 0), event_games, 2, False, "n.a.")
     enhanced["powerplay_time"] = _format_minutes_seconds(enhanced.get("powerplay_seconds"))
     enhanced["boxplay_time"] = _format_minutes_seconds(enhanced.get("boxplay_seconds"))
     powerplay_goals = enhanced.get("goals_in_powerplay", 0)
@@ -1796,14 +1830,17 @@ def _enhance_team_stats(stats: dict):
         _format_minutes_seconds(enhanced.get("powerplay_seconds", 0) / powerplay_goals) if powerplay_goals else "n.a."
     )
     for period in ("first_period", "second_period", "third_period", "overtime"):
+        if games and not event_games:
+            break
         enhanced[f"goal_difference_{period}"] = enhanced.get(f"goals_in_{period}", 0) - enhanced.get(f"goals_in_{period}_against", 0)
-    enhanced["first_period_goals_per_game"] = safe_div(enhanced.get("goals_in_first_period", 0), games, 2)
-    enhanced["first_period_goals_against_per_game"] = safe_div(enhanced.get("goals_in_first_period_against", 0), games, 2)
-    enhanced["points_after_first_period_per_game"] = safe_div(enhanced.get("points_after_first_period", 0), games, 2)
-    enhanced["penalties_per_game"] = safe_div(enhanced.get("penalties", 0), games, 2)
-    enhanced["goals_against_in_boxplay_per_game"] = safe_div(enhanced.get("goals_against_in_boxplay", 0), games, 2)
+    enhanced["first_period_goals_per_game"] = safe_div(enhanced.get("goals_in_first_period", 0), event_games, 2, False, "n.a.")
+    enhanced["first_period_goals_against_per_game"] = safe_div(enhanced.get("goals_in_first_period_against", 0), event_games, 2, False, "n.a.")
+    enhanced["points_after_first_period_per_game"] = safe_div(enhanced.get("points_after_first_period", 0), event_games, 2, False, "n.a.")
+    enhanced["penalties_per_game"] = safe_div(enhanced.get("penalties", 0), event_games, 2, False, "n.a.")
+    enhanced["goals_against_in_boxplay_per_game"] = safe_div(enhanced.get("goals_against_in_boxplay", 0), event_games, 2, False, "n.a.")
     close_games = enhanced.get("close_game_win", 0) + enhanced.get("close_game_loss", 0) + enhanced.get("close_game_overtime", 0)
-    enhanced["close_games"] = close_games
+    if event_games or not games:
+        enhanced["close_games"] = close_games
     enhanced["close_game_points_per_game"] = safe_div(enhanced.get("points_max_difference_2", 0), close_games, 2, False, "n.a.")
     enhanced["close_game_points_share"] = safe_div(enhanced.get("points_max_difference_2", 0), close_games * 3, 4, True, "n.a.")
 
@@ -1833,15 +1870,15 @@ def _history_window_metrics(
             "losses": 0,
             "draws": 0,
             "points": 0,
-            "points_per_game": 0.0,
-            "goals_for_per_game": 0.0,
-            "goals_against_per_game": 0.0,
-            "goal_diff_per_game": 0.0,
-            "first_period_goals_per_game": 0.0,
-            "first_period_goals_against_per_game": 0.0,
-            "points_after_first_period_per_game": 0.0,
-            "penalties_per_game": 0.0,
-            "goals_against_in_boxplay_per_game": 0.0,
+            "points_per_game": "n.a.",
+            "goals_for_per_game": "n.a.",
+            "goals_against_per_game": "n.a.",
+            "goal_diff_per_game": "n.a.",
+            "first_period_goals_per_game": "n.a.",
+            "first_period_goals_against_per_game": "n.a.",
+            "points_after_first_period_per_game": "n.a.",
+            "penalties_per_game": "n.a.",
+            "goals_against_in_boxplay_per_game": "n.a.",
             "powerplay_efficiency": "n.a.",
             "boxplay_efficiency": "n.a.",
             "close_games": 0,
@@ -1868,6 +1905,7 @@ def _history_window_metrics(
     goals_in_powerplay = sum(int(entry.get("goals_in_powerplay", 0)) for entry in filtered)
     powerplay = sum(int(entry.get("powerplay", 0)) for entry in filtered)
     boxplay = sum(int(entry.get("boxplay", 0)) for entry in filtered)
+    event_games = sum(1 for entry in filtered if entry.get("has_events", True))
     close_games = sum(1 for entry in filtered if entry.get("close_game"))
     close_points = sum(int(entry.get("points", 0)) for entry in filtered if entry.get("close_game"))
     comeback_wins = sum(1 for entry in filtered if entry.get("win") and entry.get("first_goal_against"))
@@ -1905,17 +1943,17 @@ def _history_window_metrics(
         "goals_for_per_game": safe_div(goals_for, games, 2),
         "goals_against_per_game": safe_div(goals_against, games, 2),
         "goal_diff_per_game": safe_div(goals_for - goals_against, games, 2),
-        "first_period_goals_per_game": safe_div(first_period_goals, games, 2),
-        "first_period_goals_against_per_game": safe_div(first_period_goals_against, games, 2),
-        "points_after_first_period_per_game": safe_div(points_after_first_period, games, 2),
-        "penalties_per_game": safe_div(penalties, games, 2),
-        "goals_against_in_boxplay_per_game": safe_div(goals_against_in_boxplay, games, 2),
+        "first_period_goals_per_game": safe_div(first_period_goals, event_games, 2, False, "n.a."),
+        "first_period_goals_against_per_game": safe_div(first_period_goals_against, event_games, 2, False, "n.a."),
+        "points_after_first_period_per_game": safe_div(points_after_first_period, event_games, 2, False, "n.a."),
+        "penalties_per_game": safe_div(penalties, event_games, 2, False, "n.a."),
+        "goals_against_in_boxplay_per_game": safe_div(goals_against_in_boxplay, event_games, 2, False, "n.a."),
         "powerplay_efficiency": _powerplay_efficiency(goals_in_powerplay, powerplay),
         "boxplay_efficiency": _penalty_kill_efficiency(goals_against_in_boxplay, boxplay),
         "close_games": close_games,
         "close_game_points_per_game": safe_div(close_points, close_games, 2, False, "n.a."),
-        "comeback_wins": comeback_wins,
-        "blown_leads": blown_leads,
+        "comeback_wins": comeback_wins if event_games else "n.a.",
+        "blown_leads": blown_leads if event_games else "n.a.",
         "ot_ps_games": ot_ps_games,
         "form_tags": " ".join(form_tags),
         "form_tag_codes_csv": ",".join(form_tag_codes),
@@ -2378,7 +2416,12 @@ def run_stats_pipeline(
             ot_ps_decision=ot_ps_decision_local,
         )
 
+        has_events_local = _has_event_data(played_df)
+        home_stats_local = _apply_event_coverage(home_stats_local, has_events_local, away_team_name)
+        away_stats_local = _apply_event_coverage(away_stats_local, has_events_local, home_team_name)
+
         home_entry_local = {
+            "has_events": has_events_local,
             "opponent": away_team_name,
             "venue": "home",
             "goals_for": home_goals_local,
@@ -2401,6 +2444,7 @@ def run_stats_pipeline(
             "boxplay": int(home_stats_local.get("boxplay", 0)),
         }
         away_entry_local = {
+            "has_events": has_events_local,
             "opponent": home_team_name,
             "venue": "away",
             "goals_for": away_goals_local,
@@ -2561,6 +2605,9 @@ def run_stats_pipeline(
         if is_scheduled:
             home_stats["games"] = 0
             away_stats["games"] = 0
+        elif not _has_event_data(played_game_df):
+            home_stats = _apply_event_coverage(home_stats, False, away_team)
+            away_stats = _apply_event_coverage(away_stats, False, home_team)
 
         venue_value = None
         for venue_column in ("venue", "arena", "location", "venue_name"):
@@ -2596,6 +2643,10 @@ def run_stats_pipeline(
                 continue
             passthrough_metadata[metadata_column] = raw_value
 
+        home_stats, away_stats, home_pregame_stats, away_pregame_stats = (
+            {key: value for key, value in stats.items() if key not in EVENT_COVERAGE_KEYS}
+            for stats in (home_stats, away_stats, home_pregame_stats, away_pregame_stats)
+        )
         game_stat = {
             "game_id": game_id,
             "date": _first_valid(game_df["game_date"]) if "game_date" in game_df.columns else None,

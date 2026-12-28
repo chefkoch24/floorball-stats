@@ -185,3 +185,44 @@ def test_playoff_split_respects_configured_playoff_cut_from_regular_season(tmp_p
 
     playoff_game_ids = {game["game_id"] for game in result["game_stats"]}
     assert playoff_game_ids == {101}
+
+
+def _result_only(game_id: int, day: str, home: str, away: str, result: str):
+    home_goals, guest_goals = _parse_result_string(result)
+    return _event(game_id, day, "result", "", home, away, home_goals, guest_goals, 3, "3-60:00", result)
+
+
+def test_games_without_events_have_no_event_stats_and_do_not_lower_averages(tmp_path: Path):
+    events_csv = tmp_path / "events.csv"
+    extra = pd.DataFrame([_result_only(3, "2026-03-12", "Team A", "Team B", "7-4"), _result_only(4, "2026-03-13", "Team C", "Team D", "5-3")])
+    pd.concat([_sample_events(), extra], ignore_index=True).to_csv(events_csv, index=False)
+    result = run_stats_pipeline(input_csv_path=str(events_csv), output_dir=str(tmp_path))
+
+    game = next(game for game in result["game_stats"] if str(game["game_id"]) == "3")
+    assert (game["home_stats"]["goals"], game["home_stats"]["points"], game["home_stats"]["wins"]) == (7, 3, 1)
+    assert game["home_stats"]["points_against"] == {"Team B": 3}
+    for key in ("penalties", "powerplay", "goals_in_first_period", "first_goal_of_match", "powerplay_efficiency"):
+        assert key not in game["home_stats"]
+
+    # The game_stats table is close to Postgres' 1600 columns: no new keys per game.
+    for entry in result["game_stats"]:
+        for key in ("home_stats", "away_stats", "home_pregame_stats", "away_pregame_stats"):
+            assert not [name for name in entry[key] if name.startswith("event_")]
+
+    team_a, team_b, team_c = (result["team_stats_enhanced"][team] for team in ("Team A", "Team B", "Team C"))
+    assert (team_a["games"], team_a["event_games"], team_a["goals"]) == (3, 2, 11)
+    assert team_a["points"] == 9 and team_a["points_against"] == {"Team B": 9}
+    assert team_b["penalties_per_game"] == 1.0  # two penalties in the two games with events
+    assert team_a["percent_goals_first_period"] == 50.0  # 2 of the 4 goals with a time
+
+    assert team_c["points_per_game"] == 3 and team_c["event_games"] == 0
+    assert team_c["penalties_per_game"] == team_c["powerplay_per_game"] == team_c["percent_goals_first_period"] == "n.a."
+    assert "penalties" not in team_c and "goal_difference_first_period" not in team_c
+
+
+def test_first_pregame_comparison_of_a_season_has_no_zero_averages(tmp_path: Path):
+    events_csv = tmp_path / "events.csv"
+    _sample_events().to_csv(events_csv, index=False)
+    first, second = run_stats_pipeline(input_csv_path=str(events_csv), output_dir=str(tmp_path))["game_stats"]
+    assert first["pregame_h2h_form5_home_points_per_game"] == "n.a."
+    assert second["pregame_h2h_form5_home_points_per_game"] == 0.0  # Team B lost its first game

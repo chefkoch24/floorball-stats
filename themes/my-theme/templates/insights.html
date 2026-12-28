@@ -43,6 +43,16 @@
 {% endif %}
 {% endmacro %}
 
+{# ``coverage`` is only set when some played games have a final score but no events. #}
+{% macro event_coverage(coverage, figures) %}
+{% if coverage %}
+<p class="mt-6 mb-6 rounded-md border border-line bg-surface-raised px-4 py-3 text-sm text-ink-muted" data-event-coverage>
+    {% if coverage.covered %}<strong class="text-ink">Goal and penalty details exist for {{ coverage.covered }} of {{ coverage.games }} games</strong>, the latest from {{ coverage.latest }}. The league published only the final score of the others. {{ figures }} count only the games with details.
+    {% else %}<strong class="text-ink">The league published only the final scores of these games.</strong> {{ figures }} are not available.{% endif %}
+</p>
+{% endif %}
+{% endmacro %}
+
 {% macro clutch_leaders(rows) %}
 {% if rows %}
 <section class="grid gap-3 rounded-lg border border-line bg-surface-raised p-4" aria-labelledby="clutch-title">
@@ -222,8 +232,10 @@
 {% endif %}
 {% endmacro %}
 
-{% macro player_clutch(clutch, partners, trends=none) %}
+{% macro player_clutch(clutch, partners, trends=none, coverage=none) %}
 {% if clutch %}
+{# With games missing, a 0 only means "none in the games we have": shown as a dash. #}
+{% set none_seen = '–' if coverage else 0 %}
 {% set line = clutch.season_line or clutch.all %}
 <section class="mt-10 mb-10 grid gap-6" aria-labelledby="player-clutch-title">
     <div class="grid gap-1">
@@ -231,10 +243,10 @@
         <p class="m-0 text-sm text-ink-muted">{% if clutch.season_line %}This season{% else %}All tracked games{% endif %}. Game-changing goals tied the game or gave the lead; clutch means they came in the last ten minutes or in overtime. {{ explain('clutch', "How it's counted") }}</p>
     </div>
     <div class="grid grid-cols-2 gap-3 lg:grid-cols-4">
-        <div class="fs-stat"><span class="fs-stat__label">Game-changing goals</span><span class="fs-stat__value">{{ line.game_changing }}</span><span class="fs-stat__context"><b>{{ line.equalizers }}</b> tying · <b>{{ line.go_ahead }}</b> go-ahead{% if line.game_changing_share is not none %} · {{ line.game_changing_share }}% of goals{% endif %}</span></div>
-        <div class="fs-stat"><span class="fs-stat__label">Clutch points</span><span class="fs-stat__value">{{ line.clutch_points }}</span><span class="fs-stat__context"><b>{{ line.clutch_goals }}</b> goals · <b>{{ line.clutch_assists }}</b> assists</span></div>
-        <div class="fs-stat"><span class="fs-stat__label">Game winners</span><span class="fs-stat__value">{{ line.gwg }}</span><span class="fs-stat__context">decided the game</span></div>
-        <div class="fs-stat"><span class="fs-stat__label">Overtime goals</span><span class="fs-stat__value">{{ line.overtime_goals }}</span><span class="fs-stat__context">all count as clutch</span></div>
+        <div class="fs-stat"><span class="fs-stat__label">Game-changing goals</span><span class="fs-stat__value">{{ line.game_changing or none_seen }}</span><span class="fs-stat__context"><b>{{ line.equalizers or none_seen }}</b> tying · <b>{{ line.go_ahead or none_seen }}</b> go-ahead{% if line.game_changing_share is not none and (line.game_changing or not coverage) %} · {{ line.game_changing_share }}% of goals{% endif %}</span></div>
+        <div class="fs-stat"><span class="fs-stat__label">Clutch points</span><span class="fs-stat__value">{{ line.clutch_points or none_seen }}</span><span class="fs-stat__context"><b>{{ line.clutch_goals or none_seen }}</b> goals · <b>{{ line.clutch_assists or none_seen }}</b> assists</span></div>
+        <div class="fs-stat"><span class="fs-stat__label">Game winners</span><span class="fs-stat__value">{{ line.gwg or none_seen }}</span><span class="fs-stat__context">decided the game</span></div>
+        <div class="fs-stat"><span class="fs-stat__label">Overtime goals</span><span class="fs-stat__value">{{ line.overtime_goals or none_seen }}</span><span class="fs-stat__context">all count as clutch</span></div>
     </div>
     {% if trends and (trends.share is not none or trends.point_streak|default(0) >= 2 or trends.penalties) %}
     <p class="m-0 flex flex-wrap gap-x-4 gap-y-1 text-sm text-ink-muted">
@@ -744,11 +756,15 @@
             <tr>
                 <td class="max-sm:hidden">{{ loop.index }}</td>
                 <td class="fs-table__team"><a class="fs-team" href="{{ SITEURL }}/{{ row.url }}">{{ crest(row.team, crest_category) }}<span>{{ row.team }}</span></a></td>
+                {% if not row.games %}
+                <td class="fs-table__pts">–</td><td class="max-sm:hidden">–</td><td>–</td><td class="max-sm:hidden">–</td><td class="max-sm:hidden">–</td>
+                {% else %}
                 <td class="fs-table__pts">{{ row.comeback_wins }} <span class="text-xs font-medium text-ink-muted max-sm:hidden">/ {{ row.trailed }}</span></td>
                 <td class="max-sm:hidden">{{ row.trailed_points }}</td>
                 <td>{{ row.blown_leads }} <span class="text-xs text-ink-muted max-sm:hidden">/ {{ row.led }}</span></td>
                 <td class="max-sm:hidden">{{ row.won_after_leading_two }}–{{ row.led_after_two - row.won_after_leading_two }}</td>
                 <td class="max-sm:hidden">{{ row.won_after_trailing_two }}–{{ row.trailed_after_two - row.won_after_trailing_two }}</td>
+                {% endif %}
             </tr>
             {% endfor %}
             </tbody>
@@ -782,7 +798,7 @@
                 <tr>
                     <td class="max-sm:hidden">{{ loop.index }}</td>
                     <td class="fs-table__team"><a class="fs-team" href="{{ SITEURL }}/{{ row.url }}">{{ crest(row.team, crest_category) }}<span>{{ row.team }}</span></a></td>
-                    <td class="fs-table__pts">{{ row.total }}</td>
+                    <td class="fs-table__pts">{{ row.total if row.per_game != '–' else '–' }}</td>
                     <td>{{ row.per_game }}</td>
                     {% for count in row.kinds %}<td class="max-sm:hidden">{{ count or '–' }}</td>{% endfor %}
                 </tr>

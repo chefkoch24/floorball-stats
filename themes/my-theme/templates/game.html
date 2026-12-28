@@ -134,6 +134,17 @@
     {% endif %}
 
     <div class="games-tab-panel{% if not default_pregame_tab %} is-active{% endif %}" data-game-view-panel="match">
+        {# Without events every event stat would be a wrong 0, so a note replaces the figures. #}
+        {% if not article.game_events_count|default(0)|int %}
+        <section class="panel" data-no-events>
+            <h2 class="panel-title">Game stats</h2>
+            {% if normalized_game_state == 'scheduled' %}
+            <p class="m-0 text-ink-muted">There is no result for this game yet. Stats appear here after the game.</p>
+            {% else %}
+            <p class="m-0 text-ink-muted">The league published only the final score of this game. Scorers, penalties, power plays and goals per period are not available.</p>
+            {% endif %}
+        </section>
+        {% else %}
         <section class="kpi-grid">
             <article class="kpi">
                 <p class="kpi-label">Power play efficiency</p>
@@ -202,6 +213,7 @@
             </article>
 
         </section>
+        {% endif %}
     </div>
 
     {% if not is_cup_game %}

@@ -122,3 +122,37 @@ def test_seeds_follow_the_wfc_2020_standing():
     from src import national_team_history as nth
     seeds = nth.seed_ratings()
     assert seeds["Sweden"] > seeds["Estonia"] > seeds["Germany"] > seeds["Thailand"] > nth.SEED_UNKNOWN
+
+
+def _league_game(day, events, home="A", away="B", state="played"):
+    from types import SimpleNamespace
+    return SimpleNamespace(
+        type="game", slug=f"g{day}", url=f"g{day}.html", date=date(2026, 10, day), category=SimpleNamespace(slug="se-26-27-regular-season"),
+        home_team=home, away_team=away, game_state=state, game_events_count=str(events),
+    )
+
+
+def test_event_coverage_names_the_games_with_details_and_is_none_when_complete():
+    complete = [_league_game(1, 12), _league_game(20, 0, state="scheduled")]
+    assert insights._event_coverage(complete) is None
+    assert insights._event_coverage([*complete, _league_game(9, 0)]) == {"covered": 1, "games": 2, "latest": "1 October 2026"}
+    assert insights._event_coverage([_league_game(9, 0)]) == {"covered": 0, "games": 1, "latest": ""}
+
+
+def test_event_coverage_reaches_league_team_and_player_pages():
+    from collections import defaultdict
+    from types import SimpleNamespace
+    category = "se-26-27-regular-season"
+    games = {category: [_league_game(1, 12), _league_game(9, 0), _league_game(10, 8, home="C", away="D")]}
+    teams = {category: [SimpleNamespace(type="team", team="A"), SimpleNamespace(type="team", team="C")]}
+    players = [SimpleNamespace(type="player", current_season="se-26-27", team=team) for team in ("A", "C")]
+    context = defaultdict(dict)
+    insights._attach_event_coverage(players, games, teams, context)
+    assert context[category]["event_coverage"]["covered"] == 2
+    assert teams[category][0].event_coverage["games"] == 2 and teams[category][1].event_coverage is None
+    assert players[0].event_coverage["covered"] == 1 and players[1].event_coverage is None
+    assert players[0].event_coverage_figures.startswith("PP and SH goals")
+
+
+def test_season_label_matches_the_game_log():
+    assert [insights._season_label(season) for season in ("se-26-27", "26-27", "wfc-2024")] == ["26/27", "26/27", "2024"]

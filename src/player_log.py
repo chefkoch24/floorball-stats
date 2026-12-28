@@ -94,6 +94,8 @@ def _new_line(game: LogGame, side: str) -> dict:
     }
 
 
-def special_totals(rows: list[dict]) -> dict[str, int]:
-    """Powerplay and shorthanded goals over a player's logged games."""
+def special_totals(rows: list[dict], season: str | None = None) -> dict[str, int]:
+    """Powerplay and shorthanded goals over a player's logged games, of one season (``26/27``) if given."""
+    if season is not None:
+        rows = [row for row in rows if row["season"] == season]
     return {"pp": sum(row["pp"] for row in rows), "sh": sum(row["sh"] for row in rows), "games": len(rows)}
