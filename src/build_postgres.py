@@ -18,6 +18,9 @@ from src.run_stats_engine import run_stats_pipeline
 EVENT_FILE_PREFIX = "data_"
 EVENT_FILE_SUFFIXES = ("_regular_season.csv", "_playoffs.csv", "_cup.csv")
 POSTGRES_IDENTIFIER_MAX_LEN = 63
+PAYLOAD_KEY_SEPARATOR = "__"
+# Holds one value per opponent, so its keys grow with every new team. Postgres allows 1600 columns.
+PER_OPPONENT_KEY = "points_against"
 MANAGED_TABLES = [
     "events",
     "game_stats",
@@ -168,6 +171,10 @@ def _replace_table_slice(
         return len(rows)
 
 
+def _is_per_opponent_column(column: str) -> bool:
+    return PER_OPPONENT_KEY in str(column).split(PAYLOAD_KEY_SEPARATOR)
+
+
 def _json_payload_frame(
     rows: list[dict[str, Any]],
     *,
@@ -185,7 +192,9 @@ def _json_payload_frame(
             columns.append("title")
         return pd.DataFrame(columns=columns)
 
-    frame = pd.json_normalize(rows, sep="__")
+    frame = pd.json_normalize(rows, sep=PAYLOAD_KEY_SEPARATOR)
+    # Stays available in payload_json. As columns it would add up to four per opponent and table.
+    frame = frame.loc[:, [column for column in frame.columns if not _is_per_opponent_column(column)]].copy()
     frame.insert(0, "source_key", source_key)
     frame.insert(1, "season", season)
     frame.insert(2, "phase", phase)

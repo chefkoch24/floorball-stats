@@ -251,6 +251,8 @@ make refresh-postgres
 
 The command expects `NEON_DATABASE_URL` (or `DATABASE_URL`) and is designed as the Postgres equivalent of `make refresh-sqlite`.
 
+Each stat gets its own column, except `points_against`: it holds one value per opponent and is stored in `payload_json` only, because Postgres allows 1600 columns per table ([runbook](docs/operations/postgres-column-limit.md)).
+
 Preferred operating mode:
 - set `NEON_DATABASE_URL` (or `DATABASE_URL`)
 - let `src.pipeline` sync derived payload tables to Postgres

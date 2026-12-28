@@ -43,6 +43,7 @@ Also at the repo root: [`README.md`](../README.md) (how to run the pipelines, se
 
 - [Google reindexing](operations/google-reindexing.md) with [priority URLs](operations/google-reindex-urls.txt)
 - [Analytics events](operations/analytics-events.md): PostHog event names and properties
+- [Postgres column limit](operations/postgres-column-limit.md): rebuild `game_stats` in Neon without the per-opponent columns
 
 ## Writing a feature doc
 
