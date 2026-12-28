@@ -4,7 +4,7 @@
 
 Postgres allows 1600 columns per table. `game_stats` in Neon had 1598 on 2026-12-27, because `points_against` holds one value per opponent and each opponent got up to four columns.
 
-Since this change `_json_payload_frame` keeps `points_against` in `payload_json` only. New teams add no columns, so the nightly run works with the table as it is. Two free columns remain. A third new stat in the game payload would still fail with `TooManyColumns`, and that is why the table needs one rebuild.
+Since this change `_json_payload_frame` keeps `points_against` in `payload_json` only. New teams add no columns, so the nightly run works with the table as it is. Two free columns remain. One new team stat takes up to four columns (home and away, game and pregame), so the next new stat would still fail with `TooManyColumns`. That is why the table needs one rebuild.
 
 `DROP COLUMN` does not help. Postgres counts dropped columns towards the limit, so the rows have to move to a new table.
 
