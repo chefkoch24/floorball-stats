@@ -1,24 +1,24 @@
 Date: 2026-12-28
-Title: 929655-lasb-vs-nokian-krp
+Title: lasb-nokian-krp-28-12-2026-lasb-vs-nokian-krp
 Category: fi-26-27-regular-season, game
-Slug: 929655-lasb-vs-nokian-krp-fi-26-27-regular-season
+Slug: lasb-nokian-krp-28-12-2026-lasb-vs-nokian-krp-fi-26-27-regular-season
 type: game
-game_id: 929655
+game_id: lasb-nokian-krp-28-12-2026
 home_team: LASB
 away_team: Nokian KrP
-attendance: None
-away_goal_diffs_csv: 
-away_goal_minutes_csv: 
+attendance: 209.0
+away_goal_diffs_csv: -1,-2,-3,-4,-5,-6,-6,-7,-8,-9,-10,-11,-12
+away_goal_minutes_csv: 3.48,4.75,10.18,16.35,17.07,25.28,29.95,30.4,34.17,38.25,47.5,48.2,52.2
 away_major_penalty_minutes_csv: 
 away_penalty_ends_csv: 
 away_penalty_goals_csv: 
 away_penalty_minutes_csv: 
-game_events_b64: 
-game_events_count: 0
-game_state: scheduled
-game_status: Scheduled
-home_goal_diffs_csv: 
-home_goal_minutes_csv: 
+game_events_b64: W3sibWludXRlIjoiMDM6MjkiLCJwZXJpb2QiOjEsInRlYW0iOiJOb2tpYW4gS3JQIiwic2lkZSI6ImF3YXkiLCJzY29yZSI6IjA6MSIsImV2ZW50X2tpbmQiOiJnb2FsIiwidGl0bGUiOiJNaWtrbyBMYWFrc28iLCJ0aXRsZV91aWQiOiJwbGF5ZXItYWIwZDk0NmM4MTdiNGVjMyIsImFzc2lzdCI6IkhlaWtraSBrYWxsaW8iLCJhc3Npc3RfdWlkIjoicGxheWVyLWYwMjFmMzU0ZDhmMDdjMjYiLCJ0YWciOiJnb2FsIn0seyJtaW51dGUiOiIwNDo0NSIsInBlcmlvZCI6MSwidGVhbSI6Ik5va2lhbiBLclAiLCJzaWRlIjoiYXdheSIsInNjb3JlIjoiMDoyIiwiZXZlbnRfa2luZCI6ImdvYWwiLCJ0aXRsZSI6Ik9sbGkgQXJra2lsYSIsInRpdGxlX3VpZCI6InBsYXllci05YzI3MjI4YzY1M2Y2ZWI3IiwiYXNzaXN0IjoiVmFsdHRlcmkgVmlpdGFrb3NraSIsImFzc2lzdF91aWQiOiJwbGF5ZXItOGJmNjI1YzdiYjZjNjZmMSIsInRhZyI6ImdvYWwifSx7Im1pbnV0ZSI6IjEwOjExIiwicGVyaW9kIjoxLCJ0ZWFtIjoiTm9raWFuIEtyUCIsInNpZGUiOiJhd2F5Iiwic2NvcmUiOiIwOjMiLCJldmVudF9raW5kIjoiZ29hbCIsInRpdGxlIjoiSnV1c28gQWhvbGEiLCJ0aXRsZV91aWQiOiJwbGF5ZXItYjczNzA0NDZiZjcyZjQ3YyIsImFzc2lzdCI6IlJhc211cyBSaXN0aW3DpGtpIiwiYXNzaXN0X3VpZCI6InBsYXllci1mYWVmYWI0OGVkMGUwODM1IiwidGFnIjoiZ29hbCJ9LHsibWludXRlIjoiMTY6MjEiLCJwZXJpb2QiOjEsInRlYW0iOiJOb2tpYW4gS3JQIiwic2lkZSI6ImF3YXkiLCJzY29yZSI6IjA6NCIsImV2ZW50X2tpbmQiOiJnb2FsIiwidGl0bGUiOiJKb3NlIFNhYXJhaW5lbiIsInRpdGxlX3VpZCI6InBsYXllci0xMzMyNGUwMjU5ZjI3MDUzIiwiYXNzaXN0IjoiSm9vbmF0YW4gSW5raW5lbiIsImFzc2lzdF91aWQiOiJwbGF5ZXItMjYzZmQ5YmI1MTkwM2I5MCIsInRhZyI6ImdvYWwifSx7Im1pbnV0ZSI6IjE3OjA0IiwicGVyaW9kIjoxLCJ0ZWFtIjoiTm9raWFuIEtyUCIsInNpZGUiOiJhd2F5Iiwic2NvcmUiOiIwOjUiLCJldmVudF9raW5kIjoiZ29hbCIsInRpdGxlIjoiTWlra28gTGFha3NvIiwidGl0bGVfdWlkIjoicGxheWVyLWFiMGQ5NDZjODE3YjRlYzMiLCJhc3Npc3QiOiJKdXVzbyBBaG9sYSIsImFzc2lzdF91aWQiOiJwbGF5ZXItYjczNzA0NDZiZjcyZjQ3YyIsInRhZyI6ImdvYWwifSx7Im1pbnV0ZSI6IjIwOjAwIiwicGVyaW9kIjoxLCJ0ZWFtIjpudWxsLCJzaWRlIjoiYnJlYWsiLCJzY29yZSI6bnVsbCwiZXZlbnRfa2luZCI6ImJyZWFrIiwidGl0bGUiOiJFbmQgMXN0IHBlcmlvZCIsImFzc2lzdCI6bnVsbCwidGFnIjpudWxsfSx7Im1pbnV0ZSI6IjA1OjE3IiwicGVyaW9kIjoyLCJ0ZWFtIjoiTm9raWFuIEtyUCIsInNpZGUiOiJhd2F5Iiwic2NvcmUiOiIwOjYiLCJldmVudF9raW5kIjoiZ29hbCIsInRpdGxlIjoiVG9waWFzIFNpbW9uZW4iLCJ0aXRsZV91aWQiOiJwbGF5ZXItNjE4NGU4NWIxNDZlNzE0NyIsImFzc2lzdCI6Ikp1dXNvIEFob2xhIiwiYXNzaXN0X3VpZCI6InBsYXllci1iNzM3MDQ0NmJmNzJmNDdjIiwidGFnIjoiZ29hbCJ9LHsibWludXRlIjoiMDc6NDMiLCJwZXJpb2QiOjIsInRlYW0iOiJMQVNCIiwic2lkZSI6ImhvbWUiLCJzY29yZSI6IjE6NiIsImV2ZW50X2tpbmQiOiJnb2FsIiwidGl0bGUiOiJQZXJ0dHUgS29sam9uZW4iLCJ0aXRsZV91aWQiOiJwbGF5ZXItODM4OGIyZmI1NzI1NzYwYiIsImFzc2lzdCI6Ik9saXZlciBKw6RydmluZW4iLCJhc3Npc3RfdWlkIjoicGxheWVyLTcwYTRhNGFjYTkxYWZkYWMiLCJ0YWciOiJnb2FsIn0seyJtaW51dGUiOiIwOTo1NyIsInBlcmlvZCI6MiwidGVhbSI6Ik5va2lhbiBLclAiLCJzaWRlIjoiYXdheSIsInNjb3JlIjoiMTo3IiwiZXZlbnRfa2luZCI6ImdvYWwiLCJ0aXRsZSI6Ik5pa2xhcyDDhGlqw6Rsw6QiLCJ0aXRsZV91aWQiOiJwbGF5ZXItYWI2NjNjMjQ3OGZlMjAxYiIsImFzc2lzdCI6IlZhbHR0ZXJpIFZpaXRha29za2kiLCJhc3Npc3RfdWlkIjoicGxheWVyLThiZjYyNWM3YmI2YzY2ZjEiLCJ0YWciOiJnb2FsIn0seyJtaW51dGUiOiIxMDoyNCIsInBlcmlvZCI6MiwidGVhbSI6Ik5va2lhbiBLclAiLCJzaWRlIjoiYXdheSIsInNjb3JlIjoiMTo4IiwiZXZlbnRfa2luZCI6ImdvYWwiLCJ0aXRsZSI6Ikpvc2UgU2FhcmFpbmVuIiwidGl0bGVfdWlkIjoicGxheWVyLTEzMzI0ZTAyNTlmMjcwNTMiLCJhc3Npc3QiOiJNYXRpYXMgTcOkZW5ww6TDpCIsImFzc2lzdF91aWQiOiJwbGF5ZXItMWM5NWM2Y2UxZDU1YTM3MiIsInRhZyI6ImdvYWwifSx7Im1pbnV0ZSI6IjE0OjEwIiwicGVyaW9kIjoyLCJ0ZWFtIjoiTm9raWFuIEtyUCIsInNpZGUiOiJhd2F5Iiwic2NvcmUiOiIxOjkiLCJldmVudF9raW5kIjoiZ29hbCIsInRpdGxlIjoiTWlra28gTGFha3NvIiwidGl0bGVfdWlkIjoicGxheWVyLWFiMGQ5NDZjODE3YjRlYzMiLCJhc3Npc3QiOiJKdXVzbyBBaG9sYSIsImFzc2lzdF91aWQiOiJwbGF5ZXItYjczNzA0NDZiZjcyZjQ3YyIsInRhZyI6ImdvYWwifSx7Im1pbnV0ZSI6IjE4OjE1IiwicGVyaW9kIjoyLCJ0ZWFtIjoiTm9raWFuIEtyUCIsInNpZGUiOiJhd2F5Iiwic2NvcmUiOiIxOjEwIiwiZXZlbnRfa2luZCI6ImdvYWwiLCJ0aXRsZSI6IkFhcG8gS2lscGVsw6RpbmVuIiwidGl0bGVfdWlkIjoicGxheWVyLTJkZGY5ODdiNzA1OGNlZDIiLCJhc3Npc3QiOiJPbGxpIEFya2tpbGEiLCJhc3Npc3RfdWlkIjoicGxheWVyLTljMjcyMjhjNjUzZjZlYjciLCJ0YWciOiJnb2FsIn0seyJtaW51dGUiOiI0MDowMCIsInBlcmlvZCI6MiwidGVhbSI6bnVsbCwic2lkZSI6ImJyZWFrIiwic2NvcmUiOm51bGwsImV2ZW50X2tpbmQiOiJicmVhayIsInRpdGxlIjoiRW5kIDJuZCBwZXJpb2QiLCJhc3Npc3QiOm51bGwsInRhZyI6bnVsbH0seyJtaW51dGUiOiIwNzozMCIsInBlcmlvZCI6MywidGVhbSI6Ik5va2lhbiBLclAiLCJzaWRlIjoiYXdheSIsInNjb3JlIjoiMToxMSIsImV2ZW50X2tpbmQiOiJnb2FsIiwidGl0bGUiOiJNYXRpYXMgTcOkZW5ww6TDpCIsInRpdGxlX3VpZCI6InBsYXllci0xYzk1YzZjZTFkNTVhMzcyIiwiYXNzaXN0IjoiSm9zZSBTYWFyYWluZW4iLCJhc3Npc3RfdWlkIjoicGxheWVyLTEzMzI0ZTAyNTlmMjcwNTMiLCJ0YWciOiJnb2FsIn0seyJtaW51dGUiOiIwODoxMiIsInBlcmlvZCI6MywidGVhbSI6Ik5va2lhbiBLclAiLCJzaWRlIjoiYXdheSIsInNjb3JlIjoiMToxMiIsImV2ZW50X2tpbmQiOiJnb2FsIiwidGl0bGUiOiJUb3BpYXMgU2ltb25lbiIsInRpdGxlX3VpZCI6InBsYXllci02MTg0ZTg1YjE0NmU3MTQ3IiwiYXNzaXN0IjoiTWlra28gTGFha3NvIiwiYXNzaXN0X3VpZCI6InBsYXllci1hYjBkOTQ2YzgxN2I0ZWMzIiwidGFnIjoiZ29hbCJ9LHsibWludXRlIjoiMTI6MTIiLCJwZXJpb2QiOjMsInRlYW0iOiJOb2tpYW4gS3JQIiwic2lkZSI6ImF3YXkiLCJzY29yZSI6IjE6MTMiLCJldmVudF9raW5kIjoiZ29hbCIsInRpdGxlIjoiTHV1a2FzIFNhbGluIiwidGl0bGVfdWlkIjoicGxheWVyLThlZjNkOGY2ZGI0MDY4N2QiLCJhc3Npc3QiOiJPbGxpIEFya2tpbGEiLCJhc3Npc3RfdWlkIjoicGxheWVyLTljMjcyMjhjNjUzZjZlYjciLCJ0YWciOiJnb2FsIn0seyJtaW51dGUiOiIxODoyNSIsInBlcmlvZCI6MywidGVhbSI6IkxBU0IiLCJzaWRlIjoiaG9tZSIsInNjb3JlIjoiMjoxMyIsImV2ZW50X2tpbmQiOiJnb2FsIiwidGl0bGUiOiJTYW11ZWwgU3V1dGFyaSIsInRpdGxlX3VpZCI6InBsYXllci1kYTU3MTA3ZmQ5YWU5MTY4IiwiYXNzaXN0IjoiTGF1cmkgTGFodGkiLCJhc3Npc3RfdWlkIjoicGxheWVyLTg0ZDgzMWI1ZDkyNmJkYzciLCJ0YWciOiJnb2FsIn1d
+game_events_count: 17
+game_state: played
+game_status: Played
+home_goal_diffs_csv: -5,-11
+home_goal_minutes_csv: 27.72,58.42
 home_major_penalty_minutes_csv: 
 home_penalty_ends_csv: 
 home_penalty_goals_csv: 
@@ -71,13 +71,13 @@ pregame_h2h_special_away_pk_eff: 62.5
 pregame_h2h_special_away_pp_eff: 44.440000000000005
 pregame_h2h_special_home_pk_eff: 28.569999999999993
 pregame_h2h_special_home_pp_eff: 33.33
-result_string: None
+result_string: 2-13
 start_time: 18:30
-timeline_away_goals_csv: 0
-timeline_diffs_csv: 0
-timeline_home_goals_csv: 0
+timeline_away_goals_csv: 0,1,2,3,4,5,6,6,7,8,9,10,11,12,13,13
+timeline_diffs_csv: 0,-1,-2,-3,-4,-5,-6,-5,-6,-7,-8,-9,-10,-11,-12,-11
+timeline_home_goals_csv: 0,0,0,0,0,0,0,1,1,1,1,1,1,1,1,2
 timeline_max_minute: 60.0
-timeline_minutes_csv: 0.0
+timeline_minutes_csv: 0.0,3.48,4.75,10.18,16.35,17.07,25.28,27.72,29.95,30.4,34.17,38.25,47.5,48.2,52.2,58.42
 home_away_points: 0
 home_boxplay: 0
 home_boxplay_efficiency: n.a.
@@ -89,36 +89,36 @@ home_boxplay_third_period: 0
 home_close_game_loss: 0
 home_close_game_overtime: 0
 home_close_game_win: 0
-home_draws: 1
+home_draws: 0
 home_equalizer_goals: 0
 home_equalizer_goals_against: 0
 home_first_goal_of_match: 0
-home_first_goal_of_match_against: 0
-home_games: 0
-home_goal_difference: 0
-home_goals: 0
-home_goals_against: 0
+home_first_goal_of_match_against: 1
+home_games: 1
+home_goal_difference: -11
+home_goals: 2
+home_goals_against: 13
 home_goals_against_away: 0
-home_goals_against_home: 0
+home_goals_against_home: 13
 home_goals_against_in_boxplay: 0
 home_goals_against_in_powerplay: 0
 home_goals_away: 0
-home_goals_home: 0
+home_goals_home: 2
 home_goals_in_boxplay: 0
 home_goals_in_first_period: 0
-home_goals_in_first_period_against: 0
+home_goals_in_first_period_against: 5
 home_goals_in_overtime: 0
 home_goals_in_overtime_against: 0
 home_goals_in_penalty_shootout: 0
 home_goals_in_penalty_shootout_against: 0
 home_goals_in_powerplay: 0
-home_goals_in_second_period: 0
-home_goals_in_second_period_against: 0
-home_goals_in_third_period: 0
-home_goals_in_third_period_against: 0
-home_home_points: 1
+home_goals_in_second_period: 1
+home_goals_in_second_period_against: 5
+home_goals_in_third_period: 1
+home_goals_in_third_period_against: 3
+home_home_points: 0
 home_loss_1: 0
-home_losses: 0
+home_losses: 1
 home_over_time_losses: 0
 home_over_time_wins: 0
 home_penalties: 0
@@ -134,13 +134,14 @@ home_penalty_shootout_wins: 0
 home_penalty_shot_goals: 0
 home_penalty_shot_goals_against: 0
 home_penalty_third_period: 0
-home_points: 1
+home_points: 0
 home_points_after_55_min: 0
 home_points_after_58_min: 0
 home_points_after_59_min: 0
 home_points_after_first_period: 0
 home_points_after_second_period: 0
 home_points_after_third_period: 0
+home_points_against_nokian_krp: 0
 home_points_max_difference_2: 0
 home_points_more_2_difference: 0
 home_powerplay: 0
@@ -151,10 +152,10 @@ home_powerplay_second_period: 0
 home_powerplay_seconds: 0
 home_powerplay_third_period: 0
 home_take_the_lead_goals: 0
-home_take_the_lead_goals_against: 0
+home_take_the_lead_goals_against: 1
 home_win_1: 0
 home_wins: 0
-away_away_points: 1
+away_away_points: 3
 away_boxplay: 0
 away_boxplay_efficiency: n.a.
 away_boxplay_first_period: 0
@@ -165,33 +166,33 @@ away_boxplay_third_period: 0
 away_close_game_loss: 0
 away_close_game_overtime: 0
 away_close_game_win: 0
-away_draws: 1
+away_draws: 0
 away_equalizer_goals: 0
 away_equalizer_goals_against: 0
-away_first_goal_of_match: 0
+away_first_goal_of_match: 1
 away_first_goal_of_match_against: 0
-away_games: 0
-away_goal_difference: 0
-away_goals: 0
-away_goals_against: 0
-away_goals_against_away: 0
+away_games: 1
+away_goal_difference: 11
+away_goals: 13
+away_goals_against: 2
+away_goals_against_away: 2
 away_goals_against_home: 0
 away_goals_against_in_boxplay: 0
 away_goals_against_in_powerplay: 0
-away_goals_away: 0
+away_goals_away: 13
 away_goals_home: 0
 away_goals_in_boxplay: 0
-away_goals_in_first_period: 0
+away_goals_in_first_period: 5
 away_goals_in_first_period_against: 0
 away_goals_in_overtime: 0
 away_goals_in_overtime_against: 0
 away_goals_in_penalty_shootout: 0
 away_goals_in_penalty_shootout_against: 0
 away_goals_in_powerplay: 0
-away_goals_in_second_period: 0
-away_goals_in_second_period_against: 0
-away_goals_in_third_period: 0
-away_goals_in_third_period_against: 0
+away_goals_in_second_period: 5
+away_goals_in_second_period_against: 1
+away_goals_in_third_period: 3
+away_goals_in_third_period_against: 1
 away_home_points: 0
 away_loss_1: 0
 away_losses: 0
@@ -210,15 +211,16 @@ away_penalty_shootout_wins: 0
 away_penalty_shot_goals: 0
 away_penalty_shot_goals_against: 0
 away_penalty_third_period: 0
-away_points: 1
-away_points_after_55_min: 0
-away_points_after_58_min: 0
-away_points_after_59_min: 0
-away_points_after_first_period: 0
-away_points_after_second_period: 0
-away_points_after_third_period: 0
+away_points: 3
+away_points_after_55_min: 3
+away_points_after_58_min: 3
+away_points_after_59_min: 3
+away_points_after_first_period: 3
+away_points_after_second_period: 3
+away_points_after_third_period: 3
+away_points_against_lasb: 3
 away_points_max_difference_2: 0
-away_points_more_2_difference: 0
+away_points_more_2_difference: 3
 away_powerplay: 0
 away_powerplay_efficiency: n.a.
 away_powerplay_first_period: 0
@@ -226,10 +228,10 @@ away_powerplay_overtime: 0
 away_powerplay_second_period: 0
 away_powerplay_seconds: 0
 away_powerplay_third_period: 0
-away_take_the_lead_goals: 0
+away_take_the_lead_goals: 1
 away_take_the_lead_goals_against: 0
 away_win_1: 0
-away_wins: 0
+away_wins: 1
 home_pregame_away_points: 1
 home_pregame_boxplay: 22
 home_pregame_boxplay_efficiency: 54.55
@@ -436,7 +438,7 @@ away_pregame_points_after_third_period: 32
 away_pregame_points_against_classic: 3
 away_pregame_points_against_hawks: 6
 away_pregame_points_against_indians: 2
-away_pregame_points_against_lasb: 6
+away_pregame_points_against_lasb: 9
 away_pregame_points_against_o2_jyvaskyla: 5
 away_pregame_points_against_oilers: 0
 away_pregame_points_against_ols: 6

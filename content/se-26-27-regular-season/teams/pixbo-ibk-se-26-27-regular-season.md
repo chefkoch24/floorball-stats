@@ -10,7 +10,7 @@ boxplay: 7
 boxplay_efficiency: 100.0
 boxplay_first_period: 0
 boxplay_overtime: 0
-boxplay_per_game: 0.58
+boxplay_per_game: 1.0
 boxplay_second_period: 1
 boxplay_seconds: 658
 boxplay_third_period: 6
@@ -24,10 +24,13 @@ close_games: 2
 draws: 0
 equalizer_goals: 5
 equalizer_goals_against: 2
+event_games: 7
+event_goals: 44
+event_goals_against: 53
 first_goal_of_match: 3
 first_goal_of_match_against: 4
-first_period_goals_against_per_game: 1.0
-first_period_goals_per_game: 0.92
+first_period_goals_against_per_game: 1.71
+first_period_goals_per_game: 1.57
 games: 12
 goal_difference: -5
 goal_difference_first_period: -1
@@ -64,7 +67,7 @@ losses: 5
 over_time_losses: 3
 over_time_wins: 0
 penalties: 9
-penalties_per_game: 0.75
+penalties_per_game: 1.29
 penalty_10: 0
 penalty_2: 8
 penalty_2and2: 0
@@ -77,23 +80,23 @@ penalty_shootout_wins: 0
 penalty_shot_goals: 0
 penalty_shot_goals_against: 0
 penalty_third_period: 6
-percent_goals_first_period: 16.18
-percent_goals_first_period_against: 16.439999999999998
+percent_goals_first_period: 25.0
+percent_goals_first_period_against: 22.64
 percent_goals_overtime: 0.0
-percent_goals_overtime_against: 1.37
-percent_goals_second_period: 17.65
-percent_goals_second_period_against: 21.92
-percent_goals_third_period: 30.880000000000003
-percent_goals_third_period_against: 32.879999999999995
+percent_goals_overtime_against: 1.8900000000000001
+percent_goals_second_period: 27.27
+percent_goals_second_period_against: 30.19
+percent_goals_third_period: 47.73
+percent_goals_third_period_against: 45.28
 points: 15
 points_after_55_min: 7
 points_after_58_min: 7
 points_after_59_min: 6
 points_after_first_period: 6
-points_after_first_period_per_game: 0.5
+points_after_first_period_per_game: 0.86
 points_after_second_period: 6
 points_after_third_period: 7
-Tags:  AIK IBF: 3,  FBC Kalmarsund: 0,  IBF Falun: 0,  IBK Dalen: 0,  IBK Lund Elit: 3,  Jönköpings IK: 0,  Mullsjö AIS: 0,  Nykvarns IBF: 0,  Storvreta IBK: 1,  Visby IBK: 0,  Växjö IBK: 0,  Warberg IC: 0,
+Tags:  AIK IBF: 3,  FBC Kalmarsund: 0,  IBF Falun: 0,  IBK Dalen: 3,  IBK Lund Elit: 3,  Jönköpings IK: 0,  Mullsjö AIS: 0,  Nykvarns IBF: 1,  Storvreta IBK: 1,  Visby IBK: 0,  Växjö IBK: 3,  Warberg IC: 1,
 points_max_difference_2: 1
 points_more_2_difference: 6
 points_per_game: 1.25
@@ -101,7 +104,7 @@ powerplay: 16
 powerplay_efficiency: 37.5
 powerplay_first_period: 3
 powerplay_overtime: 0
-powerplay_per_game: 1.33
+powerplay_per_game: 2.29
 powerplay_second_period: 5
 powerplay_seconds: 1248
 powerplay_third_period: 8

@@ -49,5 +49,5 @@ penalties: 1
 phase: regular-season
 pim: 2
 points: 36
-rank: 3
+rank: 4
 season: fi-26-27

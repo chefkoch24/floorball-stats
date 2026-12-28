@@ -24,6 +24,9 @@ close_games: 3
 draws: 0
 equalizer_goals: 13
 equalizer_goals_against: 2
+event_games: 15
+event_goals: 59
+event_goals_against: 132
 first_goal_of_match: 3
 first_goal_of_match_against: 12
 first_period_goals_against_per_game: 2.8

@@ -10,7 +10,7 @@ boxplay: 8
 boxplay_efficiency: 25.0
 boxplay_first_period: 0
 boxplay_overtime: 0
-boxplay_per_game: 0.73
+boxplay_per_game: 1.14
 boxplay_second_period: 3
 boxplay_seconds: 487
 boxplay_third_period: 5
@@ -24,10 +24,13 @@ close_games: 0
 draws: 0
 equalizer_goals: 5
 equalizer_goals_against: 4
+event_games: 7
+event_goals: 30
+event_goals_against: 44
 first_goal_of_match: 3
 first_goal_of_match_against: 4
-first_period_goals_against_per_game: 0.73
-first_period_goals_per_game: 0.64
+first_period_goals_against_per_game: 1.14
+first_period_goals_per_game: 1.0
 games: 11
 goal_difference: -23
 goal_difference_first_period: -1
@@ -40,7 +43,7 @@ goals_against: 70
 goals_against_away: 28
 goals_against_home: 42
 goals_against_in_boxplay: 6
-goals_against_in_boxplay_per_game: 0.55
+goals_against_in_boxplay_per_game: 0.86
 goals_against_in_powerplay: 0
 goals_against_per_game: 6.36
 goals_away: 22
@@ -64,7 +67,7 @@ losses: 8
 over_time_losses: 0
 over_time_wins: 0
 penalties: 8
-penalties_per_game: 0.73
+penalties_per_game: 1.14
 penalty_10: 0
 penalty_2: 8
 penalty_2and2: 0
@@ -77,23 +80,23 @@ penalty_shootout_wins: 0
 penalty_shot_goals: 0
 penalty_shot_goals_against: 0
 penalty_third_period: 5
-percent_goals_first_period: 14.89
-percent_goals_first_period_against: 11.43
+percent_goals_first_period: 23.330000000000002
+percent_goals_first_period_against: 18.18
 percent_goals_overtime: 0.0
 percent_goals_overtime_against: 0.0
-percent_goals_second_period: 25.53
-percent_goals_second_period_against: 18.57
-percent_goals_third_period: 23.400000000000002
-percent_goals_third_period_against: 32.86
+percent_goals_second_period: 40.0
+percent_goals_second_period_against: 29.549999999999997
+percent_goals_third_period: 36.67
+percent_goals_third_period_against: 52.27
 points: 9
 points_after_55_min: 6
 points_after_58_min: 6
 points_after_59_min: 6
 points_after_first_period: 11
-points_after_first_period_per_game: 1.0
+points_after_first_period_per_game: 1.57
 points_after_second_period: 10
 points_after_third_period: 6
-Tags:  FB Riders DBR: 3,  Floorball Chur United: 0,  Floorball Uri: 3,  Kloten-Dietlikon Jets: 0,  Red Ants Winterthur: 0,  UHV Skorpion Emmental: 0,  Unihockey Berner Oberland: 0,  Wizards Bern Burgdorf: 0,  Zug United: 0,
+Tags:  FB Riders DBR: 3,  Floorball Chur United: 0,  Floorball Uri: 3,  Kloten-Dietlikon Jets: 3,  Red Ants Winterthur: 0,  UHV Skorpion Emmental: 0,  Unihockey Berner Oberland: 0,  Wizards Bern Burgdorf: 0,  Zug United: 0,
 points_max_difference_2: 0
 points_more_2_difference: 6
 points_per_game: 0.82
@@ -101,7 +104,7 @@ powerplay: 8
 powerplay_efficiency: 12.5
 powerplay_first_period: 3
 powerplay_overtime: 0
-powerplay_per_game: 0.73
+powerplay_per_game: 1.14
 powerplay_second_period: 2
 powerplay_seconds: 859
 powerplay_third_period: 3

@@ -22,6 +22,9 @@ close_games: 6.44
 draws: 0.0
 equalizer_goals: 13.78
 equalizer_goals_against: 13.78
+event_games: 14.89
+event_goals: 78.11
+event_goals_against: 78.11
 first_goal_of_match: 7.44
 first_goal_of_match_against: 7.44
 first_period_goals_against_per_game: 1.41

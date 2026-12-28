@@ -10,7 +10,7 @@ boxplay: 10
 boxplay_efficiency: 40.0
 boxplay_first_period: 2
 boxplay_overtime: 0
-boxplay_per_game: 0.83
+boxplay_per_game: 1.0
 boxplay_second_period: 6
 boxplay_seconds: 869
 boxplay_third_period: 2
@@ -24,10 +24,13 @@ close_games: 4
 draws: 0
 equalizer_goals: 3
 equalizer_goals_against: 7
+event_games: 10
+event_goals: 73
+event_goals_against: 45
 first_goal_of_match: 7
 first_goal_of_match_against: 3
-first_period_goals_against_per_game: 0.92
-first_period_goals_per_game: 2.08
+first_period_goals_against_per_game: 1.1
+first_period_goals_per_game: 2.5
 games: 12
 goal_difference: 23
 goal_difference_first_period: 14
@@ -40,7 +43,7 @@ goals_against: 57
 goals_against_away: 27
 goals_against_home: 30
 goals_against_in_boxplay: 6
-goals_against_in_boxplay_per_game: 0.5
+goals_against_in_boxplay_per_game: 0.6
 goals_against_in_powerplay: 1
 goals_against_per_game: 4.75
 goals_away: 44
@@ -64,7 +67,7 @@ losses: 2
 over_time_losses: 2
 over_time_wins: 0
 penalties: 10
-penalties_per_game: 0.83
+penalties_per_game: 1.0
 penalty_10: 0
 penalty_2: 10
 penalty_2and2: 0
@@ -77,23 +80,23 @@ penalty_shootout_wins: 0
 penalty_shot_goals: 0
 penalty_shot_goals_against: 1
 penalty_third_period: 2
-percent_goals_first_period: 31.25
-percent_goals_first_period_against: 19.3
+percent_goals_first_period: 34.25
+percent_goals_first_period_against: 24.44
 percent_goals_overtime: 0.0
-percent_goals_overtime_against: 1.7500000000000002
-percent_goals_second_period: 25.0
-percent_goals_second_period_against: 17.54
-percent_goals_third_period: 35.0
-percent_goals_third_period_against: 38.6
+percent_goals_overtime_against: 2.22
+percent_goals_second_period: 27.400000000000002
+percent_goals_second_period_against: 22.220000000000002
+percent_goals_third_period: 38.36
+percent_goals_third_period_against: 48.89
 points: 26
 points_after_55_min: 22
 points_after_58_min: 21
 points_after_59_min: 23
 points_after_first_period: 22
-points_after_first_period_per_game: 1.83
+points_after_first_period_per_game: 2.2
 points_after_second_period: 23
 points_after_third_period: 23
-Tags:  Floorball Chur United: 3,  Floorball Köniz Bern: 1,  Floorball Thurgau: 0,  Grasshopper Club Zürich: 0,  HC Rychenberg Winterthur: 3,  Kloten-Dietlikon Jets: 3,  Tigers Langnau: 3,  UHC Alligator Malans: 3,  UHC Uster: 1,  WASA St. Gallen: 3,  Zug United: 3,
+Tags:  Floorball Chur United: 3,  Floorball Köniz Bern: 1,  Floorball Thurgau: 0,  Grasshopper Club Zürich: 3,  HC Rychenberg Winterthur: 3,  Kloten-Dietlikon Jets: 3,  Tigers Langnau: 3,  UHC Alligator Malans: 3,  UHC Uster: 1,  WASA St. Gallen: 3,  Zug United: 3,
 points_max_difference_2: 5
 points_more_2_difference: 18
 points_per_game: 2.17
@@ -101,7 +104,7 @@ powerplay: 14
 powerplay_efficiency: 35.709999999999994
 powerplay_first_period: 3
 powerplay_overtime: 0
-powerplay_per_game: 1.17
+powerplay_per_game: 1.4
 powerplay_second_period: 4
 powerplay_seconds: 1324
 powerplay_third_period: 7

@@ -34,7 +34,7 @@ pregame_h2h_common_opponents_count: 6
 pregame_h2h_direct_away_wins: 0
 pregame_h2h_direct_draws: 0
 pregame_h2h_direct_games: 0
-pregame_h2h_direct_home_points_per_game: 0.0
+pregame_h2h_direct_home_points_per_game: n.a.
 pregame_h2h_direct_home_wins: 0
 pregame_h2h_direct_ot_ps_games: 0
 pregame_h2h_discipline_away_penalties_per_game: 1.2

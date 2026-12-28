@@ -10,7 +10,7 @@ boxplay: 10
 boxplay_efficiency: 50.0
 boxplay_first_period: 1
 boxplay_overtime: 0
-boxplay_per_game: 0.83
+boxplay_per_game: 1.43
 boxplay_second_period: 4
 boxplay_seconds: 645
 boxplay_third_period: 5
@@ -24,10 +24,13 @@ close_games: 1
 draws: 0
 equalizer_goals: 2
 equalizer_goals_against: 4
+event_games: 7
+event_goals: 29
+event_goals_against: 50
 first_goal_of_match: 3
 first_goal_of_match_against: 4
-first_period_goals_against_per_game: 1.17
-first_period_goals_per_game: 0.58
+first_period_goals_against_per_game: 2.0
+first_period_goals_per_game: 1.0
 games: 12
 goal_difference: -29
 goal_difference_first_period: -7
@@ -40,7 +43,7 @@ goals_against: 88
 goals_against_away: 42
 goals_against_home: 46
 goals_against_in_boxplay: 5
-goals_against_in_boxplay_per_game: 0.42
+goals_against_in_boxplay_per_game: 0.71
 goals_against_in_powerplay: 0
 goals_against_per_game: 7.33
 goals_away: 36
@@ -64,7 +67,7 @@ losses: 9
 over_time_losses: 0
 over_time_wins: 0
 penalties: 15
-penalties_per_game: 1.25
+penalties_per_game: 2.14
 penalty_10: 2
 penalty_2: 10
 penalty_2and2: 1
@@ -77,23 +80,23 @@ penalty_shootout_wins: 0
 penalty_shot_goals: 0
 penalty_shot_goals_against: 0
 penalty_third_period: 8
-percent_goals_first_period: 11.86
-percent_goals_first_period_against: 15.909999999999998
+percent_goals_first_period: 24.14
+percent_goals_first_period_against: 28.000000000000004
 percent_goals_overtime: 0.0
 percent_goals_overtime_against: 0.0
-percent_goals_second_period: 15.25
-percent_goals_second_period_against: 12.5
-percent_goals_third_period: 22.03
-percent_goals_third_period_against: 28.410000000000004
+percent_goals_second_period: 31.03
+percent_goals_second_period_against: 22.0
+percent_goals_third_period: 44.83
+percent_goals_third_period_against: 50.0
 points: 9
 points_after_55_min: 5
 points_after_58_min: 4
 points_after_59_min: 3
 points_after_first_period: 4
-points_after_first_period_per_game: 0.33
+points_after_first_period_per_game: 0.57
 points_after_second_period: 6
 points_after_third_period: 3
-Tags:  FBC Kalmarsund: 0,  IBK Dalen: 0,  IBK Lund Elit: 0,  Jönköpings IK: 0,  Linköping IBK: 0,  Mullsjö AIS: 0,  Nykvarns IBF: 0,  Pixbo IBK: 0,  Storvreta IBK: 0,  Visby IBK: 0,  Växjö IBK: 0,  Warberg IC: 3,
+Tags:  FBC Kalmarsund: 0,  IBK Dalen: 0,  IBK Lund Elit: 0,  Jönköpings IK: 3,  Linköping IBK: 3,  Mullsjö AIS: 0,  Nykvarns IBF: 0,  Pixbo IBK: 0,  Storvreta IBK: 0,  Visby IBK: 0,  Växjö IBK: 0,  Warberg IC: 3,
 points_max_difference_2: 0
 points_more_2_difference: 3
 points_per_game: 0.75
@@ -101,7 +104,7 @@ powerplay: 10
 powerplay_efficiency: 10.0
 powerplay_first_period: 3
 powerplay_overtime: 0
-powerplay_per_game: 0.83
+powerplay_per_game: 1.43
 powerplay_second_period: 4
 powerplay_seconds: 965
 powerplay_third_period: 3

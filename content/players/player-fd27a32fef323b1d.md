@@ -11,12 +11,12 @@ season_count: 3
 current_season: se-26-27
 current_season_is_tournament: no
 previous_season: se-25-26
-current_games: 3
+current_games: 7
 current_goals: 0
 current_assists: 0
 current_points: 0
 current_pim: 0
-regular_games: 2
+regular_games: 6
 regular_goals: 0
 regular_assists: 0
 regular_points: 0
@@ -36,18 +36,18 @@ previous_goals: 2
 previous_assists: 1
 previous_points: 3
 previous_pim: 0
-career_games: 29
+career_games: 33
 career_goals: 7
 career_assists: 3
 career_points: 10
 career_pim: 0
-history_rows_csv: se-26-27|regular-season|Sweden|Nykvarns IBF|2|0|0|0|0||se-26-27|cup|Sweden|Nykvarns IBF|1|0|0|0|0||se-25-26|playoffs|Sweden|Nykvarns IBF|4|1|0|1|0||se-25-26|regular-season|Sweden|Nykvarns IBF|19|1|1|2|0||wfc-2026|tournament|IFF WFC|Denmark|4|5|2|7|0
+history_rows_csv: se-26-27|regular-season|Sweden|Nykvarns IBF|6|0|0|0|0||se-26-27|cup|Sweden|Nykvarns IBF|1|0|0|0|0||se-25-26|playoffs|Sweden|Nykvarns IBF|4|1|0|1|0||se-25-26|regular-season|Sweden|Nykvarns IBF|19|1|1|2|0||wfc-2026|tournament|IFF WFC|Denmark|4|5|2|7|0
 assists: 0
-games: 2
+games: 6
 goals: 0
 penalties: 0
 phase: regular-season
 pim: 0
 points: 0
-rank: 245
+rank: 263
 season: se-26-27

@@ -25,8 +25,8 @@ home_penalty_ends_csv:
 home_penalty_goals_csv: 
 home_penalty_minutes_csv: 
 ingame_status: period3
-pregame_h2h_away_split_goal_diff_per_game: 0.0
-pregame_h2h_away_split_points_per_game: 0.0
+pregame_h2h_away_split_goal_diff_per_game: n.a.
+pregame_h2h_away_split_points_per_game: n.a.
 pregame_h2h_common_away_goal_diff_per_game: n.a.
 pregame_h2h_common_away_points_per_game: n.a.
 pregame_h2h_common_home_goal_diff_per_game: n.a.
@@ -35,33 +35,33 @@ pregame_h2h_common_opponents_count: 0
 pregame_h2h_direct_away_wins: 0
 pregame_h2h_direct_draws: 0
 pregame_h2h_direct_games: 0
-pregame_h2h_direct_home_points_per_game: 0.0
+pregame_h2h_direct_home_points_per_game: n.a.
 pregame_h2h_direct_home_wins: 0
 pregame_h2h_direct_ot_ps_games: 0
 pregame_h2h_discipline_away_penalties_per_game: 0.0
 pregame_h2h_discipline_away_pk_goals_against_per_game: 0.0
-pregame_h2h_discipline_home_penalties_per_game: 0.0
-pregame_h2h_discipline_home_pk_goals_against_per_game: 0.0
+pregame_h2h_discipline_home_penalties_per_game: n.a.
+pregame_h2h_discipline_home_pk_goals_against_per_game: n.a.
 pregame_h2h_first_period_away_goals_against_per_game: 3.0
 pregame_h2h_first_period_away_goals_per_game: 5.0
 pregame_h2h_first_period_away_points_after_first_per_game: 3.0
-pregame_h2h_first_period_home_goals_against_per_game: 0.0
-pregame_h2h_first_period_home_goals_per_game: 0.0
-pregame_h2h_first_period_home_points_after_first_per_game: 0.0
+pregame_h2h_first_period_home_goals_against_per_game: n.a.
+pregame_h2h_first_period_home_goals_per_game: n.a.
+pregame_h2h_first_period_home_points_after_first_per_game: n.a.
 pregame_h2h_form5_away_goal_diff_per_game: 4.0
 pregame_h2h_form5_away_opponents_csv: Hannover Mustangs
 pregame_h2h_form5_away_points_per_game: 3.0
 pregame_h2h_form5_away_tag_codes_csv: W
 pregame_h2h_form5_away_tags: W
 pregame_h2h_form5_away_wins: 1
-pregame_h2h_form5_home_goal_diff_per_game: 0.0
+pregame_h2h_form5_home_goal_diff_per_game: n.a.
 pregame_h2h_form5_home_opponents_csv: 
-pregame_h2h_form5_home_points_per_game: 0.0
+pregame_h2h_form5_home_points_per_game: n.a.
 pregame_h2h_form5_home_tag_codes_csv: 
 pregame_h2h_form5_home_tags: n.a.
 pregame_h2h_form5_home_wins: 0
-pregame_h2h_home_split_goal_diff_per_game: 0.0
-pregame_h2h_home_split_points_per_game: 0.0
+pregame_h2h_home_split_goal_diff_per_game: n.a.
+pregame_h2h_home_split_points_per_game: n.a.
 pregame_h2h_resilience_away_blown_leads: 0
 pregame_h2h_resilience_away_close_game_points_per_game: n.a.
 pregame_h2h_resilience_away_comeback_wins: 1
@@ -235,14 +235,14 @@ away_win_1: 0
 away_wins: 0
 home_pregame_boxplay: 0
 home_pregame_boxplay_efficiency: n.a.
-home_pregame_boxplay_per_game: 0.0
+home_pregame_boxplay_per_game: n.a.
 home_pregame_boxplay_time: n.a.
 home_pregame_close_game_points_per_game: n.a.
 home_pregame_close_game_points_share: n.a.
 home_pregame_close_games: 0
 home_pregame_draws: 0
-home_pregame_first_period_goals_against_per_game: 0.0
-home_pregame_first_period_goals_per_game: 0.0
+home_pregame_first_period_goals_against_per_game: n.a.
+home_pregame_first_period_goals_per_game: n.a.
 home_pregame_games: 0
 home_pregame_goal_difference: 0
 home_pregame_goal_difference_first_period: 0
@@ -252,11 +252,11 @@ home_pregame_goal_difference_second_period: 0
 home_pregame_goal_difference_third_period: 0
 home_pregame_goals: 0
 home_pregame_goals_against: 0
-home_pregame_goals_against_in_boxplay_per_game: 0.0
+home_pregame_goals_against_in_boxplay_per_game: n.a.
 home_pregame_goals_against_per_game: 0.0
 home_pregame_goals_per_game: 0.0
 home_pregame_losses: 0
-home_pregame_penalties_per_game: 0.0
+home_pregame_penalties_per_game: n.a.
 home_pregame_percent_goals_first_period: n.a.
 home_pregame_percent_goals_first_period_against: n.a.
 home_pregame_percent_goals_overtime: n.a.
@@ -266,11 +266,11 @@ home_pregame_percent_goals_second_period_against: n.a.
 home_pregame_percent_goals_third_period: n.a.
 home_pregame_percent_goals_third_period_against: n.a.
 home_pregame_points: 0
-home_pregame_points_after_first_period_per_game: 0.0
+home_pregame_points_after_first_period_per_game: n.a.
 home_pregame_points_per_game: 0.0
 home_pregame_powerplay: 0
 home_pregame_powerplay_efficiency: n.a.
-home_pregame_powerplay_per_game: 0.0
+home_pregame_powerplay_per_game: n.a.
 home_pregame_powerplay_time: n.a.
 home_pregame_powerplay_time_per_goal: n.a.
 home_pregame_scoring_ratio: n.a.

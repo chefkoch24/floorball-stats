@@ -34,7 +34,7 @@ pregame_h2h_common_opponents_count: 1
 pregame_h2h_direct_away_wins: 0
 pregame_h2h_direct_draws: 0
 pregame_h2h_direct_games: 0
-pregame_h2h_direct_home_points_per_game: 0.0
+pregame_h2h_direct_home_points_per_game: n.a.
 pregame_h2h_direct_home_wins: 0
 pregame_h2h_direct_ot_ps_games: 0
 pregame_h2h_discipline_away_penalties_per_game: 1.2
@@ -444,12 +444,12 @@ away_pregame_points_against_ibf_falun: 2
 away_pregame_points_against_ibk_dalen: 3
 away_pregame_points_against_ibk_lund_elit: 3
 away_pregame_points_against_jonkopings_ik: 3
-away_pregame_points_against_mullsjo_ais: 0
-away_pregame_points_against_nykvarns_ibf: 0
+away_pregame_points_against_mullsjo_ais: 3
+away_pregame_points_against_nykvarns_ibf: 2
 away_pregame_points_against_storvreta_ibk: 0
-away_pregame_points_against_vaxjo_ibk: 0
+away_pregame_points_against_vaxjo_ibk: 1
 away_pregame_points_against_visby_ibk: 3
-away_pregame_points_against_warberg_ic: 0
+away_pregame_points_against_warberg_ic: 3
 away_pregame_points_max_difference_2: 6
 away_pregame_points_more_2_difference: 6
 away_pregame_points_per_game: 2.0

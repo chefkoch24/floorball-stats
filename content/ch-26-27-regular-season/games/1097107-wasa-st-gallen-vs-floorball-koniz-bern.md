@@ -34,7 +34,7 @@ pregame_h2h_common_opponents_count: 3
 pregame_h2h_direct_away_wins: 0
 pregame_h2h_direct_draws: 0
 pregame_h2h_direct_games: 0
-pregame_h2h_direct_home_points_per_game: 0.0
+pregame_h2h_direct_home_points_per_game: n.a.
 pregame_h2h_direct_home_wins: 0
 pregame_h2h_direct_ot_ps_games: 0
 pregame_h2h_discipline_away_penalties_per_game: 1.6
@@ -331,7 +331,7 @@ home_pregame_points_against_sv_wiler_ersigen: 0
 home_pregame_points_against_tigers_langnau: 0
 home_pregame_points_against_uhc_alligator_malans: 0
 home_pregame_points_against_uhc_uster: 0
-home_pregame_points_against_zug_united: 0
+home_pregame_points_against_zug_united: 1
 home_pregame_points_max_difference_2: 4
 home_pregame_points_more_2_difference: 0
 home_pregame_points_per_game: 0.67
@@ -446,9 +446,9 @@ away_pregame_points_against_kloten_dietlikon_jets: 2
 away_pregame_points_against_sv_wiler_ersigen: 2
 away_pregame_points_against_tigers_langnau: 0
 away_pregame_points_against_uhc_alligator_malans: 1
-away_pregame_points_against_uhc_uster: 0
+away_pregame_points_against_uhc_uster: 3
 away_pregame_points_against_wasa_st_gallen: 3
-away_pregame_points_against_zug_united: 0
+away_pregame_points_against_zug_united: 3
 away_pregame_points_max_difference_2: 3
 away_pregame_points_more_2_difference: 8
 away_pregame_points_per_game: 1.83

@@ -34,7 +34,7 @@ pregame_h2h_common_opponents_count: 3
 pregame_h2h_direct_away_wins: 0
 pregame_h2h_direct_draws: 0
 pregame_h2h_direct_games: 0
-pregame_h2h_direct_home_points_per_game: 0.0
+pregame_h2h_direct_home_points_per_game: n.a.
 pregame_h2h_direct_home_wins: 0
 pregame_h2h_direct_ot_ps_games: 0
 pregame_h2h_discipline_away_penalties_per_game: 1.25
@@ -324,7 +324,7 @@ home_pregame_points_after_third_period: 0
 home_pregame_points_against_fb_riders_dbr: 1
 home_pregame_points_against_floorball_chur_united: 0
 home_pregame_points_against_kloten_dietlikon_jets: 0
-home_pregame_points_against_red_ants_winterthur: 0
+home_pregame_points_against_red_ants_winterthur: 1
 home_pregame_points_against_uhc_laupen_zh: 0
 home_pregame_points_against_uhv_skorpion_emmental: 0
 home_pregame_points_against_unihockey_berner_oberland: 0
@@ -436,7 +436,7 @@ away_pregame_points_after_first_period: 0
 away_pregame_points_after_first_period_per_game: 0.0
 away_pregame_points_after_second_period: 0
 away_pregame_points_after_third_period: 0
-away_pregame_points_against_floorball_chur_united: 0
+away_pregame_points_against_floorball_chur_united: 3
 away_pregame_points_against_floorball_uri: 1
 away_pregame_points_against_kloten_dietlikon_jets: 0
 away_pregame_points_against_red_ants_winterthur: 0

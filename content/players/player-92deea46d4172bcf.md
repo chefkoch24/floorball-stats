@@ -11,12 +11,12 @@ season_count: 1
 current_season: se-26-27
 current_season_is_tournament: no
 previous_season: n.a.
-current_games: 8
+current_games: 11
 current_goals: 0
 current_assists: 1
 current_points: 1
 current_pim: 0
-regular_games: 6
+regular_games: 9
 regular_goals: 0
 regular_assists: 1
 regular_points: 1
@@ -36,18 +36,18 @@ previous_goals: 0
 previous_assists: 0
 previous_points: 0
 previous_pim: 0
-career_games: 6
+career_games: 9
 career_goals: 0
 career_assists: 1
 career_points: 1
 career_pim: 0
-history_rows_csv: se-26-27|regular-season|Sweden|Växjö IBK|6|0|1|1|0||se-26-27|cup|Sweden|Växjö IBK|2|0|0|0|0
+history_rows_csv: se-26-27|regular-season|Sweden|Växjö IBK|9|0|1|1|0||se-26-27|cup|Sweden|Växjö IBK|2|0|0|0|0
 assists: 1
-games: 6
+games: 9
 goals: 0
 penalties: 0
 phase: regular-season
 pim: 0
 points: 1
-rank: 208
+rank: 230
 season: se-26-27

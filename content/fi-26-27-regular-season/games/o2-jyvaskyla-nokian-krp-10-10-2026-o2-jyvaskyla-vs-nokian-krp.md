@@ -438,7 +438,7 @@ away_pregame_points_after_third_period: 13
 away_pregame_points_against_classic: 3
 away_pregame_points_against_hawks: 6
 away_pregame_points_against_indians: 2
-away_pregame_points_against_lasb: 6
+away_pregame_points_against_lasb: 9
 away_pregame_points_against_o2_jyvaskyla: 5
 away_pregame_points_against_oilers: 0
 away_pregame_points_against_ols: 6

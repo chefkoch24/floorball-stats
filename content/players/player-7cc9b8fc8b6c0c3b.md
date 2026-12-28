@@ -11,12 +11,12 @@ season_count: 2
 current_season: se-26-27
 current_season_is_tournament: no
 previous_season: se-25-26
-current_games: 10
+current_games: 15
 current_goals: 2
 current_assists: 2
 current_points: 4
 current_pim: 4
-regular_games: 7
+regular_games: 12
 regular_goals: 2
 regular_assists: 0
 regular_points: 2
@@ -36,18 +36,18 @@ previous_goals: 0
 previous_assists: 6
 previous_points: 6
 previous_pim: 2
-career_games: 31
+career_games: 36
 career_goals: 2
 career_assists: 6
 career_points: 8
 career_pim: 4
-history_rows_csv: se-26-27|regular-season|Sweden|AIK IBF|7|2|0|2|2||se-26-27|cup|Sweden|AIK IBF|3|0|2|2|2||se-25-26|regular-season|Sweden|AIK IBF|24|0|6|6|2
+history_rows_csv: se-26-27|regular-season|Sweden|AIK IBF|12|2|0|2|2||se-26-27|cup|Sweden|AIK IBF|3|0|2|2|2||se-25-26|regular-season|Sweden|AIK IBF|24|0|6|6|2
 assists: 0
-games: 7
+games: 12
 goals: 2
 penalties: 1
 phase: regular-season
 pim: 2
 points: 2
-rank: 151
+rank: 184
 season: se-26-27

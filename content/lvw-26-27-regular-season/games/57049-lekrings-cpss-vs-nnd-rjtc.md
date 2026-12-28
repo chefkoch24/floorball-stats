@@ -24,8 +24,8 @@ home_penalty_ends_csv: 18.28,33.03,37.65,47.45,50.98
 home_penalty_goals_csv: 0,2,2,3,3
 home_penalty_minutes_csv: 16.28,31.03,35.65,46.68,50.25
 ingame_status: extratime
-pregame_h2h_away_split_goal_diff_per_game: 0.0
-pregame_h2h_away_split_points_per_game: 0.0
+pregame_h2h_away_split_goal_diff_per_game: n.a.
+pregame_h2h_away_split_points_per_game: n.a.
 pregame_h2h_common_away_goal_diff_per_game: 4.0
 pregame_h2h_common_away_points_per_game: 3.0
 pregame_h2h_common_home_goal_diff_per_game: -5.5

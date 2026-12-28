@@ -34,7 +34,7 @@ pregame_h2h_common_opponents_count: 3
 pregame_h2h_direct_away_wins: 0
 pregame_h2h_direct_draws: 0
 pregame_h2h_direct_games: 0
-pregame_h2h_direct_home_points_per_game: 0.0
+pregame_h2h_direct_home_points_per_game: n.a.
 pregame_h2h_direct_home_wins: 0
 pregame_h2h_direct_ot_ps_games: 0
 pregame_h2h_discipline_away_penalties_per_game: 2.0
@@ -436,7 +436,7 @@ away_pregame_points_after_second_period: 24
 away_pregame_points_after_third_period: 28
 away_pregame_points_against_eraviikingit: 3
 away_pregame_points_against_hawks: 3
-away_pregame_points_against_indians: 2
+away_pregame_points_against_indians: 4
 away_pregame_points_against_jymy: 9
 away_pregame_points_against_lasb: 6
 away_pregame_points_against_o2_jyvaskyla: 6

@@ -11,12 +11,12 @@ season_count: 2
 current_season: se-26-27
 current_season_is_tournament: no
 previous_season: se-25-26
-current_games: 9
+current_games: 13
 current_goals: 1
 current_assists: 4
 current_points: 5
 current_pim: 2
-regular_games: 7
+regular_games: 11
 regular_goals: 0
 regular_assists: 3
 regular_points: 3
@@ -36,18 +36,18 @@ previous_goals: 3
 previous_assists: 1
 previous_points: 4
 previous_pim: 4
-career_games: 33
+career_games: 37
 career_goals: 3
 career_assists: 4
 career_points: 7
 career_pim: 6
-history_rows_csv: se-26-27|regular-season|Sweden|FBC Kalmarsund|7|0|3|3|2||se-26-27|cup|Sweden|FBC Kalmarsund|2|1|1|2|0||se-25-26|playoffs|Sweden|FBC Kalmarsund|4|0|0|0|0||se-25-26|regular-season|Sweden|FBC Kalmarsund|22|3|1|4|4
+history_rows_csv: se-26-27|regular-season|Sweden|FBC Kalmarsund|11|0|3|3|2||se-26-27|cup|Sweden|FBC Kalmarsund|2|1|1|2|0||se-25-26|playoffs|Sweden|FBC Kalmarsund|4|0|0|0|0||se-25-26|regular-season|Sweden|FBC Kalmarsund|22|3|1|4|4
 assists: 3
-games: 7
+games: 11
 goals: 0
 penalties: 1
 phase: regular-season
 pim: 2
 points: 3
-rank: 146
+rank: 181
 season: se-26-27

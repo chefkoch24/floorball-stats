@@ -35,7 +35,7 @@ pregame_h2h_common_opponents_count: 0
 pregame_h2h_direct_away_wins: 0
 pregame_h2h_direct_draws: 0
 pregame_h2h_direct_games: 0
-pregame_h2h_direct_home_points_per_game: 0.0
+pregame_h2h_direct_home_points_per_game: n.a.
 pregame_h2h_direct_home_wins: 0
 pregame_h2h_direct_ot_ps_games: 0
 pregame_h2h_discipline_away_penalties_per_game: 1.0
@@ -60,8 +60,8 @@ pregame_h2h_form5_home_points_per_game: 3.0
 pregame_h2h_form5_home_tag_codes_csv: W,W
 pregame_h2h_form5_home_tags: W W
 pregame_h2h_form5_home_wins: 2
-pregame_h2h_home_split_goal_diff_per_game: 0.0
-pregame_h2h_home_split_points_per_game: 0.0
+pregame_h2h_home_split_goal_diff_per_game: n.a.
+pregame_h2h_home_split_points_per_game: n.a.
 pregame_h2h_resilience_away_blown_leads: 0
 pregame_h2h_resilience_away_close_game_points_per_game: n.a.
 pregame_h2h_resilience_away_comeback_wins: 0

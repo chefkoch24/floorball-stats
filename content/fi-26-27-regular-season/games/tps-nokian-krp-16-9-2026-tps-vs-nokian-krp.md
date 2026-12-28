@@ -24,8 +24,8 @@ home_penalty_ends_csv: 8.4
 home_penalty_goals_csv: 0
 home_penalty_minutes_csv: 7.8
 ingame_status: None
-pregame_h2h_away_split_goal_diff_per_game: 0.0
-pregame_h2h_away_split_points_per_game: 0.0
+pregame_h2h_away_split_goal_diff_per_game: n.a.
+pregame_h2h_away_split_points_per_game: n.a.
 pregame_h2h_common_away_goal_diff_per_game: n.a.
 pregame_h2h_common_away_points_per_game: n.a.
 pregame_h2h_common_home_goal_diff_per_game: n.a.
@@ -34,7 +34,7 @@ pregame_h2h_common_opponents_count: 0
 pregame_h2h_direct_away_wins: 0
 pregame_h2h_direct_draws: 0
 pregame_h2h_direct_games: 0
-pregame_h2h_direct_home_points_per_game: 0.0
+pregame_h2h_direct_home_points_per_game: n.a.
 pregame_h2h_direct_home_wins: 0
 pregame_h2h_direct_ot_ps_games: 0
 pregame_h2h_discipline_away_penalties_per_game: 1.0
@@ -59,8 +59,8 @@ pregame_h2h_form5_home_points_per_game: 0.0
 pregame_h2h_form5_home_tag_codes_csv: L
 pregame_h2h_form5_home_tags: L
 pregame_h2h_form5_home_wins: 0
-pregame_h2h_home_split_goal_diff_per_game: 0.0
-pregame_h2h_home_split_points_per_game: 0.0
+pregame_h2h_home_split_goal_diff_per_game: n.a.
+pregame_h2h_home_split_points_per_game: n.a.
 pregame_h2h_resilience_away_blown_leads: 0
 pregame_h2h_resilience_away_close_game_points_per_game: n.a.
 pregame_h2h_resilience_away_comeback_wins: 1
@@ -438,7 +438,7 @@ away_pregame_points_after_third_period: 3
 away_pregame_points_against_classic: 3
 away_pregame_points_against_hawks: 6
 away_pregame_points_against_indians: 2
-away_pregame_points_against_lasb: 6
+away_pregame_points_against_lasb: 9
 away_pregame_points_against_o2_jyvaskyla: 5
 away_pregame_points_against_oilers: 0
 away_pregame_points_against_ols: 6

@@ -24,8 +24,8 @@ home_penalty_ends_csv: 44.13
 home_penalty_goals_csv: 2
 home_penalty_minutes_csv: 43.38
 ingame_status: None
-pregame_h2h_away_split_goal_diff_per_game: 0.0
-pregame_h2h_away_split_points_per_game: 0.0
+pregame_h2h_away_split_goal_diff_per_game: n.a.
+pregame_h2h_away_split_points_per_game: n.a.
 pregame_h2h_common_away_goal_diff_per_game: n.a.
 pregame_h2h_common_away_points_per_game: n.a.
 pregame_h2h_common_home_goal_diff_per_game: n.a.
@@ -34,7 +34,7 @@ pregame_h2h_common_opponents_count: 0
 pregame_h2h_direct_away_wins: 0
 pregame_h2h_direct_draws: 0
 pregame_h2h_direct_games: 0
-pregame_h2h_direct_home_points_per_game: 0.0
+pregame_h2h_direct_home_points_per_game: n.a.
 pregame_h2h_direct_home_wins: 0
 pregame_h2h_direct_ot_ps_games: 0
 pregame_h2h_discipline_away_penalties_per_game: 2.0
@@ -59,8 +59,8 @@ pregame_h2h_form5_home_points_per_game: 3.0
 pregame_h2h_form5_home_tag_codes_csv: W
 pregame_h2h_form5_home_tags: W
 pregame_h2h_form5_home_wins: 1
-pregame_h2h_home_split_goal_diff_per_game: 0.0
-pregame_h2h_home_split_points_per_game: 0.0
+pregame_h2h_home_split_goal_diff_per_game: n.a.
+pregame_h2h_home_split_points_per_game: n.a.
 pregame_h2h_resilience_away_blown_leads: 0
 pregame_h2h_resilience_away_close_game_points_per_game: n.a.
 pregame_h2h_resilience_away_comeback_wins: 0
@@ -324,7 +324,7 @@ home_pregame_points_after_third_period: 3
 home_pregame_points_against_floorball_chur_united: 3
 home_pregame_points_against_floorball_koniz_bern: 1
 home_pregame_points_against_floorball_thurgau: 0
-home_pregame_points_against_grasshopper_club_zurich: 0
+home_pregame_points_against_grasshopper_club_zurich: 3
 home_pregame_points_against_hc_rychenberg_winterthur: 3
 home_pregame_points_against_kloten_dietlikon_jets: 3
 home_pregame_points_against_tigers_langnau: 3
@@ -440,7 +440,7 @@ away_pregame_points_after_second_period: 0
 away_pregame_points_after_third_period: 0
 away_pregame_points_against_floorball_chur_united: 3
 away_pregame_points_against_floorball_koniz_bern: 0
-away_pregame_points_against_floorball_thurgau: 0
+away_pregame_points_against_floorball_thurgau: 1
 away_pregame_points_against_grasshopper_club_zurich: 2
 away_pregame_points_against_hc_rychenberg_winterthur: 0
 away_pregame_points_against_kloten_dietlikon_jets: 3

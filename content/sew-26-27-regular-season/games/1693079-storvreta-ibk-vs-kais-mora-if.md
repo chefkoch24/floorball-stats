@@ -34,7 +34,7 @@ pregame_h2h_common_opponents_count: 4
 pregame_h2h_direct_away_wins: 0
 pregame_h2h_direct_draws: 0
 pregame_h2h_direct_games: 0
-pregame_h2h_direct_home_points_per_game: 0.0
+pregame_h2h_direct_home_points_per_game: n.a.
 pregame_h2h_direct_home_wins: 0
 pregame_h2h_direct_ot_ps_games: 0
 pregame_h2h_discipline_away_penalties_per_game: 0.8
@@ -322,11 +322,11 @@ home_pregame_points_after_second_period: 2
 home_pregame_points_after_third_period: 7
 home_pregame_points_against_endre_if: 3
 home_pregame_points_against_fbc_kalmarsund: 0
-home_pregame_points_against_ibk_lockerud_mariestad: 0
+home_pregame_points_against_ibk_lockerud_mariestad: 3
 home_pregame_points_against_ibk_lund_elit: 0
 home_pregame_points_against_kais_mora_if: 3
-home_pregame_points_against_karlstad_ibf: 0
-home_pregame_points_against_malmo_fbc: 0
+home_pregame_points_against_karlstad_ibf: 3
+home_pregame_points_against_malmo_fbc: 3
 home_pregame_points_against_pixbo_ibk: 0
 home_pregame_points_against_taby_fc_ibk: 0
 home_pregame_points_against_vasteras_ronnby_ibk: 3
@@ -438,10 +438,10 @@ away_pregame_points_after_first_period_per_game: 0.5
 away_pregame_points_after_second_period: 4
 away_pregame_points_after_third_period: 1
 away_pregame_points_against_endre_if: 0
-away_pregame_points_against_ibk_lockerud_mariestad: 0
+away_pregame_points_against_ibk_lockerud_mariestad: 3
 away_pregame_points_against_ibk_lund_elit: 0
 away_pregame_points_against_karlstad_ibf: 0
-away_pregame_points_against_malmo_fbc: 0
+away_pregame_points_against_malmo_fbc: 3
 away_pregame_points_against_storvreta_ibk: 0
 away_pregame_points_against_taby_fc_ibk: 0
 away_pregame_points_against_thorengruppen_ibk: 0

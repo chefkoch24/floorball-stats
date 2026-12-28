@@ -24,8 +24,8 @@ home_penalty_ends_csv:
 home_penalty_goals_csv: 
 home_penalty_minutes_csv: 
 ingame_status: None
-pregame_h2h_away_split_goal_diff_per_game: 0.0
-pregame_h2h_away_split_points_per_game: 0.0
+pregame_h2h_away_split_goal_diff_per_game: n.a.
+pregame_h2h_away_split_points_per_game: n.a.
 pregame_h2h_common_away_goal_diff_per_game: n.a.
 pregame_h2h_common_away_points_per_game: n.a.
 pregame_h2h_common_home_goal_diff_per_game: n.a.
@@ -34,7 +34,7 @@ pregame_h2h_common_opponents_count: 0
 pregame_h2h_direct_away_wins: 0
 pregame_h2h_direct_draws: 0
 pregame_h2h_direct_games: 0
-pregame_h2h_direct_home_points_per_game: 0.0
+pregame_h2h_direct_home_points_per_game: n.a.
 pregame_h2h_direct_home_wins: 0
 pregame_h2h_direct_ot_ps_games: 0
 pregame_h2h_discipline_away_penalties_per_game: 0.0
@@ -324,9 +324,9 @@ home_pregame_points_after_third_period: 6
 home_pregame_points_against_fb_riders_dbr: 3
 home_pregame_points_against_floorball_chur_united: 3
 home_pregame_points_against_floorball_uri: 6
-home_pregame_points_against_kloten_dietlikon_jets: 0
+home_pregame_points_against_kloten_dietlikon_jets: 2
 home_pregame_points_against_red_ants_winterthur: 2
-home_pregame_points_against_uhc_laupen_zh: 3
+home_pregame_points_against_uhc_laupen_zh: 6
 home_pregame_points_against_uhv_skorpion_emmental: 0
 home_pregame_points_against_wizards_bern_burgdorf: 0
 home_pregame_points_against_zug_united: 3
@@ -438,11 +438,11 @@ away_pregame_points_after_second_period: 3
 away_pregame_points_after_third_period: 3
 away_pregame_points_against_fb_riders_dbr: 0
 away_pregame_points_against_floorball_uri: 3
-away_pregame_points_against_kloten_dietlikon_jets: 3
+away_pregame_points_against_kloten_dietlikon_jets: 6
 away_pregame_points_against_red_ants_winterthur: 3
 away_pregame_points_against_uhc_laupen_zh: 3
 away_pregame_points_against_uhv_skorpion_emmental: 3
-away_pregame_points_against_unihockey_berner_oberland: 0
+away_pregame_points_against_unihockey_berner_oberland: 3
 away_pregame_points_against_wizards_bern_burgdorf: 1
 away_pregame_points_against_zug_united: 0
 away_pregame_points_max_difference_2: 0

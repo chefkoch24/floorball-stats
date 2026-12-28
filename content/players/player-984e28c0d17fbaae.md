@@ -31,23 +31,23 @@ cup_goals: 0
 cup_assists: 0
 cup_points: 0
 cup_pim: 0
-previous_games: 8
-previous_goals: 8
+previous_games: 9
+previous_goals: 10
 previous_assists: 0
-previous_points: 8
+previous_points: 10
 previous_pim: 0
-career_games: 16
-career_goals: 16
+career_games: 17
+career_goals: 18
 career_assists: 0
-career_points: 16
+career_points: 18
 career_pim: 0
-history_rows_csv: fi-26-27|regular-season|Finland|Classic / EräViikingit / Indians / Jymy / Nokian KrP / Oilers / SPV|8|8|0|8|0||fiw-26-27|regular-season|Finland Women|Classic / EräViikingit / FBC Loisto / Pirkat / TPS|7|7|0|7|0||wfc-2024|tournament|IFF WFC|Germany|1|1|0|1|0
+history_rows_csv: fi-26-27|regular-season|Finland|Classic / EräViikingit / Indians / Jymy / Nokian KrP / Oilers / SPV|9|10|0|10|0||fiw-26-27|regular-season|Finland Women|Classic / EräViikingit / FBC Loisto / Pirkat / TPS|7|7|0|7|0||wfc-2024|tournament|IFF WFC|Germany|1|1|0|1|0
 assists: 0
-games: 8
-goals: 8
+games: 9
+goals: 10
 penalties: 0
 phase: regular-season
 pim: 0
-points: 8
-rank: 87
+points: 10
+rank: 69
 season: fi-26-27

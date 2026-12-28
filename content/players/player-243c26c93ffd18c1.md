@@ -11,16 +11,16 @@ season_count: 2
 current_season: se-26-27
 current_season_is_tournament: no
 previous_season: se-25-26
-current_games: 9
+current_games: 14
 current_goals: 3
 current_assists: 1
 current_points: 4
-current_pim: 0
-regular_games: 7
+current_pim: 2
+regular_games: 12
 regular_goals: 1
 regular_assists: 1
 regular_points: 2
-regular_pim: 0
+regular_pim: 2
 playoff_games: 0
 playoff_goals: 0
 playoff_assists: 0
@@ -36,18 +36,18 @@ previous_goals: 3
 previous_assists: 0
 previous_points: 3
 previous_pim: 0
-career_games: 37
+career_games: 42
 career_goals: 4
 career_assists: 1
 career_points: 5
-career_pim: 0
-history_rows_csv: se-26-27|regular-season|Sweden|Mullsjö AIS|7|1|1|2|0||se-26-27|cup|Sweden|Mullsjö AIS|2|2|0|2|0||se-25-26|playoffs|Sweden|Mullsjö AIS|6|1|0|1|0||se-25-26|regular-season|Sweden|Mullsjö AIS|24|2|0|2|0
+career_pim: 2
+history_rows_csv: se-26-27|regular-season|Sweden|Mullsjö AIS|12|1|1|2|2||se-26-27|cup|Sweden|Mullsjö AIS|2|2|0|2|0||se-25-26|playoffs|Sweden|Mullsjö AIS|6|1|0|1|0||se-25-26|regular-season|Sweden|Mullsjö AIS|24|2|0|2|0
 assists: 1
-games: 7
+games: 12
 goals: 1
-penalties: 0
+penalties: 1
 phase: regular-season
-pim: 0
+pim: 2
 points: 2
-rank: 165
+rank: 195
 season: se-26-27

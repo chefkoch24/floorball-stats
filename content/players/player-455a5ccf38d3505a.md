@@ -11,12 +11,12 @@ season_count: 4
 current_season: se-26-27
 current_season_is_tournament: no
 previous_season: ch-25-26
-current_games: 7
+current_games: 12
 current_goals: 2
 current_assists: 0
 current_points: 2
 current_pim: 0
-regular_games: 6
+regular_games: 11
 regular_goals: 2
 regular_assists: 0
 regular_points: 2
@@ -36,18 +36,18 @@ previous_goals: 3
 previous_assists: 2
 previous_points: 5
 previous_pim: 6
-career_games: 31
+career_games: 36
 career_goals: 5
 career_assists: 2
 career_points: 7
 career_pim: 6
-history_rows_csv: se-26-27|regular-season|Sweden|Växjö IBK|6|2|0|2|0||se-26-27|cup|Sweden|Växjö IBK|1|0|0|0|0||ch-25-26|playoffs|Switzerland|Floorball Köniz Bern|4|0|0|0|0||ch-25-26|regular-season|Switzerland|Floorball Köniz Bern|12|3|2|5|6||wfc-2026|tournament|IFF WFC|Switzerland|3|0|0|0|0||wfc-2024|tournament|IFF WFC|Switzerland|6|0|0|0|0
+history_rows_csv: se-26-27|regular-season|Sweden|Växjö IBK|11|2|0|2|0||se-26-27|cup|Sweden|Växjö IBK|1|0|0|0|0||ch-25-26|playoffs|Switzerland|Floorball Köniz Bern|4|0|0|0|0||ch-25-26|regular-season|Switzerland|Floorball Köniz Bern|12|3|2|5|6||wfc-2026|tournament|IFF WFC|Switzerland|3|0|0|0|0||wfc-2024|tournament|IFF WFC|Switzerland|6|0|0|0|0
 assists: 0
-games: 6
+games: 11
 goals: 2
 penalties: 0
 phase: regular-season
 pim: 0
 points: 2
-rank: 149
+rank: 183
 season: se-26-27

@@ -34,7 +34,7 @@ pregame_h2h_common_opponents_count: 2
 pregame_h2h_direct_away_wins: 0
 pregame_h2h_direct_draws: 0
 pregame_h2h_direct_games: 0
-pregame_h2h_direct_home_points_per_game: 0.0
+pregame_h2h_direct_home_points_per_game: n.a.
 pregame_h2h_direct_home_wins: 0
 pregame_h2h_direct_ot_ps_games: 0
 pregame_h2h_discipline_away_penalties_per_game: 2.0
@@ -439,7 +439,7 @@ away_pregame_points_against_hawks: 5
 away_pregame_points_against_nokian_krp: 4
 away_pregame_points_against_o2_jyvaskyla: 6
 away_pregame_points_against_oilers: 0
-away_pregame_points_against_spv: 1
+away_pregame_points_against_spv: 2
 away_pregame_points_against_tps: 6
 away_pregame_points_max_difference_2: 1
 away_pregame_points_more_2_difference: 12

@@ -5,22 +5,22 @@ Slug: player-9bf3fa25cae9e8ea
 type: player
 player: Oscar Magnusson
 player_uid: player-9bf3fa25cae9e8ea
-team: Storvreta IBK / Visby IBK / Visby IBK / Storvreta IBK
+team: Storvreta IBK / Visby IBK / Visby IBK / Storvreta IBK / Storvreta IBK / Visby IBK
 league: Sweden
 season_count: 3
 current_season: se-26-27
 current_season_is_tournament: no
 previous_season: se-25-26
-current_games: 18
-current_goals: 6
-current_assists: 4
-current_points: 10
-current_pim: 0
-regular_games: 14
-regular_goals: 4
-regular_assists: 3
-regular_points: 7
-regular_pim: 0
+current_games: 28
+current_goals: 8
+current_assists: 7
+current_points: 15
+current_pim: 4
+regular_games: 24
+regular_goals: 6
+regular_assists: 6
+regular_points: 12
+regular_pim: 4
 playoff_games: 0
 playoff_goals: 0
 playoff_assists: 0
@@ -36,18 +36,18 @@ previous_goals: 13
 previous_assists: 10
 previous_points: 23
 previous_pim: 10
-career_games: 79
-career_goals: 18
-career_assists: 13
-career_points: 31
-career_pim: 10
-history_rows_csv: se-26-27|regular-season|Sweden|Storvreta IBK / Visby IBK / Visby IBK / Storvreta IBK|14|4|3|7|0||se-26-27|cup|Sweden|Storvreta IBK / Visby IBK / Visby IBK / Storvreta IBK|4|2|1|3|0||se-25-26|playoffs|Sweden|Storvreta IBK|10|1|1|2|0||se-25-26|regular-season|Sweden|Storvreta IBK / Visby IBK|52|12|9|21|10||wfc-2026|tournament|IFF WFC|Sweden|3|1|0|1|0
-assists: 3
-games: 14
-goals: 4
-penalties: 0
+career_games: 89
+career_goals: 20
+career_assists: 16
+career_points: 36
+career_pim: 14
+history_rows_csv: se-26-27|regular-season|Sweden|Storvreta IBK / Visby IBK|24|6|6|12|4||se-26-27|cup|Sweden|Storvreta IBK / Visby IBK / Visby IBK / Storvreta IBK|4|2|1|3|0||se-25-26|playoffs|Sweden|Storvreta IBK|10|1|1|2|0||se-25-26|regular-season|Sweden|Storvreta IBK / Visby IBK|52|12|9|21|10||wfc-2026|tournament|IFF WFC|Sweden|3|1|0|1|0
+assists: 6
+games: 24
+goals: 6
+penalties: 2
 phase: regular-season
-pim: 0
-points: 7
+pim: 4
+points: 12
 rank: 51
 season: se-26-27

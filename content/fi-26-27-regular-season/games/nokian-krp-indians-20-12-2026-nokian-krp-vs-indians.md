@@ -323,7 +323,7 @@ home_pregame_points_after_third_period: 32
 home_pregame_points_against_classic: 3
 home_pregame_points_against_hawks: 6
 home_pregame_points_against_indians: 2
-home_pregame_points_against_lasb: 6
+home_pregame_points_against_lasb: 9
 home_pregame_points_against_o2_jyvaskyla: 5
 home_pregame_points_against_oilers: 0
 home_pregame_points_against_ols: 6
@@ -439,7 +439,7 @@ away_pregame_points_against_hawks: 5
 away_pregame_points_against_nokian_krp: 4
 away_pregame_points_against_o2_jyvaskyla: 6
 away_pregame_points_against_oilers: 0
-away_pregame_points_against_spv: 1
+away_pregame_points_against_spv: 2
 away_pregame_points_against_tps: 6
 away_pregame_points_max_difference_2: 3
 away_pregame_points_more_2_difference: 19

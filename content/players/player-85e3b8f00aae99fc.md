@@ -11,12 +11,12 @@ season_count: 2
 current_season: se-26-27
 current_season_is_tournament: no
 previous_season: se-25-26
-current_games: 10
+current_games: 15
 current_goals: 0
 current_assists: 0
 current_points: 0
 current_pim: 2
-regular_games: 7
+regular_games: 12
 regular_goals: 0
 regular_assists: 0
 regular_points: 0
@@ -36,18 +36,18 @@ previous_goals: 0
 previous_assists: 0
 previous_points: 0
 previous_pim: 0
-career_games: 29
+career_games: 34
 career_goals: 0
 career_assists: 0
 career_points: 0
 career_pim: 2
-history_rows_csv: se-26-27|regular-season|Sweden|Warberg IC|7|0|0|0|2||se-26-27|cup|Sweden|Warberg IC|3|0|0|0|0||se-25-26|regular-season|Sweden|Hovslätts IK|22|0|0|0|0
+history_rows_csv: se-26-27|regular-season|Sweden|Warberg IC|12|0|0|0|2||se-26-27|cup|Sweden|Warberg IC|3|0|0|0|0||se-25-26|regular-season|Sweden|Hovslätts IK|22|0|0|0|0
 assists: 0
-games: 7
+games: 12
 goals: 0
 penalties: 1
 phase: regular-season
 pim: 2
 points: 0
-rank: 247
+rank: 265
 season: se-26-27
