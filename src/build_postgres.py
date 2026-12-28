@@ -13,6 +13,7 @@ from unidecode import unidecode
 
 from src.competitions import CUP_PHASE
 from src.run_stats_engine import run_stats_pipeline
+from src.season_guard import ForeignSeasonError, assert_games_in_season
 
 
 EVENT_FILE_PREFIX = "data_"
@@ -212,6 +213,8 @@ def sync_pipeline_outputs(
         events_frame = input_df.copy()
     else:
         events_frame = pd.read_csv(input_csv_path)
+    if "game_date" in events_frame.columns:
+        assert_games_in_season(events_frame["game_date"], season, phase)
     if "source_key" not in events_frame.columns:
         events_frame.insert(0, "source_key", source_key)
     if "season" not in events_frame.columns:
@@ -346,13 +349,17 @@ def rebuild_from_event_csvs(*, database_url: str, data_dir: str) -> dict[str, in
                 season=season,
                 phase=phase,
             )
-        counts = sync_pipeline_outputs(
-            database_url=database_url,
-            input_csv_path=str(candidate),
-            season=season,
-            phase=phase,
-            stats_payload=stats_payload,
-        )
+        try:
+            counts = sync_pipeline_outputs(
+                database_url=database_url,
+                input_csv_path=str(candidate),
+                season=season,
+                phase=phase,
+                stats_payload=stats_payload,
+            )
+        except ForeignSeasonError as exc:
+            print(f"[WARN] skipped {candidate.name}: {exc}")
+            continue
         for key, value in counts.items():
             totals[key] += value
     return totals

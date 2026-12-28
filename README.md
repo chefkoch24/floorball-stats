@@ -525,6 +525,7 @@ Current rule:
 ### Failure behavior
 
 - Narrow fallbacks only. One failed lineup/roster request must not wipe an entire backend season back to event-only player counts.
+- Never store games of another season. `src/season_guard.py` checks the game dates against the season label before every write; a run of an old season config fails with `ForeignSeasonError` once the source shows the new season.
 - Keep failures visible in logs. Silent broad fallback makes backends look integrated when they are not.
 
 ### Minimum test coverage for a new backend

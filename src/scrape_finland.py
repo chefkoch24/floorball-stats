@@ -14,6 +14,7 @@ from requests import RequestException
 from tqdm import tqdm
 
 from src.scheduled_games import build_scheduled_game_row
+from src.season_guard import assert_games_in_season
 
 
 USER_AGENT = "Mozilla/5.0 (compatible; FloorballStats/1.0; +https://fliiga.com/)"
@@ -343,6 +344,7 @@ def scrape_matches(
     include_unplayed: bool = False,
     phase: str = "regular-season",
     playoff_start_date: str | None = None,
+    season: str | None = None,
 ) -> pd.DataFrame:
     matches: list[MatchCard] = []
     schedule_errors: list[str] = []
@@ -358,6 +360,9 @@ def scrape_matches(
             "Could not load Finland schedule pages. "
             + " | ".join(schedule_errors)
         )
+
+    # fliiga.com shows the current season only. Checked before the output file is touched.
+    assert_games_in_season((match.game_date for match in matches), season, phase)
 
     def _as_date(value: str | None) -> date | None:
         if not value:
