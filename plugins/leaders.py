@@ -90,6 +90,8 @@ def _player_rows(article, league, settings, phase):
 def _team_row(article, league, settings):
     team = str(_value(article, "team", "") or _value(article, "title", "")).strip()
     total = lambda key: _number(_value(article, key))
+    games = _number(_value(article, "games"))
+    goals = total("goals_home") + total("goals_away")
     return {
         "name": team,
         "url": article.url,
@@ -109,7 +111,10 @@ def _team_row(article, league, settings):
         "pen": _number(_value(article, "penalties_per_game"), None),
         # Season totals for the league comparison.
         "totals": {
-            "goals": total("goals_home") + total("goals_away"),
+            "goals": goals,
+            # Penalties and periods are only known for the games with events.
+            "event_games": _number(_value(article, "event_games"), games),
+            "event_goals": _number(_value(article, "event_goals"), goals),
             "penalties": total("penalties"),
             "pp_goals": total("goals_in_powerplay"),
             "powerplays": total("powerplay"),
@@ -173,7 +178,7 @@ def build_leaderboards(player_rows, team_rows):
         _board("goals-against", "Fewest goals against", "GA/GP", "team", [r for r in teams if r["ga"] is not None],
                lambda r: r["ga"], lambda r: (r["ga"], r["name"]), two, games_detail),
         _board("penalties", "Penalties per game", "PEN/GP", "team", [r for r in teams if r["pen"] is not None],
-               lambda r: r["pen"], lambda r: (-r["pen"], r["name"]), two, games_detail),
+               lambda r: r["pen"], lambda r: (-r["pen"], r["name"]), two, lambda r: f"{int(r['totals']['event_games'])} GP"),
     ]
 
 
@@ -202,11 +207,11 @@ def build_league_comparison(team_rows):
         share = lambda part, whole: 100 * part / whole if whole else None
         values = {
             "goals": totals["goals"] / games,
-            "penalties": totals["penalties"] / games,
+            "penalties": totals["penalties"] / (totals["event_games"] / 2) if totals["event_games"] else None,
             "power_play": share(totals["pp_goals"], totals["powerplays"]),
             "home_points": share(totals["home_points"], totals["home_points"] + totals["away_points"]),
             "extra_time": share(totals["extra_time_wins"], games),
-            "third_period": share(totals["third_period_goals"], totals["goals"]),
+            "third_period": share(totals["third_period_goals"], totals["event_goals"]),
         }
         leagues.append({
             "league": league,

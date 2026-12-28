@@ -87,6 +87,7 @@ def _comparison_team(name, league, games, goals, penalties, home_points, away_po
         "goals": goals, "penalties": penalties, "pp_goals": 2, "powerplays": 10,
         "home_points": home_points, "away_points": away_points,
         "extra_time_wins": 1, "third_period_goals": goals / 2,
+        "event_games": games, "event_goals": goals,
     }
     return row
 
@@ -113,3 +114,15 @@ def test_league_comparison_averages_per_league_game():
     assert fbl["display"]["goals"] == "8.00"
     penalties_column = next(c for c in result["columns"] if c["key"] == "penalties")
     assert penalties_column["max"] == 4.0
+
+
+def test_league_comparison_ignores_games_without_events_for_penalties_and_periods():
+    rows = [_comparison_team("A", "SSL", 4, 20, 4, 6, 3), _comparison_team("B", "SSL", 4, 12, 4, 3, 0)]
+    for row in rows:
+        row["totals"].update(event_games=2, event_goals=8, third_period_goals=2)
+    display = leaders.build_league_comparison(rows)["leagues"][0]["display"]
+    assert (display["goals"], display["penalties"], display["third_period"]) == ("8.00", "4.00", "25")
+    for row in rows:
+        row["totals"].update(event_games=0, event_goals=0, third_period_goals=0, penalties=0)
+    display = leaders.build_league_comparison(rows)["leagues"][0]["display"]
+    assert (display["penalties"], display["third_period"]) == ("–", "–")

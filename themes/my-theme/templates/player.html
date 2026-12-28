@@ -100,13 +100,16 @@
     <article class="kpi"><p class="kpi-label">Penalty Minutes (PIM)</p><p class="kpi-value">{{ pim }}</p></article>
     <article class="kpi"><p class="kpi-label">Penalty Minutes per Game (PIM/Game)</p><p class="kpi-value">{{ pimg }}</p></article>
     {% if article.shots %}<article class="kpi"><p class="kpi-label">Shots</p><p class="kpi-value">{{ article.shots }}</p></article>{% endif %}
+    {# With games missing, a 0 only means "none in the games we have": shown as a dash. #}
     {% if article.special_goals %}
-    <article class="kpi"><p class="kpi-label">Powerplay goals (PP)</p><p class="kpi-value">{{ article.special_goals.pp }}</p></article>
-    <article class="kpi"><p class="kpi-label">Shorthanded goals (SH)</p><p class="kpi-value">{{ article.special_goals.sh }}</p></article>
+    {% set no_goal = '–' if article.event_coverage else 0 %}
+    <article class="kpi"><p class="kpi-label">Powerplay goals (PP)</p><p class="kpi-value">{{ article.special_goals.pp or no_goal }}</p></article>
+    <article class="kpi"><p class="kpi-label">Shorthanded goals (SH)</p><p class="kpi-value">{{ article.special_goals.sh or no_goal }}</p></article>
     {% endif %}
 </section>
+{{ insights.event_coverage(article.event_coverage, article.event_coverage_figures) }}
 
-{{ insights.player_clutch(article.clutch, article.partners, article.player_trends) }}
+{{ insights.player_clutch(article.clutch, article.partners, article.player_trends, article.event_coverage) }}
 
 {% if article.game_log %}
 {% set log_seasons = article.game_log|map(attribute='season')|unique|list %}

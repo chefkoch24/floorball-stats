@@ -1,4 +1,5 @@
 import argparse
+import json
 import os
 import re
 from pathlib import Path
@@ -24,7 +25,10 @@ from src.build_player_stats import (
     _rows_from_sweden_lineups,
     _rows_from_wfc_lineups,
 )
+from src.scrape_sweden_ssl import fetch_player_totals
 from src.utils import normalize_slug_fragment
+
+LEAGUE_CONFIG_DIR = Path("config/leagues")
 
 
 def _season_prefix(season: str) -> str:
@@ -419,6 +423,40 @@ def _lineup_rows_for_prefix(
     return pd.DataFrame()
 
 
+def _ssl_totals_configs(config_dir: Path = LEAGUE_CONFIG_DIR) -> dict[tuple[str, str], dict[str, str]]:
+    """The ``ssl`` blocks of the Swedish league configs by (season, phase).
+
+    Cups are left out: ssl.se only lists the rounds with SSL clubs, so its cup totals are partial.
+    """
+    configs: dict[tuple[str, str], dict[str, str]] = {}
+    for path in sorted(config_dir.glob("sweden-*.json")):
+        config = json.loads(path.read_text())
+        ssl, phase = config.get("ssl"), str(config.get("phase") or "")
+        if ssl and phase and not is_cup_phase(phase):
+            configs[(config["season"], phase)] = {
+                key: ssl[key] for key in ("season_uuid", "series_uuid", "game_type_uuid")
+            }
+    return configs
+
+
+def _rows_from_ssl_totals(ssl: dict[str, str], events: pd.DataFrame, season: str, phase: str, league: str) -> pd.DataFrame:
+    """Player rows from the ssl.se season totals: the federation lineups are gone and the stored
+    goal events stop in November 2026, so neither covers the whole season any more."""
+    teams = set(events["home_team_name"]) | set(events["away_team_name"])
+    records = fetch_player_totals(**ssl, stored_teams=teams)
+    return _finalize_rows(pd.DataFrame(records), season=season, phase=phase, league=league, source_system="sweden")
+
+
+def _warn_about_missing_players(stored: pd.DataFrame, rows: pd.DataFrame) -> None:
+    """A stored player missing from the totals is most likely a new spelling (PLAYER_NAME_ALIASES)."""
+    if stored.empty:
+        return
+    missing = stored[~stored["player_uid"].isin(set(rows["player_uid"]))]
+    if not missing.empty:
+        names = ", ".join(f"{row.player} ({row.team})" for row in missing.itertuples())
+        print(f"  [WARN] stored players missing from the ssl.se totals, check the spelling: {names}")
+
+
 def _load_stored_player_stats(database_url: str) -> pd.DataFrame:
     try:
         with psycopg.connect(database_url) as conn, conn.cursor() as cur:
@@ -550,6 +588,7 @@ def build_player_stats_from_postgres(
     print(f"  {len(game_rosters):,} roster rows loaded.")
 
     previous_stats = _load_stored_player_stats(database_url)
+    ssl_totals = _ssl_totals_configs()
 
     all_rows: list[pd.DataFrame] = []
     cup_rows: list[pd.DataFrame] = []
@@ -587,6 +626,12 @@ def build_player_stats_from_postgres(
             lineup_error = ""
             try:
                 matches = _played_matches_from_events(subset)
+                ssl = ssl_totals.get((season_key, phase_key))
+                if ssl and not matches.empty:
+                    totals = _rows_from_ssl_totals(ssl, subset, season_key, phase_key, info["league"])
+                    _warn_about_missing_players(_stored_rows_for(previous_stats, season_key, phase_key), totals)
+                    target_rows.append(totals)
+                    continue
                 lineup_rows = _lineup_rows_for_prefix(prefix, matches, season=season_key, phase=phase_key, game_rosters=game_rosters)
                 if lineup_rows.empty and not matches.empty:
                     lineup_error = "no lineup rows returned"

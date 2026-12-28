@@ -103,7 +103,7 @@ def test_goal_timing_uses_five_minute_blocks_and_keeps_overtime_apart():
 def test_special_teams_percentages_and_time():
     home = tv.SideSpecials(powerplay=4, powerplay_goals=1, boxplay=2, boxplay_goals_against=1, powerplay_seconds=300, boxplay_seconds=120)
     away = tv.SideSpecials(powerplay=2, powerplay_goals=1, boxplay=4, boxplay_goals_against=3, powerplay_seconds=120, boxplay_seconds=300)
-    result = tv.versus([_duel(1, "A", "B", 1, 1, 1, home_sp=home, away_sp=away)], ("A", "B"))["special"]
+    result = tv.versus([_duel(1, "A", "B", 1, 1, 1, [tt.Goal(5, "home")], home_sp=home, away_sp=away)], ("A", "B"))["special"]
     assert result["A"]["powerplay_pct"] == 25.0 and result["A"]["boxplay_pct"] == 50.0
     assert result["B"]["powerplay_pct"] == 50.0 and result["B"]["boxplay_pct"] == 25.0
     assert (result["A"]["powerplay_time"], result["A"]["boxplay_time"]) == ("5:00", "2:00")
@@ -111,8 +111,8 @@ def test_special_teams_percentages_and_time():
 
 
 def test_special_teams_without_chances_have_no_percentage_and_partial_time_is_hidden():
-    first = _duel(1, "A", "B", 1, 0, 1, home_sp=tv.SideSpecials(powerplay_seconds=60, boxplay_seconds=0), away_sp=tv.SideSpecials(powerplay_seconds=0, boxplay_seconds=60))
-    second = _duel(2, "A", "B", 1, 0, 2)  # seconds unknown
+    first = _duel(1, "A", "B", 1, 0, 1, [tt.Goal(5, "home")], home_sp=tv.SideSpecials(powerplay_seconds=60, boxplay_seconds=0), away_sp=tv.SideSpecials(powerplay_seconds=0, boxplay_seconds=60))
+    second = _duel(2, "A", "B", 1, 0, 2, [tt.Goal(5, "home")])  # seconds unknown
     result = tv.versus([first, second], ("A", "B"))["special"]["A"]
     assert result["powerplay_pct"] is None and result["boxplay_pct"] is None
     assert result["powerplay_time"] is None and result["boxplay_time"] is None
@@ -120,7 +120,7 @@ def test_special_teams_without_chances_have_no_percentage_and_partial_time_is_hi
 
 def test_time_of_a_team_falls_back_to_the_opponents_other_side():
     # Only the home side carries seconds: its man-up time is the away side's man-down time.
-    duel = _duel(1, "A", "B", 1, 0, 1, home_sp=tv.SideSpecials(powerplay_seconds=90, boxplay_seconds=30))
+    duel = _duel(1, "A", "B", 1, 0, 1, [tt.Goal(5, "home")], home_sp=tv.SideSpecials(powerplay_seconds=90, boxplay_seconds=30))
     result = tv.versus([duel], ("A", "B"))["special"]
     assert (result["A"]["powerplay_time"], result["A"]["boxplay_time"]) == ("1:30", "0:30")
     assert (result["B"]["powerplay_time"], result["B"]["boxplay_time"]) == ("0:30", "1:30")
@@ -236,3 +236,13 @@ def test_team_articles_get_their_record_against_the_rest_of_their_season_phase()
     assert zed.versus["rows"][0]["href"] == "head-to-head.html?league=se&a=Zed&b=Ann"
     assert [row["team"] for row in ann.versus["rows"]] == ["Zed"] and ann.versus["league_href"] == "head-to-head.html?league=se"
     assert not hasattr(teams["xx-26-27-regular-season"][0], "versus")
+
+
+def test_games_with_only_a_final_score_count_for_the_record_but_not_for_details():
+    detailed = _duel(1, "A", "B", 1, 0, 1, [tt.Goal(5, "home", ANNA)], [tt.Penalty(9, "home", "2 min", ANNA)])
+    score_only = _duel(2, "B", "A", 2, 4, 2)
+    result = tv.versus([detailed, score_only], ("A", "B"))
+    assert len(result["results"]) == 2 and result["record"]["A"]["W"] == 2
+    assert result["event_games"] == 1
+    assert result["penalties"]["A"]["per_game"] == 1.0
+    assert tv.versus([score_only], ("A", "B"))["event_games"] == 0

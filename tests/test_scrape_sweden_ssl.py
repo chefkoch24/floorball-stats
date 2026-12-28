@@ -3,7 +3,14 @@ import json
 import pandas as pd
 import pytest
 
-from src.scrape_sweden_ssl import build_game_row, fetch_series_games, merge_with_stored, scrape_series
+from src.scrape_sweden_ssl import (
+    build_game_row,
+    fetch_player_totals,
+    fetch_series_games,
+    merge_with_stored,
+    player_total_rows,
+    scrape_series,
+)
 
 
 def _team(full, long, score=None):
@@ -117,3 +124,63 @@ def test_games_before_the_season_start_are_dropped(tmp_path):
         stored=pd.DataFrame(), games=[old, _game(1)], cup=True, season_start="2026-07-01",
     )
     assert merged["game_id"].tolist() == [1]
+
+
+def _total(name, team="IBK Lund", gp=12, goals=0, assists=0, pim=0):
+    return {"GP": gp, "G": goals, "A": assists, "PIM": pim,
+            "info": {"fullName": name, "team": {"name": team}}}
+
+
+def _series():
+    game = _game(1693476, home_score=4, away_score=9)
+    game["ssgtUuid"] = "ssgt1"
+    return [game]
+
+
+STORED_TEAMS = ["IBK Lund Elit", "Mullsjö AIS"]
+
+
+def test_player_totals_use_the_stored_team_and_player_names():
+    rows = player_total_rows(
+        [_total("Mathias Mortenssen", goals=4, assists=1, pim=4),
+         _total("Mathias Mortenssen", team="Mullsjö AIS", goals=9)],
+        _series(), STORED_TEAMS,
+    )
+    assert [(row["player"], row["team"]) for row in rows] == [
+        ("Mathias Mortensen", "IBK Lund Elit"),  # the alias only holds for IBK Lund
+        ("Mathias Mortenssen", "Mullsjö AIS"),
+    ]
+    first = rows[0]
+    assert (first["games"], first["goals"], first["assists"], first["points"], first["pim"], first["penalties"]) == (12, 4, 1, 5, 4, 2)
+
+
+def test_incomplete_or_empty_player_totals_are_refused():
+    with pytest.raises(ValueError, match="5 goals for 13"):
+        player_total_rows([_total("Anna Andersson", goals=5)], _series(), STORED_TEAMS)
+    with pytest.raises(ValueError, match="0 goals"):
+        player_total_rows([], _series(), STORED_TEAMS)
+
+
+def test_player_totals_with_an_unknown_team_are_refused():
+    with pytest.raises(ValueError, match="Ny Klubb"):
+        player_total_rows([_total("A B", team="Ny Klubb", goals=13)], _series(), STORED_TEAMS)
+
+
+def test_fetch_player_totals_asks_for_the_statistics_id_of_the_games(monkeypatch):
+    calls = []
+
+    def fake(session, path, **params):
+        calls.append((path, params))
+        return {"gameInfo": _series()} if "schedule" in path else [{"stats": [_total("Anna Andersson", goals=13)]}]
+
+    monkeypatch.setattr("src.scrape_sweden_ssl._get_json", fake)
+    rows = fetch_player_totals(season_uuid="s", series_uuid="r", game_type_uuid="g", stored_teams=STORED_TEAMS)
+    assert [row["goals"] for row in rows] == [13]
+    assert calls[1][1]["ssgtUuid"] == "ssgt1"
+
+
+def test_a_shortened_team_name_must_fit_exactly_one_stored_team():
+    totals = [_total("Anna Andersson", team="Täby FC", goals=13)]
+    assert player_total_rows(totals, _series(), ["Täby FC IBK", "Mullsjö AIS"])[0]["team"] == "Täby FC IBK"
+    with pytest.raises(ValueError, match="Täby FC"):
+        player_total_rows(totals, _series(), ["Täby FC IBK", "Täby FC Ungdom"])

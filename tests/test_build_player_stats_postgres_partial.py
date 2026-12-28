@@ -53,3 +53,51 @@ def test_same_person_name_needs_abbreviation_or_equal_first_name():
     assert _same_person_name("Andri Füllemann", "Andri Jann Füllemann")
     assert not _same_person_name("Jeanine Bieri", "Jasmin Bieri")
     assert not _same_person_name("Mateo Viturin Christen", "Maurus Christen")
+
+
+def _run_sweden(monkeypatch, fetch):
+    event = {"season": "se-26-27", "phase": "regular-season", "event_team": "A", "home_team_name": "A",
+             "away_team_name": "B", "assist_name": "", "penalty_player_name": ""}
+    events = pd.DataFrame([
+        {**event, "event_type": "goal", "game_id": 1, "scorer_name": "Sven Svensson"},
+        {**event, "event_type": "goal", "game_id": 1, "scorer_name": "Självmål"},
+        {**event, "event_type": "result", "game_id": 2, "scorer_name": ""},
+    ])
+    stored = pd.DataFrame([{"player_uid": "stored-se", "player": "Old Name", "team": "A",
+                            "season": "se-26-27", "phase": "regular-season", "points": 9, "goals": 9, "assists": 0,
+                            "league": "Sweden"}])
+    written = {}
+    ids = {"season_uuid": "s", "series_uuid": "r", "game_type_uuid": "g"}
+    monkeypatch.setattr(builder, "_load_events", lambda url: events)
+    monkeypatch.setattr(builder, "_load_all_game_rosters", lambda url: pd.DataFrame())
+    monkeypatch.setattr(builder, "_load_stored_player_stats", lambda url: stored)
+    monkeypatch.setattr(builder, "_ssl_totals_configs", lambda: {("se-26-27", "regular-season"): ids})
+    monkeypatch.setattr(builder, "fetch_player_totals", fetch)
+    monkeypatch.setattr(builder, "_replace_player_stats_table", lambda url, frame: written.update(frame=frame) or len(frame))
+    builder.build_player_stats_from_postgres(database_url="postgresql://test")
+    return written["frame"]
+
+
+def test_sweden_takes_the_season_totals_of_ssl_se(monkeypatch, capsys):
+    def fetch(*, stored_teams, **ids):
+        assert stored_teams == {"A", "B"}
+        return [{"player": "Sven Svensson", "team": "A", "games": 12, "goals": 7, "assists": 3, "points": 10,
+                 "pim": 2, "penalties": 1, "source_player_id": "", "source_person_id": ""}]
+
+    frame = _run_sweden(monkeypatch, fetch)
+    # The own-goal marker of the federation events is not a player.
+    assert frame[["player", "games", "goals", "points"]].values.tolist() == [["Sven Svensson", 12, 7, 10]]
+    assert "Old Name (A)" in capsys.readouterr().out
+
+
+def test_sweden_keeps_stored_rows_when_the_totals_fail(monkeypatch):
+    def fetch(**kwargs):
+        raise ValueError("ssl.se player totals: 0 goals")
+
+    assert _run_sweden(monkeypatch, fetch)["player_uid"].tolist() == ["stored-se"]
+
+
+def test_ssl_totals_cover_the_swedish_leagues_but_not_the_cups():
+    keys = set(builder._ssl_totals_configs())
+    assert {("se-26-27", "regular-season"), ("sew-26-27", "regular-season")} <= keys
+    assert not any(phase == "cup" for _, phase in keys)
