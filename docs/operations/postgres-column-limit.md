@@ -1,10 +1,10 @@
 # Rebuild `game_stats` below the Postgres column limit
 
-> **Status:** code change done, rebuild in Neon open (needs Felix's go-ahead) · Code: `src/build_postgres.py`, `src/rebuild_postgres_table.py`
+> **Status:** done, rebuilt in Neon on 2026-12-28 (1598 to 454 columns). The backup `game_stats_backup_20261228` still has to be dropped · Code: `src/build_postgres.py`, `src/rebuild_postgres_table.py`
 
 Postgres allows 1600 columns per table. `game_stats` in Neon had 1598 on 2026-12-27, because `points_against` holds one value per opponent and each opponent got up to four columns.
 
-Since this change `_json_payload_frame` keeps `points_against` in `payload_json` only. New teams add no columns, so the nightly run works with the table as it is. Two free columns remain. One new team stat takes up to four columns (home and away, game and pregame), so the next new stat would still fail with `TooManyColumns`. That is why the table needs one rebuild.
+Since this change `_json_payload_frame` keeps `points_against` in `payload_json` only. New teams add no columns. The existing table still had only two free columns, and one new team stat takes up to four (home and away, game and pregame). That is why it was rebuilt once.
 
 `DROP COLUMN` does not help. Postgres counts dropped columns towards the limit, so the rows have to move to a new table.
 

@@ -295,7 +295,7 @@ on ssl.se only list the rounds with SSL clubs. Playoffs still use the old path u
 
 Games with only a final score (`game_events_count: 0`, also in Switzerland and some cups) have no event stats at all:
 the engine leaves the keys out instead of writing 0, and averages such as penalties per game divide by `event_games`.
-Pages show a notice or a dash. `game_stats` in Neon holds 1598 of at most 1600 columns, so add no new keys per game.
+Pages show a notice or a dash.
 
 Player stats of the two leagues come from the season totals of ssl.se
 (`/api/statistics-v2/stats-info/players_summary?ssgtUuid=…&count=2000&provider=ibis`: games, goals, assists, penalty
