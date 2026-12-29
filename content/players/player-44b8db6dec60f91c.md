@@ -1,4 +1,4 @@
-Date: 2026-12-28
+Date: 2026-12-29
 Title: David Frolík
 Category: players
 Slug: player-44b8db6dec60f91c
@@ -49,5 +49,5 @@ penalties: 2
 phase: regular-season
 pim: 4
 points: 0
-rank: 283
+rank: 289
 season: cz-26-27

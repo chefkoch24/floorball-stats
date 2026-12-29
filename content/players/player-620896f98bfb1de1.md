@@ -1,4 +1,4 @@
-Date: 2026-12-28
+Date: 2026-12-29
 Title: Adam Klusoň
 Category: players
 Slug: player-620896f98bfb1de1
@@ -49,5 +49,5 @@ penalties: 2
 phase: regular-season
 pim: 4
 points: 25
-rank: 19
+rank: 20
 season: cz-26-27

@@ -1,4 +1,4 @@
-Date: 2026-12-28
+Date: 2026-12-29
 Title: Jakub Varecha
 Category: players
 Slug: player-c4bdc19953c12c81
@@ -11,15 +11,15 @@ season_count: 2
 current_season: cz-26-27
 current_season_is_tournament: no
 previous_season: cz-25-26
-current_games: 17
-current_goals: 13
-current_assists: 19
-current_points: 32
+current_games: 18
+current_goals: 14
+current_assists: 20
+current_points: 34
 current_pim: 6
-regular_games: 16
-regular_goals: 13
-regular_assists: 19
-regular_points: 32
+regular_games: 17
+regular_goals: 14
+regular_assists: 20
+regular_points: 34
 regular_pim: 6
 playoff_games: 0
 playoff_goals: 0
@@ -36,18 +36,18 @@ previous_goals: 23
 previous_assists: 16
 previous_points: 39
 previous_pim: 6
-career_games: 46
-career_goals: 38
-career_assists: 35
-career_points: 73
+career_games: 47
+career_goals: 39
+career_assists: 36
+career_points: 75
 career_pim: 12
-history_rows_csv: cz-26-27|regular-season|Czech Republic|AMIX Florbal MB|16|13|19|32|6||cz-26-27|cup|Czech Republic|AMIX Florbal MB|1|0|0|0|0||cc-26-27|tournament|IFF Champions Cup|AMIX Florbal MB|1|2|0|2|0||cz-25-26|playoffs|Czech Republic|Předvýběr.CZ Florbal MB|8|5|2|7|6||cz-25-26|regular-season|Czech Republic|Předvýběr.CZ Florbal MB|21|18|14|32|0
-assists: 19
-games: 16
-goals: 13
+history_rows_csv: cz-26-27|regular-season|Czech Republic|AMIX Florbal MB|17|14|20|34|6||cz-26-27|cup|Czech Republic|AMIX Florbal MB|1|0|0|0|0||cc-26-27|tournament|IFF Champions Cup|AMIX Florbal MB|1|2|0|2|0||cz-25-26|playoffs|Czech Republic|Předvýběr.CZ Florbal MB|8|5|2|7|6||cz-25-26|regular-season|Czech Republic|Předvýběr.CZ Florbal MB|21|18|14|32|0
+assists: 20
+games: 17
+goals: 14
 penalties: 3
 phase: regular-season
 pim: 6
-points: 32
+points: 34
 rank: 7
 season: cz-26-27

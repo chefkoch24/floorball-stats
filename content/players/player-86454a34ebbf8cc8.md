@@ -1,4 +1,4 @@
-Date: 2026-12-28
+Date: 2026-12-29
 Title: Vlastimil Kolman
 Category: players
 Slug: player-86454a34ebbf8cc8
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 0
-rank: 386
+rank: 393
 season: cz-26-27

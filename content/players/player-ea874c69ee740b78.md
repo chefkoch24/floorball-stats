@@ -1,4 +1,4 @@
-Date: 2026-12-28
+Date: 2026-12-29
 Title: Adam Tůma
 Category: players
 Slug: player-ea874c69ee740b78
@@ -49,5 +49,5 @@ penalties: 4
 phase: regular-season
 pim: 8
 points: 5
-rank: 145
+rank: 148
 season: cz-26-27

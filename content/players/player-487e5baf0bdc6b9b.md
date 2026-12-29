@@ -1,4 +1,4 @@
-Date: 2026-12-28
+Date: 2026-12-29
 Title: Patriks Bliska
 Category: players
 Slug: player-487e5baf0bdc6b9b

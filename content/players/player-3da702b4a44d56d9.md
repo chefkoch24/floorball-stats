@@ -1,4 +1,4 @@
-Date: 2026-12-28
+Date: 2026-12-29
 Title: Matyáš Velc
 Category: players
 Slug: player-3da702b4a44d56d9
@@ -49,5 +49,5 @@ penalties: 1
 phase: regular-season
 pim: 2
 points: 1
-rank: 238
+rank: 242
 season: cz-26-27

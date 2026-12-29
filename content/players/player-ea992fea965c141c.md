@@ -1,4 +1,4 @@
-Date: 2026-12-28
+Date: 2026-12-29
 Title: Isabella Andersson
 Category: players
 Slug: player-ea992fea965c141c

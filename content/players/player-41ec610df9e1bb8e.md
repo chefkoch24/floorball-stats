@@ -1,4 +1,4 @@
-Date: 2026-12-28
+Date: 2026-12-29
 Title: Vojtěch Murín
 Category: players
 Slug: player-41ec610df9e1bb8e
@@ -11,15 +11,15 @@ season_count: 2
 current_season: cz-26-27
 current_season_is_tournament: no
 previous_season: cz-25-26
-current_games: 10
+current_games: 11
 current_goals: 8
-current_assists: 4
-current_points: 12
+current_assists: 5
+current_points: 13
 current_pim: 4
-regular_games: 10
+regular_games: 11
 regular_goals: 8
-regular_assists: 4
-regular_points: 12
+regular_assists: 5
+regular_points: 13
 regular_pim: 4
 playoff_games: 0
 playoff_goals: 0
@@ -36,18 +36,18 @@ previous_goals: 5
 previous_assists: 4
 previous_points: 9
 previous_pim: 8
-career_games: 35
+career_games: 36
 career_goals: 13
-career_assists: 8
-career_points: 21
+career_assists: 9
+career_points: 22
 career_pim: 12
-history_rows_csv: cz-26-27|regular-season|Czech Republic|FBC ČPP MPL STAVEBNINY OSTRAVA|10|8|4|12|4||cz-25-26|playoffs|Czech Republic|FBC ČPP Bystroň Group OSTRAVA|2|0|0|0|2||cz-25-26|regular-season|Czech Republic|FBC ČPP Bystroň Group OSTRAVA|23|5|4|9|6
-assists: 4
-games: 10
+history_rows_csv: cz-26-27|regular-season|Czech Republic|FBC ČPP MPL STAVEBNINY OSTRAVA|11|8|5|13|4||cz-25-26|playoffs|Czech Republic|FBC ČPP Bystroň Group OSTRAVA|2|0|0|0|2||cz-25-26|regular-season|Czech Republic|FBC ČPP Bystroň Group OSTRAVA|23|5|4|9|6
+assists: 5
+games: 11
 goals: 8
 penalties: 2
 phase: regular-season
 pim: 4
-points: 12
-rank: 72
+points: 13
+rank: 68
 season: cz-26-27

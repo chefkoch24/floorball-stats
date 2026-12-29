@@ -1,4 +1,4 @@
-Date: 2026-12-28
+Date: 2026-12-29
 Title: Jakub Procházka C
 Category: players
 Slug: player-911e638ed0c315da
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 0
-rank: 296
+rank: 302
 season: cz-26-27

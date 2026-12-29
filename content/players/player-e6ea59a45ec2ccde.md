@@ -1,4 +1,4 @@
-Date: 2026-12-28
+Date: 2026-12-29
 Title: Sophie Baruth
 Category: players
 Slug: player-e6ea59a45ec2ccde

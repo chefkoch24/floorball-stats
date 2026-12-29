@@ -1,4 +1,4 @@
-Date: 2026-12-28
+Date: 2026-12-29
 Title: Jan Sitora
 Category: players
 Slug: player-a3b647bfafa33350
@@ -49,5 +49,5 @@ penalties: 3
 phase: regular-season
 pim: 6
 points: 7
-rank: 116
+rank: 118
 season: cz-26-27

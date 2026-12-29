@@ -1,4 +1,4 @@
-Date: 2026-12-28
+Date: 2026-12-29
 Title: Filip Forman
 Category: players
 Slug: player-2cf4db881ec2143f
@@ -11,15 +11,15 @@ season_count: 4
 current_season: cz-26-27
 current_season_is_tournament: no
 previous_season: cz-25-26
-current_games: 12
-current_goals: 11
-current_assists: 22
-current_points: 33
+current_games: 13
+current_goals: 13
+current_assists: 24
+current_points: 37
 current_pim: 8
-regular_games: 12
-regular_goals: 11
-regular_assists: 22
-regular_points: 33
+regular_games: 13
+regular_goals: 13
+regular_assists: 24
+regular_points: 37
 regular_pim: 8
 playoff_games: 0
 playoff_goals: 0
@@ -36,18 +36,18 @@ previous_goals: 29
 previous_assists: 41
 previous_points: 70
 previous_pim: 12
-career_games: 52
-career_goals: 42
-career_assists: 64
-career_points: 106
+career_games: 53
+career_goals: 44
+career_assists: 66
+career_points: 110
 career_pim: 22
-history_rows_csv: cz-26-27|regular-season|Czech Republic|HDT.cz Florbal Vary Bohemians|12|11|22|33|8||cz-25-26|playoffs|Czech Republic|HDT.cz Florbal Vary Bohemians|10|8|10|18|6||cz-25-26|regular-season|Czech Republic|HDT.cz Florbal Vary Bohemians|21|21|31|52|6||wfc-2026|tournament|IFF WFC|Czechia|3|0|0|0|0||wfc-2024|tournament|IFF WFC|Czechia|6|2|1|3|2
-assists: 22
-games: 12
-goals: 11
+history_rows_csv: cz-26-27|regular-season|Czech Republic|HDT.cz Florbal Vary Bohemians|13|13|24|37|8||cz-25-26|playoffs|Czech Republic|HDT.cz Florbal Vary Bohemians|10|8|10|18|6||cz-25-26|regular-season|Czech Republic|HDT.cz Florbal Vary Bohemians|21|21|31|52|6||wfc-2026|tournament|IFF WFC|Czechia|3|0|0|0|0||wfc-2024|tournament|IFF WFC|Czechia|6|2|1|3|2
+assists: 24
+games: 13
+goals: 13
 penalties: 4
 phase: regular-season
 pim: 8
-points: 33
-rank: 5
+points: 37
+rank: 3
 season: cz-26-27

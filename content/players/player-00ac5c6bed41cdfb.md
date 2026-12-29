@@ -1,4 +1,4 @@
-Date: 2026-12-28
+Date: 2026-12-29
 Title: Deniss Afanasjevs
 Category: players
 Slug: player-00ac5c6bed41cdfb

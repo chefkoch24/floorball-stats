@@ -1,4 +1,4 @@
-Date: 2027-01-09
+Date: 2027-01-11
 Title: 1308226-gc-system-bulldogs-brno-vs-fat-pipe-florbal-chodov
 Category: czw-26-27-regular-season, game
 Slug: 1308226-gc-system-bulldogs-brno-vs-fat-pipe-florbal-chodov-czw-26-27-regular-season
@@ -78,8 +78,8 @@ timeline_diffs_csv: 0
 timeline_home_goals_csv: 0
 timeline_max_minute: 60.0
 timeline_minutes_csv: 0.0
-venue: Kategorie II SH SportPoint Brno
-venue_address: Střední 595/26 Brno
+venue: Kategorie I STAREZ ARÉNA VODOVA Hala 2
+venue_address: Vodova 336/108 Brno
 home_away_points: 0
 home_boxplay: 0
 home_boxplay_efficiency: n.a.

@@ -1,4 +1,4 @@
-Date: 2026-12-28
+Date: 2026-12-29
 Title: Aleksander Bogataj
 Category: players
 Slug: player-df97061b568abe26

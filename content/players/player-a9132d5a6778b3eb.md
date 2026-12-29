@@ -1,4 +1,4 @@
-Date: 2026-12-28
+Date: 2026-12-29
 Title: Sebastián Hachlica
 Category: players
 Slug: player-a9132d5a6778b3eb
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 0
-rank: 374
+rank: 381
 season: cz-26-27

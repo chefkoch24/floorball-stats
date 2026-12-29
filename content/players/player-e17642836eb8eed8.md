@@ -1,4 +1,4 @@
-Date: 2026-12-28
+Date: 2026-12-29
 Title: Mattia Schmied
 Category: players
 Slug: player-e17642836eb8eed8

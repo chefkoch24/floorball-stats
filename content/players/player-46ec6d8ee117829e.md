@@ -1,4 +1,4 @@
-Date: 2026-12-28
+Date: 2026-12-29
 Title: Max Kiener
 Category: players
 Slug: player-46ec6d8ee117829e

@@ -1,4 +1,4 @@
-Date: 2026-12-28
+Date: 2026-12-29
 Title: Sedliak Matej
 Category: players
 Slug: player-f221c257cccb32cc

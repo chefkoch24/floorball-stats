@@ -1,4 +1,4 @@
-Date: 2026-12-28
+Date: 2026-12-29
 Title: Julian Langfeldt
 Category: players
 Slug: player-d3b34c638cc827d2

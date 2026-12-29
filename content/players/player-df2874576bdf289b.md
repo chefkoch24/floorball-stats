@@ -1,4 +1,4 @@
-Date: 2026-12-28
+Date: 2026-12-29
 Title: Vladimír Trčka
 Category: players
 Slug: player-df2874576bdf289b
@@ -11,12 +11,12 @@ season_count: 2
 current_season: cz-26-27
 current_season_is_tournament: no
 previous_season: cz-25-26
-current_games: 17
+current_games: 18
 current_goals: 6
 current_assists: 12
 current_points: 18
 current_pim: 0
-regular_games: 14
+regular_games: 15
 regular_goals: 4
 regular_assists: 10
 regular_points: 14
@@ -36,18 +36,18 @@ previous_goals: 19
 previous_assists: 30
 previous_points: 49
 previous_pim: 4
-career_games: 48
+career_games: 49
 career_goals: 23
 career_assists: 40
 career_points: 63
 career_pim: 4
-history_rows_csv: cz-26-27|regular-season|Czech Republic|FBC Liberec|14|4|10|14|0||cz-26-27|cup|Czech Republic|FBC Liberec|3|2|2|4|0||cz-25-26|regular-season|Czech Republic|FBC Liberec|34|19|30|49|4
+history_rows_csv: cz-26-27|regular-season|Czech Republic|FBC Liberec|15|4|10|14|0||cz-26-27|cup|Czech Republic|FBC Liberec|3|2|2|4|0||cz-25-26|regular-season|Czech Republic|FBC Liberec|34|19|30|49|4
 assists: 10
-games: 14
+games: 15
 goals: 4
 penalties: 0
 phase: regular-season
 pim: 0
 points: 14
-rank: 62
+rank: 66
 season: cz-26-27

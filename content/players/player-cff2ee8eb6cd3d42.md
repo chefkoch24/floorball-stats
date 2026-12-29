@@ -1,4 +1,4 @@
-Date: 2026-12-28
+Date: 2026-12-29
 Title: Matias Kyykoski
 Category: players
 Slug: player-cff2ee8eb6cd3d42
@@ -11,15 +11,15 @@ season_count: 2
 current_season: cz-26-27
 current_season_is_tournament: no
 previous_season: 25-26
-current_games: 17
-current_goals: 3
+current_games: 18
+current_goals: 4
 current_assists: 3
-current_points: 6
+current_points: 7
 current_pim: 0
-regular_games: 14
-regular_goals: 3
+regular_games: 15
+regular_goals: 4
 regular_assists: 2
-regular_points: 5
+regular_points: 6
 regular_pim: 0
 playoff_games: 0
 playoff_goals: 0
@@ -36,18 +36,18 @@ previous_goals: 13
 previous_assists: 9
 previous_points: 22
 previous_pim: 8
-career_games: 36
-career_goals: 16
+career_games: 37
+career_goals: 17
 career_assists: 11
-career_points: 27
+career_points: 28
 career_pim: 8
-history_rows_csv: cz-26-27|regular-season|Czech Republic|FBC ČLT Česká Lípa|14|3|2|5|0||cz-26-27|cup|Czech Republic|FBC ČLT Česká Lípa / FBC Česká Lípa / FBC ČLT Česká Lípa|3|0|1|1|0||25-26|playoffs|Germany|Floor Fighters Chemnitz|3|1|2|3|0||25-26|regular-season|Germany|Floor Fighters Chemnitz|19|12|7|19|8
+history_rows_csv: cz-26-27|regular-season|Czech Republic|FBC ČLT Česká Lípa|15|4|2|6|0||cz-26-27|cup|Czech Republic|FBC ČLT Česká Lípa / FBC Česká Lípa / FBC ČLT Česká Lípa|3|0|1|1|0||25-26|playoffs|Germany|Floor Fighters Chemnitz|3|1|2|3|0||25-26|regular-season|Germany|Floor Fighters Chemnitz|19|12|7|19|8
 assists: 2
-games: 14
-goals: 3
+games: 15
+goals: 4
 penalties: 0
 phase: regular-season
 pim: 0
-points: 5
-rank: 153
+points: 6
+rank: 140
 season: cz-26-27

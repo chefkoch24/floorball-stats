@@ -1,4 +1,4 @@
-Date: 2026-12-28
+Date: 2026-12-29
 Title: Lukáš Rada
 Category: players
 Slug: player-41733fe396f71eff
@@ -11,12 +11,12 @@ season_count: 2
 current_season: cz-26-27
 current_season_is_tournament: no
 previous_season: cz-25-26
-current_games: 17
+current_games: 18
 current_goals: 5
 current_assists: 9
 current_points: 14
 current_pim: 4
-regular_games: 13
+regular_games: 14
 regular_goals: 4
 regular_assists: 7
 regular_points: 11
@@ -36,18 +36,18 @@ previous_goals: 17
 previous_assists: 10
 previous_points: 27
 previous_pim: 2
-career_games: 45
+career_games: 46
 career_goals: 21
 career_assists: 17
 career_points: 38
 career_pim: 4
-history_rows_csv: cz-26-27|regular-season|Czech Republic|HDT.cz Florbal Vary Bohemians|13|4|7|11|2||cz-26-27|cup|Czech Republic|HDT.cz Florbal Vary Bohemians / HDT.cz Florbal Vary Bohemians / Florbal Sokolov|4|1|2|3|2||cz-25-26|playoffs|Czech Republic|HDT.cz Florbal Vary Bohemians|7|1|1|2|2||cz-25-26|regular-season|Czech Republic|HDT.cz Florbal Vary Bohemians|25|16|9|25|0
+history_rows_csv: cz-26-27|regular-season|Czech Republic|HDT.cz Florbal Vary Bohemians|14|4|7|11|2||cz-26-27|cup|Czech Republic|HDT.cz Florbal Vary Bohemians / HDT.cz Florbal Vary Bohemians / Florbal Sokolov|4|1|2|3|2||cz-25-26|playoffs|Czech Republic|HDT.cz Florbal Vary Bohemians|7|1|1|2|2||cz-25-26|regular-season|Czech Republic|HDT.cz Florbal Vary Bohemians|25|16|9|25|0
 assists: 7
-games: 13
+games: 14
 goals: 4
 penalties: 1
 phase: regular-season
 pim: 2
 points: 11
-rank: 88
+rank: 90
 season: cz-26-27

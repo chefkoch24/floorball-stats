@@ -1,4 +1,4 @@
-Date: 2026-12-28
+Date: 2026-12-29
 Title: Alex Kubala
 Category: players
 Slug: player-33ac3a6342f8dc8b
@@ -11,12 +11,12 @@ season_count: 2
 current_season: cz-26-27
 current_season_is_tournament: no
 previous_season: cz-25-26
-current_games: 15
+current_games: 16
 current_goals: 6
 current_assists: 0
 current_points: 6
 current_pim: 0
-regular_games: 15
+regular_games: 16
 regular_goals: 6
 regular_assists: 0
 regular_points: 6
@@ -36,18 +36,18 @@ previous_goals: 0
 previous_assists: 0
 previous_points: 0
 previous_pim: 0
-career_games: 21
+career_games: 22
 career_goals: 6
 career_assists: 0
 career_points: 6
 career_pim: 0
-history_rows_csv: cz-26-27|regular-season|Czech Republic|FAT PIPE FLORBAL CHODOV|15|6|0|6|0||cz-25-26|regular-season|Czech Republic|FAT PIPE FLORBAL CHODOV|6|0|0|0|0
+history_rows_csv: cz-26-27|regular-season|Czech Republic|FAT PIPE FLORBAL CHODOV|16|6|0|6|0||cz-25-26|regular-season|Czech Republic|FAT PIPE FLORBAL CHODOV|6|0|0|0|0
 assists: 0
-games: 15
+games: 16
 goals: 6
 penalties: 0
 phase: regular-season
 pim: 0
 points: 6
-rank: 133
+rank: 134
 season: cz-26-27

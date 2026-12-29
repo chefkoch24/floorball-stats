@@ -1,4 +1,4 @@
-Date: 2026-12-28
+Date: 2026-12-29
 Title: Viggo Wallin
 Category: players
 Slug: player-aa5e5a369858feb4

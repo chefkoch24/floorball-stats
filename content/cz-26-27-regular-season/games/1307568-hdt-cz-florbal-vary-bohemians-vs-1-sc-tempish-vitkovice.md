@@ -333,7 +333,7 @@ home_pregame_points_against_fbc_cpp_mpl_stavebniny_ostrava: 3
 home_pregame_points_against_fbc_liberec: 3
 home_pregame_points_against_fbs_hummel_hattrick_brno: 3
 home_pregame_points_against_florbal_usti: 3
-home_pregame_points_against_kanonyri_kladno: 3
+home_pregame_points_against_kanonyri_kladno: 6
 home_pregame_points_against_tatran_stresovice: 0
 home_pregame_points_max_difference_2: 0
 home_pregame_points_more_2_difference: 17

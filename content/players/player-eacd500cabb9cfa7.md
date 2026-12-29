@@ -1,4 +1,4 @@
-Date: 2026-12-28
+Date: 2026-12-29
 Title: Michal Pešák
 Category: players
 Slug: player-eacd500cabb9cfa7
@@ -49,5 +49,5 @@ penalties: 1
 phase: regular-season
 pim: 2
 points: 1
-rank: 259
+rank: 263
 season: cz-26-27

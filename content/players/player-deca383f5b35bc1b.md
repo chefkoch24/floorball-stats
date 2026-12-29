@@ -1,4 +1,4 @@
-Date: 2026-12-28
+Date: 2026-12-29
 Title: Josef Juha
 Category: players
 Slug: player-deca383f5b35bc1b
@@ -11,12 +11,12 @@ season_count: 2
 current_season: cz-26-27
 current_season_is_tournament: no
 previous_season: fi-25-26
-current_games: 9
+current_games: 10
 current_goals: 3
 current_assists: 2
 current_points: 5
 current_pim: 2
-regular_games: 7
+regular_games: 8
 regular_goals: 0
 regular_assists: 2
 regular_points: 2
@@ -36,18 +36,18 @@ previous_goals: 0
 previous_assists: 3
 previous_points: 3
 previous_pim: 0
-career_games: 10
+career_games: 11
 career_goals: 0
 career_assists: 5
 career_points: 5
 career_pim: 2
-history_rows_csv: cz-26-27|regular-season|Czech Republic|Kanonýři Kladno|7|0|2|2|2||cz-26-27|cup|Czech Republic|Kanonýři Kladno|2|3|0|3|0||fi-25-26|regular-season|Finland|EräViikingit|3|0|3|3|0
+history_rows_csv: cz-26-27|regular-season|Czech Republic|Kanonýři Kladno|8|0|2|2|2||cz-26-27|cup|Czech Republic|Kanonýři Kladno|2|3|0|3|0||fi-25-26|regular-season|Finland|EräViikingit|3|0|3|3|0
 assists: 2
-games: 7
+games: 8
 goals: 0
 penalties: 1
 phase: regular-season
 pim: 2
 points: 2
-rank: 225
+rank: 228
 season: cz-26-27

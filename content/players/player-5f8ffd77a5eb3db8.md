@@ -1,4 +1,4 @@
-Date: 2026-12-28
+Date: 2026-12-29
 Title: Jan Procházka
 Category: players
 Slug: player-5f8ffd77a5eb3db8
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 8
-rank: 113
+rank: 114
 season: cz-26-27

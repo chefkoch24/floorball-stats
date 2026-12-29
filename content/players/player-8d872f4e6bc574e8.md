@@ -1,4 +1,4 @@
-Date: 2026-12-28
+Date: 2026-12-29
 Title: Nathalie Spichiger
 Category: players
 Slug: player-8d872f4e6bc574e8

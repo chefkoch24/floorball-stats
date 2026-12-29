@@ -1,4 +1,4 @@
-Date: 2026-12-28
+Date: 2026-12-29
 Title: Reinis Kalniņš
 Category: players
 Slug: player-3afe97ee1d505a37

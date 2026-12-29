@@ -1,4 +1,4 @@
-Date: 2026-12-28
+Date: 2026-12-29
 Title: Matěj Pěnička
 Category: players
 Slug: player-530cfcebd3542ba0
@@ -11,15 +11,15 @@ season_count: 2
 current_season: cz-26-27
 current_season_is_tournament: no
 previous_season: cz-25-26
-current_games: 15
-current_goals: 16
-current_assists: 17
-current_points: 33
+current_games: 16
+current_goals: 17
+current_assists: 18
+current_points: 35
 current_pim: 2
-regular_games: 15
-regular_goals: 16
-regular_assists: 17
-regular_points: 33
+regular_games: 16
+regular_goals: 17
+regular_assists: 18
+regular_points: 35
 regular_pim: 2
 playoff_games: 0
 playoff_goals: 0
@@ -36,18 +36,18 @@ previous_goals: 31
 previous_assists: 15
 previous_points: 46
 previous_pim: 4
-career_games: 46
-career_goals: 47
-career_assists: 32
-career_points: 79
+career_games: 47
+career_goals: 48
+career_assists: 33
+career_points: 81
 career_pim: 6
-history_rows_csv: cz-26-27|regular-season|Czech Republic|FAT PIPE FLORBAL CHODOV|15|16|17|33|2||cz-25-26|playoffs|Czech Republic|FAT PIPE FLORBAL CHODOV|5|3|2|5|0||cz-25-26|regular-season|Czech Republic|FAT PIPE FLORBAL CHODOV|26|28|13|41|4
-assists: 17
-games: 15
-goals: 16
+history_rows_csv: cz-26-27|regular-season|Czech Republic|FAT PIPE FLORBAL CHODOV|16|17|18|35|2||cz-25-26|playoffs|Czech Republic|FAT PIPE FLORBAL CHODOV|5|3|2|5|0||cz-25-26|regular-season|Czech Republic|FAT PIPE FLORBAL CHODOV|26|28|13|41|4
+assists: 18
+games: 16
+goals: 17
 penalties: 1
 phase: regular-season
 pim: 2
-points: 33
-rank: 4
+points: 35
+rank: 5
 season: cz-26-27

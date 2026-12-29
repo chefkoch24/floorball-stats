@@ -1,4 +1,4 @@
-Date: 2026-12-28
+Date: 2026-12-29
 Title: Dominik Novák
 Category: players
 Slug: player-508dc8c6fb79a6c6
@@ -11,12 +11,12 @@ season_count: 1
 current_season: cz-26-27
 current_season_is_tournament: no
 previous_season: n.a.
-current_games: 14
+current_games: 15
 current_goals: 4
 current_assists: 2
 current_points: 6
 current_pim: 4
-regular_games: 14
+regular_games: 15
 regular_goals: 4
 regular_assists: 2
 regular_points: 6
@@ -36,18 +36,18 @@ previous_goals: 0
 previous_assists: 0
 previous_points: 0
 previous_pim: 0
-career_games: 14
+career_games: 15
 career_goals: 4
 career_assists: 2
 career_points: 6
 career_pim: 4
-history_rows_csv: cz-26-27|regular-season|Czech Republic|Bulldogs Brno|14|4|2|6|4
+history_rows_csv: cz-26-27|regular-season|Czech Republic|Bulldogs Brno|15|4|2|6|4
 assists: 2
-games: 14
+games: 15
 goals: 4
 penalties: 2
 phase: regular-season
 pim: 4
 points: 6
-rank: 135
+rank: 137
 season: cz-26-27

@@ -1,4 +1,4 @@
-Date: 2026-12-28
+Date: 2026-12-29
 Title: Hobbe Janefrid
 Category: players
 Slug: player-ac79fb3a81d4b503

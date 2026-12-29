@@ -1,4 +1,4 @@
-Date: 2026-12-28
+Date: 2026-12-29
 Title: Michal Valachovič
 Category: players
 Slug: player-74d37c3d3cc54fba
@@ -11,16 +11,16 @@ season_count: 1
 current_season: cz-26-27
 current_season_is_tournament: no
 previous_season: n.a.
-current_games: 14
+current_games: 15
 current_goals: 10
 current_assists: 3
 current_points: 13
-current_pim: 2
-regular_games: 14
+current_pim: 4
+regular_games: 15
 regular_goals: 10
 regular_assists: 3
 regular_points: 13
-regular_pim: 2
+regular_pim: 4
 playoff_games: 0
 playoff_goals: 0
 playoff_assists: 0
@@ -36,18 +36,18 @@ previous_goals: 0
 previous_assists: 0
 previous_points: 0
 previous_pim: 0
-career_games: 14
+career_games: 15
 career_goals: 10
 career_assists: 3
 career_points: 13
-career_pim: 2
-history_rows_csv: cz-26-27|regular-season|Czech Republic|Bulldogs Brno|14|10|3|13|2
+career_pim: 4
+history_rows_csv: cz-26-27|regular-season|Czech Republic|Bulldogs Brno|15|10|3|13|4
 assists: 3
-games: 14
+games: 15
 goals: 10
-penalties: 1
+penalties: 2
 phase: regular-season
-pim: 2
+pim: 4
 points: 13
-rank: 63
+rank: 67
 season: cz-26-27

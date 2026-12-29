@@ -1,4 +1,4 @@
-Date: 2026-12-28
+Date: 2026-12-29
 Title: Daniel Štěrba
 Category: players
 Slug: player-a603b94d68e79eb0
@@ -11,12 +11,12 @@ season_count: 2
 current_season: cz-26-27
 current_season_is_tournament: no
 previous_season: cz-25-26
-current_games: 18
+current_games: 19
 current_goals: 5
 current_assists: 9
 current_points: 14
 current_pim: 4
-regular_games: 14
+regular_games: 15
 regular_goals: 2
 regular_assists: 8
 regular_points: 10
@@ -36,18 +36,18 @@ previous_goals: 10
 previous_assists: 8
 previous_points: 18
 previous_pim: 4
-career_games: 42
+career_games: 43
 career_goals: 12
 career_assists: 16
 career_points: 28
 career_pim: 8
-history_rows_csv: cz-26-27|regular-season|Czech Republic|FBC ČLT Česká Lípa|14|2|8|10|4||cz-26-27|cup|Czech Republic|FBC ČLT Česká Lípa / FBC Česká Lípa / FBC Česká Lípa / FBC ČLT Česká Lípa|4|3|1|4|0||cz-25-26|playoffs|Czech Republic|FBC 4CLEAN Česká Lípa|3|3|2|5|0||cz-25-26|regular-season|Czech Republic|FBC 4CLEAN Česká Lípa|25|7|6|13|4
+history_rows_csv: cz-26-27|regular-season|Czech Republic|FBC ČLT Česká Lípa|15|2|8|10|4||cz-26-27|cup|Czech Republic|FBC ČLT Česká Lípa / FBC Česká Lípa / FBC Česká Lípa / FBC ČLT Česká Lípa|4|3|1|4|0||cz-25-26|playoffs|Czech Republic|FBC 4CLEAN Česká Lípa|3|3|2|5|0||cz-25-26|regular-season|Czech Republic|FBC 4CLEAN Česká Lípa|25|7|6|13|4
 assists: 8
-games: 14
+games: 15
 goals: 2
 penalties: 2
 phase: regular-season
 pim: 4
 points: 10
-rank: 94
+rank: 97
 season: cz-26-27

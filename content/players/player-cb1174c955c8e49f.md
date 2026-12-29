@@ -1,4 +1,4 @@
-Date: 2026-12-28
+Date: 2026-12-29
 Title: Setti Roimela
 Category: players
 Slug: player-cb1174c955c8e49f

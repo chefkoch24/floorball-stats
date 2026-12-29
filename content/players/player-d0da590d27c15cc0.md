@@ -1,4 +1,4 @@
-Date: 2026-12-28
+Date: 2026-12-29
 Title: Matěj Čelakovský
 Category: players
 Slug: player-d0da590d27c15cc0
@@ -49,5 +49,5 @@ penalties: 1
 phase: regular-season
 pim: 2
 points: 5
-rank: 148
+rank: 151
 season: cz-26-27

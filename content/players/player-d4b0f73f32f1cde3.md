@@ -1,4 +1,4 @@
-Date: 2026-12-28
+Date: 2026-12-29
 Title: Ellen Nyman
 Category: players
 Slug: player-d4b0f73f32f1cde3

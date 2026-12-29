@@ -1,4 +1,4 @@
-Date: 2026-12-28
+Date: 2026-12-29
 Title: Jiří Curney
 Category: players
 Slug: player-c8b838bb04b6a09f
@@ -11,12 +11,12 @@ season_count: 2
 current_season: cz-26-27
 current_season_is_tournament: no
 previous_season: cz-25-26
-current_games: 17
+current_games: 18
 current_goals: 16
 current_assists: 23
 current_points: 39
 current_pim: 2
-regular_games: 14
+regular_games: 15
 regular_goals: 14
 regular_assists: 16
 regular_points: 30
@@ -36,14 +36,14 @@ previous_goals: 33
 previous_assists: 24
 previous_points: 57
 previous_pim: 4
-career_games: 50
+career_games: 51
 career_goals: 47
 career_assists: 40
 career_points: 87
 career_pim: 6
-history_rows_csv: cz-26-27|regular-season|Czech Republic|ACEMA Sparta Praha|14|14|16|30|2||cz-26-27|cup|Czech Republic|ACEMA Sparta Praha|3|2|7|9|0||cz-25-26|playoffs|Czech Republic|ACEMA Sparta Praha|10|9|4|13|0||cz-25-26|regular-season|Czech Republic|ACEMA Sparta Praha|26|24|20|44|4
+history_rows_csv: cz-26-27|regular-season|Czech Republic|ACEMA Sparta Praha|15|14|16|30|2||cz-26-27|cup|Czech Republic|ACEMA Sparta Praha|3|2|7|9|0||cz-25-26|playoffs|Czech Republic|ACEMA Sparta Praha|10|9|4|13|0||cz-25-26|regular-season|Czech Republic|ACEMA Sparta Praha|26|24|20|44|4
 assists: 16
-games: 14
+games: 15
 goals: 14
 penalties: 1
 phase: regular-season
