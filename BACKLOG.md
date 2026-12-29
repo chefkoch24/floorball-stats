@@ -22,7 +22,6 @@ Reach work that Claude can do alone. Details: [SEO plan](docs/features/seo.md). 
 
 ### P2: next
 
-- [ ] Drop `game_stats_backup_20261228` in Neon (42 MB) after one good nightly run with the rebuilt table; needs Felix's go-ahead · S · [runbook](docs/operations/postgres-column-limit.md)
 - [ ] Mobile layout leftovers: league pages are about 20,000 px long on a phone (decide which sections to collapse), the player career table and the playoff bracket scroll sideways. Schedules, crests, game events, player list and WFC hub are done, see Done · M · [concept](docs/features/mobile-layout.md)
 - [ ] Search for games: players, teams and leagues/cups are searchable in scopes; games are not (search by team pair or date). Decide first whether people look for games by name · S to M
 - [ ] Share images for past seasons and for players without a club logo: today only current-season games, teams, leagues and players with a logo have their own `og:image`, the rest gets `og/default.png` · S, low reach
@@ -95,6 +94,7 @@ Not yet planned. Move an idea into **Open** (with a concept doc if it is bigger 
 - [x] Offense and defense ratings: goals for and against per game against an average opponent, from a Poisson goal model (Maher) per league season with two prior games per team, shootout goals left out (`src/team_ratings.py`, `tests/test_team_ratings.py`); league pages show a scatter and table (Off, Def, Net with ranks), team pages two KPIs, explained on the stats page (`#team-ratings`)
 - [x] Player page: powerplay and shorthanded goals as KPIs, game log (result, own goals/assists/points per game) with filter by league/cup and season
 - [x] Search for Players in the player list
+- [x] Dropped `game_stats_backup_20261228` in Neon on 2026-12-29, after the nightly runs and the Czech refresh of 2026-12-28 succeeded with the rebuilt table; the database went from 121 to 79 MB ([runbook](docs/operations/postgres-column-limit.md))
 - [x] Rebuilt `game_stats` in Neon without the per-opponent columns on 2026-12-28: 1598 to 454 columns, all 3918 rows and payloads unchanged ([runbook](docs/operations/postgres-column-limit.md))
 - [x] Swedish player rankings (SSL men and women) from the season totals of ssl.se, since goal events are missing from November 2026 on (`fetch_player_totals` in `src/scrape_sweden_ssl.py`, see README "Sweden (ssl.se API)")
 - [x] No false zeros for games with only a final score: game reports show a notice, averages count only games with events, league, team, player and head-to-head pages say how many games have details, and PP/SH goals on player pages count the current season only
