@@ -1,6 +1,6 @@
 # Rebuild `game_stats` below the Postgres column limit
 
-> **Status:** done, rebuilt in Neon on 2026-12-28 (1598 to 454 columns). The backup `game_stats_backup_20261228` still has to be dropped · Code: `src/build_postgres.py`, `src/rebuild_postgres_table.py`
+> **Status:** done, rebuilt in Neon on 2026-12-28 (1598 to 454 columns). The backup `game_stats_backup_20261228` was dropped on 2026-12-29, so the undo below no longer applies to that rebuild · Code: `src/build_postgres.py`, `src/rebuild_postgres_table.py`
 
 Postgres allows 1600 columns per table. `game_stats` in Neon had 1598 on 2026-12-27, because `points_against` holds one value per opponent and each opponent got up to four columns.
 
