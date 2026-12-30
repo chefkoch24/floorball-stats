@@ -1,4 +1,4 @@
-Date: 2026-12-29
+Date: 2026-12-30
 Title: Samuli Junnila
 Category: players
 Slug: player-fa70c4eac009c5f0
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 18
-rank: 32
+rank: 33
 season: fi-26-27

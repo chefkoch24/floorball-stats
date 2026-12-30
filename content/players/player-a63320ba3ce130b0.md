@@ -1,4 +1,4 @@
-Date: 2026-12-29
+Date: 2026-12-30
 Title: Oskars Siliņš
 Category: players
 Slug: player-a63320ba3ce130b0
@@ -49,5 +49,5 @@ penalties: 2
 phase: regular-season
 pim: 4
 points: 11
-rank: 37
+rank: 38
 season: lv-26-27

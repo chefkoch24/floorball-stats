@@ -1,4 +1,4 @@
-Date: 2026-12-29
+Date: 2026-12-30
 Title: Shin Nakamura
 Category: players
 Slug: player-a77a0544d61b75be

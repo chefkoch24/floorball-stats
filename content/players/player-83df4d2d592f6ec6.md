@@ -1,4 +1,4 @@
-Date: 2026-12-29
+Date: 2026-12-30
 Title: Lukáš Holásek
 Category: players
 Slug: player-83df4d2d592f6ec6
@@ -49,5 +49,5 @@ penalties: 1
 phase: regular-season
 pim: 2
 points: 20
-rank: 27
+rank: 26
 season: cz-26-27

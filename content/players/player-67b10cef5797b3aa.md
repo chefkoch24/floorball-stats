@@ -1,4 +1,4 @@
-Date: 2026-12-29
+Date: 2026-12-30
 Title: Daniel Grézl
 Category: players
 Slug: player-67b10cef5797b3aa
@@ -49,5 +49,5 @@ penalties: 2
 phase: regular-season
 pim: 4
 points: 5
-rank: 149
+rank: 148
 season: cz-26-27

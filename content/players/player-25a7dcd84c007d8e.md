@@ -1,4 +1,4 @@
-Date: 2026-12-29
+Date: 2026-12-30
 Title: Lev Kliment
 Category: players
 Slug: player-25a7dcd84c007d8e
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 0
-rank: 320
+rank: 319
 season: cz-26-27

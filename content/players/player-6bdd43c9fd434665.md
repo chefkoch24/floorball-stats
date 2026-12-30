@@ -1,4 +1,4 @@
-Date: 2026-12-29
+Date: 2026-12-30
 Title: Lars Wombacher
 Category: players
 Slug: player-6bdd43c9fd434665

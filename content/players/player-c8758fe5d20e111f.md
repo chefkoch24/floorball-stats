@@ -1,4 +1,4 @@
-Date: 2026-12-29
+Date: 2026-12-30
 Title: Aron Roselli
 Category: players
 Slug: player-c8758fe5d20e111f

@@ -1,4 +1,4 @@
-Date: 2026-12-29
+Date: 2026-12-30
 Title: Jan Blažek
 Category: players
 Slug: player-de29a321cbfff189
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 0
-rank: 305
+rank: 303
 season: cz-26-27

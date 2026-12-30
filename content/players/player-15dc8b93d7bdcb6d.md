@@ -1,4 +1,4 @@
-Date: 2026-12-29
+Date: 2026-12-30
 Title: Teppo Liukkonen
 Category: players
 Slug: player-15dc8b93d7bdcb6d

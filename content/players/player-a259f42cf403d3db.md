@@ -1,4 +1,4 @@
-Date: 2026-12-29
+Date: 2026-12-30
 Title: Tobias Klamt
 Category: players
 Slug: player-a259f42cf403d3db

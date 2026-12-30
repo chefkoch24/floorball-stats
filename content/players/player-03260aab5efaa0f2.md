@@ -1,4 +1,4 @@
-Date: 2026-12-29
+Date: 2026-12-30
 Title: Filip Neklan
 Category: players
 Slug: player-03260aab5efaa0f2
@@ -11,15 +11,15 @@ season_count: 2
 current_season: cz-26-27
 current_season_is_tournament: no
 previous_season: cz-25-26
-current_games: 16
-current_goals: 1
+current_games: 15
+current_goals: 0
 current_assists: 6
-current_points: 7
+current_points: 6
 current_pim: 4
-regular_games: 16
-regular_goals: 1
+regular_games: 15
+regular_goals: 0
 regular_assists: 6
-regular_points: 7
+regular_points: 6
 regular_pim: 4
 playoff_games: 0
 playoff_goals: 0
@@ -36,18 +36,18 @@ previous_goals: 3
 previous_assists: 9
 previous_points: 12
 previous_pim: 4
-career_games: 45
-career_goals: 4
+career_games: 44
+career_goals: 3
 career_assists: 15
-career_points: 19
+career_points: 18
 career_pim: 8
-history_rows_csv: cz-26-27|regular-season|Czech Republic|BA SOKOLI Pardubice|16|1|6|7|4||cz-25-26|playoffs|Czech Republic|BA SOKOLI Pardubice|6|0|4|4|2||cz-25-26|regular-season|Czech Republic|BA SOKOLI Pardubice|23|3|5|8|2
+history_rows_csv: cz-26-27|regular-season|Czech Republic|BA SOKOLI Pardubice|15|0|6|6|4||cz-25-26|playoffs|Czech Republic|BA SOKOLI Pardubice|6|0|4|4|2||cz-25-26|regular-season|Czech Republic|BA SOKOLI Pardubice|23|3|5|8|2
 assists: 6
-games: 16
-goals: 1
+games: 15
+goals: 0
 penalties: 2
 phase: regular-season
 pim: 4
-points: 7
-rank: 132
+points: 6
+rank: 145
 season: cz-26-27

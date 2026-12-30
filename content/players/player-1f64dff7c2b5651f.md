@@ -1,4 +1,4 @@
-Date: 2026-12-29
+Date: 2026-12-30
 Title: Juuso Kekki
 Category: players
 Slug: player-1f64dff7c2b5651f
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 11
-rank: 64
+rank: 65
 season: fi-26-27

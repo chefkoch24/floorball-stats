@@ -1,4 +1,4 @@
-Date: 2026-12-29
+Date: 2026-12-30
 Title: Aapo Lokasaari
 Category: players
 Slug: player-3a1ac2b7b569e781

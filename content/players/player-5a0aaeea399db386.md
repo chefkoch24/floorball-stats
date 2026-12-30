@@ -1,4 +1,4 @@
-Date: 2026-12-29
+Date: 2026-12-30
 Title: Māris Parts
 Category: players
 Slug: player-5a0aaeea399db386
@@ -11,12 +11,12 @@ season_count: 2
 current_season: lv-26-27
 current_season_is_tournament: no
 previous_season: lv-25-26
-current_games: 12
+current_games: 13
 current_goals: 1
 current_assists: 6
 current_points: 7
 current_pim: 4
-regular_games: 12
+regular_games: 13
 regular_goals: 1
 regular_assists: 6
 regular_points: 7
@@ -36,18 +36,18 @@ previous_goals: 5
 previous_assists: 2
 previous_points: 7
 previous_pim: 4
-career_games: 46
+career_games: 47
 career_goals: 6
 career_assists: 8
 career_points: 14
 career_pim: 8
-history_rows_csv: lv-26-27|regular-season|Latvia|Rubene|12|1|6|7|4||lv-25-26|playoffs|Latvia|Rubene|11|1|0|1|2||lv-25-26|regular-season|Latvia|Rubene|23|4|2|6|2
+history_rows_csv: lv-26-27|regular-season|Latvia|Rubene|13|1|6|7|4||lv-25-26|playoffs|Latvia|Rubene|11|1|0|1|2||lv-25-26|regular-season|Latvia|Rubene|23|4|2|6|2
 assists: 6
-games: 12
+games: 13
 goals: 1
 penalties: 2
 phase: regular-season
 pim: 4
 points: 7
-rank: 72
+rank: 74
 season: lv-26-27

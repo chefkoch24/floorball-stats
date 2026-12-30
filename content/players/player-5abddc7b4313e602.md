@@ -1,4 +1,4 @@
-Date: 2026-12-29
+Date: 2026-12-30
 Title: Henri Kukkonen
 Category: players
 Slug: player-5abddc7b4313e602
@@ -49,5 +49,5 @@ penalties: 2
 phase: regular-season
 pim: 4
 points: 10
-rank: 43
+rank: 44
 season: lv-26-27

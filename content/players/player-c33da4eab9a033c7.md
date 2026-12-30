@@ -1,4 +1,4 @@
-Date: 2026-12-29
+Date: 2026-12-30
 Title: Teppo Salo
 Category: players
 Slug: player-c33da4eab9a033c7
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 5
-rank: 162
+rank: 161
 season: cz-26-27

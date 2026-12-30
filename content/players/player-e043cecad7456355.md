@@ -1,4 +1,4 @@
-Date: 2026-12-29
+Date: 2026-12-30
 Title: Adam Filip Hrdlička
 Category: players
 Slug: player-e043cecad7456355
@@ -49,5 +49,5 @@ penalties: 2
 phase: regular-season
 pim: 4
 points: 5
-rank: 147
+rank: 146
 season: cz-26-27

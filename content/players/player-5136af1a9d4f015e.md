@@ -1,4 +1,4 @@
-Date: 2026-12-29
+Date: 2026-12-30
 Title: David Lichtwer
 Category: players
 Slug: player-5136af1a9d4f015e

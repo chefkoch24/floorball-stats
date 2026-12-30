@@ -322,7 +322,7 @@ home_pregame_points_after_second_period: 12
 home_pregame_points_after_third_period: 10
 home_pregame_points_against_eraviikingit: 6
 home_pregame_points_against_jymy: 6
-home_pregame_points_against_lasb: 6
+home_pregame_points_against_lasb: 9
 home_pregame_points_against_nokian_krp: 3
 home_pregame_points_against_ols: 2
 home_pregame_points_against_tps: 11

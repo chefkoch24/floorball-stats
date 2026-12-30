@@ -1,4 +1,4 @@
-Date: 2026-12-29
+Date: 2026-12-30
 Title: Anne Härtsch
 Category: players
 Slug: player-31ec4eb3847319fd

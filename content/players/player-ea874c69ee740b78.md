@@ -1,4 +1,4 @@
-Date: 2026-12-29
+Date: 2026-12-30
 Title: Adam Tůma
 Category: players
 Slug: player-ea874c69ee740b78
@@ -11,12 +11,12 @@ season_count: 2
 current_season: cz-26-27
 current_season_is_tournament: no
 previous_season: cz-25-26
-current_games: 15
+current_games: 14
 current_goals: 4
 current_assists: 1
 current_points: 5
 current_pim: 8
-regular_games: 15
+regular_games: 14
 regular_goals: 4
 regular_assists: 1
 regular_points: 5
@@ -36,18 +36,18 @@ previous_goals: 4
 previous_assists: 4
 previous_points: 8
 previous_pim: 4
-career_games: 31
+career_games: 30
 career_goals: 8
 career_assists: 5
 career_points: 13
 career_pim: 12
-history_rows_csv: cz-26-27|regular-season|Czech Republic|FBŠ Hummel Hattrick Brno|15|4|1|5|8||cz-25-26|regular-season|Czech Republic|FBŠ Hummel Hattrick Brno|16|4|4|8|4
+history_rows_csv: cz-26-27|regular-season|Czech Republic|FBŠ Hummel Hattrick Brno|14|4|1|5|8||cz-25-26|regular-season|Czech Republic|FBŠ Hummel Hattrick Brno|16|4|4|8|4
 assists: 1
-games: 15
+games: 14
 goals: 4
 penalties: 4
 phase: regular-season
 pim: 8
 points: 5
-rank: 148
+rank: 147
 season: cz-26-27

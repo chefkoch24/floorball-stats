@@ -1,4 +1,4 @@
-Date: 2026-12-29
+Date: 2026-12-30
 Title: David Horký
 Category: players
 Slug: player-ea63f51cf2db9768
@@ -49,5 +49,5 @@ penalties: 1
 phase: regular-season
 pim: 2
 points: 7
-rank: 125
+rank: 123
 season: cz-26-27

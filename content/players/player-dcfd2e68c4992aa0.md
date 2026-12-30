@@ -1,4 +1,4 @@
-Date: 2026-12-29
+Date: 2026-12-30
 Title: Til Robert Franke
 Category: players
 Slug: player-dcfd2e68c4992aa0

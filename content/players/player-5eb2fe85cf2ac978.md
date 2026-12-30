@@ -1,4 +1,4 @@
-Date: 2026-12-29
+Date: 2026-12-30
 Title: Eero Karjanlahti
 Category: players
 Slug: player-5eb2fe85cf2ac978
@@ -49,5 +49,5 @@ penalties: 1
 phase: regular-season
 pim: 2
 points: 10
-rank: 75
+rank: 77
 season: fi-26-27

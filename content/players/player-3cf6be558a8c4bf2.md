@@ -1,4 +1,4 @@
-Date: 2026-12-29
+Date: 2026-12-30
 Title: Matteo Schanz
 Category: players
 Slug: player-3cf6be558a8c4bf2

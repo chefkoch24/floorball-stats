@@ -1,4 +1,4 @@
-Date: 2026-12-29
+Date: 2026-12-30
 Title: Viljami Engman
 Category: players
 Slug: player-fb304f1f8b4ae101
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 3
-rank: 172
+rank: 173
 season: fi-26-27

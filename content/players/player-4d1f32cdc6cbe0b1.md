@@ -1,4 +1,4 @@
-Date: 2026-12-29
+Date: 2026-12-30
 Title: Rūdolfs Jānis Gremze
 Category: players
 Slug: player-4d1f32cdc6cbe0b1
@@ -49,5 +49,5 @@ penalties: 4
 phase: regular-season
 pim: 8
 points: 12
-rank: 35
+rank: 36
 season: lv-26-27

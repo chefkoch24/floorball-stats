@@ -1,4 +1,4 @@
-Date: 2026-12-29
+Date: 2026-12-30
 Title: Veeti Koivisto
 Category: players
 Slug: player-eeadc69928b43650
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 3
-rank: 160
+rank: 161
 season: fi-26-27

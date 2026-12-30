@@ -1,4 +1,4 @@
-Date: 2026-12-29
+Date: 2026-12-30
 Title: Severin Schmid
 Category: players
 Slug: player-6b0b7a8bea9a460a

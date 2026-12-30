@@ -1,4 +1,4 @@
-Date: 2026-12-29
+Date: 2026-12-30
 Title: Eemeli Salin
 Category: players
 Slug: player-40010fd267fa5b8f
@@ -11,15 +11,15 @@ season_count: 4
 current_season: fi-26-27
 current_season_is_tournament: no
 previous_season: fi-25-26
-current_games: 12
-current_goals: 19
+current_games: 13
+current_goals: 20
 current_assists: 10
-current_points: 29
+current_points: 30
 current_pim: 2
-regular_games: 12
-regular_goals: 19
+regular_games: 13
+regular_goals: 20
 regular_assists: 10
-regular_points: 29
+regular_points: 30
 regular_pim: 2
 playoff_games: 0
 playoff_goals: 0
@@ -36,18 +36,18 @@ previous_goals: 40
 previous_assists: 23
 previous_points: 63
 previous_pim: 2
-career_games: 55
-career_goals: 64
+career_games: 56
+career_goals: 65
 career_assists: 35
-career_points: 99
+career_points: 100
 career_pim: 4
-history_rows_csv: fi-26-27|regular-season|Finland|Classic|12|19|10|29|2||fi-25-26|playoffs|Finland|Classic|11|10|4|14|0||fi-25-26|regular-season|Finland|Classic|22|30|19|49|2||wfc-2026|tournament|IFF WFC|Finland|4|3|0|3|0||wfc-2024|tournament|IFF WFC|Finland|6|2|2|4|0
+history_rows_csv: fi-26-27|regular-season|Finland|Classic|13|20|10|30|2||fi-25-26|playoffs|Finland|Classic|11|10|4|14|0||fi-25-26|regular-season|Finland|Classic|22|30|19|49|2||wfc-2026|tournament|IFF WFC|Finland|4|3|0|3|0||wfc-2024|tournament|IFF WFC|Finland|6|2|2|4|0
 assists: 10
-games: 12
-goals: 19
+games: 13
+goals: 20
 penalties: 1
 phase: regular-season
 pim: 2
-points: 29
+points: 30
 rank: 10
 season: fi-26-27

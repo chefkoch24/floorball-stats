@@ -1,4 +1,4 @@
-Date: 2026-12-29
+Date: 2026-12-30
 Title: Andreas Beckius
 Category: players
 Slug: player-f0a75d226b076d7d

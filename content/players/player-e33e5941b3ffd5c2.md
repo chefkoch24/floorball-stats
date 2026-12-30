@@ -1,4 +1,4 @@
-Date: 2026-12-29
+Date: 2026-12-30
 Title: Emmy Sjögren
 Category: players
 Slug: player-e33e5941b3ffd5c2

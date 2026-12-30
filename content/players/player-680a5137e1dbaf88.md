@@ -1,4 +1,4 @@
-Date: 2026-12-29
+Date: 2026-12-30
 Title: Marko Krištof
 Category: players
 Slug: player-680a5137e1dbaf88

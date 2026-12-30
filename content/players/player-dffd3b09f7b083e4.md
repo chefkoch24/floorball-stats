@@ -1,4 +1,4 @@
-Date: 2026-12-29
+Date: 2026-12-30
 Title: Luka Kuusela
 Category: players
 Slug: player-dffd3b09f7b083e4
@@ -49,5 +49,5 @@ penalties: 1
 phase: regular-season
 pim: 2
 points: 8
-rank: 97
+rank: 98
 season: fi-26-27

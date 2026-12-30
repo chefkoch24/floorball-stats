@@ -1,4 +1,4 @@
-Date: 2026-12-29
+Date: 2026-12-30
 Title: Moritz Neustadt
 Category: players
 Slug: player-12f64d5d5a1ec609

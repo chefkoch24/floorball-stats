@@ -1,4 +1,4 @@
-Date: 2026-12-29
+Date: 2026-12-30
 Title: Nooa Lehtonen
 Category: players
 Slug: player-f21b722de63a8f8d
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 9
-rank: 82
+rank: 85
 season: fi-26-27

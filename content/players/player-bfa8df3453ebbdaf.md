@@ -1,4 +1,4 @@
-Date: 2026-12-29
+Date: 2026-12-30
 Title: Ladina Töndury
 Category: players
 Slug: player-bfa8df3453ebbdaf

@@ -1,4 +1,4 @@
-Date: 2026-12-29
+Date: 2026-12-30
 Title: Onni Ihala
 Category: players
 Slug: player-278f15c0f1bfaa22
@@ -49,5 +49,5 @@ penalties: 2
 phase: regular-season
 pim: 4
 points: 5
-rank: 123
+rank: 125
 season: fi-26-27

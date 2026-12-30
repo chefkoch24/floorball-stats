@@ -1,4 +1,4 @@
-Date: 2026-12-29
+Date: 2026-12-30
 Title: Alvar Alanne
 Category: players
 Slug: player-8fda28758dd3d2ba

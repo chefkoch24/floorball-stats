@@ -1,4 +1,4 @@
-Date: 2026-12-29
+Date: 2026-12-30
 Title: Rudolf Koleda
 Category: players
 Slug: player-b7395c3db71123bb

@@ -1,4 +1,4 @@
-Date: 2026-12-29
+Date: 2026-12-30
 Title: Tilde Hållstam
 Category: players
 Slug: player-1c3ee4df32a8c263

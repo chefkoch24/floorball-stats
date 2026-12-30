@@ -1,4 +1,4 @@
-Date: 2026-12-29
+Date: 2026-12-30
 Title: Josef Loučka
 Category: players
 Slug: player-51d1b5a5bf0aaa9d
@@ -11,16 +11,16 @@ season_count: 1
 current_season: cz-26-27
 current_season_is_tournament: no
 previous_season: n.a.
-current_games: 14
+current_games: 13
 current_goals: 4
 current_assists: 2
 current_points: 6
-current_pim: 14
-regular_games: 14
+current_pim: 12
+regular_games: 13
 regular_goals: 4
 regular_assists: 2
 regular_points: 6
-regular_pim: 14
+regular_pim: 12
 playoff_games: 0
 playoff_goals: 0
 playoff_assists: 0
@@ -36,18 +36,18 @@ previous_goals: 0
 previous_assists: 0
 previous_points: 0
 previous_pim: 0
-career_games: 14
+career_games: 13
 career_goals: 4
 career_assists: 2
 career_points: 6
-career_pim: 14
-history_rows_csv: cz-26-27|regular-season|Czech Republic|FBŠ Hummel Hattrick Brno|14|4|2|6|14
+career_pim: 12
+history_rows_csv: cz-26-27|regular-season|Czech Republic|FBŠ Hummel Hattrick Brno|13|4|2|6|12
 assists: 2
-games: 14
+games: 13
 goals: 4
-penalties: 7
+penalties: 6
 phase: regular-season
-pim: 14
+pim: 12
 points: 6
-rank: 138
+rank: 137
 season: cz-26-27

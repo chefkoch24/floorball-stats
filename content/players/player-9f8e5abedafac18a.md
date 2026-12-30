@@ -1,4 +1,4 @@
-Date: 2026-12-29
+Date: 2026-12-30
 Title: Záň Michal
 Category: players
 Slug: player-9f8e5abedafac18a

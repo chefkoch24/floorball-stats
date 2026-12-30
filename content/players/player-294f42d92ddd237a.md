@@ -1,4 +1,4 @@
-Date: 2026-12-29
+Date: 2026-12-30
 Title: Anton Birgersson
 Category: players
 Slug: player-294f42d92ddd237a

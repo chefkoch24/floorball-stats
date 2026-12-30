@@ -1,4 +1,4 @@
-Date: 2026-12-29
+Date: 2026-12-30
 Title: Emil Helmrich
 Category: players
 Slug: player-caca3fc6981e0805

@@ -1,4 +1,4 @@
-Date: 2026-12-29
+Date: 2026-12-30
 Title: Adam Švehlák
 Category: players
 Slug: player-e4e4fccd003faae1
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 0
-rank: 282
+rank: 280
 season: cz-26-27

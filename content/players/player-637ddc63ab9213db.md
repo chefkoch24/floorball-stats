@@ -1,4 +1,4 @@
-Date: 2026-12-29
+Date: 2026-12-30
 Title: Laura Vytrhlíková
 Category: players
 Slug: player-637ddc63ab9213db

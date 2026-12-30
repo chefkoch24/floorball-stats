@@ -1,4 +1,4 @@
-Date: 2026-12-29
+Date: 2026-12-30
 Title: Ričards Čudnovs
 Category: players
 Slug: player-7c3d644ef6765bf3
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 4
-rank: 100
+rank: 101
 season: lv-26-27

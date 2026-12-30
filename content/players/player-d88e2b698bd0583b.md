@@ -1,4 +1,4 @@
-Date: 2026-12-29
+Date: 2026-12-30
 Title: Vojtěch Novák
 Category: players
 Slug: player-d88e2b698bd0583b
@@ -49,5 +49,5 @@ penalties: 4
 phase: regular-season
 pim: 8
 points: 14
-rank: 62
+rank: 58
 season: cz-26-27

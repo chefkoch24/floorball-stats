@@ -1,4 +1,4 @@
-Date: 2026-12-29
+Date: 2026-12-30
 Title: Teddy Hultberg
 Category: players
 Slug: player-a63a7a8f13e58df2

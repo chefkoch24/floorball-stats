@@ -1,4 +1,4 @@
-Date: 2026-12-29
+Date: 2026-12-30
 Title: Jan Hruška
 Category: players
 Slug: player-b6d9592feddcf480
@@ -11,12 +11,12 @@ season_count: 2
 current_season: cz-26-27
 current_season_is_tournament: no
 previous_season: cz-25-26
-current_games: 19
+current_games: 18
 current_goals: 3
 current_assists: 3
 current_points: 6
 current_pim: 2
-regular_games: 15
+regular_games: 14
 regular_goals: 2
 regular_assists: 2
 regular_points: 4
@@ -36,14 +36,14 @@ previous_goals: 0
 previous_assists: 3
 previous_points: 3
 previous_pim: 0
-career_games: 25
+career_games: 24
 career_goals: 2
 career_assists: 5
 career_points: 7
 career_pim: 2
-history_rows_csv: cz-26-27|regular-season|Czech Republic|HDT.cz Florbal Vary Bohemians|15|2|2|4|2||cz-26-27|cup|Czech Republic|HDT.cz Florbal Vary Bohemians|4|1|1|2|0||cz-25-26|regular-season|Czech Republic|HDT.cz Florbal Vary Bohemians|10|0|3|3|0
+history_rows_csv: cz-26-27|regular-season|Czech Republic|HDT.cz Florbal Vary Bohemians|14|2|2|4|2||cz-26-27|cup|Czech Republic|HDT.cz Florbal Vary Bohemians|4|1|1|2|0||cz-25-26|regular-season|Czech Republic|HDT.cz Florbal Vary Bohemians|10|0|3|3|0
 assists: 2
-games: 15
+games: 14
 goals: 2
 penalties: 1
 phase: regular-season

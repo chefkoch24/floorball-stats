@@ -1,4 +1,4 @@
-Date: 2026-12-29
+Date: 2026-12-30
 Title: Matěj Prašivka
 Category: players
 Slug: player-27def6e853f2a93f
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 0
-rank: 345
+rank: 344
 season: cz-26-27

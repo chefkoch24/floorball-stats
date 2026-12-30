@@ -1,4 +1,4 @@
-Date: 2026-12-29
+Date: 2026-12-30
 Title: Dominik Hrabě
 Category: players
 Slug: player-13d61d7f3d5df6a4
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 0
-rank: 293
+rank: 291
 season: cz-26-27

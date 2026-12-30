@@ -1,4 +1,4 @@
-Date: 2026-12-29
+Date: 2026-12-30
 Title: Aapo Haavisto
 Category: players
 Slug: player-a0f07b3f7489c1d3
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 4
-rank: 149
+rank: 150
 season: fi-26-27

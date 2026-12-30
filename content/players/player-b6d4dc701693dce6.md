@@ -1,4 +1,4 @@
-Date: 2026-12-29
+Date: 2026-12-30
 Title: Tuomas Aho
 Category: players
 Slug: player-b6d4dc701693dce6
@@ -49,5 +49,5 @@ penalties: 1
 phase: regular-season
 pim: 2
 points: 3
-rank: 159
+rank: 160
 season: fi-26-27

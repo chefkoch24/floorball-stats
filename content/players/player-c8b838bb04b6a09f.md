@@ -1,4 +1,4 @@
-Date: 2026-12-29
+Date: 2026-12-30
 Title: Jiří Curney
 Category: players
 Slug: player-c8b838bb04b6a09f
@@ -49,5 +49,5 @@ penalties: 1
 phase: regular-season
 pim: 2
 points: 30
-rank: 9
+rank: 7
 season: cz-26-27

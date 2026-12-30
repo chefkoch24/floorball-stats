@@ -1,4 +1,4 @@
-Date: 2026-12-29
+Date: 2026-12-30
 Title: Jakub Grich
 Category: players
 Slug: player-cb1ffc1a472cc97f

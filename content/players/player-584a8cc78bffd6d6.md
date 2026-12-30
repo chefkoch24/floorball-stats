@@ -1,4 +1,4 @@
-Date: 2026-12-29
+Date: 2026-12-30
 Title: Elin Rosén
 Category: players
 Slug: player-584a8cc78bffd6d6

@@ -1,4 +1,4 @@
-Date: 2026-12-29
+Date: 2026-12-30
 Title: Matúš Machara
 Category: players
 Slug: player-17ae4a70bfc6e73f

@@ -1,4 +1,4 @@
-Date: 2026-12-29
+Date: 2026-12-30
 Title: Adéla Žampachová
 Category: players
 Slug: player-518b8d3c6a8de624

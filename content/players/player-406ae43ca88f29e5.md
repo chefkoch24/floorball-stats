@@ -1,4 +1,4 @@
-Date: 2026-12-29
+Date: 2026-12-30
 Title: Matěj Šmerda
 Category: players
 Slug: player-406ae43ca88f29e5
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 6
-rank: 144
+rank: 143
 season: cz-26-27

@@ -1,4 +1,4 @@
-Date: 2026-12-29
+Date: 2026-12-30
 Title: Artis Upītis
 Category: players
 Slug: player-7f0bf76b6758fd74

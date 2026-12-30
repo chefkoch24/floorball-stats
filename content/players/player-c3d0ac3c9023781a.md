@@ -1,4 +1,4 @@
-Date: 2026-12-29
+Date: 2026-12-30
 Title: Alexander Rönnlund
 Category: players
 Slug: player-c3d0ac3c9023781a

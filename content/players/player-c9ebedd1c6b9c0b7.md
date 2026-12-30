@@ -1,4 +1,4 @@
-Date: 2026-12-29
+Date: 2026-12-30
 Title: Iiro Rantaniemi
 Category: players
 Slug: player-c9ebedd1c6b9c0b7

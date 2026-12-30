@@ -1,4 +1,4 @@
-Date: 2026-12-29
+Date: 2026-12-30
 Title: Julius Tuominen
 Category: players
 Slug: player-8e7cec1dc425292a
@@ -49,5 +49,5 @@ penalties: 1
 phase: regular-season
 pim: 2
 points: 3
-rank: 151
+rank: 152
 season: fi-26-27

@@ -1,4 +1,4 @@
-Date: 2026-12-29
+Date: 2026-12-30
 Title: Justus Savolainen
 Category: players
 Slug: player-837bafe5afac341e
@@ -49,5 +49,5 @@ penalties: 1
 phase: regular-season
 pim: 2
 points: 2
-rank: 178
+rank: 179
 season: fi-26-27

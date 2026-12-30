@@ -1,4 +1,4 @@
-Date: 2026-12-29
+Date: 2026-12-30
 Title: Michal Sladek
 Category: players
 Slug: player-9ef8d2e60a472e76
@@ -11,16 +11,16 @@ season_count: 2
 current_season: cz-26-27
 current_season_is_tournament: no
 previous_season: cz-25-26
-current_games: 16
-current_goals: 10
+current_games: 15
+current_goals: 7
 current_assists: 7
-current_points: 17
-current_pim: 2
-regular_games: 15
-regular_goals: 9
+current_points: 14
+current_pim: 0
+regular_games: 14
+regular_goals: 6
 regular_assists: 6
-regular_points: 15
-regular_pim: 2
+regular_points: 12
+regular_pim: 0
 playoff_games: 0
 playoff_goals: 0
 playoff_assists: 0
@@ -36,18 +36,18 @@ previous_goals: 40
 previous_assists: 19
 previous_points: 59
 previous_pim: 8
-career_games: 50
-career_goals: 49
+career_games: 49
+career_goals: 46
 career_assists: 26
-career_points: 75
-career_pim: 10
-history_rows_csv: cz-26-27|regular-season|Czech Republic|AMIX Florbal MB|15|9|6|15|2||cz-26-27|cup|Czech Republic|AMIX Florbal MB|1|1|1|2|0||cc-26-27|tournament|IFF Champions Cup|AMIX Florbal MB|1|0|1|1|0||cz-25-26|playoffs|Czech Republic|Předvýběr.CZ Florbal MB|8|9|3|12|2||cz-25-26|regular-season|Czech Republic|Předvýběr.CZ Florbal MB|26|31|16|47|6
+career_points: 72
+career_pim: 8
+history_rows_csv: cz-26-27|regular-season|Czech Republic|AMIX Florbal MB|14|6|6|12|0||cz-26-27|cup|Czech Republic|AMIX Florbal MB|1|1|1|2|0||cc-26-27|tournament|IFF Champions Cup|AMIX Florbal MB|1|0|1|1|0||cz-25-26|playoffs|Czech Republic|Předvýběr.CZ Florbal MB|8|9|3|12|2||cz-25-26|regular-season|Czech Republic|Předvýběr.CZ Florbal MB|26|31|16|47|6
 assists: 6
-games: 15
-goals: 9
-penalties: 1
+games: 14
+goals: 6
+penalties: 0
 phase: regular-season
-pim: 2
-points: 15
-rank: 55
+pim: 0
+points: 12
+rank: 74
 season: cz-26-27

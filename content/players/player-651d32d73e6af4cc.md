@@ -1,4 +1,4 @@
-Date: 2026-12-29
+Date: 2026-12-30
 Title: Lukáš Fukala
 Category: players
 Slug: player-651d32d73e6af4cc
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 17
-rank: 43
+rank: 42
 season: cz-26-27

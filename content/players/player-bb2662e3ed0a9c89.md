@@ -1,4 +1,4 @@
-Date: 2026-12-29
+Date: 2026-12-30
 Title: Peter Solár
 Category: players
 Slug: player-bb2662e3ed0a9c89

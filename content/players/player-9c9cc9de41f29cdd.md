@@ -1,4 +1,4 @@
-Date: 2026-12-29
+Date: 2026-12-30
 Title: Vincent Hellström
 Category: players
 Slug: player-9c9cc9de41f29cdd

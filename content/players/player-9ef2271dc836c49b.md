@@ -1,4 +1,4 @@
-Date: 2026-12-29
+Date: 2026-12-30
 Title: Pápay Alex
 Category: players
 Slug: player-9ef2271dc836c49b

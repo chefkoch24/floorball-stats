@@ -1,4 +1,4 @@
-Date: 2026-12-29
+Date: 2026-12-30
 Title: Lara Meisel
 Category: players
 Slug: player-986aa37fe276c0ea

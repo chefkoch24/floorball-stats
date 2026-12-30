@@ -1,4 +1,4 @@
-Date: 2026-12-29
+Date: 2026-12-30
 Title: Claude Feigenwinter
 Category: players
 Slug: player-024a8fa1a5e1a3ef

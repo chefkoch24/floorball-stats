@@ -1,4 +1,4 @@
-Date: 2026-12-29
+Date: 2026-12-30
 Title: Valters Priede
 Category: players
 Slug: player-ef9cf018b2914f3a

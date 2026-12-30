@@ -1,4 +1,4 @@
-Date: 2026-12-29
+Date: 2026-12-30
 Title: Matias Knuuti
 Category: players
 Slug: player-443f1b36ddb4833b
@@ -49,5 +49,5 @@ penalties: 1
 phase: regular-season
 pim: 2
 points: 11
-rank: 66
+rank: 67
 season: fi-26-27

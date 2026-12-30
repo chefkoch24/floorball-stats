@@ -1,4 +1,4 @@
-Date: 2026-12-29
+Date: 2026-12-30
 Title: Nikola Skoková
 Category: players
 Slug: player-e01bbcfae78be8c4

@@ -1,4 +1,4 @@
-Date: 2026-12-29
+Date: 2026-12-30
 Title: Fabrice Göldi
 Category: players
 Slug: player-e17237f7c99aeddc

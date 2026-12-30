@@ -1,4 +1,4 @@
-Date: 2026-12-29
+Date: 2026-12-30
 Title: Lassi Koivisto
 Category: players
 Slug: player-409e33d2c7ee1a7f

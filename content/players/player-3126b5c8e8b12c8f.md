@@ -1,4 +1,4 @@
-Date: 2026-12-29
+Date: 2026-12-30
 Title: Samuel Fatul
 Category: players
 Slug: player-3126b5c8e8b12c8f

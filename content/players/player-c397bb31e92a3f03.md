@@ -1,4 +1,4 @@
-Date: 2026-12-29
+Date: 2026-12-30
 Title: Malwina Zagórska
 Category: players
 Slug: player-c397bb31e92a3f03

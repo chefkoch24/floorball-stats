@@ -1,4 +1,4 @@
-Date: 2026-12-29
+Date: 2026-12-30
 Title: Luca Vogel
 Category: players
 Slug: player-aaa4881d5b10d4f4

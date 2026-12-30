@@ -1,4 +1,4 @@
-Date: 2026-12-29
+Date: 2026-12-30
 Title: Khemmathat Chummak
 Category: players
 Slug: player-d8ae2da0d9327a6a

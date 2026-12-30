@@ -1,4 +1,4 @@
-Date: 2026-12-29
+Date: 2026-12-30
 Title: Rasmus Ristimäki
 Category: players
 Slug: player-faefab48ed0e0835
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 3
-rank: 170
+rank: 171
 season: fi-26-27

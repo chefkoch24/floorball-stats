@@ -1,4 +1,4 @@
-Date: 2026-12-29
+Date: 2026-12-30
 Title: Sándor Varga
 Category: players
 Slug: player-4ad098b58feb60e4

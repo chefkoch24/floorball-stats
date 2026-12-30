@@ -1,4 +1,4 @@
-Date: 2026-12-29
+Date: 2026-12-30
 Title: Edvards Egliens
 Category: players
 Slug: player-6b8b5f8d7d5f90f7

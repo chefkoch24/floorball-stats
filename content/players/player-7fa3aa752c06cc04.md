@@ -1,4 +1,4 @@
-Date: 2026-12-29
+Date: 2026-12-30
 Title: Artis Matīss Fogels
 Category: players
 Slug: player-7fa3aa752c06cc04
@@ -11,12 +11,12 @@ season_count: 2
 current_season: lv-26-27
 current_season_is_tournament: no
 previous_season: lv-25-26
-current_games: 14
+current_games: 15
 current_goals: 9
 current_assists: 3
 current_points: 12
 current_pim: 0
-regular_games: 14
+regular_games: 15
 regular_goals: 9
 regular_assists: 3
 regular_points: 12
@@ -36,14 +36,14 @@ previous_goals: 21
 previous_assists: 11
 previous_points: 32
 previous_pim: 12
-career_games: 51
+career_games: 52
 career_goals: 30
 career_assists: 14
 career_points: 44
 career_pim: 12
-history_rows_csv: lv-26-27|regular-season|Latvia|Rubene|14|9|3|12|0||lv-25-26|playoffs|Latvia|Rubene|11|1|1|2|4||lv-25-26|regular-season|Latvia|Rubene|26|20|10|30|8
+history_rows_csv: lv-26-27|regular-season|Latvia|Rubene|15|9|3|12|0||lv-25-26|playoffs|Latvia|Rubene|11|1|1|2|4||lv-25-26|regular-season|Latvia|Rubene|26|20|10|30|8
 assists: 3
-games: 14
+games: 15
 goals: 9
 penalties: 0
 phase: regular-season

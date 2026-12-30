@@ -1,4 +1,4 @@
-Date: 2026-12-29
+Date: 2026-12-30
 Title: Matěj Stránský
 Category: players
 Slug: player-fe3c6df2cd189586
@@ -49,5 +49,5 @@ penalties: 2
 phase: regular-season
 pim: 4
 points: 2
-rank: 207
+rank: 205
 season: cz-26-27

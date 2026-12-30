@@ -1,4 +1,4 @@
-Date: 2026-12-29
+Date: 2026-12-30
 Title: Mikuláš Krbec
 Category: players
 Slug: player-1bf211a52b9e699a
@@ -49,5 +49,5 @@ penalties: 4
 phase: regular-season
 pim: 8
 points: 36
-rank: 4
+rank: 3
 season: cz-26-27

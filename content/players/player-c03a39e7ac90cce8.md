@@ -1,4 +1,4 @@
-Date: 2026-12-29
+Date: 2026-12-30
 Title: Jakub Trojan
 Category: players
 Slug: player-c03a39e7ac90cce8

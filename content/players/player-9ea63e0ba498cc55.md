@@ -1,4 +1,4 @@
-Date: 2026-12-29
+Date: 2026-12-30
 Title: Jēkabs Keišs
 Category: players
 Slug: player-9ea63e0ba498cc55
@@ -11,15 +11,15 @@ season_count: 4
 current_season: lv-26-27
 current_season_is_tournament: no
 previous_season: lv-25-26
-current_games: 12
-current_goals: 8
+current_games: 13
+current_goals: 9
 current_assists: 11
-current_points: 19
+current_points: 20
 current_pim: 2
-regular_games: 12
-regular_goals: 8
+regular_games: 13
+regular_goals: 9
 regular_assists: 11
-regular_points: 19
+regular_points: 20
 regular_pim: 2
 playoff_games: 0
 playoff_goals: 0
@@ -36,18 +36,18 @@ previous_goals: 28
 previous_assists: 28
 previous_points: 56
 previous_pim: 24
-career_games: 63
-career_goals: 39
+career_games: 64
+career_goals: 40
 career_assists: 42
-career_points: 81
+career_points: 82
 career_pim: 26
-history_rows_csv: lv-26-27|regular-season|Latvia|Rubene|12|8|11|19|2||lv-25-26|playoffs|Latvia|Rubene|12|8|5|13|6||lv-25-26|regular-season|Latvia|Rubene|27|20|23|43|18||wfc-2026|tournament|IFF WFC|Latvia|5|2|2|4|0||wfc-2024|tournament|IFF WFC|Latvia|7|1|1|2|0
+history_rows_csv: lv-26-27|regular-season|Latvia|Rubene|13|9|11|20|2||lv-25-26|playoffs|Latvia|Rubene|12|8|5|13|6||lv-25-26|regular-season|Latvia|Rubene|27|20|23|43|18||wfc-2026|tournament|IFF WFC|Latvia|5|2|2|4|0||wfc-2024|tournament|IFF WFC|Latvia|7|1|1|2|0
 assists: 11
-games: 12
-goals: 8
+games: 13
+goals: 9
 penalties: 1
 phase: regular-season
 pim: 2
-points: 19
-rank: 16
+points: 20
+rank: 13
 season: lv-26-27

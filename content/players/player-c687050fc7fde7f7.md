@@ -1,4 +1,4 @@
-Date: 2026-12-29
+Date: 2026-12-30
 Title: Simon Bitterli
 Category: players
 Slug: player-c687050fc7fde7f7

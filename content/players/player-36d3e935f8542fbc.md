@@ -1,4 +1,4 @@
-Date: 2026-12-29
+Date: 2026-12-30
 Title: Vega Thor
 Category: players
 Slug: player-36d3e935f8542fbc

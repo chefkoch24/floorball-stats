@@ -1,4 +1,4 @@
-Date: 2026-12-29
+Date: 2026-12-30
 Title: Jēkabs Berkolts
 Category: players
 Slug: player-d6b7ba38ec0e533c
@@ -31,23 +31,23 @@ cup_goals: 0
 cup_assists: 0
 cup_points: 0
 cup_pim: 0
-previous_games: 7
+previous_games: 6
 previous_goals: 0
 previous_assists: 1
 previous_points: 1
 previous_pim: 2
-career_games: 52
+career_games: 51
 career_goals: 12
 career_assists: 26
 career_points: 38
 career_pim: 24
-history_rows_csv: cz-26-27|regular-season|Czech Republic|FBC ČPP MPL STAVEBNINY OSTRAVA|7|0|1|1|2||lv-26-27|regular-season|Latvia|Lekrings|4|2|1|3|0||lv-25-26|playoffs|Latvia|Lekrings|15|3|5|8|12||lv-25-26|regular-season|Latvia|Lekrings|26|7|19|26|10
+history_rows_csv: cz-26-27|regular-season|Czech Republic|FBC ČPP MPL STAVEBNINY OSTRAVA|6|0|1|1|2||lv-26-27|regular-season|Latvia|Lekrings|4|2|1|3|0||lv-25-26|playoffs|Latvia|Lekrings|15|3|5|8|12||lv-25-26|regular-season|Latvia|Lekrings|26|7|19|26|10
 assists: 1
-games: 7
+games: 6
 goals: 0
 penalties: 1
 phase: regular-season
 pim: 2
 points: 1
-rank: 255
+rank: 252
 season: cz-26-27

@@ -1,4 +1,4 @@
-Date: 2026-12-29
+Date: 2026-12-30
 Title: Manuel Hardegger
 Category: players
 Slug: player-d64bde9e5773541c

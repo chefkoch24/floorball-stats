@@ -1,4 +1,4 @@
-Date: 2026-12-29
+Date: 2026-12-30
 Title: Jannis Röst
 Category: players
 Slug: player-8bb92963dd64b5ce

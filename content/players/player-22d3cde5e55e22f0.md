@@ -1,4 +1,4 @@
-Date: 2026-12-29
+Date: 2026-12-30
 Title: Janis Lauber
 Category: players
 Slug: player-22d3cde5e55e22f0

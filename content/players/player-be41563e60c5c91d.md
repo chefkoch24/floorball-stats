@@ -1,4 +1,4 @@
-Date: 2026-12-29
+Date: 2026-12-30
 Title: Viktor Krížik
 Category: players
 Slug: player-be41563e60c5c91d

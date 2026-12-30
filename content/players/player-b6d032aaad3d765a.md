@@ -1,4 +1,4 @@
-Date: 2026-12-29
+Date: 2026-12-30
 Title: Viktor Steinz
 Category: players
 Slug: player-b6d032aaad3d765a
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 3
-rank: 199
+rank: 197
 season: cz-26-27

@@ -1,4 +1,4 @@
-Date: 2026-12-29
+Date: 2026-12-30
 Title: Lucas Werelius
 Category: players
 Slug: player-bfa2be28a124169b

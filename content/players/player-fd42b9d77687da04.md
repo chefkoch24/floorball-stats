@@ -1,4 +1,4 @@
-Date: 2026-12-29
+Date: 2026-12-30
 Title: Valtteri Molkka
 Category: players
 Slug: player-fd42b9d77687da04
@@ -49,5 +49,5 @@ penalties: 1
 phase: regular-season
 pim: 2
 points: 8
-rank: 99
+rank: 100
 season: fi-26-27

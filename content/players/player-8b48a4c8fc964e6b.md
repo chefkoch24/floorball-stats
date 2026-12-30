@@ -1,4 +1,4 @@
-Date: 2026-12-29
+Date: 2026-12-30
 Title: Andrin Hollenstein
 Category: players
 Slug: player-8b48a4c8fc964e6b
