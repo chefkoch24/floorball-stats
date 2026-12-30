@@ -12,6 +12,7 @@ from src.competitions import is_cup_phase
 from src.scheduled_games import EVENT_RESULT, EVENT_SCHEDULED
 from src.stats_engine import StatsEngine
 from src.team_stats import TeamStats
+from src.namesakes import namesake_uid
 from src.utils import add_penalties, is_powerplay, is_boxplay, normalize_slug_fragment, safe_div
 
 EVENT_PENALTY = 'penalty'
@@ -528,6 +529,8 @@ def _resolve_player_uid(
     player_keys = _alternate_player_keys(name)
     if not player_keys:
         return None
+    if shared := namesake_uid(name, team):
+        return shared
     team_key = _team_identity_key(team)
     for player_key in player_keys:
         if team_key:
