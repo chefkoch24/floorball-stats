@@ -25,6 +25,7 @@ from src.build_player_stats import (
     _rows_from_sweden_lineups,
     _rows_from_wfc_lineups,
 )
+from src.namesakes import split_stored_rows, unlisted_teams
 from src.scrape_sweden_ssl import fetch_player_totals
 from src.utils import normalize_slug_fragment
 
@@ -142,6 +143,9 @@ def _refresh_player_identity_aliases(conn: psycopg.Connection) -> int:
             if int(candidate["stats"]) > 0:
                 continue
             if not _same_person_name(str(candidate["player"]), str(scored[0]["player"])):
+                continue
+            if normalize_slug_fragment(str(candidate["player"])) == normalize_slug_fragment(str(scored[0]["player"])):
+                # One name with two uids only happens for namesakes listed as different people.
                 continue
             alias_pairs.append((alias_uid, canonical_uid))
 
@@ -587,7 +591,7 @@ def build_player_stats_from_postgres(
     game_rosters = _load_all_game_rosters(database_url)
     print(f"  {len(game_rosters):,} roster rows loaded.")
 
-    previous_stats = _load_stored_player_stats(database_url)
+    previous_stats = split_stored_rows(_load_stored_player_stats(database_url))
     ssl_totals = _ssl_totals_configs()
 
     all_rows: list[pd.DataFrame] = []
@@ -696,6 +700,8 @@ def build_player_stats_from_postgres(
             ]
         )
 
+    if unlisted := unlisted_teams(result):
+        print(f"  [WARN] namesakes with a team missing in config/player_namesakes.json: {', '.join(unlisted)}")
     print(f"Writing {len(result):,} player-stat rows to DB...")
     rows = _replace_player_stats_table(database_url, result)
     if output_csv:

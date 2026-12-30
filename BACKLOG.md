@@ -22,6 +22,7 @@ Reach work that Claude can do alone. Details: [SEO plan](docs/features/seo.md). 
 
 ### P2: next
 
+- [ ] More players who share a name and are still one player: Martin Čermák (Kladno / Jönköpings IK), Tomáš Novotný (Chemnitz / Ústí, 2025/26), Lukáš Kučera (Dragons Bonn / Bulldogs Brno), Ida Sundberg (Warberg IC / Red Ants Winterthur) all have events for both clubs on the same day. Add them to `config/player_namesakes.json`; check the cup rows with more games than one club played (Noah Johansson, Liam Åström, Oliver Sandberg, Ida Pettersson, Janis Schwarz, Luca Steiner, Céline Grimm, Adam Šmíd, Ondřej Němec, Tomáš Novotný) · S
 - [ ] Mobile layout leftovers: league pages are about 20,000 px long on a phone (decide which sections to collapse), the player career table and the playoff bracket scroll sideways. Schedules, crests, game events, player list and WFC hub are done, see Done · M · [concept](docs/features/mobile-layout.md)
 - [ ] Search for games: players, teams and leagues/cups are searchable in scopes; games are not (search by team pair or date). Decide first whether people look for games by name · S to M
 - [ ] Share images for past seasons and for players without a club logo: today only current-season games, teams, leagues and players with a logo have their own `og:image`, the rest gets `og/default.png` · S, low reach
@@ -72,6 +73,7 @@ Not yet planned. Move an idea into **Open** (with a concept doc if it is bigger 
 
 ### Leagues and playoffs
 
+- [x] Players who share a name can be kept apart (`config/player_namesakes.json`, `src/namesakes.py`, `tests/test_namesakes.py`). First case: Oscar Magnusson of Storvreta IBK (keeps the page address, also played the WFC 2026) and Oscar Magnusson of Visby IBK (new page)
 - [x] Season guard: a run of an old season config no longer overwrites finished games with the schedule of the new season (`src/season_guard.py`, `tests/test_season_guard.py`). Cause: from 2026-06-28 the F-Liiga playoffs 25/26 in Neon were replaced by the 26/27 schedule
 - [x] WFC power ranking: Elo for the national teams from every men's international between world championship nations since 2021 (`data/national-team-games.csv`, `make refresh-national-team-history`), seeded by the WFC 2020 standing; table on `/wfc-2026.html` and the WFC card on the floorballconnect.com home page. Power-ranking cards there now sit in two aligned columns
 - [x] IFF Men's WFC 2026 (Tampere, 5-13 Dec 2026): group tables, schedule, game pages and the elimination round from IFF organizer 217, refreshed nightly during the tournament (`refresh-wfc-live`), page `/wfc-2026.html`

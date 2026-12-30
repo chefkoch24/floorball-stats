@@ -28,6 +28,8 @@ from collections import defaultdict
 from dataclasses import dataclass, field
 from typing import Iterable
 
+from src.namesakes import namesake_uid
+
 PERIOD_MINUTES = 20
 REGULATION_PERIODS = 3
 LATE_MINUTE_IN_PERIOD = 10
@@ -51,7 +53,15 @@ def decode_events(encoded: str) -> list[dict]:
         events = json.loads(base64.b64decode(encoded).decode("utf-8"))
     except (ValueError, UnicodeDecodeError):
         return []
-    return [event for event in events if isinstance(event, dict)] if isinstance(events, list) else []
+    if not isinstance(events, list):
+        return []
+    decoded = [event for event in events if isinstance(event, dict)]
+    for event in decoded:
+        # Payloads stored before a name was listed as shared carry one uid for all its players.
+        for role in ("title", "assist"):
+            if shared := namesake_uid(event.get(role), event.get("team")):
+                event[f"{role}_uid"] = shared
+    return decoded
 
 
 def encode_events(events: list[dict]) -> str:

@@ -1,0 +1,15 @@
+[
+  {
+    "player": "Oscar Magnusson",
+    "identities": [
+      { "teams": ["Storvreta IBK", "Sweden"] },
+      { "id": "visby-ibk", "teams": ["Visby IBK"] }
+    ],
+    "stored_splits": [
+      { "season": "se-25-26", "phase": "regular-season", "team": "Storvreta IBK", "source_player_id": "306023", "games": 26, "goals": 6, "assists": 3, "pim": 4 },
+      { "season": "se-25-26", "phase": "regular-season", "team": "Visby IBK", "source_player_id": "44420", "games": 26, "goals": 6, "assists": 6, "pim": 6 },
+      { "season": "se-26-27", "phase": "cup", "team": "Storvreta IBK", "source_player_id": "306023", "games": 2, "goals": 2, "assists": 0, "pim": 0 },
+      { "season": "se-26-27", "phase": "cup", "team": "Visby IBK", "source_player_id": "44420", "games": 2, "goals": 0, "assists": 1, "pim": 0 }
+    ]
+  }
+]

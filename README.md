@@ -305,6 +305,22 @@ finished games, the stored rows stay. Player pages hang on the name: when ssl.se
 prints `stored players missing from the ssl.se totals`; add the pair to `PLAYER_NAME_ALIASES` in
 `src/scrape_sweden_ssl.py`. Per-game scorers, clutch stats, duos and goals by period still end in November 2026.
 
+## Players with the same name
+
+The name alone decides a player's `player_uid` and the address of the player page. Two people with one name end up as
+one player unless `config/player_namesakes.json` lists the name (`src/namesakes.py`):
+
+- `identities`: the teams of each person, written as in `player_stats.team` (only the case and accents may differ). The
+  identity without `id` keeps the existing page address and gets every team that is not listed. Each other identity
+  needs an `id`, which becomes part of its uid, so do not change it later.
+- National teams are teams too: `Sweden` decides who gets the WFC rows.
+- `stored_splits`: the numbers per person for rows stored as one player in a season whose lineup source no longer
+  answers. They must add up to the stored row, otherwise the row stays merged and the run prints a warning.
+
+After a transfer add the new club; `make refresh-player-stats` prints `namesakes with a team missing` until then.
+Event links in stored games follow the list when the site is built, so past seasons need no rebuild. Only list a name
+with evidence for two people, such as games for two clubs on the same day. A player who changes clubs stays one player.
+
 ## Switzerland (Sportswik web app since November 2026)
 
 swissunihockey.ch moved its results to the Sportswik app `myapp.swissunihockey.ch`; the old renderengine and the

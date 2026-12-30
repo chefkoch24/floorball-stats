@@ -16,6 +16,7 @@ from src.scrape_wfc import (
     _normalize_team_name as _normalize_wfc_team_name,
     _refresh_access_token as _refresh_wfc_access_token,
 )
+from src.namesakes import namesake_uid
 from src.scrape import fetch_saisonmanager_json, saisonmanager_headers
 from src.scrape_saisonmanager_web import SaisonmanagerWebClient
 from src.utils import generate_player_uid, normalize_slug_fragment
@@ -138,10 +139,17 @@ def _season_token(prefix: str, years: str) -> str:
     return f"{prefix}-{years}" if prefix else years
 
 
-def _canonical_player_uid(player: str) -> str:
+def _canonical_player_uid(player: str, team: str = "") -> str:
+    """The uid of the name; the team only matters for names shared by several people (src/namesakes.py)."""
     cleaned_player = _normalize_player_name_for_identity(player)
+    if shared := namesake_uid(cleaned_player, team):
+        return shared
     normalized_player = normalize_slug_fragment(cleaned_player)
     return generate_player_uid("player", normalized_player or cleaned_player.lower())
+
+
+def _player_uids(frame: pd.DataFrame) -> list[str]:
+    return [_canonical_player_uid(player, team) for player, team in zip(frame["player"], frame["team"])]
 
 
 def _row_slug(player: str, season: str, phase: str) -> str:
@@ -296,7 +304,7 @@ def _finalize_rows(stats: pd.DataFrame, season: str, phase: str, league: str, so
     if source_system == "slovakia":
         prepared_stats = _harmonize_slovakia_player_names(prepared_stats)
     # Identity must always be derived from canonicalized names.
-    prepared_stats["player_uid"] = prepared_stats["player"].map(_canonical_player_uid)
+    prepared_stats["player_uid"] = _player_uids(prepared_stats)
 
     grouped = (
         prepared_stats.groupby(["player_uid"], as_index=False)
@@ -967,7 +975,7 @@ def _merge_finalized_rows(
         # before grouping, otherwise games can be doubled for the same player.
         stats = _harmonize_slovakia_player_names(stats)
     # Identity must always be derived from canonicalized names.
-    stats["player_uid"] = stats["player"].map(_canonical_player_uid)
+    stats["player_uid"] = _player_uids(stats)
     for col in ["games", "goals", "assists", "points", "pim", "penalties"]:
         stats[col] = stats[col].fillna(0).astype(int)
 
