@@ -1,4 +1,4 @@
-Date: 2026-12-30
+Date: 2026-12-31
 Title: Martin Tomaga
 Category: players
 Slug: player-afc8a593c4359db3

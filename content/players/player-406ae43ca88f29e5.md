@@ -1,4 +1,4 @@
-Date: 2026-12-30
+Date: 2026-12-31
 Title: Matěj Šmerda
 Category: players
 Slug: player-406ae43ca88f29e5
@@ -11,15 +11,15 @@ season_count: 2
 current_season: cz-26-27
 current_season_is_tournament: no
 previous_season: cz-25-26
-current_games: 17
-current_goals: 2
+current_games: 18
+current_goals: 3
 current_assists: 4
-current_points: 6
+current_points: 7
 current_pim: 0
-regular_games: 15
-regular_goals: 2
+regular_games: 16
+regular_goals: 3
 regular_assists: 4
-regular_points: 6
+regular_points: 7
 regular_pim: 0
 playoff_games: 0
 playoff_goals: 0
@@ -36,18 +36,18 @@ previous_goals: 1
 previous_assists: 1
 previous_points: 2
 previous_pim: 4
-career_games: 33
-career_goals: 3
+career_games: 34
+career_goals: 4
 career_assists: 5
-career_points: 8
+career_points: 9
 career_pim: 4
-history_rows_csv: cz-26-27|regular-season|Czech Republic|1. SC TEMPISH Vítkovice|15|2|4|6|0||cz-26-27|cup|Czech Republic|1. SC TEMPISH Vítkovice|2|0|0|0|0||cz-25-26|regular-season|Czech Republic|FBC ČPP Bystroň Group OSTRAVA|18|1|1|2|4
+history_rows_csv: cz-26-27|regular-season|Czech Republic|1. SC TEMPISH Vítkovice|16|3|4|7|0||cz-26-27|cup|Czech Republic|1. SC TEMPISH Vítkovice|2|0|0|0|0||cz-25-26|regular-season|Czech Republic|FBC ČPP Bystroň Group OSTRAVA|18|1|1|2|4
 assists: 4
-games: 15
-goals: 2
+games: 16
+goals: 3
 penalties: 0
 phase: regular-season
 pim: 0
-points: 6
-rank: 143
+points: 7
+rank: 132
 season: cz-26-27

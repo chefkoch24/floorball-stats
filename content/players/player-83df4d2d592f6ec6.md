@@ -1,4 +1,4 @@
-Date: 2026-12-30
+Date: 2026-12-31
 Title: Lukáš Holásek
 Category: players
 Slug: player-83df4d2d592f6ec6
@@ -11,15 +11,15 @@ season_count: 1
 current_season: cz-26-27
 current_season_is_tournament: no
 previous_season: n.a.
-current_games: 15
-current_goals: 15
-current_assists: 5
-current_points: 20
+current_games: 16
+current_goals: 18
+current_assists: 6
+current_points: 24
 current_pim: 2
-regular_games: 15
-regular_goals: 15
-regular_assists: 5
-regular_points: 20
+regular_games: 16
+regular_goals: 18
+regular_assists: 6
+regular_points: 24
 regular_pim: 2
 playoff_games: 0
 playoff_goals: 0
@@ -36,18 +36,18 @@ previous_goals: 0
 previous_assists: 0
 previous_points: 0
 previous_pim: 0
-career_games: 15
-career_goals: 15
-career_assists: 5
-career_points: 20
+career_games: 16
+career_goals: 18
+career_assists: 6
+career_points: 24
 career_pim: 2
-history_rows_csv: cz-26-27|regular-season|Czech Republic|Bulldogs Brno|15|15|5|20|2
-assists: 5
-games: 15
-goals: 15
+history_rows_csv: cz-26-27|regular-season|Czech Republic|Bulldogs Brno|16|18|6|24|2
+assists: 6
+games: 16
+goals: 18
 penalties: 1
 phase: regular-season
 pim: 2
-points: 20
-rank: 26
+points: 24
+rank: 22
 season: cz-26-27

@@ -1,4 +1,4 @@
-Date: 2026-12-30
+Date: 2026-12-31
 Title: Uldis Dūniņš
 Category: players
 Slug: player-4da9841480a5da1d

@@ -1,4 +1,4 @@
-Date: 2026-12-30
+Date: 2026-12-31
 Title: Marius Niemelä
 Category: players
 Slug: player-d09aba8a3d469892

@@ -1,4 +1,4 @@
-Date: 2026-12-30
+Date: 2026-12-31
 Title: Simon Stransky
 Category: players
 Slug: player-45d68cdac39a9bbb
@@ -11,15 +11,15 @@ season_count: 3
 current_season: cz-26-27
 current_season_is_tournament: no
 previous_season: cz-25-26
-current_games: 15
-current_goals: 20
-current_assists: 9
-current_points: 29
+current_games: 17
+current_goals: 21
+current_assists: 13
+current_points: 34
 current_pim: 4
-regular_games: 15
-regular_goals: 20
-regular_assists: 9
-regular_points: 29
+regular_games: 17
+regular_goals: 21
+regular_assists: 13
+regular_points: 34
 regular_pim: 4
 playoff_games: 0
 playoff_goals: 0
@@ -36,18 +36,18 @@ previous_goals: 32
 previous_assists: 38
 previous_points: 70
 previous_pim: 6
-career_games: 53
-career_goals: 56
-career_assists: 50
-career_points: 106
+career_games: 55
+career_goals: 57
+career_assists: 54
+career_points: 111
 career_pim: 10
-history_rows_csv: cz-26-27|regular-season|Czech Republic|AMIX Florbal MB|15|20|9|29|4||cc-26-27|tournament|IFF Champions Cup|AMIX Florbal MB|1|2|0|2|0||cz-25-26|playoffs|Czech Republic|Předvýběr.CZ Florbal MB|8|6|7|13|2||cz-25-26|regular-season|Czech Republic|Předvýběr.CZ Florbal MB|25|26|31|57|4||wfc-2026|tournament|IFF WFC|Czechia|4|2|3|5|0
-assists: 9
-games: 15
-goals: 20
+history_rows_csv: cz-26-27|regular-season|Czech Republic|AMIX Florbal MB|17|21|13|34|4||cc-26-27|tournament|IFF Champions Cup|AMIX Florbal MB|1|2|0|2|0||cz-25-26|playoffs|Czech Republic|Předvýběr.CZ Florbal MB|8|6|7|13|2||cz-25-26|regular-season|Czech Republic|Předvýběr.CZ Florbal MB|25|26|31|57|4||wfc-2026|tournament|IFF WFC|Czechia|4|2|3|5|0
+assists: 13
+games: 17
+goals: 21
 penalties: 2
 phase: regular-season
 pim: 4
-points: 29
-rank: 10
+points: 34
+rank: 7
 season: cz-26-27

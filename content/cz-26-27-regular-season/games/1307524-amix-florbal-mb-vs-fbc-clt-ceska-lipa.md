@@ -322,7 +322,7 @@ home_pregame_points_after_first_period: 3
 home_pregame_points_after_first_period_per_game: 3.0
 home_pregame_points_after_second_period: 0
 home_pregame_points_after_third_period: 3
-home_pregame_points_against_1_sc_tempish_vitkovice: 2
+home_pregame_points_against_1_sc_tempish_vitkovice: 5
 home_pregame_points_against_acema_sparta_praha: 6
 home_pregame_points_against_ba_sokoli_pardubice: 3
 home_pregame_points_against_bulldogs_brno: 3
@@ -332,6 +332,7 @@ home_pregame_points_against_fbc_cpp_mpl_stavebniny_ostrava: 3
 home_pregame_points_against_fbc_liberec: 3
 home_pregame_points_against_fbs_hummel_hattrick_brno: 3
 home_pregame_points_against_florbal_usti: 3
+home_pregame_points_against_hdt_cz_florbal_vary_bohemians: 3
 home_pregame_points_against_kanonyri_kladno: 3
 home_pregame_points_against_tatran_stresovice: 0
 home_pregame_points_max_difference_2: 0

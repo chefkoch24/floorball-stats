@@ -1,4 +1,4 @@
-Date: 2026-12-30
+Date: 2026-12-31
 Title: Daito Kaneko
 Category: players
 Slug: player-dbf095dd01b3fa8f

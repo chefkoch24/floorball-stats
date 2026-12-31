@@ -1,4 +1,4 @@
-Date: 2026-12-30
+Date: 2026-12-31
 Title: Fanny Lilja
 Category: players
 Slug: player-76ca49ed364b0b1d

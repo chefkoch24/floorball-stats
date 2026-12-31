@@ -1,4 +1,4 @@
-Date: 2026-12-30
+Date: 2026-12-31
 Title: Pavel Zeman
 Category: players
 Slug: player-f0dea78e3a2c53d0
@@ -11,12 +11,12 @@ season_count: 1
 current_season: cz-26-27
 current_season_is_tournament: no
 previous_season: n.a.
-current_games: 9
+current_games: 10
 current_goals: 2
 current_assists: 2
 current_points: 4
 current_pim: 2
-regular_games: 9
+regular_games: 10
 regular_goals: 2
 regular_assists: 2
 regular_points: 4
@@ -36,18 +36,18 @@ previous_goals: 0
 previous_assists: 0
 previous_points: 0
 previous_pim: 0
-career_games: 9
+career_games: 10
 career_goals: 2
 career_assists: 2
 career_points: 4
 career_pim: 2
-history_rows_csv: cz-26-27|regular-season|Czech Republic|Florbal Ústí|9|2|2|4|2
+history_rows_csv: cz-26-27|regular-season|Czech Republic|Florbal Ústí|10|2|2|4|2
 assists: 2
-games: 9
+games: 10
 goals: 2
 penalties: 1
 phase: regular-season
 pim: 2
 points: 4
-rank: 172
+rank: 176
 season: cz-26-27

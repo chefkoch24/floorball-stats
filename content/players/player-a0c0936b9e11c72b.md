@@ -1,4 +1,4 @@
-Date: 2026-12-30
+Date: 2026-12-31
 Title: Yuta Saito
 Category: players
 Slug: player-a0c0936b9e11c72b

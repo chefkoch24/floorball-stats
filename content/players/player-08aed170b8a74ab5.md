@@ -1,4 +1,4 @@
-Date: 2026-12-30
+Date: 2026-12-31
 Title: Ralfs Fricsons
 Category: players
 Slug: player-08aed170b8a74ab5

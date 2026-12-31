@@ -1,4 +1,4 @@
-Date: 2026-12-30
+Date: 2026-12-31
 Title: Elias Haataja
 Category: players
 Slug: player-cc96bd916cb19e68

@@ -1,4 +1,4 @@
-Date: 2026-12-30
+Date: 2026-12-31
 Title: Šimon Forman
 Category: players
 Slug: player-8a2ecbe1ad6cfb16
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 0
-rank: 403
+rank: 404
 season: cz-26-27

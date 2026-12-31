@@ -1,4 +1,4 @@
-Date: 2026-12-30
+Date: 2026-12-31
 Title: Ondrej Nemecek
 Category: players
 Slug: player-ff9e0f72d1d7463f
@@ -49,5 +49,5 @@ penalties: 2
 phase: regular-season
 pim: 4
 points: 18
-rank: 38
+rank: 46
 season: cz-26-27

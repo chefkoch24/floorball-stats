@@ -1,4 +1,4 @@
-Date: 2026-12-30
+Date: 2026-12-31
 Title: Christoffer Andersson
 Category: players
 Slug: player-2f69e85ad00ec8a6

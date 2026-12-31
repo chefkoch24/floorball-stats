@@ -1,4 +1,4 @@
-Date: 2026-12-30
+Date: 2026-12-31
 Title: Elmeri Haveri
 Category: players
 Slug: player-ca77f8dbad40ea2d

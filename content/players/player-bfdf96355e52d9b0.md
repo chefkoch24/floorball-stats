@@ -1,4 +1,4 @@
-Date: 2026-12-30
+Date: 2026-12-31
 Title: Michal Sifra
 Category: players
 Slug: player-bfdf96355e52d9b0

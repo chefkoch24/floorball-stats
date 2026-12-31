@@ -1,4 +1,4 @@
-Date: 2026-12-30
+Date: 2026-12-31
 Title: Jakub Hubálek
 Category: players
 Slug: player-50e2eafad3597795
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 2
-rank: 214
+rank: 218
 season: cz-26-27

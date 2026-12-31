@@ -1,4 +1,4 @@
-Date: 2026-12-30
+Date: 2026-12-31
 Title: Viliam Schrojf
 Category: players
 Slug: player-1f27c80918df1fee

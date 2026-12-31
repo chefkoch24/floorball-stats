@@ -1,4 +1,4 @@
-Date: 2026-12-30
+Date: 2026-12-31
 Title: Niks Blumfelds
 Category: players
 Slug: player-41bef3c7485d062a

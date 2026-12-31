@@ -1,4 +1,4 @@
-Date: 2026-12-30
+Date: 2026-12-31
 Title: Noel Johansson
 Category: players
 Slug: player-9a0ba56eee48fcef

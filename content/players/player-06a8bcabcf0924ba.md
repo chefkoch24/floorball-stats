@@ -1,4 +1,4 @@
-Date: 2026-12-30
+Date: 2026-12-31
 Title: Peter Hrabčák
 Category: players
 Slug: player-06a8bcabcf0924ba

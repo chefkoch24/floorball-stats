@@ -441,7 +441,7 @@ away_pregame_points_after_first_period: 6
 away_pregame_points_after_first_period_per_game: 3.0
 away_pregame_points_after_second_period: 3
 away_pregame_points_after_third_period: 6
-away_pregame_points_against_1_sc_tempish_vitkovice: 2
+away_pregame_points_against_1_sc_tempish_vitkovice: 5
 away_pregame_points_against_acema_sparta_praha: 6
 away_pregame_points_against_ba_sokoli_pardubice: 3
 away_pregame_points_against_bulldogs_brno: 3
@@ -451,6 +451,7 @@ away_pregame_points_against_fbc_cpp_mpl_stavebniny_ostrava: 3
 away_pregame_points_against_fbc_liberec: 3
 away_pregame_points_against_fbs_hummel_hattrick_brno: 3
 away_pregame_points_against_florbal_usti: 3
+away_pregame_points_against_hdt_cz_florbal_vary_bohemians: 3
 away_pregame_points_against_kanonyri_kladno: 3
 away_pregame_points_against_tatran_stresovice: 0
 away_pregame_points_max_difference_2: 0

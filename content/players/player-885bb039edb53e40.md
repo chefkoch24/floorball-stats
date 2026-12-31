@@ -1,4 +1,4 @@
-Date: 2026-12-30
+Date: 2026-12-31
 Title: Artis Saldatenoks
 Category: players
 Slug: player-885bb039edb53e40

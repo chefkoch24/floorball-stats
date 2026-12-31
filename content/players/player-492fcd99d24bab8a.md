@@ -1,4 +1,4 @@
-Date: 2026-12-30
+Date: 2026-12-31
 Title: Filip Åkerblom
 Category: players
 Slug: player-492fcd99d24bab8a

@@ -1,4 +1,4 @@
-Date: 2026-12-30
+Date: 2026-12-31
 Title: Matěj Bednář
 Category: players
 Slug: player-be684cad3acbe9c8
@@ -11,12 +11,12 @@ season_count: 2
 current_season: cz-26-27
 current_season_is_tournament: no
 previous_season: cz-25-26
-current_games: 5
+current_games: 6
 current_goals: 0
 current_assists: 1
 current_points: 1
 current_pim: 0
-regular_games: 5
+regular_games: 6
 regular_goals: 0
 regular_assists: 1
 regular_points: 1
@@ -36,18 +36,18 @@ previous_goals: 1
 previous_assists: 1
 previous_points: 2
 previous_pim: 0
-career_games: 33
+career_games: 34
 career_goals: 1
 career_assists: 2
 career_points: 3
 career_pim: 0
-history_rows_csv: cz-26-27|regular-season|Czech Republic|FBŠ Hummel Hattrick Brno|5|0|1|1|0||cz-25-26|regular-season|Czech Republic|FBŠ Hummel Hattrick Brno|28|1|1|2|0
+history_rows_csv: cz-26-27|regular-season|Czech Republic|FBŠ Hummel Hattrick Brno|6|0|1|1|0||cz-25-26|regular-season|Czech Republic|FBŠ Hummel Hattrick Brno|28|1|1|2|0
 assists: 1
-games: 5
+games: 6
 goals: 0
 penalties: 0
 phase: regular-season
 pim: 0
 points: 1
-rank: 258
+rank: 262
 season: cz-26-27

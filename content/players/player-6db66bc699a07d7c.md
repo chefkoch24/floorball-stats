@@ -1,4 +1,4 @@
-Date: 2026-12-30
+Date: 2026-12-31
 Title: Kadre Lahtmets
 Category: players
 Slug: player-6db66bc699a07d7c

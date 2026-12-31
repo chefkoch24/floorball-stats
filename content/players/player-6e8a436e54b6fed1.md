@@ -1,4 +1,4 @@
-Date: 2026-12-30
+Date: 2026-12-31
 Title: Karl Friedrich Istel
 Category: players
 Slug: player-6e8a436e54b6fed1

@@ -1,4 +1,4 @@
-Date: 2026-12-30
+Date: 2026-12-31
 Title: Simeon Weber
 Category: players
 Slug: player-ff2ed07149d80e6f

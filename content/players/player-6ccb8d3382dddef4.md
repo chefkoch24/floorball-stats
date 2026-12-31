@@ -1,4 +1,4 @@
-Date: 2026-12-30
+Date: 2026-12-31
 Title: Tomáš Hanák
 Category: players
 Slug: player-6ccb8d3382dddef4
@@ -11,16 +11,16 @@ season_count: 4
 current_season: cz-26-27
 current_season_is_tournament: no
 previous_season: cz-25-26
-current_games: 14
-current_goals: 11
-current_assists: 13
-current_points: 24
-current_pim: 6
-regular_games: 14
-regular_goals: 11
-regular_assists: 13
-regular_points: 24
-regular_pim: 6
+current_games: 15
+current_goals: 14
+current_assists: 14
+current_points: 28
+current_pim: 8
+regular_games: 15
+regular_goals: 14
+regular_assists: 14
+regular_points: 28
+regular_pim: 8
 playoff_games: 0
 playoff_goals: 0
 playoff_assists: 0
@@ -36,18 +36,18 @@ previous_goals: 28
 previous_assists: 32
 previous_points: 60
 previous_pim: 12
-career_games: 58
-career_goals: 47
-career_assists: 48
-career_points: 95
-career_pim: 18
-history_rows_csv: cz-26-27|regular-season|Czech Republic|Tatran Střešovice|14|11|13|24|6||cz-25-26|playoffs|Czech Republic|ESA logistika Tatran Střešovice|9|7|9|16|6||cz-25-26|regular-season|Czech Republic|ESA logistika Tatran Střešovice|25|21|23|44|6||wfc-2026|tournament|IFF WFC|Czechia|4|2|0|2|0||wfc-2024|tournament|IFF WFC|Czechia|6|6|3|9|0
-assists: 13
-games: 14
-goals: 11
-penalties: 3
+career_games: 59
+career_goals: 50
+career_assists: 49
+career_points: 99
+career_pim: 20
+history_rows_csv: cz-26-27|regular-season|Czech Republic|Tatran Střešovice|15|14|14|28|8||cz-25-26|playoffs|Czech Republic|ESA logistika Tatran Střešovice|9|7|9|16|6||cz-25-26|regular-season|Czech Republic|ESA logistika Tatran Střešovice|25|21|23|44|6||wfc-2026|tournament|IFF WFC|Czechia|4|2|0|2|0||wfc-2024|tournament|IFF WFC|Czechia|6|6|3|9|0
+assists: 14
+games: 15
+goals: 14
+penalties: 4
 phase: regular-season
-pim: 6
-points: 24
-rank: 21
+pim: 8
+points: 28
+rank: 17
 season: cz-26-27

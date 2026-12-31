@@ -1,4 +1,4 @@
-Date: 2026-12-30
+Date: 2026-12-31
 Title: Vojtěch Ott
 Category: players
 Slug: player-ee4ee0c73af92ed7
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 0
-rank: 400
+rank: 401
 season: cz-26-27

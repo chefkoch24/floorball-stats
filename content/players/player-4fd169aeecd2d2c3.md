@@ -1,4 +1,4 @@
-Date: 2026-12-30
+Date: 2026-12-31
 Title: Eduards Stūre
 Category: players
 Slug: player-4fd169aeecd2d2c3

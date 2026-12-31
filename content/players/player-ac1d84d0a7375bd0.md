@@ -1,4 +1,4 @@
-Date: 2026-12-30
+Date: 2026-12-31
 Title: Smilla Tomberger
 Category: players
 Slug: player-ac1d84d0a7375bd0

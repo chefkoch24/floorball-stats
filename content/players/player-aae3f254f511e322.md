@@ -1,4 +1,4 @@
-Date: 2026-12-30
+Date: 2026-12-31
 Title: Lukas Veltsmid
 Category: players
 Slug: player-aae3f254f511e322

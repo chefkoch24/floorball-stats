@@ -1,4 +1,4 @@
-Date: 2026-12-30
+Date: 2026-12-31
 Title: Rostislav Gattnar
 Category: players
 Slug: player-ae02c97bf9ef7235
@@ -11,15 +11,15 @@ season_count: 2
 current_season: cz-26-27
 current_season_is_tournament: no
 previous_season: cz-25-26
-current_games: 13
-current_goals: 8
-current_assists: 5
-current_points: 13
+current_games: 14
+current_goals: 9
+current_assists: 6
+current_points: 15
 current_pim: 4
-regular_games: 10
-regular_goals: 4
-regular_assists: 3
-regular_points: 7
+regular_games: 11
+regular_goals: 5
+regular_assists: 4
+regular_points: 9
 regular_pim: 2
 playoff_games: 0
 playoff_goals: 0
@@ -36,18 +36,18 @@ previous_goals: 8
 previous_assists: 1
 previous_points: 9
 previous_pim: 6
-career_games: 30
-career_goals: 12
-career_assists: 4
-career_points: 16
+career_games: 31
+career_goals: 13
+career_assists: 5
+career_points: 18
 career_pim: 8
-history_rows_csv: cz-26-27|regular-season|Czech Republic|1. SC TEMPISH Vítkovice|10|4|3|7|2||cz-26-27|cup|Czech Republic|1. SC TEMPISH Vítkovice|3|4|2|6|2||cz-25-26|regular-season|Czech Republic|1. SC NATIOS Vítkovice|20|8|1|9|6
-assists: 3
-games: 10
-goals: 4
+history_rows_csv: cz-26-27|regular-season|Czech Republic|1. SC TEMPISH Vítkovice|11|5|4|9|2||cz-26-27|cup|Czech Republic|1. SC TEMPISH Vítkovice|3|4|2|6|2||cz-25-26|regular-season|Czech Republic|1. SC NATIOS Vítkovice|20|8|1|9|6
+assists: 4
+games: 11
+goals: 5
 penalties: 1
 phase: regular-season
 pim: 2
-points: 7
-rank: 121
+points: 9
+rank: 105
 season: cz-26-27

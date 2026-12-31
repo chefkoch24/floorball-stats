@@ -1,4 +1,4 @@
-Date: 2026-12-30
+Date: 2026-12-31
 Title: Veeti Peltoniemi
 Category: players
 Slug: player-26d5fbae6c50de4a

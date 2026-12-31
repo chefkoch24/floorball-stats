@@ -1,4 +1,4 @@
-Date: 2026-12-30
+Date: 2026-12-31
 Title: Niklas Nussbaumer
 Category: players
 Slug: player-065cbf5878b5a5a9

@@ -7,22 +7,22 @@ game_id: 1307549
 home_team: FBŠ Hummel Hattrick Brno
 away_team: BA SOKOLI Pardubice
 attendance: 157.0
-away_goal_diffs_csv: 
-away_goal_minutes_csv: 
+away_goal_diffs_csv: 0,-1,-2,-3
+away_goal_minutes_csv: 27.03,34.65,50.02,58.83
 away_major_penalty_minutes_csv: 
-away_penalty_ends_csv: 
-away_penalty_goals_csv: 
-away_penalty_minutes_csv: 
-game_events_b64: 
-game_events_count: 0
-game_state: scheduled
-game_status: played
-home_goal_diffs_csv: 
-home_goal_minutes_csv: 
+away_penalty_ends_csv: 16.62
+away_penalty_goals_csv: 0
+away_penalty_minutes_csv: 14.62
+game_events_b64: W3sibWludXRlIjoiMDM6MjQiLCJwZXJpb2QiOjEsInRlYW0iOiJGQsWgIEh1bW1lbCBIYXR0cmljayBCcm5vIiwic2lkZSI6ImhvbWUiLCJzY29yZSI6IjE6MCIsImV2ZW50X2tpbmQiOiJnb2FsIiwidGl0bGUiOiJKYWt1YiBQcm9jaMOhemthIiwidGl0bGVfdWlkIjoicGxheWVyLTE0ZGMwNWNkZjIzMTUyZjYiLCJhc3Npc3QiOiJKdWRhIE90cmFkb3ZlYyIsImFzc2lzdF91aWQiOiJwbGF5ZXItNDgyMmZlMTA3MWU2ODhhOCIsInRhZyI6ImdvYWwifSx7Im1pbnV0ZSI6IjE0OjM3IiwicGVyaW9kIjoxLCJ0ZWFtIjoiQkEgU09LT0xJIFBhcmR1YmljZSIsInNpZGUiOiJhd2F5Iiwic2NvcmUiOiIwOjAiLCJldmVudF9raW5kIjoicGVuYWx0eSIsInRpdGxlIjoiMiBtaW4gcGVuYWx0eSIsImFzc2lzdCI6IlZpbMOpbSBET0xFxb1BTCIsImFzc2lzdF91aWQiOiJwbGF5ZXItYjcwMmZiMTQ0MjIzNzUwNSIsInRhZyI6InBlbmFsdHlfMiJ9LHsibWludXRlIjoiMjA6MDAiLCJwZXJpb2QiOjEsInRlYW0iOm51bGwsInNpZGUiOiJicmVhayIsInNjb3JlIjpudWxsLCJldmVudF9raW5kIjoiYnJlYWsiLCJ0aXRsZSI6IkVuZCAxc3QgcGVyaW9kIiwiYXNzaXN0IjpudWxsLCJ0YWciOm51bGx9LHsibWludXRlIjoiNDA6MDAiLCJwZXJpb2QiOjIsInRlYW0iOm51bGwsInNpZGUiOiJicmVhayIsInNjb3JlIjpudWxsLCJldmVudF9raW5kIjoiYnJlYWsiLCJ0aXRsZSI6IkVuZCAybmQgcGVyaW9kIiwiYXNzaXN0IjpudWxsLCJ0YWciOm51bGx9LHsibWludXRlIjoiMjc6MDIiLCJwZXJpb2QiOjIsInRlYW0iOiJCQSBTT0tPTEkgUGFyZHViaWNlIiwic2lkZSI6ImF3YXkiLCJzY29yZSI6IjE6MSIsImV2ZW50X2tpbmQiOiJnb2FsIiwidGl0bGUiOiJNYXTEm2ogxaBtw6l0a2EiLCJ0aXRsZV91aWQiOiJwbGF5ZXItYjdkOWFiY2E4ZWM0NTAzNyIsImFzc2lzdCI6Ikpha3ViIEJvxI1layIsImFzc2lzdF91aWQiOiJwbGF5ZXItNTljMmRiYTZiNzlkZDhmNiIsInRhZyI6ImdvYWwifSx7Im1pbnV0ZSI6IjI5OjUzIiwicGVyaW9kIjoyLCJ0ZWFtIjoiRkLFoCBIdW1tZWwgSGF0dHJpY2sgQnJubyIsInNpZGUiOiJob21lIiwic2NvcmUiOiIwOjAiLCJldmVudF9raW5kIjoicGVuYWx0eSIsInRpdGxlIjoiMiBtaW4gcGVuYWx0eSIsImFzc2lzdCI6Ikpvc2VmIExPVcSMS0EiLCJhc3Npc3RfdWlkIjoicGxheWVyLTUxZDFiNWE1YmYwYWFhOWQiLCJ0YWciOiJwZW5hbHR5XzIifSx7Im1pbnV0ZSI6IjM0OjM5IiwicGVyaW9kIjoyLCJ0ZWFtIjoiQkEgU09LT0xJIFBhcmR1YmljZSIsInNpZGUiOiJhd2F5Iiwic2NvcmUiOiIxOjIiLCJldmVudF9raW5kIjoiZ29hbCIsInRpdGxlIjoiRmlsaXAgTmVrbGFuIiwidGl0bGVfdWlkIjoicGxheWVyLTAzMjYwYWFiNWVmYWEwZjIiLCJhc3Npc3QiOiJWaWzDqW0gRG9sZcW+YWwiLCJhc3Npc3RfdWlkIjoicGxheWVyLWI3MDJmYjE0NDIyMzc1MDUiLCJ0YWciOiJnb2FsIn0seyJtaW51dGUiOiI1MDowMSIsInBlcmlvZCI6MywidGVhbSI6IkJBIFNPS09MSSBQYXJkdWJpY2UiLCJzaWRlIjoiYXdheSIsInNjb3JlIjoiMTozIiwiZXZlbnRfa2luZCI6ImdvYWwiLCJ0aXRsZSI6Ikpha3ViIEJvxI1layBiZXogYXNpc3RlbmNlIiwidGl0bGVfdWlkIjpudWxsLCJhc3Npc3QiOm51bGwsImFzc2lzdF91aWQiOm51bGwsInRhZyI6ImdvYWwifSx7Im1pbnV0ZSI6IjU4OjUwIiwicGVyaW9kIjozLCJ0ZWFtIjoiQkEgU09LT0xJIFBhcmR1YmljZSIsInNpZGUiOiJhd2F5Iiwic2NvcmUiOiIxOjQiLCJldmVudF9raW5kIjoiZ29hbCIsInRpdGxlIjoiTWF0xJtqIEJvxI1layIsInRpdGxlX3VpZCI6InBsYXllci05OTNiMzM3ZmQ3NjMyMTM2IiwiYXNzaXN0IjoiTWF0xJtqIMWgbcOpdGthIiwiYXNzaXN0X3VpZCI6InBsYXllci1iN2Q5YWJjYThlYzQ1MDM3IiwidGFnIjoiZ29hbCJ9XQ==
+game_events_count: 9
+game_state: played
+game_status: None
+home_goal_diffs_csv: 1
+home_goal_minutes_csv: 3.4
 home_major_penalty_minutes_csv: 
-home_penalty_ends_csv: 
-home_penalty_goals_csv: 
-home_penalty_minutes_csv: 
+home_penalty_ends_csv: 31.88
+home_penalty_goals_csv: 1
+home_penalty_minutes_csv: 29.88
 ingame_status: None
 pregame_h2h_away_split_goal_diff_per_game: -3.0
 pregame_h2h_away_split_points_per_game: 1.5
@@ -72,31 +72,31 @@ pregame_h2h_special_away_pp_eff: 28.57
 pregame_h2h_special_home_pk_eff: 41.18000000000001
 pregame_h2h_special_home_pp_eff: 40.0
 result_string: 1:4
-start_time: None
-timeline_away_goals_csv: 0
-timeline_diffs_csv: 0
-timeline_home_goals_csv: 0
+start_time: 03:24
+timeline_away_goals_csv: 0,0,1,2,3,4
+timeline_diffs_csv: 0,1,0,-1,-2,-3
+timeline_home_goals_csv: 0,1,1,1,1,1
 timeline_max_minute: 60.0
-timeline_minutes_csv: 0.0
+timeline_minutes_csv: 0.0,3.4,27.03,34.65,50.02,58.83
 venue: Kategorie I STAREZ ARÉNA VODOVA Hala 1
 venue_address: Vodova 336/108 Brno
 home_away_points: 0
-home_boxplay: 0
-home_boxplay_efficiency: n.a.
+home_boxplay: 1
+home_boxplay_efficiency: 100.0
 home_boxplay_first_period: 0
 home_boxplay_overtime: 0
-home_boxplay_second_period: 0
-home_boxplay_seconds: 0
+home_boxplay_second_period: 1
+home_boxplay_seconds: 120
 home_boxplay_third_period: 0
 home_close_game_loss: 0
 home_close_game_overtime: 0
 home_close_game_win: 0
 home_draws: 0
 home_equalizer_goals: 0
-home_equalizer_goals_against: 0
-home_first_goal_of_match: 0
+home_equalizer_goals_against: 1
+home_first_goal_of_match: 1
 home_first_goal_of_match_against: 0
-home_games: 0
+home_games: 1
 home_goal_difference: -3
 home_goals: 1
 home_goals_against: 4
@@ -107,7 +107,7 @@ home_goals_against_in_powerplay: 0
 home_goals_away: 0
 home_goals_home: 1
 home_goals_in_boxplay: 0
-home_goals_in_first_period: 0
+home_goals_in_first_period: 1
 home_goals_in_first_period_against: 0
 home_goals_in_overtime: 0
 home_goals_in_overtime_against: 0
@@ -115,22 +115,22 @@ home_goals_in_penalty_shootout: 0
 home_goals_in_penalty_shootout_against: 0
 home_goals_in_powerplay: 0
 home_goals_in_second_period: 0
-home_goals_in_second_period_against: 0
+home_goals_in_second_period_against: 2
 home_goals_in_third_period: 0
-home_goals_in_third_period_against: 0
+home_goals_in_third_period_against: 2
 home_home_points: 0
 home_loss_1: 0
 home_losses: 1
 home_over_time_losses: 0
 home_over_time_wins: 0
-home_penalties: 0
+home_penalties: 1
 home_penalty_10: 0
-home_penalty_2: 0
+home_penalty_2: 1
 home_penalty_2and2: 0
 home_penalty_first_period: 0
 home_penalty_ms: 0
 home_penalty_overtime: 0
-home_penalty_second_period: 0
+home_penalty_second_period: 1
 home_penalty_shootout_losses: 0
 home_penalty_shootout_wins: 0
 home_penalty_shot_goals: 0
@@ -143,36 +143,37 @@ home_points_after_59_min: 0
 home_points_after_first_period: 0
 home_points_after_second_period: 0
 home_points_after_third_period: 0
+home_points_against_ba_sokoli_pardubice: 0
 home_points_max_difference_2: 0
 home_points_more_2_difference: 0
-home_powerplay: 0
-home_powerplay_efficiency: n.a.
-home_powerplay_first_period: 0
+home_powerplay: 1
+home_powerplay_efficiency: 0.0
+home_powerplay_first_period: 1
 home_powerplay_overtime: 0
 home_powerplay_second_period: 0
-home_powerplay_seconds: 0
+home_powerplay_seconds: 120
 home_powerplay_third_period: 0
-home_take_the_lead_goals: 0
-home_take_the_lead_goals_against: 0
+home_take_the_lead_goals: 1
+home_take_the_lead_goals_against: 1
 home_win_1: 0
 home_wins: 0
 away_away_points: 3
-away_boxplay: 0
-away_boxplay_efficiency: n.a.
-away_boxplay_first_period: 0
+away_boxplay: 1
+away_boxplay_efficiency: 100.0
+away_boxplay_first_period: 1
 away_boxplay_overtime: 0
 away_boxplay_second_period: 0
-away_boxplay_seconds: 0
+away_boxplay_seconds: 120
 away_boxplay_third_period: 0
 away_close_game_loss: 0
 away_close_game_overtime: 0
 away_close_game_win: 0
 away_draws: 0
-away_equalizer_goals: 0
+away_equalizer_goals: 1
 away_equalizer_goals_against: 0
 away_first_goal_of_match: 0
-away_first_goal_of_match_against: 0
-away_games: 0
+away_first_goal_of_match_against: 1
+away_games: 1
 away_goal_difference: 3
 away_goals: 4
 away_goals_against: 1
@@ -184,26 +185,26 @@ away_goals_away: 4
 away_goals_home: 0
 away_goals_in_boxplay: 0
 away_goals_in_first_period: 0
-away_goals_in_first_period_against: 0
+away_goals_in_first_period_against: 1
 away_goals_in_overtime: 0
 away_goals_in_overtime_against: 0
 away_goals_in_penalty_shootout: 0
 away_goals_in_penalty_shootout_against: 0
 away_goals_in_powerplay: 0
-away_goals_in_second_period: 0
+away_goals_in_second_period: 2
 away_goals_in_second_period_against: 0
-away_goals_in_third_period: 0
+away_goals_in_third_period: 2
 away_goals_in_third_period_against: 0
 away_home_points: 0
 away_loss_1: 0
 away_losses: 0
 away_over_time_losses: 0
 away_over_time_wins: 0
-away_penalties: 0
+away_penalties: 1
 away_penalty_10: 0
-away_penalty_2: 0
+away_penalty_2: 1
 away_penalty_2and2: 0
-away_penalty_first_period: 0
+away_penalty_first_period: 1
 away_penalty_ms: 0
 away_penalty_overtime: 0
 away_penalty_second_period: 0
@@ -213,23 +214,24 @@ away_penalty_shot_goals: 0
 away_penalty_shot_goals_against: 0
 away_penalty_third_period: 0
 away_points: 3
-away_points_after_55_min: 0
-away_points_after_58_min: 0
-away_points_after_59_min: 0
+away_points_after_55_min: 3
+away_points_after_58_min: 3
+away_points_after_59_min: 3
 away_points_after_first_period: 0
-away_points_after_second_period: 0
-away_points_after_third_period: 0
+away_points_after_second_period: 3
+away_points_after_third_period: 3
+away_points_against_fbs_hummel_hattrick_brno: 3
 away_points_max_difference_2: 0
-away_points_more_2_difference: 0
-away_powerplay: 0
-away_powerplay_efficiency: n.a.
+away_points_more_2_difference: 3
+away_powerplay: 1
+away_powerplay_efficiency: 0.0
 away_powerplay_first_period: 0
 away_powerplay_overtime: 0
-away_powerplay_second_period: 0
-away_powerplay_seconds: 0
+away_powerplay_second_period: 1
+away_powerplay_seconds: 120
 away_powerplay_third_period: 0
-away_take_the_lead_goals: 0
-away_take_the_lead_goals_against: 0
+away_take_the_lead_goals: 1
+away_take_the_lead_goals_against: 1
 away_win_1: 0
 away_wins: 1
 home_pregame_away_points: 0
@@ -323,6 +325,7 @@ home_pregame_points_after_third_period: 0
 home_pregame_points_against_1_sc_tempish_vitkovice: 0
 home_pregame_points_against_acema_sparta_praha: 0
 home_pregame_points_against_amix_florbal_mb: 0
+home_pregame_points_against_ba_sokoli_pardubice: 0
 home_pregame_points_against_bulldogs_brno: 0
 home_pregame_points_against_fat_pipe_florbal_chodov: 0
 home_pregame_points_against_fbc_clt_ceska_lipa: 0
@@ -445,6 +448,7 @@ away_pregame_points_against_fat_pipe_florbal_chodov: 3
 away_pregame_points_against_fbc_clt_ceska_lipa: 1
 away_pregame_points_against_fbc_cpp_mpl_stavebniny_ostrava: 3
 away_pregame_points_against_fbc_liberec: 2
+away_pregame_points_against_fbs_hummel_hattrick_brno: 3
 away_pregame_points_against_florbal_usti: 3
 away_pregame_points_against_hdt_cz_florbal_vary_bohemians: 2
 away_pregame_points_against_kanonyri_kladno: 3

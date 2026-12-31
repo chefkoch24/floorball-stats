@@ -1,4 +1,4 @@
-Date: 2026-12-30
+Date: 2026-12-31
 Title: Stefanie Brändle
 Category: players
 Slug: player-afca986a4818014b

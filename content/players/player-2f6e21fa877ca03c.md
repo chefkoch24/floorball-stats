@@ -1,4 +1,4 @@
-Date: 2026-12-30
+Date: 2026-12-31
 Title: Maja Vistrom
 Category: players
 Slug: player-2f6e21fa877ca03c

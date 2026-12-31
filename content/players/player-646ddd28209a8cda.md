@@ -1,4 +1,4 @@
-Date: 2026-12-30
+Date: 2026-12-31
 Title: Leon Tringaniello
 Category: players
 Slug: player-646ddd28209a8cda

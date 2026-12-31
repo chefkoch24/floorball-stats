@@ -1,4 +1,4 @@
-Date: 2026-12-30
+Date: 2026-12-31
 Title: Nico Mutter
 Category: players
 Slug: player-beeec1b90a8bd5a5

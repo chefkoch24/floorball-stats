@@ -1,4 +1,4 @@
-Date: 2026-12-30
+Date: 2026-12-31
 Title: Venla Nousiainen
 Category: players
 Slug: player-d21aed5d4384d2f1

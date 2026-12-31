@@ -1,4 +1,4 @@
-Date: 2026-12-30
+Date: 2026-12-31
 Title: Jakub Kopecký
 Category: players
 Slug: player-3441ab2d70cbac9b
@@ -49,5 +49,5 @@ penalties: 1
 phase: regular-season
 pim: 2
 points: 23
-rank: 22
+rank: 24
 season: cz-26-27

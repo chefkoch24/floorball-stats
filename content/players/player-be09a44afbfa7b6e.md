@@ -1,4 +1,4 @@
-Date: 2026-12-30
+Date: 2026-12-31
 Title: Marek Šmíd
 Category: players
 Slug: player-be09a44afbfa7b6e
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 1
-rank: 255
+rank: 259
 season: cz-26-27

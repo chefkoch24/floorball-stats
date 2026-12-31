@@ -1,4 +1,4 @@
-Date: 2027-01-17
+Date: 2027-01-18
 Title: 1308229-tatran-stresovice-vs-1-sc-tempish-vitkovice
 Category: czw-26-27-regular-season, game
 Slug: 1308229-tatran-stresovice-vs-1-sc-tempish-vitkovice-czw-26-27-regular-season
@@ -72,14 +72,14 @@ pregame_h2h_special_away_pp_eff: n.a.
 pregame_h2h_special_home_pk_eff: 66.67
 pregame_h2h_special_home_pp_eff: 66.67
 result_string: None
-start_time: 00:00
+start_time: 18:00
 timeline_away_goals_csv: 0
 timeline_diffs_csv: 0
 timeline_home_goals_csv: 0
 timeline_max_minute: 60.0
 timeline_minutes_csv: 0.0
-venue: Kategorie II STODOLA Aréna Střešovice
-venue_address: Sibeliova 368/51 Praha
+venue: Kategorie II Sportovní centrum Řepy
+venue_address: Na chobotě 1420/16 Praha
 home_away_points: 0
 home_boxplay: 0
 home_boxplay_efficiency: n.a.

@@ -1,4 +1,4 @@
-Date: 2026-12-30
+Date: 2026-12-31
 Title: Jakub Bohuslávek
 Category: players
 Slug: player-99466b9ed9b6fa5f
@@ -49,5 +49,5 @@ penalties: 1
 phase: regular-season
 pim: 2
 points: 12
-rank: 73
+rank: 78
 season: cz-26-27

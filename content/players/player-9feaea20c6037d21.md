@@ -1,4 +1,4 @@
-Date: 2026-12-30
+Date: 2026-12-31
 Title: Steven Friedli
 Category: players
 Slug: player-9feaea20c6037d21

@@ -1,4 +1,4 @@
-Date: 2026-12-30
+Date: 2026-12-31
 Title: Rastislav Jopek
 Category: players
 Slug: player-5daee6bc3fdf2b31

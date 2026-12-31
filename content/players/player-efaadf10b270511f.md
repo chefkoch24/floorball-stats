@@ -1,4 +1,4 @@
-Date: 2026-12-30
+Date: 2026-12-31
 Title: Adéla Kotulová
 Category: players
 Slug: player-efaadf10b270511f

@@ -1,4 +1,4 @@
-Date: 2026-12-30
+Date: 2026-12-31
 Title: Renārs Rēders
 Category: players
 Slug: player-de7826feba4ac562

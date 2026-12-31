@@ -1,4 +1,4 @@
-Date: 2026-12-30
+Date: 2026-12-31
 Title: Daniel Grézl
 Category: players
 Slug: player-67b10cef5797b3aa
@@ -11,12 +11,12 @@ season_count: 2
 current_season: cz-26-27
 current_season_is_tournament: no
 previous_season: cz-25-26
-current_games: 19
+current_games: 20
 current_goals: 7
 current_assists: 2
 current_points: 9
 current_pim: 4
-regular_games: 15
+regular_games: 16
 regular_goals: 4
 regular_assists: 1
 regular_points: 5
@@ -36,18 +36,18 @@ previous_goals: 9
 previous_assists: 5
 previous_points: 14
 previous_pim: 2
-career_games: 49
+career_games: 50
 career_goals: 13
 career_assists: 6
 career_points: 19
 career_pim: 6
-history_rows_csv: cz-26-27|regular-season|Czech Republic|FBC Liberec|15|4|1|5|4||cz-26-27|cup|Czech Republic|FBC Liberec|4|3|1|4|0||cz-25-26|regular-season|Czech Republic|FBC Liberec|34|9|5|14|2
+history_rows_csv: cz-26-27|regular-season|Czech Republic|FBC Liberec|16|4|1|5|4||cz-26-27|cup|Czech Republic|FBC Liberec|4|3|1|4|0||cz-25-26|regular-season|Czech Republic|FBC Liberec|34|9|5|14|2
 assists: 1
-games: 15
+games: 16
 goals: 4
 penalties: 2
 phase: regular-season
 pim: 4
 points: 5
-rank: 148
+rank: 154
 season: cz-26-27

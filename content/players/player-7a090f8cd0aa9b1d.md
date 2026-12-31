@@ -1,4 +1,4 @@
-Date: 2026-12-30
+Date: 2026-12-31
 Title: Erik Åkerblom
 Category: players
 Slug: player-7a090f8cd0aa9b1d

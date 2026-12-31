@@ -1,4 +1,4 @@
-Date: 2026-12-30
+Date: 2026-12-31
 Title: Lisa Svarfvar
 Category: players
 Slug: player-2d9f23a1efaafd72

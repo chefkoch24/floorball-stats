@@ -1,4 +1,4 @@
-Date: 2026-12-30
+Date: 2026-12-31
 Title: Mias Wellauer
 Category: players
 Slug: player-d1079a9e8afbdc0b

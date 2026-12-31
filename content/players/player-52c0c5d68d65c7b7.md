@@ -1,4 +1,4 @@
-Date: 2026-12-30
+Date: 2026-12-31
 Title: Andrin Caviezel
 Category: players
 Slug: player-52c0c5d68d65c7b7

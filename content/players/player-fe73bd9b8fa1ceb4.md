@@ -1,4 +1,4 @@
-Date: 2026-12-30
+Date: 2026-12-31
 Title: Eero Harjula
 Category: players
 Slug: player-fe73bd9b8fa1ceb4

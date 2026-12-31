@@ -1,4 +1,4 @@
-Date: 2026-12-30
+Date: 2026-12-31
 Title: Jakub Baksay
 Category: players
 Slug: player-c13dfb2916d30cca

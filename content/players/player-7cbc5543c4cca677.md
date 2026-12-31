@@ -1,4 +1,4 @@
-Date: 2026-12-30
+Date: 2026-12-31
 Title: Peter Bednár
 Category: players
 Slug: player-7cbc5543c4cca677

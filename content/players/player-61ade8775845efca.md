@@ -1,4 +1,4 @@
-Date: 2026-12-30
+Date: 2026-12-31
 Title: Valters Kasjaņenko
 Category: players
 Slug: player-61ade8775845efca

@@ -1,4 +1,4 @@
-Date: 2026-12-30
+Date: 2026-12-31
 Title: Asko Heinaro
 Category: players
 Slug: player-bc55014af5b1964a

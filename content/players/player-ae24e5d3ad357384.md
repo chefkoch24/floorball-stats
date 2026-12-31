@@ -1,4 +1,4 @@
-Date: 2026-12-30
+Date: 2026-12-31
 Title: Jakub Habrún
 Category: players
 Slug: player-ae24e5d3ad357384

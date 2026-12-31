@@ -1,4 +1,4 @@
-Date: 2026-12-30
+Date: 2026-12-31
 Title: Matyáš Bachmaier
 Category: players
 Slug: player-ba0b9cc76798e0aa
@@ -49,5 +49,5 @@ penalties: 1
 phase: regular-season
 pim: 2
 points: 19
-rank: 30
+rank: 37
 season: cz-26-27

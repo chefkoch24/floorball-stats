@@ -1,4 +1,4 @@
-Date: 2026-12-30
+Date: 2026-12-31
 Title: Martin Horn
 Category: players
 Slug: player-83ecff42fdeb70f8
@@ -11,12 +11,12 @@ season_count: 2
 current_season: cz-26-27
 current_season_is_tournament: no
 previous_season: cz-25-26
-current_games: 20
+current_games: 21
 current_goals: 13
 current_assists: 5
 current_points: 18
 current_pim: 4
-regular_games: 15
+regular_games: 16
 regular_goals: 8
 regular_assists: 4
 regular_points: 12
@@ -36,18 +36,18 @@ previous_goals: 39
 previous_assists: 13
 previous_points: 52
 previous_pim: 2
-career_games: 49
+career_games: 50
 career_goals: 47
 career_assists: 17
 career_points: 64
 career_pim: 4
-history_rows_csv: cz-26-27|regular-season|Czech Republic|FBC Liberec|15|8|4|12|2||cz-26-27|cup|Czech Republic|FBC Liberec|5|5|1|6|2||cz-25-26|regular-season|Czech Republic|FBC Liberec|34|39|13|52|2
+history_rows_csv: cz-26-27|regular-season|Czech Republic|FBC Liberec|16|8|4|12|2||cz-26-27|cup|Czech Republic|FBC Liberec|5|5|1|6|2||cz-25-26|regular-season|Czech Republic|FBC Liberec|34|39|13|52|2
 assists: 4
-games: 15
+games: 16
 goals: 8
 penalties: 1
 phase: regular-season
 pim: 2
 points: 12
-rank: 72
+rank: 77
 season: cz-26-27

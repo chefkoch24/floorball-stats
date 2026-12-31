@@ -1,4 +1,4 @@
-Date: 2026-12-30
+Date: 2026-12-31
 Title: Lenka Kubíčková
 Category: players
 Slug: player-8afe9d56e51ba8d1

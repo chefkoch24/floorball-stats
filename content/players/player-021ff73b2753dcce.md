@@ -1,4 +1,4 @@
-Date: 2026-12-30
+Date: 2026-12-31
 Title: Arthur Lorenz
 Category: players
 Slug: player-021ff73b2753dcce

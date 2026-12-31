@@ -1,4 +1,4 @@
-Date: 2026-12-30
+Date: 2026-12-31
 Title: Filip Norman
 Category: players
 Slug: player-c41a2ce063ecbb0f

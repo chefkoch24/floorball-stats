@@ -1,4 +1,4 @@
-Date: 2026-12-30
+Date: 2026-12-31
 Title: David Karlsson
 Category: players
 Slug: player-9d208eb3bc0b6bae

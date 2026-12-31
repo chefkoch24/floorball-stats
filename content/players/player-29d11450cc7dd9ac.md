@@ -1,4 +1,4 @@
-Date: 2026-12-30
+Date: 2026-12-31
 Title: Vladimír Kupec
 Category: players
 Slug: player-29d11450cc7dd9ac
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 0
-rank: 392
+rank: 393
 season: cz-26-27

@@ -1,26 +1,26 @@
-Date: 2026-12-30
+Date: 2026-12-31
 Title: Jēkabs Berkolts
 Category: players
 Slug: player-d6b7ba38ec0e533c
 type: player
 player: Jēkabs Berkolts
 player_uid: player-d6b7ba38ec0e533c
-team: Lekrings
-league: Latvia
+team: FBC ČPP MPL STAVEBNINY OSTRAVA
+league: Czech Republic
 season_count: 3
-current_season: lv-26-27
+current_season: cz-26-27
 current_season_is_tournament: no
-previous_season: cz-26-27
-current_games: 4
-current_goals: 2
+previous_season: lv-26-27
+current_games: 7
+current_goals: 0
 current_assists: 1
-current_points: 3
-current_pim: 0
-regular_games: 4
-regular_goals: 2
+current_points: 1
+current_pim: 2
+regular_games: 7
+regular_goals: 0
 regular_assists: 1
-regular_points: 3
-regular_pim: 0
+regular_points: 1
+regular_pim: 2
 playoff_games: 0
 playoff_goals: 0
 playoff_assists: 0
@@ -31,23 +31,23 @@ cup_goals: 0
 cup_assists: 0
 cup_points: 0
 cup_pim: 0
-previous_games: 6
-previous_goals: 0
+previous_games: 4
+previous_goals: 2
 previous_assists: 1
-previous_points: 1
-previous_pim: 2
-career_games: 51
+previous_points: 3
+previous_pim: 0
+career_games: 52
 career_goals: 12
 career_assists: 26
 career_points: 38
 career_pim: 24
-history_rows_csv: cz-26-27|regular-season|Czech Republic|FBC ČPP MPL STAVEBNINY OSTRAVA|6|0|1|1|2||lv-26-27|regular-season|Latvia|Lekrings|4|2|1|3|0||lv-25-26|playoffs|Latvia|Lekrings|15|3|5|8|12||lv-25-26|regular-season|Latvia|Lekrings|26|7|19|26|10
+history_rows_csv: cz-26-27|regular-season|Czech Republic|FBC ČPP MPL STAVEBNINY OSTRAVA|7|0|1|1|2||lv-26-27|regular-season|Latvia|Lekrings|4|2|1|3|0||lv-25-26|playoffs|Latvia|Lekrings|15|3|5|8|12||lv-25-26|regular-season|Latvia|Lekrings|26|7|19|26|10
 assists: 1
-games: 6
+games: 7
 goals: 0
 penalties: 1
 phase: regular-season
 pim: 2
 points: 1
-rank: 252
+rank: 256
 season: cz-26-27

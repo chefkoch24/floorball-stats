@@ -1,4 +1,4 @@
-Date: 2026-12-30
+Date: 2026-12-31
 Title: Dominik Hutka
 Category: players
 Slug: player-6ab540d899e8e98b

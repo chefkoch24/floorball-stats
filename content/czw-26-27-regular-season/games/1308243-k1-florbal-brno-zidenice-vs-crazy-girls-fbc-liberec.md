@@ -78,7 +78,7 @@ timeline_diffs_csv: 0
 timeline_home_goals_csv: 0
 timeline_max_minute: 60.0
 timeline_minutes_csv: 0.0
-venue: Kategorie I STAREZ ARÉNA VODOVA Hala 1
+venue: Kategorie I STAREZ ARÉNA VODOVA Hala 2
 venue_address: Vodova 336/108 Brno
 home_away_points: 0
 home_boxplay: 0

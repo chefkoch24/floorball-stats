@@ -1,4 +1,4 @@
-Date: 2026-12-30
+Date: 2026-12-31
 Title: Vojtěch Šmatlák
 Category: players
 Slug: player-802551de1fb032bd

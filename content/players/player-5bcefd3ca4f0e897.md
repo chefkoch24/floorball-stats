@@ -1,4 +1,4 @@
-Date: 2026-12-30
+Date: 2026-12-31
 Title: Lukas Schellenberg
 Category: players
 Slug: player-5bcefd3ca4f0e897

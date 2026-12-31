@@ -1,4 +1,4 @@
-Date: 2026-12-30
+Date: 2026-12-31
 Title: Noah Sicat Larano
 Category: players
 Slug: player-ccb2a51883fcf9d8

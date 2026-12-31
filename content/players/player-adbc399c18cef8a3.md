@@ -1,4 +1,4 @@
-Date: 2026-12-30
+Date: 2026-12-31
 Title: Lukas Stempfle
 Category: players
 Slug: player-adbc399c18cef8a3

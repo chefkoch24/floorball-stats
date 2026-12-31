@@ -1,4 +1,4 @@
-Date: 2026-12-30
+Date: 2026-12-31
 Title: Jana Pleisch
 Category: players
 Slug: player-176b8c65d9d1b05e

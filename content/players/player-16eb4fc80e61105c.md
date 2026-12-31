@@ -1,4 +1,4 @@
-Date: 2026-12-30
+Date: 2026-12-31
 Title: Elias Miladinov
 Category: players
 Slug: player-16eb4fc80e61105c

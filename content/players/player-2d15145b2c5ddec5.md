@@ -1,4 +1,4 @@
-Date: 2026-12-30
+Date: 2026-12-31
 Title: Laura Katajisto
 Category: players
 Slug: player-2d15145b2c5ddec5

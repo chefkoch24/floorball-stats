@@ -1,4 +1,4 @@
-Date: 2026-12-30
+Date: 2026-12-31
 Title: Jakub Smutný
 Category: players
 Slug: player-46db0ecad9ef0f2d
@@ -11,12 +11,12 @@ season_count: 1
 current_season: cz-26-27
 current_season_is_tournament: no
 previous_season: n.a.
-current_games: 15
+current_games: 16
 current_goals: 0
 current_assists: 4
 current_points: 4
 current_pim: 2
-regular_games: 15
+regular_games: 16
 regular_goals: 0
 regular_assists: 4
 regular_points: 4
@@ -36,18 +36,18 @@ previous_goals: 0
 previous_assists: 0
 previous_points: 0
 previous_pim: 0
-career_games: 15
+career_games: 16
 career_goals: 0
 career_assists: 4
 career_points: 4
 career_pim: 2
-history_rows_csv: cz-26-27|regular-season|Czech Republic|Bulldogs Brno|15|0|4|4|2
+history_rows_csv: cz-26-27|regular-season|Czech Republic|Bulldogs Brno|16|0|4|4|2
 assists: 4
-games: 15
+games: 16
 goals: 0
 penalties: 1
 phase: regular-season
 pim: 2
 points: 4
-rank: 177
+rank: 180
 season: cz-26-27

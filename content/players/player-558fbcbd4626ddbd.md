@@ -1,4 +1,4 @@
-Date: 2026-12-30
+Date: 2026-12-31
 Title: Jérôme Gaudin
 Category: players
 Slug: player-558fbcbd4626ddbd

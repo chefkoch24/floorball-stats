@@ -1,4 +1,4 @@
-Date: 2026-12-30
+Date: 2026-12-31
 Title: Matěj Stránský
 Category: players
 Slug: player-fe3c6df2cd189586
@@ -11,12 +11,12 @@ season_count: 2
 current_season: cz-26-27
 current_season_is_tournament: no
 previous_season: cz-25-26
-current_games: 18
+current_games: 19
 current_goals: 4
 current_assists: 4
 current_points: 8
 current_pim: 6
-regular_games: 14
+regular_games: 15
 regular_goals: 2
 regular_assists: 0
 regular_points: 2
@@ -36,18 +36,18 @@ previous_goals: 6
 previous_assists: 10
 previous_points: 16
 previous_pim: 2
-career_games: 48
+career_games: 49
 career_goals: 8
 career_assists: 10
 career_points: 18
 career_pim: 6
-history_rows_csv: cz-26-27|regular-season|Czech Republic|FBC Liberec|14|2|0|2|4||cz-26-27|cup|Czech Republic|FBC Liberec|4|2|4|6|2||cz-25-26|regular-season|Czech Republic|FBC Liberec|34|6|10|16|2
+history_rows_csv: cz-26-27|regular-season|Czech Republic|FBC Liberec|15|2|0|2|4||cz-26-27|cup|Czech Republic|FBC Liberec|4|2|4|6|2||cz-25-26|regular-season|Czech Republic|FBC Liberec|34|6|10|16|2
 assists: 0
-games: 14
+games: 15
 goals: 2
 penalties: 2
 phase: regular-season
 pim: 4
 points: 2
-rank: 205
+rank: 211
 season: cz-26-27

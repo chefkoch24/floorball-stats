@@ -1,4 +1,4 @@
-Date: 2026-12-30
+Date: 2026-12-31
 Title: Šimon Ruber
 Category: players
 Slug: player-8afaefb7df26653b
@@ -11,12 +11,12 @@ season_count: 2
 current_season: cz-26-27
 current_season_is_tournament: no
 previous_season: cz-25-26
-current_games: 14
+current_games: 15
 current_goals: 7
 current_assists: 4
 current_points: 11
 current_pim: 12
-regular_games: 14
+regular_games: 15
 regular_goals: 7
 regular_assists: 4
 regular_points: 11
@@ -36,18 +36,18 @@ previous_goals: 11
 previous_assists: 14
 previous_points: 25
 previous_pim: 8
-career_games: 47
+career_games: 48
 career_goals: 18
 career_assists: 18
 career_points: 36
 career_pim: 20
-history_rows_csv: cz-26-27|regular-season|Czech Republic|FBŠ Hummel Hattrick Brno|14|7|4|11|12||cz-25-26|regular-season|Czech Republic|FBŠ Hummel Hattrick Brno|33|11|14|25|8
+history_rows_csv: cz-26-27|regular-season|Czech Republic|FBŠ Hummel Hattrick Brno|15|7|4|11|12||cz-25-26|regular-season|Czech Republic|FBŠ Hummel Hattrick Brno|33|11|14|25|8
 assists: 4
-games: 14
+games: 15
 goals: 7
 penalties: 6
 phase: regular-season
 pim: 12
 points: 11
-rank: 83
+rank: 88
 season: cz-26-27

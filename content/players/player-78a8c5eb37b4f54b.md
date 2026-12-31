@@ -1,4 +1,4 @@
-Date: 2026-12-30
+Date: 2026-12-31
 Title: Samuel Kelemen
 Category: players
 Slug: player-78a8c5eb37b4f54b

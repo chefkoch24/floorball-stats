@@ -1,4 +1,4 @@
-Date: 2026-12-30
+Date: 2026-12-31
 Title: Levin Gügi
 Category: players
 Slug: player-9b99eb40154fad5e

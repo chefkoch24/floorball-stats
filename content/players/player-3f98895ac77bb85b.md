@@ -1,4 +1,4 @@
-Date: 2026-12-30
+Date: 2026-12-31
 Title: Vincent Jordan
 Category: players
 Slug: player-3f98895ac77bb85b

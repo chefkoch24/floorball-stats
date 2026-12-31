@@ -1,4 +1,4 @@
-Date: 2026-12-30
+Date: 2026-12-31
 Title: Lara Erdmann
 Category: players
 Slug: player-6abe1ee1df26a9b2

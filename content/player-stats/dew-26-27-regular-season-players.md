@@ -1,4 +1,4 @@
-Date: 2026-12-30
+Date: 2026-12-31
 Title: Germany Women Player Stats 26/27 Regular Season
 Category: dew-26-27-regular-season-players
 Slug: dew-26-27-regular-season-players

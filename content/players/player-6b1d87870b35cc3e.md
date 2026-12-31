@@ -1,4 +1,4 @@
-Date: 2026-12-30
+Date: 2026-12-31
 Title: Virga Samuel
 Category: players
 Slug: player-6b1d87870b35cc3e

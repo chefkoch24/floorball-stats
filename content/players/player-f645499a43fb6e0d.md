@@ -1,4 +1,4 @@
-Date: 2026-12-30
+Date: 2026-12-31
 Title: Armands Gulbis
 Category: players
 Slug: player-f645499a43fb6e0d
