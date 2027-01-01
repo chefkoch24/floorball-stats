@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Anna-Lena Best
 Category: players
 Slug: player-aeba0ed46e66d67e

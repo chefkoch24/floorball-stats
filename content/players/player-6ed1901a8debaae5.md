@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Axel Telkki
 Category: players
 Slug: player-6ed1901a8debaae5
@@ -49,5 +49,5 @@ penalties: 3
 phase: regular-season
 pim: 6
 points: 16
-rank: 39
+rank: 40
 season: fi-26-27

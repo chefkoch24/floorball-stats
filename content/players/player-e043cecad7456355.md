@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Adam Filip Hrdlička
 Category: players
 Slug: player-e043cecad7456355
@@ -11,16 +11,16 @@ season_count: 2
 current_season: cz-26-27
 current_season_is_tournament: no
 previous_season: cz-25-26
-current_games: 20
+current_games: 19
 current_goals: 5
 current_assists: 1
 current_points: 6
-current_pim: 6
-regular_games: 16
+current_pim: 4
+regular_games: 15
 regular_goals: 4
 regular_assists: 1
 regular_points: 5
-regular_pim: 4
+regular_pim: 2
 playoff_games: 0
 playoff_goals: 0
 playoff_assists: 0
@@ -36,18 +36,18 @@ previous_goals: 3
 previous_assists: 1
 previous_points: 4
 previous_pim: 6
-career_games: 31
+career_games: 30
 career_goals: 7
 career_assists: 2
 career_points: 9
-career_pim: 10
-history_rows_csv: cz-26-27|regular-season|Czech Republic|FBC ČLT Česká Lípa|16|4|1|5|4||cz-26-27|cup|Czech Republic|FBC ČLT Česká Lípa / FBC Česká Lípa / FBC Česká Lípa / FBC ČLT Česká Lípa|4|1|0|1|2||cz-25-26|regular-season|Czech Republic|FBC 4CLEAN Česká Lípa|15|3|1|4|6
+career_pim: 8
+history_rows_csv: cz-26-27|regular-season|Czech Republic|FBC ČLT Česká Lípa|15|4|1|5|2||cz-26-27|cup|Czech Republic|FBC ČLT Česká Lípa / FBC Česká Lípa / FBC Česká Lípa / FBC ČLT Česká Lípa|4|1|0|1|2||cz-25-26|regular-season|Czech Republic|FBC 4CLEAN Česká Lípa|15|3|1|4|6
 assists: 1
-games: 16
+games: 15
 goals: 4
-penalties: 2
+penalties: 1
 phase: regular-season
-pim: 4
+pim: 2
 points: 5
-rank: 152
+rank: 150
 season: cz-26-27

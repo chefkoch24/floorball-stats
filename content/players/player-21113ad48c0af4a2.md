@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Jan Racek
 Category: players
 Slug: player-21113ad48c0af4a2
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 0
-rank: 314
+rank: 313
 season: cz-26-27

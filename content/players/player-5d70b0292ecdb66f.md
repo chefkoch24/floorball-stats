@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Jan Ziehli
 Category: players
 Slug: player-5d70b0292ecdb66f

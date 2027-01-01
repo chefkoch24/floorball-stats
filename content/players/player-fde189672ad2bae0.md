@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Rianna Palmroth
 Category: players
 Slug: player-fde189672ad2bae0

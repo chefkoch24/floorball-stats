@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Marián Macák
 Category: players
 Slug: player-148cf646a4d96f7b

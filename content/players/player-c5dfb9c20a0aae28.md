@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Vojtěch Kún
 Category: players
 Slug: player-c5dfb9c20a0aae28
@@ -49,5 +49,5 @@ penalties: 3
 phase: regular-season
 pim: 6
 points: 11
-rank: 90
+rank: 88
 season: cz-26-27

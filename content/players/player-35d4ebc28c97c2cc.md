@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Aleksi Hono
 Category: players
 Slug: player-35d4ebc28c97c2cc

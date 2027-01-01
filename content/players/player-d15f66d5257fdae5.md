@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Silas Findeklee
 Category: players
 Slug: player-d15f66d5257fdae5

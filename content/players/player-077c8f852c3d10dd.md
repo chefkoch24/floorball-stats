@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Anežka Blechová
 Category: players
 Slug: player-077c8f852c3d10dd

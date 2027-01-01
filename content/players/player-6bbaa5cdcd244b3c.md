@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Švedová Anna
 Category: players
 Slug: player-6bbaa5cdcd244b3c

@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Teemu Karppanen
 Category: players
 Slug: player-962aad18b33c7aff
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 13
-rank: 52
+rank: 55
 season: fi-26-27

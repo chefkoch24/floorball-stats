@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Gregor Denk
 Category: players
 Slug: player-1cb12614c8d185fe

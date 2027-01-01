@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Jan Alexander Schweiger
 Category: players
 Slug: player-f57a8b6e8ee21c49

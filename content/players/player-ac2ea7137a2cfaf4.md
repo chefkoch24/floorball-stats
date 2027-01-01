@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Oliver Chochol
 Category: players
 Slug: player-ac2ea7137a2cfaf4

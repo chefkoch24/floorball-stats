@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Aaro Haverinen
 Category: players
 Slug: player-dfad0c1c21da522c
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 3
-rank: 164
+rank: 167
 season: fi-26-27

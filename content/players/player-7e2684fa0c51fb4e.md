@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Timotej Kollár
 Category: players
 Slug: player-7e2684fa0c51fb4e

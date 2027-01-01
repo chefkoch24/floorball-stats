@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Rasmus Hedberg
 Category: players
 Slug: player-170c8df1bcab4524

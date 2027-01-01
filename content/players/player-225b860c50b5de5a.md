@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Valte Karvonen
 Category: players
 Slug: player-225b860c50b5de5a
@@ -11,15 +11,15 @@ season_count: 2
 current_season: fi-26-27
 current_season_is_tournament: no
 previous_season: fi-25-26
-current_games: 9
+current_games: 10
 current_goals: 5
-current_assists: 6
-current_points: 11
+current_assists: 7
+current_points: 12
 current_pim: 2
-regular_games: 8
+regular_games: 9
 regular_goals: 4
-regular_assists: 5
-regular_points: 9
+regular_assists: 6
+regular_points: 10
 regular_pim: 2
 playoff_games: 0
 playoff_goals: 0
@@ -36,18 +36,18 @@ previous_goals: 7
 previous_assists: 10
 previous_points: 17
 previous_pim: 2
-career_games: 21
+career_games: 22
 career_goals: 11
-career_assists: 15
-career_points: 26
+career_assists: 16
+career_points: 27
 career_pim: 4
-history_rows_csv: fi-26-27|regular-season|Finland|OLS|8|4|5|9|2||fi-26-27|cup|Finland|OLS|1|1|1|2|0||fi-25-26|playoffs|Finland|Nokian KrP|4|1|3|4|0||fi-25-26|regular-season|Finland|Nokian KrP|9|6|7|13|2
-assists: 5
-games: 8
+history_rows_csv: fi-26-27|regular-season|Finland|OLS|9|4|6|10|2||fi-26-27|cup|Finland|OLS|1|1|1|2|0||fi-25-26|playoffs|Finland|Nokian KrP|4|1|3|4|0||fi-25-26|regular-season|Finland|Nokian KrP|9|6|7|13|2
+assists: 6
+games: 9
 goals: 4
 penalties: 1
 phase: regular-season
 pim: 2
-points: 9
-rank: 90
+points: 10
+rank: 83
 season: fi-26-27

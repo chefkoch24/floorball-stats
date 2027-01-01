@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Oliver Järvinen
 Category: players
 Slug: player-70a4a4aca91afdac
@@ -49,5 +49,5 @@ penalties: 3
 phase: regular-season
 pim: 6
 points: 10
-rank: 75
+rank: 76
 season: fi-26-27

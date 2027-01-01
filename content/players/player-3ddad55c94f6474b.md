@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Florin Fehr
 Category: players
 Slug: player-3ddad55c94f6474b

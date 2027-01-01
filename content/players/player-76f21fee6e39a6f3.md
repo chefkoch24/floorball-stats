@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Pēteris Trekše
 Category: players
 Slug: player-76f21fee6e39a6f3

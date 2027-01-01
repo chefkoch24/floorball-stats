@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Samuel Soska
 Category: players
 Slug: player-db41e77ca75457fa

@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Pavol Jonek
 Category: players
 Slug: player-0a6c15a9d1bcc406

@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Michal Sladek
 Category: players
 Slug: player-9ef8d2e60a472e76
@@ -49,5 +49,5 @@ penalties: 1
 phase: regular-season
 pim: 2
 points: 18
-rank: 44
+rank: 43
 season: cz-26-27

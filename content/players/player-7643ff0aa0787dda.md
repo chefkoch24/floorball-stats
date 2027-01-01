@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Luca Kneubühler
 Category: players
 Slug: player-7643ff0aa0787dda

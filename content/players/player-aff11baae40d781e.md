@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Malte Lundmark
 Category: players
 Slug: player-aff11baae40d781e

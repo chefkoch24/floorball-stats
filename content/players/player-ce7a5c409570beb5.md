@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Jasse Tuunanen
 Category: players
 Slug: player-ce7a5c409570beb5

@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Michaela Kadlecová
 Category: players
 Slug: player-f0a1359dd611dec4

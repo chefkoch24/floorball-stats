@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Tomáš Veselý
 Category: players
 Slug: player-b82d72abe189fab2
@@ -11,16 +11,16 @@ season_count: 2
 current_season: cz-26-27
 current_season_is_tournament: no
 previous_season: 25-26
-current_games: 13
+current_games: 12
 current_goals: 1
 current_assists: 1
 current_points: 2
-current_pim: 2
-regular_games: 10
+current_pim: 0
+regular_games: 9
 regular_goals: 0
 regular_assists: 1
 regular_points: 1
-regular_pim: 2
+regular_pim: 0
 playoff_games: 0
 playoff_goals: 0
 playoff_assists: 0
@@ -36,18 +36,18 @@ previous_goals: 6
 previous_assists: 9
 previous_points: 15
 previous_pim: 12
-career_games: 27
+career_games: 26
 career_goals: 6
 career_assists: 10
 career_points: 16
-career_pim: 14
-history_rows_csv: cz-26-27|regular-season|Czech Republic|FBC ČLT Česká Lípa|10|0|1|1|2||cz-26-27|cup|Czech Republic|FBC ČLT Česká Lípa / FBC Česká Lípa / FBC ČLT Česká Lípa|3|1|0|1|0||25-26|playoffs|Germany|Unihockey Igels Dresden|1|0|0|0|2||25-26|regular-season|Germany|Unihockey Igels Dresden|16|6|9|15|10
+career_pim: 12
+history_rows_csv: cz-26-27|regular-season|Czech Republic|FBC ČLT Česká Lípa|9|0|1|1|0||cz-26-27|cup|Czech Republic|FBC ČLT Česká Lípa / FBC Česká Lípa / FBC ČLT Česká Lípa|3|1|0|1|0||25-26|playoffs|Germany|Unihockey Igels Dresden|1|0|0|0|2||25-26|regular-season|Germany|Unihockey Igels Dresden|16|6|9|15|10
 assists: 1
-games: 10
+games: 9
 goals: 0
-penalties: 1
+penalties: 0
 phase: regular-season
-pim: 2
+pim: 0
 points: 1
-rank: 274
+rank: 272
 season: cz-26-27

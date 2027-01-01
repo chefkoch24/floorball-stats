@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Paavo Hakala
 Category: players
 Slug: player-55404c859d01deaf
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 3
-rank: 159
+rank: 162
 season: fi-26-27

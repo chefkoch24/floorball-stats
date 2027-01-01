@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Edvards Hāzners
 Category: players
 Slug: player-24fdd402f1e10e7f

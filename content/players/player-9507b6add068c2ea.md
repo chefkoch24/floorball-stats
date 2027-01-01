@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Fabian Berg
 Category: players
 Slug: player-9507b6add068c2ea

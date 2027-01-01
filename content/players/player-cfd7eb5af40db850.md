@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Yuichiro Sakazume
 Category: players
 Slug: player-cfd7eb5af40db850

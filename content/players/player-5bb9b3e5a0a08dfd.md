@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Lea Antónia Palčová
 Category: players
 Slug: player-5bb9b3e5a0a08dfd

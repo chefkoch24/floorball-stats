@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Yves Walliser
 Category: players
 Slug: player-90a27f2492eebfc5

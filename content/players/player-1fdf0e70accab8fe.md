@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Annina Gerber
 Category: players
 Slug: player-1fdf0e70accab8fe

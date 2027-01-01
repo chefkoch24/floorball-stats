@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Elli Bewer
 Category: players
 Slug: player-e42d3309a0c1b01d

@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Matúš Kakačka
 Category: players
 Slug: player-02399ffe2e2dc2fe

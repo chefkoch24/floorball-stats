@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Jiří Besta C
 Category: players
 Slug: player-8b11d10abd009d2a
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 0
-rank: 317
+rank: 316
 season: cz-26-27

@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Jiří Hanzal
 Category: players
 Slug: player-5e2b10eeba26834f
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 8
-rank: 121
+rank: 120
 season: cz-26-27

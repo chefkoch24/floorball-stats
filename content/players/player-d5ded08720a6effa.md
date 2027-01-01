@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Moa Kareståhl
 Category: players
 Slug: player-d5ded08720a6effa

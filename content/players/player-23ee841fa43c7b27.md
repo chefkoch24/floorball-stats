@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Lýdia Kašlík
 Category: players
 Slug: player-23ee841fa43c7b27

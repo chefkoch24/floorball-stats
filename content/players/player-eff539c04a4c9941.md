@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Janne Kuusiluoto
 Category: players
 Slug: player-eff539c04a4c9941

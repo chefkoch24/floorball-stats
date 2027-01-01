@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Eliška Eckerová
 Category: players
 Slug: player-8878eca0bdbc40fa

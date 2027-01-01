@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Emil Nilsen
 Category: players
 Slug: player-129aa99100bc1eb3

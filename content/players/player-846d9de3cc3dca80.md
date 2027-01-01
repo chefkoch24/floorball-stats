@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Mira Neele Horvath
 Category: players
 Slug: player-846d9de3cc3dca80

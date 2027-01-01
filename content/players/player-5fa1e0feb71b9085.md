@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Samuel Bagin
 Category: players
 Slug: player-5fa1e0feb71b9085

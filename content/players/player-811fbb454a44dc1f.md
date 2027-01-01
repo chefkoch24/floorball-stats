@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Lennox Düben
 Category: players
 Slug: player-811fbb454a44dc1f

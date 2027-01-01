@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Judith Andersson
 Category: players
 Slug: player-d8915fcd4ef771a2

@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Matěj Kulhavý
 Category: players
 Slug: player-803dee7456c7f4b0
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 22
-rank: 27
+rank: 25
 season: cz-26-27

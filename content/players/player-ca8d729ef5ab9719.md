@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Karolína Fořtová
 Category: players
 Slug: player-ca8d729ef5ab9719

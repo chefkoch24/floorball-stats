@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Niklas Äijälä
 Category: players
 Slug: player-ab663c2478fe201b
@@ -49,5 +49,5 @@ penalties: 1
 phase: regular-season
 pim: 2
 points: 12
-rank: 55
+rank: 57
 season: fi-26-27

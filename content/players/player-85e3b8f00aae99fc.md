@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Gustav Ringhagen
 Category: players
 Slug: player-85e3b8f00aae99fc

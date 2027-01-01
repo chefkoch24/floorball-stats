@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Lian Schefer
 Category: players
 Slug: player-cfa50690a93e184b

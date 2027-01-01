@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Samuel Kerekeš
 Category: players
 Slug: player-19ed66ba25dfdaac

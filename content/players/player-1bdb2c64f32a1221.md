@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Anton Gröön
 Category: players
 Slug: player-1bdb2c64f32a1221

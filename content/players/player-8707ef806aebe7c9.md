@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Oskars Venckus
 Category: players
 Slug: player-8707ef806aebe7c9

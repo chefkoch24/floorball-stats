@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Noah Larano
 Category: players
 Slug: player-1e76e686bc9b2e1c

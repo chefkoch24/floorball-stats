@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Lukas Sjöblom
 Category: players
 Slug: player-e0a39b7c6089e3ad

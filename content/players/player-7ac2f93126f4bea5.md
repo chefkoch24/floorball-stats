@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Flavio Graf
 Category: players
 Slug: player-7ac2f93126f4bea5

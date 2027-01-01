@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Nadia Cattaneo
 Category: players
 Slug: player-039ac19e903fa26f

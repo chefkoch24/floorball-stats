@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Eva Řeháková
 Category: players
 Slug: player-ef2dac4611f38b0b

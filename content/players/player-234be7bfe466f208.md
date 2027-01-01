@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Wibring Lindqvist
 Category: players
 Slug: player-234be7bfe466f208

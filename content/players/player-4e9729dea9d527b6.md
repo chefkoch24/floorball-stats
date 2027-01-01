@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Merlin Picariello
 Category: players
 Slug: player-4e9729dea9d527b6

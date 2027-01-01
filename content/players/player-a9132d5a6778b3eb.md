@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Sebastián Hachlica
 Category: players
 Slug: player-a9132d5a6778b3eb

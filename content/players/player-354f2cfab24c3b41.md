@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Marian Thomas
 Category: players
 Slug: player-354f2cfab24c3b41

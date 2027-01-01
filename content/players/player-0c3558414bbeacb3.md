@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Tvrdý Tomáš
 Category: players
 Slug: player-0c3558414bbeacb3

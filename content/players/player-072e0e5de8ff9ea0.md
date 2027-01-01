@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Albin Lindbladh
 Category: players
 Slug: player-072e0e5de8ff9ea0

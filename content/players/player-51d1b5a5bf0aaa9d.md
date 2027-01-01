@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Josef Loučka
 Category: players
 Slug: player-51d1b5a5bf0aaa9d
@@ -49,5 +49,5 @@ penalties: 7
 phase: regular-season
 pim: 14
 points: 6
-rank: 143
+rank: 137
 season: cz-26-27

@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Valtteri Ryytty
 Category: players
 Slug: player-2c0f02363fa1f00d

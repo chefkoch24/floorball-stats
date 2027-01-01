@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Lowe Axelsson
 Category: players
 Slug: player-877ebfbda09d2f47

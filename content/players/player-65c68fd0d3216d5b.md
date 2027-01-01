@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Eliška Horáková C
 Category: players
 Slug: player-65c68fd0d3216d5b

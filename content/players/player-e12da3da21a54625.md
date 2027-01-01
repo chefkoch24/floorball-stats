@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Orsolya Gálfi
 Category: players
 Slug: player-e12da3da21a54625

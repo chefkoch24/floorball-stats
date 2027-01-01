@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Damian Hocevar
 Category: players
 Slug: player-3dd80181fe6994fe

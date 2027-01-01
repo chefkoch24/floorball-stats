@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Anežka Macháčková
 Category: players
 Slug: player-fdd50d8ee681ba21

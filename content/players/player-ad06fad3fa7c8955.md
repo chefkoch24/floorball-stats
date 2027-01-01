@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Jáchym Frontz
 Category: players
 Slug: player-ad06fad3fa7c8955
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 0
-rank: 322
+rank: 321
 season: cz-26-27

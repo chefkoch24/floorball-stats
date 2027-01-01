@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Melker Guilotte
 Category: players
 Slug: player-b776feae128eeba7

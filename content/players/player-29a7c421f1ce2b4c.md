@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Jakub Blaško
 Category: players
 Slug: player-29a7c421f1ce2b4c

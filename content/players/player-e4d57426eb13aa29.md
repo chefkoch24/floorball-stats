@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Lauri Eloluoto
 Category: players
 Slug: player-e4d57426eb13aa29

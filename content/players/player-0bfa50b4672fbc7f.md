@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Larisa Müller
 Category: players
 Slug: player-0bfa50b4672fbc7f

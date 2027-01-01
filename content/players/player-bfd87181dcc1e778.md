@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Yu Nagata
 Category: players
 Slug: player-bfd87181dcc1e778

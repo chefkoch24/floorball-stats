@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Yannick Oberli
 Category: players
 Slug: player-1d1bc84d8d1a87fc

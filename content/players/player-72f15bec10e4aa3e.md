@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Jooa Palojoki
 Category: players
 Slug: player-72f15bec10e4aa3e

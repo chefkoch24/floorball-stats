@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Róbert Hamrák
 Category: players
 Slug: player-647fc4faeb8850cd

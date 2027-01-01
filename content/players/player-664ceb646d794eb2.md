@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Delwyn Seow
 Category: players
 Slug: player-664ceb646d794eb2

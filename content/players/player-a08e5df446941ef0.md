@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Adam Zubek
 Category: players
 Slug: player-a08e5df446941ef0

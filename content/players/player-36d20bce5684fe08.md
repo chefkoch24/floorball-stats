@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Nina Vaculiková
 Category: players
 Slug: player-36d20bce5684fe08

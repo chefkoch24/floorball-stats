@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Ida Åkesson
 Category: players
 Slug: player-c6c68f39ab12d1ea

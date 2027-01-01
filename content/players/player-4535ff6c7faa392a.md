@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Vilja Talsi
 Category: players
 Slug: player-4535ff6c7faa392a

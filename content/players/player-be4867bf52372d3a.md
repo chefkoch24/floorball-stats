@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Linda Agita Balbārzda
 Category: players
 Slug: player-be4867bf52372d3a

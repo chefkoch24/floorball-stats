@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Eva Stará
 Category: players
 Slug: player-c03aae22b7bca702

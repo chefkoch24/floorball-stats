@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Tess Nilsson
 Category: players
 Slug: player-06807ef6d6b7d9f2

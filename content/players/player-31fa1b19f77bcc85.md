@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Winona Jürgens
 Category: players
 Slug: player-31fa1b19f77bcc85

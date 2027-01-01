@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Michal Fusi
 Category: players
 Slug: player-8d0ff3a1d17fe1e7

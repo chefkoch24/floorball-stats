@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Trošková Jana
 Category: players
 Slug: player-71d018e2cfdba87f

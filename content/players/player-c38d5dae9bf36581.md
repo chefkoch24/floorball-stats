@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Bruno Skuban
 Category: players
 Slug: player-c38d5dae9bf36581

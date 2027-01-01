@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Benno Gohrbandt
 Category: players
 Slug: player-5d30a7d6d846fd0c

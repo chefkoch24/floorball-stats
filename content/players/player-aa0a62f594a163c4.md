@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Molly Sturesson
 Category: players
 Slug: player-aa0a62f594a163c4

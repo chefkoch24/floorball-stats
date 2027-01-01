@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Māris Parts
 Category: players
 Slug: player-5a0aaeea399db386

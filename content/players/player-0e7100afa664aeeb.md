@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Václav VAVRUŠKA
 Category: players
 Slug: player-0e7100afa664aeeb
@@ -49,5 +49,5 @@ penalties: 4
 phase: regular-season
 pim: 8
 points: 17
-rank: 49
+rank: 48
 season: cz-26-27

@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Tomáš Hanák
 Category: players
 Slug: player-6ccb8d3382dddef4
@@ -49,5 +49,5 @@ penalties: 4
 phase: regular-season
 pim: 8
 points: 28
-rank: 17
+rank: 15
 season: cz-26-27

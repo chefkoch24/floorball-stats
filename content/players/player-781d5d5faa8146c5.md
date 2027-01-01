@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Laura Hambálková
 Category: players
 Slug: player-781d5d5faa8146c5

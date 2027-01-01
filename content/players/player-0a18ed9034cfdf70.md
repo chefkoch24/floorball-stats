@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Anja Gross
 Category: players
 Slug: player-0a18ed9034cfdf70

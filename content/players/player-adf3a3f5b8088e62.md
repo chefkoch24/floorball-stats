@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Peter Žofaj
 Category: players
 Slug: player-adf3a3f5b8088e62

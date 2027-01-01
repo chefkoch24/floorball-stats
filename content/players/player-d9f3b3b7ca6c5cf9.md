@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Rickard Rydell
 Category: players
 Slug: player-d9f3b3b7ca6c5cf9

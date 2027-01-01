@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Jānis Ragovskis
 Category: players
 Slug: player-7b5dfac3765e6f32

@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Alva Olofsson
 Category: players
 Slug: player-2aa580837bf6ad50

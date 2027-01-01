@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Marcel Schulze
 Category: players
 Slug: player-286824a585cd1edb

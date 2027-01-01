@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Takáč Jakub
 Category: players
 Slug: player-2d7be4a69d3956a9

@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Jiří Hájek
 Category: players
 Slug: player-50fcebc0400ea903

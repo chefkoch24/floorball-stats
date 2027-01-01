@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Andreas Stefansson
 Category: players
 Slug: player-b5dd5744eef01114

@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Tomáš Daněk
 Category: players
 Slug: player-e3e5199fde46e705
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 1
-rank: 270
+rank: 268
 season: cz-26-27

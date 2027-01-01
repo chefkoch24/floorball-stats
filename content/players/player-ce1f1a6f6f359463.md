@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Antonín Votava
 Category: players
 Slug: player-ce1f1a6f6f359463
@@ -49,5 +49,5 @@ penalties: 2
 phase: regular-season
 pim: 4
 points: 14
-rank: 63
+rank: 60
 season: cz-26-27

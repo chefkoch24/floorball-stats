@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Ole Mossin Olesen
 Category: players
 Slug: player-61d6ecc408e9f993

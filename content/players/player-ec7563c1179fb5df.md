@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Hayley-Jane Tropschug
 Category: players
 Slug: player-ec7563c1179fb5df

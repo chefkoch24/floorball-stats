@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Nuria Egger
 Category: players
 Slug: player-5df5e8b43c571ff2

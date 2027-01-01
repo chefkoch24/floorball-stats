@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Jana Pokorná
 Category: players
 Slug: player-6d85dafd1542a11e

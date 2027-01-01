@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Vilma De Gysser
 Category: players
 Slug: player-7329ef62c8deed9c

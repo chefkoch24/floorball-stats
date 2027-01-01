@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Kiira Purontaka
 Category: players
 Slug: player-75b2b9cbdeae266d

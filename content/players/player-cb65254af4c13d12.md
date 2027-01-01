@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Kamila Posoldová
 Category: players
 Slug: player-cb65254af4c13d12

@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Sophie Puttnins
 Category: players
 Slug: player-c02f506b0ef84ccc

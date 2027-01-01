@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Maximilian Karl
 Category: players
 Slug: player-b3f7b8079ade0f44

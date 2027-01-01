@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Markéta Antalová
 Category: players
 Slug: player-557caca8a27564ff

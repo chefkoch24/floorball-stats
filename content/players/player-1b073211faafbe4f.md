@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Radek Drba
 Category: players
 Slug: player-1b073211faafbe4f
@@ -11,12 +11,12 @@ season_count: 2
 current_season: cz-26-27
 current_season_is_tournament: no
 previous_season: cz-25-26
-current_games: 16
+current_games: 15
 current_goals: 6
 current_assists: 6
 current_points: 12
 current_pim: 6
-regular_games: 14
+regular_games: 13
 regular_goals: 5
 regular_assists: 4
 regular_points: 9
@@ -36,18 +36,18 @@ previous_goals: 27
 previous_assists: 11
 previous_points: 38
 previous_pim: 14
-career_games: 48
+career_games: 47
 career_goals: 32
 career_assists: 15
 career_points: 47
 career_pim: 20
-history_rows_csv: cz-26-27|regular-season|Czech Republic|ACEMA Sparta Praha|14|5|4|9|6||cz-26-27|cup|Czech Republic|ACEMA Sparta Praha|2|1|2|3|0||cz-25-26|playoffs|Czech Republic|ACEMA Sparta Praha|10|6|6|12|2||cz-25-26|regular-season|Czech Republic|ACEMA Sparta Praha|24|21|5|26|12
+history_rows_csv: cz-26-27|regular-season|Czech Republic|ACEMA Sparta Praha|13|5|4|9|6||cz-26-27|cup|Czech Republic|ACEMA Sparta Praha|2|1|2|3|0||cz-25-26|playoffs|Czech Republic|ACEMA Sparta Praha|10|6|6|12|2||cz-25-26|regular-season|Czech Republic|ACEMA Sparta Praha|24|21|5|26|12
 assists: 4
-games: 14
+games: 13
 goals: 5
 penalties: 3
 phase: regular-season
 pim: 6
 points: 9
-rank: 104
+rank: 100
 season: cz-26-27

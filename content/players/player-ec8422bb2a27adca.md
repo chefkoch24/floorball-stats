@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Simona Pilíková
 Category: players
 Slug: player-ec8422bb2a27adca

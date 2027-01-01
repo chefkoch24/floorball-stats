@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Jim Johansson
 Category: players
 Slug: player-0fb890862b40cbe9

@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Martin Tomek
 Category: players
 Slug: player-ad76b96ca3dba236
@@ -49,5 +49,5 @@ penalties: 4
 phase: regular-season
 pim: 8
 points: 1
-rank: 261
+rank: 259
 season: cz-26-27

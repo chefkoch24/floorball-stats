@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Philippa Blom
 Category: players
 Slug: player-d8bf6cd232bab300

@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Pavel Hegenbart
 Category: players
 Slug: player-ebd5413bd8ff25b8

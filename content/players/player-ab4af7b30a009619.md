@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Tone Einstulen
 Category: players
 Slug: player-ab4af7b30a009619

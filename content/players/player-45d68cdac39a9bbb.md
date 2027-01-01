@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Simon Stransky
 Category: players
 Slug: player-45d68cdac39a9bbb
@@ -49,5 +49,5 @@ penalties: 2
 phase: regular-season
 pim: 4
 points: 34
-rank: 7
+rank: 6
 season: cz-26-27

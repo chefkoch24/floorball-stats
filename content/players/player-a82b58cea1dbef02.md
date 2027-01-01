@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Tamara Eszter Kovács
 Category: players
 Slug: player-a82b58cea1dbef02

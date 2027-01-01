@@ -1,41 +1,41 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Dominik Bürger
 Category: players
 Slug: player-ed521088ebc75be4
 type: player
 player: Dominik Bürger
 player_uid: player-ed521088ebc75be4
-team: VfL Red Hocks Kaufering
-league: Germany
+team: HDT.cz Florbal Vary Bohemians
+league: Czech Republic
 season_count: 3
-current_season: 26-27
+current_season: cz-26-27
 current_season_is_tournament: no
-previous_season: cz-26-27
-current_games: 10
-current_goals: 0
+previous_season: 26-27
+current_games: 3
+current_goals: 2
 current_assists: 1
-current_points: 1
-current_pim: 2
-regular_games: 10
-regular_goals: 0
+current_points: 3
+current_pim: 0
+regular_games: 2
+regular_goals: 2
 regular_assists: 1
-regular_points: 1
-regular_pim: 2
+regular_points: 3
+regular_pim: 0
 playoff_games: 0
 playoff_goals: 0
 playoff_assists: 0
 playoff_points: 0
 playoff_pim: 0
-cup_games: 0
+cup_games: 1
 cup_goals: 0
 cup_assists: 0
 cup_points: 0
 cup_pim: 0
-previous_games: 3
-previous_goals: 2
+previous_games: 10
+previous_goals: 0
 previous_assists: 1
-previous_points: 3
-previous_pim: 0
+previous_points: 1
+previous_pim: 2
 career_games: 42
 career_goals: 11
 career_assists: 5

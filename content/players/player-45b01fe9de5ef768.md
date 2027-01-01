@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Vilém Vrzala
 Category: players
 Slug: player-45b01fe9de5ef768

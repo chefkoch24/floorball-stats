@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Hanna Lööw
 Category: players
 Slug: player-35aefb9c1db77fbb

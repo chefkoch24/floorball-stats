@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Celine Stettler
 Category: players
 Slug: player-ba0219430bc427ae

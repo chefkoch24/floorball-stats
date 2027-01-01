@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Oliver Wiedmer
 Category: players
 Slug: player-3c9558af45df8b7d

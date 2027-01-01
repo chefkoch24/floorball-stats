@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Valentin König
 Category: players
 Slug: player-73c76f72b5bdf216

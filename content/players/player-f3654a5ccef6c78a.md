@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Tuomas Huhtala
 Category: players
 Slug: player-f3654a5ccef6c78a

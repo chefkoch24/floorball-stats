@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Pavel Semenov
 Category: players
 Slug: player-aa9c5034ae5e058d

@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Sasinek Michal
 Category: players
 Slug: player-ef938dd2802e42b3

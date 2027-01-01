@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Adam Draslar
 Category: players
 Slug: player-fd2d73f004f5782f
@@ -49,5 +49,5 @@ penalties: 1
 phase: regular-season
 pim: 2
 points: 0
-rank: 279
+rank: 278
 season: cz-26-27

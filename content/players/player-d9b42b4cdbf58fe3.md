@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Anze Habjan
 Category: players
 Slug: player-d9b42b4cdbf58fe3

@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Tristan Benetka
 Category: players
 Slug: player-d1bf1058a5dd573a

@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Anja Krüger
 Category: players
 Slug: player-5cf84bfc9981e3f6

@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Jonas Stettler
 Category: players
 Slug: player-1780e38a7ff85cf8

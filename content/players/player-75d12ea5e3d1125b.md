@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Adam Delong
 Category: players
 Slug: player-75d12ea5e3d1125b
@@ -49,5 +49,5 @@ penalties: 3
 phase: regular-season
 pim: 6
 points: 36
-rank: 5
+rank: 4
 season: cz-26-27

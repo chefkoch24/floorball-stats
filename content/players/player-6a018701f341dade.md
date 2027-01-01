@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Eline Dagestad
 Category: players
 Slug: player-6a018701f341dade

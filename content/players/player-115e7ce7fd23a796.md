@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Eva Nečasová
 Category: players
 Slug: player-115e7ce7fd23a796

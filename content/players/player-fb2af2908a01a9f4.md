@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Linnea Hammar
 Category: players
 Slug: player-fb2af2908a01a9f4

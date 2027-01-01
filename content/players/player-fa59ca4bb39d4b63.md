@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Kristiāns Čakāns
 Category: players
 Slug: player-fa59ca4bb39d4b63

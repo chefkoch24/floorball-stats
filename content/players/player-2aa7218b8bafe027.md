@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Tanja Parviainen
 Category: players
 Slug: player-2aa7218b8bafe027

@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Pavlák Matej
 Category: players
 Slug: player-cbe2ce8c6d388bfb

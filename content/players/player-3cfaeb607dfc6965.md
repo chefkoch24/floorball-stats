@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Milan Tomasik
 Category: players
 Slug: player-3cfaeb607dfc6965
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 19
-rank: 34
+rank: 32
 season: cz-26-27

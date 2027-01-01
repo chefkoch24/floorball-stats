@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Adam Hemerka
 Category: players
 Slug: player-780ee5fc067e198a
@@ -49,5 +49,5 @@ penalties: 2
 phase: regular-season
 pim: 4
 points: 12
-rank: 57
+rank: 59
 season: fi-26-27

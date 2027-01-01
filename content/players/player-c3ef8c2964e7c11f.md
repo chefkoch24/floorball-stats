@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Andrin Jäggi
 Category: players
 Slug: player-c3ef8c2964e7c11f

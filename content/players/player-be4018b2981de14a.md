@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Ilona Hlavínová
 Category: players
 Slug: player-be4018b2981de14a

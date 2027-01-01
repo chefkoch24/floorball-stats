@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Pelle Hansson
 Category: players
 Slug: player-df747b40bbf8e850

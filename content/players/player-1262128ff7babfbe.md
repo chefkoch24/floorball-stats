@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Treneris Santa Muceniece
 Category: players
 Slug: player-1262128ff7babfbe

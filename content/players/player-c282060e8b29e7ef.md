@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: August Bergkvist
 Category: players
 Slug: player-c282060e8b29e7ef

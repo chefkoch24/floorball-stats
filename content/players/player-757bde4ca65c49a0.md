@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Tova Österberg
 Category: players
 Slug: player-757bde4ca65c49a0

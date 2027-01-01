@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Nils Reese
 Category: players
 Slug: player-b15e033f528ee12d

@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Natálie Janečková
 Category: players
 Slug: player-9cdf5c1da662738f

@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Luana Arnold
 Category: players
 Slug: player-4e0614aadd2351a2

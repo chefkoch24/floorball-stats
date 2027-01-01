@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Sophia Sabolová
 Category: players
 Slug: player-dce8c9f8b7a3a882

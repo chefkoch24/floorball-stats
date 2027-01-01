@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Adam Hanek
 Category: players
 Slug: player-2811b1eaf480c6d7

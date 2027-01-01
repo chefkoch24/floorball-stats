@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Levin Peter
 Category: players
 Slug: player-561fe639feac6660

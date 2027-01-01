@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Matyáš Devátý
 Category: players
 Slug: player-a968d9c2d1a4ea80
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 0
-rank: 341
+rank: 340
 season: cz-26-27

@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Patrik Svoboda
 Category: players
 Slug: player-de028e02c1d7b060

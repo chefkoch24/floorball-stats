@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Senni Mustakoski
 Category: players
 Slug: player-02d9c5b2c646b1c6

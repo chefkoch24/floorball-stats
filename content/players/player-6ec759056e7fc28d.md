@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Noah de Zwaan
 Category: players
 Slug: player-6ec759056e7fc28d

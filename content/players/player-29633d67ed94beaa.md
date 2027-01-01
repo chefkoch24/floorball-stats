@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: David Slončík
 Category: players
 Slug: player-29633d67ed94beaa
@@ -49,5 +49,5 @@ penalties: 2
 phase: regular-season
 pim: 4
 points: 22
-rank: 26
+rank: 24
 season: cz-26-27

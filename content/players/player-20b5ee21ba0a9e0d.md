@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Mira Lindbäck
 Category: players
 Slug: player-20b5ee21ba0a9e0d

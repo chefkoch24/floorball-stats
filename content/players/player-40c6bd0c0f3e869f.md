@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Simon Berg
 Category: players
 Slug: player-40c6bd0c0f3e869f

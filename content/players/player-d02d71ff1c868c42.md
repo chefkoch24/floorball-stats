@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Lea Marie Blumenstiel
 Category: players
 Slug: player-d02d71ff1c868c42

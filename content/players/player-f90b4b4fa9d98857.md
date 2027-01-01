@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Renārs Stančiks
 Category: players
 Slug: player-f90b4b4fa9d98857

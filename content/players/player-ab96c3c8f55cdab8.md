@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Barbora Vávrová
 Category: players
 Slug: player-ab96c3c8f55cdab8

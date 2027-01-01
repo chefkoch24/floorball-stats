@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Yusho Moriya
 Category: players
 Slug: player-7702a18bcff32c76

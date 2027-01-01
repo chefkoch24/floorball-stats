@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Daniel Baránek
 Category: players
 Slug: player-3c0f3693649ce6bb

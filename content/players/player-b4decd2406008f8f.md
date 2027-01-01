@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Kenta Ramsauer
 Category: players
 Slug: player-b4decd2406008f8f

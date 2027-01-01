@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Janos Bröker
 Category: players
 Slug: player-d153b75954edae9e

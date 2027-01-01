@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Nejc Peklaj
 Category: players
 Slug: player-538bf1aa9838cdf9

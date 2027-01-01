@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Marek Polakovič
 Category: players
 Slug: player-3b72dfbdcb1eca33

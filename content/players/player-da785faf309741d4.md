@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Katarína Klapitová
 Category: players
 Slug: player-da785faf309741d4

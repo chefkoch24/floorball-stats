@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Vašíček Matúš
 Category: players
 Slug: player-eb077bdb0bf97fef

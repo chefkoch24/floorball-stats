@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Annalena Tietz
 Category: players
 Slug: player-4e8ff8e40d856cca

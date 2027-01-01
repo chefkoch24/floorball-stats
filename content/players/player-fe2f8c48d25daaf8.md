@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Matej Havlas
 Category: players
 Slug: player-fe2f8c48d25daaf8
@@ -49,5 +49,5 @@ penalties: 3
 phase: regular-season
 pim: 6
 points: 28
-rank: 16
+rank: 14
 season: cz-26-27

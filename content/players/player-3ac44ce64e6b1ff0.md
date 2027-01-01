@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Alvis Dāle
 Category: players
 Slug: player-3ac44ce64e6b1ff0

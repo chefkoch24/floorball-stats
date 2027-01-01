@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Bára Kováříková
 Category: players
 Slug: player-7aa4c4d67b9e1f2f

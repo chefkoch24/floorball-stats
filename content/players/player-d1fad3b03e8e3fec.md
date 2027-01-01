@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Cira Virta
 Category: players
 Slug: player-d1fad3b03e8e3fec

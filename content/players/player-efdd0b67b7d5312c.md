@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Daofu Jin
 Category: players
 Slug: player-efdd0b67b7d5312c

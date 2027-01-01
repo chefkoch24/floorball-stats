@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Patrik Schoultze Castrillo
 Category: players
 Slug: player-e47cc14afb29213e

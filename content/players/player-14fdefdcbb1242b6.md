@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Michel Wocke
 Category: players
 Slug: player-14fdefdcbb1242b6

@@ -1,4 +1,4 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Klára Pabiánová
 Category: players
 Slug: player-ec50ba6ed56bca37

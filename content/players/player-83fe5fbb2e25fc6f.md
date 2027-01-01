@@ -1,25 +1,25 @@
-Date: 2026-12-31
+Date: 2027-01-01
 Title: Rasmus Nyström
 Category: players
 Slug: player-83fe5fbb2e25fc6f
 type: player
 player: Rasmus Nyström
 player_uid: player-83fe5fbb2e25fc6f
-team: Classic
+team: Classic / Jymy
 league: Finland
 season_count: 1
 current_season: fi-26-27
 current_season_is_tournament: no
 previous_season: n.a.
-current_games: 2
+current_games: 3
 current_goals: 3
-current_assists: 1
-current_points: 4
+current_assists: 2
+current_points: 5
 current_pim: 0
-regular_games: 2
+regular_games: 3
 regular_goals: 3
-regular_assists: 1
-regular_points: 4
+regular_assists: 2
+regular_points: 5
 regular_pim: 0
 playoff_games: 0
 playoff_goals: 0
@@ -36,18 +36,18 @@ previous_goals: 0
 previous_assists: 0
 previous_points: 0
 previous_pim: 0
-career_games: 2
+career_games: 3
 career_goals: 3
-career_assists: 1
-career_points: 4
+career_assists: 2
+career_points: 5
 career_pim: 0
-history_rows_csv: fi-26-27|regular-season|Finland|Classic|2|3|1|4|0
-assists: 1
-games: 2
+history_rows_csv: fi-26-27|regular-season|Finland|Classic / Jymy|3|3|2|5|0
+assists: 2
+games: 3
 goals: 3
 penalties: 0
 phase: regular-season
 pim: 0
-points: 4
-rank: 135
+points: 5
+rank: 129
 season: fi-26-27
