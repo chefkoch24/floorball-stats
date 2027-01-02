@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Pārstāvis Aivis Barkovskis
 Category: players
 Slug: player-bc796babce6934b3

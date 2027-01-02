@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Martin Tormásy
 Category: players
 Slug: player-eef11d766b4624fd

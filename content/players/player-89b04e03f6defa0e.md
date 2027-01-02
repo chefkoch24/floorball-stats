@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Lucia Smolková
 Category: players
 Slug: player-89b04e03f6defa0e

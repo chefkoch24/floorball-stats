@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Ivo Lüthi
 Category: players
 Slug: player-4baf1abde3051a56

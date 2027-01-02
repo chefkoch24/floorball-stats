@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Martin Kátlovský
 Category: players
 Slug: player-a0481e3ba99c895b

@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Max Beyer
 Category: players
 Slug: player-ec799376cf933f7b

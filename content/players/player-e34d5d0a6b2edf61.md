@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Jakub Vejs
 Category: players
 Slug: player-e34d5d0a6b2edf61

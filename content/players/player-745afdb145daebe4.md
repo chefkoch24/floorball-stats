@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Miko Vaarimo
 Category: players
 Slug: player-745afdb145daebe4

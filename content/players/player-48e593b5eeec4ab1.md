@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Pēteris Zeltiņš
 Category: players
 Slug: player-48e593b5eeec4ab1

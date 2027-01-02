@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Noah Püntener
 Category: players
 Slug: player-4fd70c2d2c6ee057

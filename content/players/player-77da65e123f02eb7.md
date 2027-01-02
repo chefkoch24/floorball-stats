@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Adam Šmíd
 Category: players
 Slug: player-77da65e123f02eb7
@@ -49,5 +49,5 @@ penalties: 1
 phase: regular-season
 pim: 2
 points: 6
-rank: 143
+rank: 147
 season: cz-26-27

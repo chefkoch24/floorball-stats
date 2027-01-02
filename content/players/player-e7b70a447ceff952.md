@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Tomáš Brída
 Category: players
 Slug: player-e7b70a447ceff952

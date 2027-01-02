@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Ingars Matisons
 Category: players
 Slug: player-fdee6623946f4f56

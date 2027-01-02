@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Petr Brautferger
 Category: players
 Slug: player-48e0f6b0a7dc4b46

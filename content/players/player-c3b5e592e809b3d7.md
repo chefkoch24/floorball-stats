@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Jakub Duban
 Category: players
 Slug: player-c3b5e592e809b3d7

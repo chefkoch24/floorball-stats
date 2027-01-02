@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Adam Kuchař
 Category: players
 Slug: player-0fb38c275bbf1b3c

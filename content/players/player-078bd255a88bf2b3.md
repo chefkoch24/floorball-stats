@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Isabella Weiss
 Category: players
 Slug: player-078bd255a88bf2b3

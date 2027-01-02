@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Matěj Pěnička
 Category: players
 Slug: player-530cfcebd3542ba0
@@ -49,5 +49,5 @@ penalties: 1
 phase: regular-season
 pim: 2
 points: 35
-rank: 5
+rank: 6
 season: cz-26-27

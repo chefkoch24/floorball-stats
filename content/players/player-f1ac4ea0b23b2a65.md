@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Siljan Ritz
 Category: players
 Slug: player-f1ac4ea0b23b2a65

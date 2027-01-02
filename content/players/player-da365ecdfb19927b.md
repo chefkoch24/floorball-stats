@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Matyáš Vašíček
 Category: players
 Slug: player-da365ecdfb19927b

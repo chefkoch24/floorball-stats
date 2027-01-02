@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Milan Melis
 Category: players
 Slug: player-922fcfa4458d468a
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 11
-rank: 89
+rank: 92
 season: cz-26-27

@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Gints Bērtulis
 Category: players
 Slug: player-8d1e1bb934bbaf81

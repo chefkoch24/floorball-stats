@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Lukáš Rada
 Category: players
 Slug: player-41733fe396f71eff
@@ -49,5 +49,5 @@ penalties: 1
 phase: regular-season
 pim: 2
 points: 11
-rank: 90
+rank: 94
 season: cz-26-27

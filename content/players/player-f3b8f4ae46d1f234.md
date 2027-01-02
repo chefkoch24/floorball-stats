@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Jiří Trojan
 Category: players
 Slug: player-f3b8f4ae46d1f234

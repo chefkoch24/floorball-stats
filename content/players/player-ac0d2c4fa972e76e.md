@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Anni Puumalainen
 Category: players
 Slug: player-ac0d2c4fa972e76e

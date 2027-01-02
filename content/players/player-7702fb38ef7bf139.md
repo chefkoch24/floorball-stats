@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Vojtěch Gut
 Category: players
 Slug: player-7702fb38ef7bf139

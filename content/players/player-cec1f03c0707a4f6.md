@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Tomáš Sýkora
 Category: players
 Slug: player-cec1f03c0707a4f6
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 1
-rank: 270
+rank: 271
 season: cz-26-27

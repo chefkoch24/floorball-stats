@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Eric Gren
 Category: players
 Slug: player-aecfd62810f4dde5

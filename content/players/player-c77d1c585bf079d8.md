@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Domenick Rotgang
 Category: players
 Slug: player-c77d1c585bf079d8

@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Miroslav Fořt
 Category: players
 Slug: player-e5e39398cf8be6cf
@@ -49,5 +49,5 @@ penalties: 3
 phase: regular-season
 pim: 6
 points: 4
-rank: 180
+rank: 181
 season: cz-26-27

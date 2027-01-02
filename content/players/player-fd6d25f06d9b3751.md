@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Elin Gladh-Pettersson
 Category: players
 Slug: player-fd6d25f06d9b3751

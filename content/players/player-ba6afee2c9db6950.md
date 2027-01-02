@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Kim Lundelin
 Category: players
 Slug: player-ba6afee2c9db6950

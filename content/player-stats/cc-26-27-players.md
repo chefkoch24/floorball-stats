@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: IFF Champions Cup Player Stats 26/27 Tournament
 Category: cc-26-27-players
 Slug: cc-26-27-players

@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Petteri Hanski
 Category: players
 Slug: player-bf4fc364f3a57ed6

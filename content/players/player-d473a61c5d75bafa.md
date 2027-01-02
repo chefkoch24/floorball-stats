@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Lukas Vecera
 Category: players
 Slug: player-d473a61c5d75bafa

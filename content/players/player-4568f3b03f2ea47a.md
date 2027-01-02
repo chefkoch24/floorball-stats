@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Oscar Galow
 Category: players
 Slug: player-4568f3b03f2ea47a

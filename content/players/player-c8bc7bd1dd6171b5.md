@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Nela Kubalčíková
 Category: players
 Slug: player-c8bc7bd1dd6171b5

@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Fynn Roth
 Category: players
 Slug: player-eb441a24ad0a5e81

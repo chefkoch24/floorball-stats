@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Giulia Gattiker
 Category: players
 Slug: player-f91cdf12c814005b

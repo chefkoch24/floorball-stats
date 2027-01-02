@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Teemu Lakso
 Category: players
 Slug: player-d940a8a7ce56e400

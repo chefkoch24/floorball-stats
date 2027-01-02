@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Noah Siegenthaler
 Category: players
 Slug: player-59db572fcd61b843

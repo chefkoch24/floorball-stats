@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Nela Gugová
 Category: players
 Slug: player-a358a847c4a8fd5d

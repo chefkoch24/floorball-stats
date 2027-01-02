@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Jiří Besta C
 Category: players
 Slug: player-8b11d10abd009d2a

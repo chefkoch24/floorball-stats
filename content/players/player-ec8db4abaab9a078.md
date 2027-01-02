@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Teemu Halmela
 Category: players
 Slug: player-ec8db4abaab9a078

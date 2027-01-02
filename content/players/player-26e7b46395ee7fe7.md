@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Ondřej Kroužek
 Category: players
 Slug: player-26e7b46395ee7fe7

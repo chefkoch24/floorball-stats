@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Elīna Ludriksone
 Category: players
 Slug: player-bfce71ff1acdbac6

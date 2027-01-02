@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Iiro Rantaniemi
 Category: players
 Slug: player-c9ebedd1c6b9c0b7

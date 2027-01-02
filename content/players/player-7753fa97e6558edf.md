@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Marek Korych
 Category: players
 Slug: player-7753fa97e6558edf
@@ -49,5 +49,5 @@ penalties: 5
 phase: regular-season
 pim: 10
 points: 19
-rank: 37
+rank: 38
 season: cz-26-27

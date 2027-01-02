@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Matyáš Pawlas
 Category: players
 Slug: player-3968e5dc58beeaf2

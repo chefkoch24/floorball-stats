@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Nikola Hermannova
 Category: players
 Slug: player-accd3ff27df77cb5

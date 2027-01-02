@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Nela Fojtíková
 Category: players
 Slug: player-86b0e1ab089bc460

@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Rasmus Bolander
 Category: players
 Slug: player-65acd2ea3a1e0c92

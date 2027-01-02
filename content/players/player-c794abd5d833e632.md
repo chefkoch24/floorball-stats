@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Šuška Ján
 Category: players
 Slug: player-c794abd5d833e632

@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Ellen Eos
 Category: players
 Slug: player-9bfa14aa81b54b7f

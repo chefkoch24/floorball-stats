@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Nikola Laure
 Category: players
 Slug: player-c9e18968b3de37ae

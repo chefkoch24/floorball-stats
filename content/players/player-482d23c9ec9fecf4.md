@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Kristiāns Lauva
 Category: players
 Slug: player-482d23c9ec9fecf4

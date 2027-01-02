@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Chris Hrušovský
 Category: players
 Slug: player-57deea1a36d49f7b

@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Daniel Feher
 Category: players
 Slug: player-f2d91fbe7a378a56

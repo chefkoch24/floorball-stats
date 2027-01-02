@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Marion Steiger
 Category: players
 Slug: player-f6258b1b8e4608df

@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Mikuláš Krbec C
 Category: players
 Slug: player-0ec3a06e79cdd83d

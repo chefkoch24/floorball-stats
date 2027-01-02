@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Viktor Roľko
 Category: players
 Slug: player-1ed2af97a28c29c9

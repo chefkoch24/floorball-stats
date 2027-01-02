@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Jakub Mikšánek
 Category: players
 Slug: player-afd16b848eb4ecca

@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Lev Kliment
 Category: players
 Slug: player-25a7dcd84c007d8e

@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Maj Oman
 Category: players
 Slug: player-ac4b7dcc195d231b

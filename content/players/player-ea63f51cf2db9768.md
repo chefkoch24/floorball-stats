@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: David Horký
 Category: players
 Slug: player-ea63f51cf2db9768
@@ -12,14 +12,14 @@ current_season: cz-26-27
 current_season_is_tournament: no
 previous_season: cz-25-26
 current_games: 18
-current_goals: 4
+current_goals: 3
 current_assists: 8
-current_points: 12
+current_points: 11
 current_pim: 4
 regular_games: 15
-regular_goals: 3
+regular_goals: 2
 regular_assists: 4
-regular_points: 7
+regular_points: 6
 regular_pim: 4
 playoff_games: 0
 playoff_goals: 0
@@ -37,17 +37,17 @@ previous_assists: 8
 previous_points: 12
 previous_pim: 2
 career_games: 49
-career_goals: 7
+career_goals: 6
 career_assists: 12
-career_points: 19
+career_points: 18
 career_pim: 6
-history_rows_csv: cz-26-27|regular-season|Czech Republic|ACEMA Sparta Praha|15|3|4|7|4||cz-26-27|cup|Czech Republic|ACEMA Sparta Praha|3|1|4|5|0||cz-25-26|playoffs|Czech Republic|ACEMA Sparta Praha|8|1|1|2|0||cz-25-26|regular-season|Czech Republic|ACEMA Sparta Praha|26|3|7|10|2
+history_rows_csv: cz-26-27|regular-season|Czech Republic|ACEMA Sparta Praha|15|2|4|6|4||cz-26-27|cup|Czech Republic|ACEMA Sparta Praha|3|1|4|5|0||cz-25-26|playoffs|Czech Republic|ACEMA Sparta Praha|8|1|1|2|0||cz-25-26|regular-season|Czech Republic|ACEMA Sparta Praha|26|3|7|10|2
 assists: 4
 games: 15
-goals: 3
+goals: 2
 penalties: 2
 phase: regular-season
 pim: 4
-points: 7
-rank: 130
+points: 6
+rank: 148
 season: cz-26-27

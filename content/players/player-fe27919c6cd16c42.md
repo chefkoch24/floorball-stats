@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Leevi Väänänen
 Category: players
 Slug: player-fe27919c6cd16c42

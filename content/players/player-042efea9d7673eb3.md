@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Štupák Matúš
 Category: players
 Slug: player-042efea9d7673eb3

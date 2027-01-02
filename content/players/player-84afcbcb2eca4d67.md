@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Aivis Barkovskis
 Category: players
 Slug: player-84afcbcb2eca4d67

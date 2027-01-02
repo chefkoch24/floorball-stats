@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Hervay Adam
 Category: players
 Slug: player-b2d0fa2251ad97b4

@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Jan Peška
 Category: players
 Slug: player-5727cdef6cb55fae
@@ -13,13 +13,13 @@ current_season_is_tournament: no
 previous_season: cz-25-26
 current_games: 18
 current_goals: 7
-current_assists: 9
-current_points: 16
+current_assists: 10
+current_points: 17
 current_pim: 8
 regular_games: 15
 regular_goals: 3
-regular_assists: 3
-regular_points: 6
+regular_assists: 4
+regular_points: 7
 regular_pim: 8
 playoff_games: 0
 playoff_goals: 0
@@ -38,16 +38,16 @@ previous_points: 30
 previous_pim: 0
 career_games: 51
 career_goals: 25
-career_assists: 11
-career_points: 36
+career_assists: 12
+career_points: 37
 career_pim: 8
-history_rows_csv: cz-26-27|regular-season|Czech Republic|ACEMA Sparta Praha|15|3|3|6|8||cz-26-27|cup|Czech Republic|ACEMA Sparta Praha|3|4|6|10|0||cz-25-26|playoffs|Czech Republic|ACEMA Sparta Praha|10|2|0|2|0||cz-25-26|regular-season|Czech Republic|ACEMA Sparta Praha|26|20|8|28|0
-assists: 3
+history_rows_csv: cz-26-27|regular-season|Czech Republic|ACEMA Sparta Praha|15|3|4|7|8||cz-26-27|cup|Czech Republic|ACEMA Sparta Praha|3|4|6|10|0||cz-25-26|playoffs|Czech Republic|ACEMA Sparta Praha|10|2|0|2|0||cz-25-26|regular-season|Czech Republic|ACEMA Sparta Praha|26|20|8|28|0
+assists: 4
 games: 15
 goals: 3
 penalties: 4
 phase: regular-season
 pim: 8
-points: 6
-rank: 140
+points: 7
+rank: 129
 season: cz-26-27

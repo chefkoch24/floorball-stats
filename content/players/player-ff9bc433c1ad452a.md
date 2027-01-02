@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Manuel Matt
 Category: players
 Slug: player-ff9bc433c1ad452a

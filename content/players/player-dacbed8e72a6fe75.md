@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Albin Jakobsson
 Category: players
 Slug: player-dacbed8e72a6fe75

@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Valtteri Koskinen
 Category: players
 Slug: player-03de360f4ac1296f

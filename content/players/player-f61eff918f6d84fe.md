@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Aurelia Gisler
 Category: players
 Slug: player-f61eff918f6d84fe

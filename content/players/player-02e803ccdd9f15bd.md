@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Dilans Kronentāls
 Category: players
 Slug: player-02e803ccdd9f15bd

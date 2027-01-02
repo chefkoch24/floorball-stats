@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Arttu Sassi
 Category: players
 Slug: player-18c6e9e4084a52fa

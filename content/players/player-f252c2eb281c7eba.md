@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Leon Schweiger
 Category: players
 Slug: player-f252c2eb281c7eba

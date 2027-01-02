@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Michael Schwizer
 Category: players
 Slug: player-c9e5ee39c6f9153c

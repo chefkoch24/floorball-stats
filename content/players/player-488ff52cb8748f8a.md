@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Michal Minarovský
 Category: players
 Slug: player-488ff52cb8748f8a

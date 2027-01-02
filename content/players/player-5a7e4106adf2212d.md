@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Emil Lundmark
 Category: players
 Slug: player-5a7e4106adf2212d

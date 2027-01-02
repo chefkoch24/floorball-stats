@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Jules Lasseck
 Category: players
 Slug: player-baa9cbc0e7c6560f

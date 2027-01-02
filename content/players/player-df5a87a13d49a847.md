@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Max Kottke
 Category: players
 Slug: player-df5a87a13d49a847

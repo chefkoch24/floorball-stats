@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Dominik Kútik
 Category: players
 Slug: player-19328e59dde1ca22

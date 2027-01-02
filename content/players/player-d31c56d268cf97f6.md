@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Kateřina Strnadová
 Category: players
 Slug: player-d31c56d268cf97f6

@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: René Slezák
 Category: players
 Slug: player-a1d02d19a30faf44
@@ -11,15 +11,15 @@ season_count: 2
 current_season: cz-26-27
 current_season_is_tournament: no
 previous_season: cz-25-26
-current_games: 13
-current_goals: 2
+current_games: 12
+current_goals: 1
 current_assists: 0
-current_points: 2
+current_points: 1
 current_pim: 2
-regular_games: 13
-regular_goals: 2
+regular_games: 12
+regular_goals: 1
 regular_assists: 0
-regular_points: 2
+regular_points: 1
 regular_pim: 2
 playoff_games: 0
 playoff_goals: 0
@@ -36,18 +36,18 @@ previous_goals: 3
 previous_assists: 1
 previous_points: 4
 previous_pim: 0
-career_games: 39
-career_goals: 5
+career_games: 38
+career_goals: 4
 career_assists: 1
-career_points: 6
+career_points: 5
 career_pim: 2
-history_rows_csv: cz-26-27|regular-season|Czech Republic|FBŠ Hummel Hattrick Brno|13|2|0|2|2||cz-25-26|regular-season|Czech Republic|FBŠ Hummel Hattrick Brno|26|3|1|4|0
+history_rows_csv: cz-26-27|regular-season|Czech Republic|FBŠ Hummel Hattrick Brno|12|1|0|1|2||cz-25-26|regular-season|Czech Republic|FBŠ Hummel Hattrick Brno|26|3|1|4|0
 assists: 0
-games: 13
-goals: 2
+games: 12
+goals: 1
 penalties: 1
 phase: regular-season
 pim: 2
-points: 2
-rank: 208
+points: 1
+rank: 245
 season: cz-26-27

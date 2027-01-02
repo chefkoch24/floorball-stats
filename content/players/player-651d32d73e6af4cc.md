@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Lukáš Fukala
 Category: players
 Slug: player-651d32d73e6af4cc
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 18
-rank: 40
+rank: 41
 season: cz-26-27

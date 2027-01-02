@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Michal Majoroš
 Category: players
 Slug: player-994ff64f326ef37f

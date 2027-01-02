@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Agnes Plogner
 Category: players
 Slug: player-b75f5b7d9c4473b7

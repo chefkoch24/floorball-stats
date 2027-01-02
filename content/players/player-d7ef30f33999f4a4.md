@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: verneri Tuononen
 Category: players
 Slug: player-d7ef30f33999f4a4

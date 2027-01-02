@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Oskar Weissbach
 Category: players
 Slug: player-b5763fe2fba5c1c0

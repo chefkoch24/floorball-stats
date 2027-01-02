@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Nooa Laurila
 Category: players
 Slug: player-43beeb3e593464df

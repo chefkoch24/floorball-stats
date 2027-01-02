@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Emīls Zīverts
 Category: players
 Slug: player-80c5b7d291d1f17b

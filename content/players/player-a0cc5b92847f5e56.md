@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Jimmy Holmstrom
 Category: players
 Slug: player-a0cc5b92847f5e56

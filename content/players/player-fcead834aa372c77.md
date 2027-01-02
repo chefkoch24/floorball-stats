@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Toms Zanders
 Category: players
 Slug: player-fcead834aa372c77

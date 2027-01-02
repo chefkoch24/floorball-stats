@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Matej Záhora
 Category: players
 Slug: player-e927cba3ad699866

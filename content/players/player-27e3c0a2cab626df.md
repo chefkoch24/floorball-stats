@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Michal Korček
 Category: players
 Slug: player-27e3c0a2cab626df

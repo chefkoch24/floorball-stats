@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Emīls Kašs
 Category: players
 Slug: player-8a80a787e5f4ade2

@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Ludwig Blomberg
 Category: players
 Slug: player-e7b3f2db09ff058d

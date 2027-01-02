@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Petrík Marko
 Category: players
 Slug: player-e9941a01c5a7cd8f

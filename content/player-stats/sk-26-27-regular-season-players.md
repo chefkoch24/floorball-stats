@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Slovakia Player Stats 26/27 Regular Season
 Category: sk-26-27-regular-season-players
 Slug: sk-26-27-regular-season-players

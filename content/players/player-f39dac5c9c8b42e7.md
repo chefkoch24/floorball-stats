@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Vojta Čapek
 Category: players
 Slug: player-f39dac5c9c8b42e7

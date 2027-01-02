@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Sanna Olsson
 Category: players
 Slug: player-2b880a6db90db9d8

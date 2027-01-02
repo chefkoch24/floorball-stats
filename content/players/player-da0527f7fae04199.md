@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Miranda Kristensson
 Category: players
 Slug: player-da0527f7fae04199

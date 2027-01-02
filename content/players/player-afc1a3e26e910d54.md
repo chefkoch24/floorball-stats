@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Lea Suter
 Category: players
 Slug: player-afc1a3e26e910d54

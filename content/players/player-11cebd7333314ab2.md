@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Måns Parsjö
 Category: players
 Slug: player-11cebd7333314ab2

@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Streďanská Linda
 Category: players
 Slug: player-ac3f88acc5234044

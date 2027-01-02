@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Kriš Jozef
 Category: players
 Slug: player-d84c784fc2c73a04

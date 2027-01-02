@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Barbora Vorbsová
 Category: players
 Slug: player-0eb1a9b00843c2fc

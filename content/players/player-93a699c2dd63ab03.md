@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Oscar Soderlund
 Category: players
 Slug: player-93a699c2dd63ab03

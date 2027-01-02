@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Toms Gredzens
 Category: players
 Slug: player-ee167bf6a5b45b08

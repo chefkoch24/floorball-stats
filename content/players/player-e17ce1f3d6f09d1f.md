@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Dudinský Adam
 Category: players
 Slug: player-e17ce1f3d6f09d1f

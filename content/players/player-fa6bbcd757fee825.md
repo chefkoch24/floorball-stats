@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Nela Severová
 Category: players
 Slug: player-fa6bbcd757fee825

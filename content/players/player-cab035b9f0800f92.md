@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Sofia Kitinoja
 Category: players
 Slug: player-cab035b9f0800f92

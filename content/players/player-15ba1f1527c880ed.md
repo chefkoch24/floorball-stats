@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Emil Jacobsson
 Category: players
 Slug: player-15ba1f1527c880ed

@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Frans Katila
 Category: players
 Slug: player-2d7771b9ed19a37c

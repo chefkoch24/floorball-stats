@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Jakub Mádlo
 Category: players
 Slug: player-217e9714bb969dcf
@@ -12,14 +12,14 @@ current_season: cz-26-27
 current_season_is_tournament: no
 previous_season: cz-25-26
 current_games: 16
-current_goals: 13
+current_goals: 15
 current_assists: 2
-current_points: 15
+current_points: 17
 current_pim: 2
 regular_games: 13
-regular_goals: 9
+regular_goals: 11
 regular_assists: 2
-regular_points: 11
+regular_points: 13
 regular_pim: 0
 playoff_games: 0
 playoff_goals: 0
@@ -37,17 +37,17 @@ previous_assists: 1
 previous_points: 5
 previous_pim: 0
 career_games: 33
-career_goals: 13
+career_goals: 15
 career_assists: 3
-career_points: 16
+career_points: 18
 career_pim: 0
-history_rows_csv: cz-26-27|regular-season|Czech Republic|ACEMA Sparta Praha|13|9|2|11|0||cz-26-27|cup|Czech Republic|ACEMA Sparta Praha|3|4|0|4|2||cz-25-26|playoffs|Czech Republic|ACEMA Sparta Praha|10|2|0|2|0||cz-25-26|regular-season|Czech Republic|ACEMA Sparta Praha|10|2|1|3|0
+history_rows_csv: cz-26-27|regular-season|Czech Republic|ACEMA Sparta Praha|13|11|2|13|0||cz-26-27|cup|Czech Republic|ACEMA Sparta Praha|3|4|0|4|2||cz-25-26|playoffs|Czech Republic|ACEMA Sparta Praha|10|2|0|2|0||cz-25-26|regular-season|Czech Republic|ACEMA Sparta Praha|10|2|1|3|0
 assists: 2
 games: 13
-goals: 9
+goals: 11
 penalties: 0
 phase: regular-season
 pim: 0
-points: 11
-rank: 81
+points: 13
+rank: 69
 season: cz-26-27

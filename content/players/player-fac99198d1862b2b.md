@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Dawid Kostrzewa
 Category: players
 Slug: player-fac99198d1862b2b

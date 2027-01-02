@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Čapistrák Martin
 Category: players
 Slug: player-c73d72232abe483d

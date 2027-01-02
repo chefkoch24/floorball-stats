@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Veera Ihamäki
 Category: players
 Slug: player-8011a61da8d8e23f

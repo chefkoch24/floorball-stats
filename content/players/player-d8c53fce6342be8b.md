@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Simon Wedberg
 Category: players
 Slug: player-d8c53fce6342be8b

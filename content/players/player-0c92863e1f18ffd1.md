@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Šima Marko
 Category: players
 Slug: player-0c92863e1f18ffd1

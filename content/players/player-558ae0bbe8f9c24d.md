@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Kim Ganevik
 Category: players
 Slug: player-558ae0bbe8f9c24d

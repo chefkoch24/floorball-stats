@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Dominik Lehel Németh
 Category: players
 Slug: player-c8e995ccfb251c13

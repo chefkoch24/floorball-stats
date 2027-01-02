@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Michal Malec
 Category: players
 Slug: player-9e4912b7ef2ff412
@@ -49,5 +49,5 @@ penalties: 2
 phase: regular-season
 pim: 4
 points: 6
-rank: 145
+rank: 149
 season: cz-26-27

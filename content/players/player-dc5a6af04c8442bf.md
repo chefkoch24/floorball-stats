@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Albin Carlsten
 Category: players
 Slug: player-dc5a6af04c8442bf

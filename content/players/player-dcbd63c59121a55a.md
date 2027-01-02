@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Enea Raselli
 Category: players
 Slug: player-dcbd63c59121a55a

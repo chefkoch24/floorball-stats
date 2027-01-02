@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Luca-Leon Beyrich
 Category: players
 Slug: player-b42f544ad6c03bf9

@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Ivan Pergler
 Category: players
 Slug: player-f79ad60c35d073bb

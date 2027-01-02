@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Pollák Lukáš
 Category: players
 Slug: player-7f8dfc46522f1b13

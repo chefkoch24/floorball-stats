@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Alexander Koštial
 Category: players
 Slug: player-4afd873fd3622fa6

@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Miro Haanpää
 Category: players
 Slug: player-2967e8eb01f358fb

@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Jonas Rosén
 Category: players
 Slug: player-b17b8ab8e208e60d

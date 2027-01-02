@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Adam Bařtipán
 Category: players
 Slug: player-c59ea810cf89639b

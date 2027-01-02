@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Martin Čermák
 Category: players
 Slug: player-dcb710f27e74d4d6

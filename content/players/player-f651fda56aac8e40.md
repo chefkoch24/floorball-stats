@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Matteo Gervasoni
 Category: players
 Slug: player-f651fda56aac8e40

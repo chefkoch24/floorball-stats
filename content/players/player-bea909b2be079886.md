@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Pārstāvis Ints Vancāns
 Category: players
 Slug: player-bea909b2be079886

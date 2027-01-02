@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Nicole Siegenthaler
 Category: players
 Slug: player-3a621b16a1cd98aa

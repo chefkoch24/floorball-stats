@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Jimi Mäntyniemi
 Category: players
 Slug: player-21c6d23fe10a43d8

@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Laurenz Kahlmann
 Category: players
 Slug: player-b34bdd745f275fb9

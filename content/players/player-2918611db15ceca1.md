@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Satoru Shimoyama
 Category: players
 Slug: player-2918611db15ceca1

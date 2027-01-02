@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Aapo Haavisto
 Category: players
 Slug: player-a0f07b3f7489c1d3

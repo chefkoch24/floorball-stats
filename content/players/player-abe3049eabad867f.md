@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Jan Ždímal
 Category: players
 Slug: player-abe3049eabad867f
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 2
-rank: 205
+rank: 208
 season: cz-26-27

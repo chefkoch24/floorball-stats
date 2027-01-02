@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Šimon Jandák
 Category: players
 Slug: player-5196a453bc0a8de3
@@ -49,5 +49,5 @@ penalties: 1
 phase: regular-season
 pim: 2
 points: 3
-rank: 201
+rank: 203
 season: cz-26-27

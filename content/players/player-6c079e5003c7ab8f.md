@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Petruš Branislav
 Category: players
 Slug: player-6c079e5003c7ab8f

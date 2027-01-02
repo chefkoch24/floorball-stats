@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Nuppu Hästbacka
 Category: players
 Slug: player-d281d3798e0a9bc5

@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Yuto Iljima
 Category: players
 Slug: player-777e1c7cbfd5603d

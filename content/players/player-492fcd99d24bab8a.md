@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Filip Åkerblom
 Category: players
 Slug: player-492fcd99d24bab8a

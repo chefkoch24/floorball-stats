@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Nicholas Lankester
 Category: players
 Slug: player-d5cf9c6a757c8644

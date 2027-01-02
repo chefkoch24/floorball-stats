@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Gustavs Rudzītis
 Category: players
 Slug: player-d62c59a70646afe8

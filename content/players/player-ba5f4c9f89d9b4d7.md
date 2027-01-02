@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Oskar Enquist
 Category: players
 Slug: player-ba5f4c9f89d9b4d7

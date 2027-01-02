@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Marie-Laure Chapon
 Category: players
 Slug: player-ab34e10683addb79

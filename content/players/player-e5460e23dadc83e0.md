@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Benedikt Richardon
 Category: players
 Slug: player-e5460e23dadc83e0

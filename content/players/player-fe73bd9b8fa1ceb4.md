@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Eero Harjula
 Category: players
 Slug: player-fe73bd9b8fa1ceb4

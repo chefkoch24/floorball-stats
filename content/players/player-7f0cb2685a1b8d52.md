@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Šimočko Matúš
 Category: players
 Slug: player-7f0cb2685a1b8d52

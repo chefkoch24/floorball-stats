@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Jakub Fronc
 Category: players
 Slug: player-f5b189a98bc6c6dd

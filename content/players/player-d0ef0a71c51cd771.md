@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Alex Doša
 Category: players
 Slug: player-d0ef0a71c51cd771

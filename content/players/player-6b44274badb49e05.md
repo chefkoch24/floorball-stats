@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Paul Kretzschmar
 Category: players
 Slug: player-6b44274badb49e05

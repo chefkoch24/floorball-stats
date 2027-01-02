@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Jan Kabourek
 Category: players
 Slug: player-fba76540b3a8d902
@@ -49,5 +49,5 @@ penalties: 1
 phase: regular-season
 pim: 2
 points: 2
-rank: 219
+rank: 220
 season: cz-26-27

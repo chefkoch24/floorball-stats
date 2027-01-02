@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Samuel Šimurdiak
 Category: players
 Slug: player-cc1008dc6316d5dd

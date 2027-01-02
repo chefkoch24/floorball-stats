@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Nils Baillif
 Category: players
 Slug: player-c06a4a48dee8cb95

@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Reia Nagata
 Category: players
 Slug: player-15ced4cbff7bdcf8

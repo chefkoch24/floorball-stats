@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Robert Kosir
 Category: players
 Slug: player-3b7b08f545ac27ad

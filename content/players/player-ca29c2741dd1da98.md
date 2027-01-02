@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Hanna-Loore Nõges
 Category: players
 Slug: player-ca29c2741dd1da98

@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Lukáš Laštík
 Category: players
 Slug: player-a85729efa3c2ca8f

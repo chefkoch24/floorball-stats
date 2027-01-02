@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Manuel Hardegger
 Category: players
 Slug: player-d64bde9e5773541c

@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Nuno Brosi
 Category: players
 Slug: player-467fb4c2f5f5f29b

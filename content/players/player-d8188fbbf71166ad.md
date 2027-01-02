@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Oravec Lukáš
 Category: players
 Slug: player-d8188fbbf71166ad

@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Rohit Chiplunkar
 Category: players
 Slug: player-ba8702552d623faa

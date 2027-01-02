@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Valte Karvonen
 Category: players
 Slug: player-225b860c50b5de5a

@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Fabian Sammemyr
 Category: players
 Slug: player-740b3cad0bfede65

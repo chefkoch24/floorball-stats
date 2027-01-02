@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Riku Ruonakangas
 Category: players
 Slug: player-361a351ca6accd12

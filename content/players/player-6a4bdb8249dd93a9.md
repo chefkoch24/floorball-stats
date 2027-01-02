@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Flavio Rust
 Category: players
 Slug: player-6a4bdb8249dd93a9

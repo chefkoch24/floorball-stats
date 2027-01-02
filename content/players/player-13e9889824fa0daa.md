@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Marius Schwartz
 Category: players
 Slug: player-13e9889824fa0daa

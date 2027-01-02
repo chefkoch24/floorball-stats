@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Andreas Beckius
 Category: players
 Slug: player-f0a75d226b076d7d

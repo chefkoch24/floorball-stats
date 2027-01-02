@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Michal Fatrsík
 Category: players
 Slug: player-61b09b883f1a3fd0

@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Ernests Ronis
 Category: players
 Slug: player-ce8b724a1b93c978
@@ -49,5 +49,5 @@ penalties: 0
 phase: regular-season
 pim: 0
 points: 2
-rank: 213
+rank: 215
 season: cz-26-27

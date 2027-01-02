@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Jozef Frivaldský
 Category: players
 Slug: player-b508c82a6303a5ca

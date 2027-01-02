@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Juraj Matejka
 Category: players
 Slug: player-61d02ce6ef3b973a

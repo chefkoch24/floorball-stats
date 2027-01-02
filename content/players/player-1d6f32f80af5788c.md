@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Miro Mertanen
 Category: players
 Slug: player-1d6f32f80af5788c

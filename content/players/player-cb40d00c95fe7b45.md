@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Vrúbelová Ela
 Category: players
 Slug: player-cb40d00c95fe7b45

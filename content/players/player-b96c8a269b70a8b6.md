@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Måns Andersson
 Category: players
 Slug: player-b96c8a269b70a8b6

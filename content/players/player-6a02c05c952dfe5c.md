@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Janis Siegenthaler
 Category: players
 Slug: player-6a02c05c952dfe5c

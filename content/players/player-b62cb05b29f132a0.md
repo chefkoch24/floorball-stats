@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Finn Ribler
 Category: players
 Slug: player-b62cb05b29f132a0

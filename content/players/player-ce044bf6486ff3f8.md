@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Niclas Lösel
 Category: players
 Slug: player-ce044bf6486ff3f8

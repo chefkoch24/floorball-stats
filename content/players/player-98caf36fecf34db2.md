@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Margus Rosin
 Category: players
 Slug: player-98caf36fecf34db2

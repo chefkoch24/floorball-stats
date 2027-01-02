@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Matyáš Bláha
 Category: players
 Slug: player-adeff586964ece7c
@@ -13,13 +13,13 @@ current_season_is_tournament: no
 previous_season: cz-25-26
 current_games: 18
 current_goals: 5
-current_assists: 6
-current_points: 11
+current_assists: 5
+current_points: 10
 current_pim: 4
 regular_games: 15
 regular_goals: 2
-regular_assists: 4
-regular_points: 6
+regular_assists: 3
+regular_points: 5
 regular_pim: 4
 playoff_games: 0
 playoff_goals: 0
@@ -38,16 +38,16 @@ previous_points: 20
 previous_pim: 2
 career_games: 46
 career_goals: 13
-career_assists: 13
-career_points: 26
+career_assists: 12
+career_points: 25
 career_pim: 6
-history_rows_csv: cz-26-27|regular-season|Czech Republic|ACEMA Sparta Praha|15|2|4|6|4||cz-26-27|cup|Czech Republic|ACEMA Sparta Praha|3|3|2|5|0||cz-25-26|playoffs|Czech Republic|ACEMA Sparta Praha|8|0|0|0|0||cz-25-26|regular-season|Czech Republic|ACEMA Sparta Praha|23|11|9|20|2
-assists: 4
+history_rows_csv: cz-26-27|regular-season|Czech Republic|ACEMA Sparta Praha|15|2|3|5|4||cz-26-27|cup|Czech Republic|ACEMA Sparta Praha|3|3|2|5|0||cz-25-26|playoffs|Czech Republic|ACEMA Sparta Praha|8|0|0|0|0||cz-25-26|regular-season|Czech Republic|ACEMA Sparta Praha|23|11|9|20|2
+assists: 3
 games: 15
 goals: 2
 penalties: 2
 phase: regular-season
 pim: 4
-points: 6
-rank: 144
+points: 5
+rank: 163
 season: cz-26-27

@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Severin Nigg
 Category: players
 Slug: player-320df0a5c1f537ac

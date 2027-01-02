@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Laura Doloksaribu
 Category: players
 Slug: player-6e38e55ab145ff8a

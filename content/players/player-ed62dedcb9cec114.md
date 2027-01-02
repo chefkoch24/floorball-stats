@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Aria Steinert
 Category: players
 Slug: player-ed62dedcb9cec114

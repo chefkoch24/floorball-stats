@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Robert Olma
 Category: players
 Slug: player-226ce3ad68bec701
@@ -49,5 +49,5 @@ penalties: 1
 phase: regular-season
 pim: 2
 points: 1
-rank: 244
+rank: 246
 season: cz-26-27

@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Lisa Lindvall
 Category: players
 Slug: player-eb145983e1e43c4b

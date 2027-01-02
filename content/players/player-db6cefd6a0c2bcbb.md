@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Terezie Gálová
 Category: players
 Slug: player-db6cefd6a0c2bcbb

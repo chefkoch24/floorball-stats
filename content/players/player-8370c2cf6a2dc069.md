@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Lukáš Kubíček
 Category: players
 Slug: player-8370c2cf6a2dc069

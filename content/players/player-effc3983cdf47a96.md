@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Mike Trolle
 Category: players
 Slug: player-effc3983cdf47a96

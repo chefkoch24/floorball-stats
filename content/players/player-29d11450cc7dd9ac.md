@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Vladimír Kupec
 Category: players
 Slug: player-29d11450cc7dd9ac

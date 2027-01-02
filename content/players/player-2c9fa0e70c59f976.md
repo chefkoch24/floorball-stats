@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Daniel Chatrný C
 Category: players
 Slug: player-2c9fa0e70c59f976

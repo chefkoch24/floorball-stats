@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Zuzana Cihelková
 Category: players
 Slug: player-4bb2f9aa912b4dd1

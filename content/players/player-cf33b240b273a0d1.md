@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Filip Wramdemark
 Category: players
 Slug: player-cf33b240b273a0d1

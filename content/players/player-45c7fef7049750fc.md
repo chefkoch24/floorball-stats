@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Yannik Zölzer
 Category: players
 Slug: player-45c7fef7049750fc

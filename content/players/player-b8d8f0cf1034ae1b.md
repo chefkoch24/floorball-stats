@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Emīls Šūmanis
 Category: players
 Slug: player-b8d8f0cf1034ae1b

@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Jakub Bohuslávek
 Category: players
 Slug: player-99466b9ed9b6fa5f
@@ -11,12 +11,12 @@ season_count: 2
 current_season: cz-26-27
 current_season_is_tournament: no
 previous_season: cz-25-26
-current_games: 18
+current_games: 19
 current_goals: 10
 current_assists: 8
 current_points: 18
 current_pim: 2
-regular_games: 14
+regular_games: 15
 regular_goals: 7
 regular_assists: 5
 regular_points: 12
@@ -36,18 +36,18 @@ previous_goals: 7
 previous_assists: 1
 previous_points: 8
 previous_pim: 4
-career_games: 28
+career_games: 29
 career_goals: 14
 career_assists: 6
 career_points: 20
 career_pim: 6
-history_rows_csv: cz-26-27|regular-season|Czech Republic|Kanonýři Kladno|14|7|5|12|2||cz-26-27|cup|Czech Republic|Kanonýři Kladno|4|3|3|6|0||cz-25-26|playoffs|Czech Republic|Kanonýři Kladno|6|3|1|4|0||cz-25-26|regular-season|Czech Republic|Kanonýři Kladno|8|4|0|4|4
+history_rows_csv: cz-26-27|regular-season|Czech Republic|Kanonýři Kladno|15|7|5|12|2||cz-26-27|cup|Czech Republic|Kanonýři Kladno|4|3|3|6|0||cz-25-26|playoffs|Czech Republic|Kanonýři Kladno|6|3|1|4|0||cz-25-26|regular-season|Czech Republic|Kanonýři Kladno|8|4|0|4|4
 assists: 5
-games: 14
+games: 15
 goals: 7
 penalties: 1
 phase: regular-season
 pim: 2
 points: 12
-rank: 73
+rank: 78
 season: cz-26-27

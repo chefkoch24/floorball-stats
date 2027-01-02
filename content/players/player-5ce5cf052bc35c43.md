@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Ralfs Krūmiņš
 Category: players
 Slug: player-5ce5cf052bc35c43

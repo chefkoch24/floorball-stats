@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Loreta Vaļģe
 Category: players
 Slug: player-25eaec77dd5bc64a

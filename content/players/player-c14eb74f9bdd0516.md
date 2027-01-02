@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Yosuke Saito
 Category: players
 Slug: player-c14eb74f9bdd0516

@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: William Törngren
 Category: players
 Slug: player-260fd5e160bc32cb

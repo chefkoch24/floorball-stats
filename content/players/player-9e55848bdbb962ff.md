@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Mačňák Marián
 Category: players
 Slug: player-9e55848bdbb962ff

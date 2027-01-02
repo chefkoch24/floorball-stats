@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Michal Trgiňa
 Category: players
 Slug: player-cd1c1adc3e289d16

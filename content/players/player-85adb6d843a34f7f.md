@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Joona Hokkanen
 Category: players
 Slug: player-85adb6d843a34f7f

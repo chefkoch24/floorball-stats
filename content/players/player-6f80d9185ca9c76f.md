@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Eemil Karetjoki
 Category: players
 Slug: player-6f80d9185ca9c76f

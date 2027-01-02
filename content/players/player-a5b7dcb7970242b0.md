@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Cameron Buck
 Category: players
 Slug: player-a5b7dcb7970242b0

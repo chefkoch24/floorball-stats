@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Nathalie Berger
 Category: players
 Slug: player-c6ac0e360e2a036f

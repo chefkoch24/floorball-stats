@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Noemi Stoll
 Category: players
 Slug: player-b7a3cb2f98c1c8e9

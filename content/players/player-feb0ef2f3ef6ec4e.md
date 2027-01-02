@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Cem Beischl
 Category: players
 Slug: player-feb0ef2f3ef6ec4e

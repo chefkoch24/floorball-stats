@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Valters Priede
 Category: players
 Slug: player-ef9cf018b2914f3a

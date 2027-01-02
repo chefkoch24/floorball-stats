@@ -1,4 +1,4 @@
-Date: 2027-01-01
+Date: 2027-01-02
 Title: Lovis Sturm
 Category: players
 Slug: player-239dbe4c7d727efa
